@@ -1,235 +1,219 @@
 {
  "date": "2026-11-29",
- "collectedAt": "2026-11-29T10:36+09:00",
+ "collectedAt": "2026-11-29T11:52+09:00",
  "errors": [],
  "googleTrends": [
   {
    "rank": 1,
-   "keyword": "공매도",
-   "traffic": "2000+",
-   "pubDate": "Sat, 28 Nov 2026 16:20:00 -0800",
+   "keyword": "mls",
+   "traffic": "1000+",
+   "pubDate": "Sat, 28 Nov 2026 17:40:00 -0800",
    "news": [
     {
-     "title": "금융당국 긴급회의에 쏠린 눈…증안펀드·공매도 불만 고조 [몇층이세요]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202611290900016372",
-     "source": "YTN"
+     "title": "Licensable picture: FC Cincinnati forward Kevin Denkey (9) and Nashville SC midfielder Patrick Yazbek (8) compete for the ball in the first half of",
+     "url": "https://www.reutersconnect.com/item/fc-cincinnati-forward-kevin-denkey-9-and-nashville-sc-midfielder-patrick-yazbek-8-compete-for-the-ball-in-the-first-half-of/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0NjgzMzI",
+     "source": "Reuters Connect"
     },
     {
-     "title": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645650640",
-     "source": "마켓인"
+     "title": "Favorites Nashville out of MLS Cup after Cincinnati upset",
+     "url": "https://www.france24.com/en/live-news/20261129-favorites-nashville-out-of-mls-cup-after-cincinnati-upset",
+     "source": "France 24"
     },
     {
-     "title": "이형일 부총리, 경제·금융 수장들과 환담",
-     "url": "https://www.news1.kr/photos/8235743",
-     "source": "뉴스1"
+     "title": "FC Cincinnati Nashville SC Soccer",
+     "url": "https://www.corsicanadailysun.com/sports/national_sports/fc-cincinnati-nashville-sc-soccer/image_72ef542c-187e-5d6d-9290-1e78aa05c8d6.html",
+     "source": "Corsicana Daily Sun"
     }
    ]
   },
   {
    "rank": 2,
-   "keyword": "연금",
-   "traffic": "20000+",
-   "pubDate": "Sat, 28 Nov 2026 15:50:00 -0800",
-   "news": [
-    {
-     "title": "고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01256246645650640",
-     "source": "마켓인"
-    },
-    {
-     "title": "“더 넣은 돈은 0원인데, 노후자금 1.3억 껑충”…은퇴 시 수익률 2%p 격차",
-     "url": "https://stock.mk.co.kr/news/view/1207245",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "체불 사업주 대출 막고 퇴직금은 회사 밖에…'월급 지키기' 어디까지 왔나",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=355823",
-     "source": "녹색경제신문"
-    }
-   ]
+   "keyword": "제주특별자치도",
+   "traffic": "200+",
+   "pubDate": "Sat, 28 Nov 2026 17:40:00 -0800",
+   "news": []
   },
   {
    "rank": 3,
-   "keyword": "테슬라",
-   "traffic": "500+",
-   "pubDate": "Sat, 28 Nov 2026 15:50:00 -0800",
+   "keyword": "반도체산업",
+   "traffic": "1000+",
+   "pubDate": "Sat, 28 Nov 2026 17:30:00 -0800",
    "news": [
     {
-     "title": "올해 들어 국내 신규 등록된 전동화 차량 80만대 돌파",
-     "url": "https://www.yna.co.kr/view/AKR20261127167600003",
+     "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+     "url": "https://www.yna.co.kr/view/AKR20261128000200003",
      "source": "연합뉴스"
     },
     {
-     "title": "전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝'",
-     "url": "https://www.fnnews.com/news/202611291014319091",
-     "source": "파이낸셜뉴스"
+     "title": "'호남 반도체 본궤도' 12월초 산단 입주협약…소부장도 담나",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886673",
+     "source": "뉴시스"
     },
     {
-     "title": "전동화 차량 80만대 돌파했지만, 테슬라·BYD 등 수입 전기차 급부상",
-     "url": "https://www.etoday.co.kr/news/view/2654249",
-     "source": "이투데이"
+     "title": "韓 반도체 지원 겨눈 美…인용한 연구기관 분석은 달랐다",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447079",
+     "source": "연합인포맥스"
     }
    ]
   },
   {
    "rank": 4,
-   "keyword": "lpga",
+   "keyword": "휴스턴 대 필라데피아",
    "traffic": "500+",
-   "pubDate": "Sat, 28 Nov 2026 15:50:00 -0800",
+   "pubDate": "Sat, 28 Nov 2026 17:30:00 -0800",
    "news": [
     {
-     "title": "LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis",
-     "url": "https://www.bcrf.org/blog/kim-kaufman-breast-cancer-survivor-story/",
-     "source": "Breast Cancer Research Foundation | BCRF"
+     "title": "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+     "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets",
+     "source": "ESPN"
     },
     {
-     "title": "‘This Isn’t the Movies’: Former LPGA Star Opens Up on Biggest Career Heartbreak After Cancer Battle",
-     "url": "https://sports.yahoo.com/golf/articles/isn-t-movies-former-lpga-174433957.html",
-     "source": "Yahoo Sports"
+     "title": "LeBron James, Joel Embiid to sit Saturday's game against Rockets",
+     "url": "https://www.nba.com/news/lebron-james-joel-embiid-out-with-injury-management",
+     "source": "NBA.com"
     },
     {
-     "title": "Kim Kaufman plays on with perspective: ‘Life and golf don’t owe me anything’",
-     "url": "https://www.golfchannel.com/lpga/news/kim-kaufman-plays-on-with-perspective-after-breast-cancer",
-     "source": "Golf Channel"
+     "title": "LeBron, Embiid, Brown among several Sixers out vs. Rockets",
+     "url": "https://www.libertyballers.com/76ers-injury-report/102952/sixers-injury-report-lebron-james-joel-embiid-jaylen-brown-rockets",
+     "source": "Liberty Ballers"
     }
    ]
   },
   {
    "rank": 5,
-   "keyword": "배우",
-   "traffic": "200+",
-   "pubDate": "Sat, 28 Nov 2026 15:30:00 -0800",
+   "keyword": "고우석",
+   "traffic": "500+",
+   "pubDate": "Sat, 28 Nov 2026 17:30:00 -0800",
    "news": [
     {
-     "title": "故 박민재, 오늘(29일) 사망 2주기…32세에 멈춘 배우의 꿈",
-     "url": "https://www.mk.co.kr/news/hot-issues/12220841",
-     "source": "매일경제"
+     "title": "고우석 손가락 골절 숨기고 던졌다, 대체 왜…속구 134km 찍고서야 멈췄다, 너무 간절해서",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022309",
+     "source": "SPOTV NEWS"
     },
     {
-     "title": "`고려거란전쟁` 故 박민재, 중국 여행 중 심정지 사망…오늘(29일) 2주기",
-     "url": "https://www.mydaily.co.kr/page/view/2026112910074217660",
+     "title": "\"ML 3년 결코 아깝지 않아\"…고우석 \"수건으로 쉐도우 피칭하다 손가락 골절→성격상 숨겨야 했다\"",
+     "url": "https://www.sportschosun.com/baseball/2026-11-27/202611280100173090016102",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "“韓돌아가겠다는 얘기를 한번도 한 적이 없는데…” 고우석 3년의 마이너 생활, 야구인생에 피와 살이 됐던 시간",
+     "url": "https://mydaily.co.kr/page/view/2026112811282539971",
      "source": "마이데일리"
-    },
-    {
-     "title": "\"아주 긴 여행 떠나게 됐다\" 故 박민재, 사망 2주기…'작은 아씨들'·'고려거란전쟁' 남긴 발자취",
-     "url": "http://www.tvdaily.co.kr/read.php3?aid=17959114091811595002",
-     "source": "티브이데일리"
     }
    ]
   },
   {
    "rank": 6,
-   "keyword": "사랑이 온다",
+   "keyword": "수도권 전철 1호선",
    "traffic": "1000+",
-   "pubDate": "Sat, 28 Nov 2026 15:20:00 -0800",
+   "pubDate": "Sat, 28 Nov 2026 17:20:00 -0800",
    "news": [
     {
-     "title": "＂키우는 건 아무나 못 해＂윤하빈에게 해답을 준 박수오 [사랑이 온다] | KBS 261128 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206512-01-000_MFSC11&program_code=T2026-0039&program_id=PS-2026206512-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798",
-     "source": "대한민국 대표 공영미디어 KBS"
+     "title": "철도노조 준법투쟁 첫 주말…“큰 불편 없어”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725252",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
-     "url": "https://sports.khan.co.kr/article/202611282310003",
-     "source": "스포츠경향"
+     "title": "밤샘 교섭 끝에 넘긴 고비…서울 지하철 노사는 왜 매년 맞서나[대중교통 분쟁②]",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886873",
+     "source": "뉴시스"
     },
     {
-     "title": "'사랑이 온다' 시청률 15.2% 토요일 전체 1위",
-     "url": "https://enter.etoday.co.kr/news/view/305921",
-     "source": "비즈엔터"
+     "title": "1부 오늘의 주요뉴스",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869234_37012.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
   {
    "rank": 7,
-   "keyword": "예산",
-   "traffic": "200+",
-   "pubDate": "Sat, 28 Nov 2026 15:20:00 -0800",
+   "keyword": "산불",
+   "traffic": "500+",
+   "pubDate": "Sat, 28 Nov 2026 17:20:00 -0800",
    "news": [
     {
-     "title": "공원은 6배 늘었는데 관리인력은 고작 4명…검단 공원행정 ‘불균형’",
-     "url": "https://www.viva100.com/article/20261129500250",
-     "source": "브릿지경제"
+     "title": "경북 경주 양남면서 산불‥대응 1단계 발령",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6869374_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "양인모 인천시의회 의원 “아라 센트럴파크 활용도 제고·검단권역 공원관리 예산 증액 시급”",
-     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436036",
-     "source": "데일리스포츠한국"
+     "title": "강풍 속 경주 산불…7시간여 만에 주불 진화(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261129018500053",
+     "source": "연합뉴스"
     },
     {
-     "title": "인천시의회 양인모 의원, 아라 센트럴파크 개편·검단 공원 예산 증액 제안",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766061",
-     "source": "국제뉴스"
+     "title": "경주 양남면·인천 영흥에 야간 산불 잇따라",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725295",
+     "source": "KBS 뉴스"
     }
    ]
   },
   {
    "rank": 8,
-   "keyword": "휴온스 pba 챔피언십",
+   "keyword": "안형일",
    "traffic": "200+",
-   "pubDate": "Sat, 28 Nov 2026 15:10:00 -0800",
+   "pubDate": "Sat, 28 Nov 2026 17:20:00 -0800",
    "news": [
     {
-     "title": "‘당구 여신’ 정수빈, ‘무적’ 김가영 또 꺾었다 ... 시즌 2승째",
-     "url": "https://www.chosun.com/sports/sports_general/2026/11/29/7LRD23XDXFE37CO4SOL3WDAWGM/",
+     "title": "1958년부터 35년간 오페라 주역…원로 테너 안형일 별세",
+     "url": "https://www.yna.co.kr/view/AKR20240220126700505",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘황금 트럼펫’ 테너 안형일 100세 별세",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/11/29/NUHDNQLLORBLDG6IGRSK5B3VLE/",
      "source": "조선일보"
     },
     {
-     "title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
-     "url": "https://www.newsis.com/view/NISX20261129_0003887376",
+     "title": "1958년 데뷔한 '한국 성악가 대부'…안형일 테너 별세",
+     "url": "https://www.newsis.com/view/NISX20261129_0003887483",
      "source": "뉴시스"
-    },
-    {
-     "title": "“휴온스PBA챔피언십 주인공은?” 김영원-레펀스, 이충복-신정주 4강 대결",
-     "url": "https://mkbn.mk.co.kr/news/sports/12220777",
-     "source": "mkbn.mk.co.kr"
     }
    ]
   },
   {
    "rank": 9,
-   "keyword": "조선민주주의인민공화국",
+   "keyword": "김가연",
    "traffic": "100+",
-   "pubDate": "Sat, 28 Nov 2026 15:10:00 -0800",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
    "news": [
     {
-     "title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰",
-     "url": "https://www.yna.co.kr/view/MYH20261128008800038",
-     "source": "연합뉴스"
+     "title": "“엉터리 옷 한복인 양” 김가연, 경복궁 한복 대여점 ‘공개 저격’",
+     "url": "https://sports.khan.co.kr/article/202611281503003",
+     "source": "스포츠경향"
     },
     {
-     "title": "통일부 정례브리핑",
-     "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791165",
-     "source": "대한민국 정책브리핑"
+     "title": "\"임금님 옷에 갓이라니\"…경복궁 찾은 김가연 '소신 발언'",
+     "url": "https://www.hankyung.com/article/2026112860987",
+     "source": "한국경제"
     },
     {
-     "title": "[VOA 인터뷰] 올브라이트 “북한 영변 증축동, 무기급 우라늄 생산 땐 연간 핵무기 4~5기분 가능”",
-     "url": "https://www.voakorea.com/a/8228714.html",
-     "source": "VOA 한국어 홈페이지"
+     "title": "‘임요한♥’ 김가연, ‘경복궁 한복’에 소신 발언..“이상한 것 많아, 자각할 필요 有” (게임부부)",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/ME4WEOJTMY2TSNZZME4TANTDG4/",
+     "source": "조선일보"
     }
    ]
   },
   {
    "rank": 10,
-   "keyword": "순찰",
+   "keyword": "대리모",
    "traffic": "500+",
-   "pubDate": "Sat, 28 Nov 2026 15:00:00 -0800",
+   "pubDate": "Sat, 28 Nov 2026 17:00:00 -0800",
    "news": [
     {
-     "title": "근무 도중 순찰차 세워두고 ‘족구’ 시합···“경찰관 중징계는 정당”",
-     "url": "https://www.khan.co.kr/article/202611290900031",
-     "source": "경향신문"
+     "title": "대리모 출산에 탈세 논란…연예계 퇴출된 유명 여배우가 5년만에 전한 근황",
+     "url": "https://www.mk.co.kr/news/world/12220644",
+     "source": "매일경제"
     },
     {
-     "title": "순찰 중 근무지 벗어나 족구한 경찰관…정직 불복 소송서 ‘패소’",
-     "url": "https://www.kyeonggi.com/article/20261129580032",
-     "source": "경기일보"
+     "title": "정솽은 실수를 인정하며 미국에서의 삶이 쉽지 않다고 털어놓았다.",
+     "url": "https://www.vietnam.vn/ko/trinh-sang-thua-nhan-mac-sai-lam-he-lo-cuoc-song-khong-de-dang-tai-my",
+     "source": "Vietnam.vn"
     },
     {
-     "title": "경찰 간부가 순찰 중 총기·무전기 방치하고 '족구'…\"정직 1개월 정당\"",
-     "url": "https://www.ikbc.co.kr/article/view/kbc202611280022",
-     "source": "KBC광주방송"
+     "title": "중국 배우 정솽 근황 전해…대리모 논란 처음 입장 밝혀 : 연예",
+     "url": "https://news.jkn.co.kr/post/1129426",
+     "source": "재경일보"
     }
    ]
   }
@@ -304,16 +288,22 @@
    "query": "코스피",
    "items": [
     {
-     "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
-     "source": "연합뉴스",
-     "pubDate": "Sat, 28 Nov 2026 21:00:03 GMT"
+     "title": "코스피 반 토막에 촛불 든 개미들…\"공매도 금지하라\" - 주간조선",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tMnRETXFJcEhpbDBjUEsxTU4waUZrV1VhMFRGZFhFUjBDcFlfdGVyQlNHZV9mRTZhT2dzOURyWlNzLUdObUR3Ty1mbFBORU9GWWxWcEJaOXVCQWRKOGhmZlZSTlJDaXQtS3Y0?oc=5",
+     "source": "주간조선",
+     "pubDate": "Sun, 29 Nov 2026 01:50:12 GMT"
     },
     {
      "title": "코스피 반등에도 '공포지수' 60선 안팎…증시 불안 여전 - 매일일보",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wbWl3aWtrdEh2dFhKVGoxNUhGOWU3VEpmb3RsNjVQSzg3c0hkSF8ydUdyd3ZEQ0g3NlF6SUE4cF9CWk02NGVSYzQzT2JPWDQ4a2tFaTBNU1dzdUdwLVloc1FHX24?oc=5",
      "source": "매일일보",
      "pubDate": "Sun, 29 Nov 2026 01:00:00 GMT"
+    },
+    {
+     "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Sat, 28 Nov 2026 21:00:03 GMT"
     },
     {
      "title": "수출은 잘되는데 코스피가 힘 못 쓰는 이유 - 동아일보",
@@ -328,28 +318,22 @@
      "pubDate": "Sat, 28 Nov 2026 22:00:00 GMT"
     },
     {
+     "title": "“내년이 더 걱정”…역대급 폭락 코스피, 아직 끝이 아니다? [머니+] - 에너지경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KWXpjcHF1ZkZSZmVaWHNRbXgxVHB6c2ZyMUh0T0xjSVRJRzJNNG1ISUl1TUppY2F4dndHaWxlOG5zT0psYjhwdTJKVDN0Q3lLRXNHMXF0b3NjYTd6bmpRa0VR?oc=5",
+     "source": "에너지경제신문",
+     "pubDate": "Sun, 29 Nov 2026 02:29:00 GMT"
+    },
+    {
+     "title": "10조 증안펀드 20조로 커지나 … '롤러코스터 코스피' 구원투수될까 - 뉴데일리 경제",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UVmdocFFKa1Q5ZHlJdVZHay1CcF96akpaMnpvQU9zdjA4TzE1ZG9TYngwajhUNHhJRFg1dGs2NFd4cWdIdXhZU1k1R256bXJ3ZnFRa2U4Rk96UzAxLTNoUTlydkt3NElyRWk1cDJiRS1UM1RfdmtFclNiUdIBgAFBVV95cUxNVkNySVB2bDVZUHJOQkpmRThULUxsMmZ0UkUwbEx5T0FlREQ0TjRBcnFfZlF5Yk1GczRhQi1QbGpuTmJnNmkxUmE4R21xcmsxZWwwVmJRczUybmZzOVZXbUpEMUd5QnFYWnNYWG9NV3RjdV81T2JEc1FEaVY0am0zMA?oc=5",
+     "source": "뉴데일리 경제",
+     "pubDate": "Sun, 29 Nov 2026 01:16:00 GMT"
+    },
+    {
      "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비 - 한국경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBha2MxaXhnN0R3d2RPdmIwMHZMeXZ5aTVaY3BDZ2c4T2RfbzU1N3dIZWZhSHFDbWNrUHV6RFJ4eEFnMW1BaHRIV3hxbzBuNTZOaHNkMEpaZkxpZw?oc=5",
      "source": "한국경제",
      "pubDate": "Sat, 28 Nov 2026 22:35:41 GMT"
-    },
-    {
-     "title": "외인 돌아온 코스피, 반등 이어갈까…정부 부양 카드·젠슨 황 입 ‘주목’ [주간증시] - 에너지경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4ycFN4akkyclJBdEgybnRHR3ptcVI4cFhVN1dRNDlIOG5uaDh0TEZTMEJsZy16aEtqc25ERXBpT3lzSXN4TGUxeVR5UmRPVmRwRVljTnhFU3VWenRoeWlpbGk1OA?oc=5",
-     "source": "에너지경제신문",
-     "pubDate": "Sun, 29 Nov 2026 00:00:00 GMT"
-    },
-    {
-     "title": "‘반토막 코스피’에 촛불든 투자자들…분노의 함성·추모 묵념도 - 부산일보",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FT1UtaWJKcXRjWUFMbi1yQmVUVWh3UmtjaW9QUHc0a3pUc2IyMFk0VXdiZ3JqdWpmMjRLeG45ZGszbmZDLTJuQzlaNWcwR2VIZlhscGxnTGR0c0pxTzZrWUJfNEVqZUxPWmYyUmpxWnVDUlZM?oc=5",
-     "source": "부산일보",
-     "pubDate": "Sat, 28 Nov 2026 23:32:02 GMT"
-    },
-    {
-     "title": "코스피 이달 이틀에 한번꼴로 '전강후약'…얕은 수급환경이 원인 - 매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pclYtSGh5RmxkQ05PWlRBbTE4M1JsQlJpUjluUnZnWkc4LXQ4YTZMdGVfQjVKbXNBNE00VTd4YVIxTXJFekd2cmdINVNhUUhDLUE?oc=5",
-     "source": "매일경제 마켓",
-     "pubDate": "Sat, 28 Nov 2026 21:05:01 GMT"
     }
    ]
   },
@@ -363,10 +347,10 @@
      "pubDate": "Sat, 28 Nov 2026 23:01:00 GMT"
     },
     {
-     "title": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론 - 마켓인",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iWWdxQTJQR3FkQ3lqaUpFUWVUNHN1SmpFYzF3d3p1X2FCWkZGVDJaNzVWMDd5R0NQemNFU0tjVGRsamI2XzRZdks0Tl93NXlDbVcyXzBVZGp4eEVSenBYWWJya0QwQjExWWgtdkJYV2RoYVE?oc=5",
-     "source": "마켓인",
-     "pubDate": "Sun, 29 Nov 2026 01:00:26 GMT"
+     "title": "널뛰기 증시에도 달렸다…현대오토에버 29%·키움증권 24%↑[김근희의 증시랩업] - 머니투데이 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uYnhwQnlEdW85NjhYdXhTQ1hiRUVObHdnSWs0RVpTTS02RWxjYzlhTlBwWnVUWDd3eGVlZGI4aHVyNmpUbThUZ1dFMTJQRC05YTVyZ0JJUzVVN2FLbmhnV0R4a1hMU01S0gFuQVVfeXFMT0tPUjBBQm5yN3lwcGJrSEVSNjh4YnlIR1pVRFExTURuNUNSaHdhS0Q1bTZxdUFaZlJJd2dLRVBqcnpDY3NtenNlWE03WnFYcDFwbi1neEZiMlFHQWMyLWJwRkZFVWM5dVAwT3NIQVE?oc=5",
+     "source": "머니투데이",
+     "pubDate": "Sun, 29 Nov 2026 00:07:52 GMT"
     },
     {
      "title": "코스피 반등에도 '공포지수' 60선 안팎…증시 불안 여전 - 매일일보",
@@ -375,34 +359,34 @@
      "pubDate": "Sun, 29 Nov 2026 01:00:00 GMT"
     },
     {
+     "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uaFNMYlNvZndBRGl0bGUxM0JKSkJVMUs4U0hRY2RlUXR2eEpoU3N0Q3BUNnBkRFppRUY1ZENoei02NmVJZzNYVzFVRzFFbi1LS0tpdmRUUEYyeGRQZWItUEE1Tmx0RGRuQXZvRkRrN2o?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Sat, 28 Nov 2026 22:00:00 GMT"
+    },
+    {
+     "title": "(주간증시전망)젠슨황 청문회·미 고용 앞두고 바닥 시험대 - 뉴스토마토",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBITUlTbVJiU0FuazU4aE5fWnBvX2JmRmt5MVFoY0RLaXdBbERZbHZ3TlZ1OHFQZ0tZNmlTZGRQMGdiNVBMbjVQYURjUXI5S1RpUDM2eFRDMFpQX1IxdElMSw?oc=5",
+     "source": "뉴스토마토",
+     "pubDate": "Sun, 29 Nov 2026 01:43:08 GMT"
+    },
+    {
      "title": "[이번주 증시] 젠슨 황 청문회 및 증안펀드 확대 여부 주목 - 오피니언뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fOENNd1psLWIxZ2U3bmpMZUpZRzdwbnM4dDlvaVBfOUNBakxpaTJjWUdkNnV1UERpNk1kYURWOW92NUxKV0VNXzQyMzViOFJDV2xSOGhpSFZkNHZBM0tITVJFWFh6OXYzRnJSSWJ0eVZSQQ?oc=5",
      "source": "오피니언뉴스",
      "pubDate": "Sun, 29 Nov 2026 00:00:00 GMT"
     },
     {
-     "title": "증시 변동성 확대에…개인 순매수, 대형사 ETF로 '쏠림' 심화 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wSi0wakU0WHFfTWw4dzRZWWVmdVlaWE5KRzcwbXJBV2RpUG52dWkzQVh5V0dpWTBWVWJ5RmkzZmlXUTZFcUtDMzJRS3JibFVYZ0VLb3Nzd3BhRVJ4bEljatIBYEFVX3lxTE4wSi0wakU0WHFfTWw4dzRZWWVmdVlaWE5KRzcwbXJBV2RpUG52dWkzQVh5V0dpWTBWVWJ5RmkzZmlXUTZFcUtDMzJRS3JibFVYZ0VLb3Nzd3BhRVJ4bEljag?oc=5",
+     "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
      "source": "연합뉴스",
-     "pubDate": "Sat, 28 Nov 2026 21:15:00 GMT"
+     "pubDate": "Sat, 28 Nov 2026 21:00:03 GMT"
     },
     {
-     "title": "하반기 증시 급락에 황제주 4개로 줄어…SK하이닉스도 위태 - 서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NTHk1ZVlfMkM3MThDUTM0b29SSm5TdFA2QzBJaEtxeHhMd1djTWdvVmtab2cwakFYOGZGTkI5SnRQajNFRXdId1FyVEtaOFlmbEttMnNhcnFPWEpLNDRHOTQ2NnU?oc=5",
-     "source": "서울경제TV",
-     "pubDate": "Sat, 28 Nov 2026 23:20:08 GMT"
-    },
-    {
-     "title": "美 AI주 반등에 韓 증시도 훈풍 기대…반도체주 주목 - 한국NGO신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SclNtVXU5aDZrc01BVC1LRHBZTTU0OGxnb2tWU1RKV25jTWZjVDVaMjVzTzlHMFl1ZDhCZmxRMnJHN082YUxQanpkR21XNmJuRkQ0UFNaRDRLQ21SZXVOanFhSmVDaV82?oc=5",
-     "source": "한국NGO신문",
-     "pubDate": "Sun, 29 Nov 2026 00:26:08 GMT"
-    },
-    {
-     "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대 | - 연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XQS0tRUk4T3kwX1N1M1p6YTBhWXRWaktKV3RXOWZyZXVJT1lrRFp1aXAzRF9aWVczWUgwMk9SZ1Q0UTdCbXBTVFlnTm1ublhUNEN3VlBQSm5kMGx6MUVtV1NJVzN1Vk1kc3dPdUQzd0ZZUVFf?oc=5",
-     "source": "연합인포맥스",
-     "pubDate": "Sat, 28 Nov 2026 22:04:37 GMT"
+     "title": "코스피, 5000선 재탈환 나설까…젠슨 황 청문회 '분수령'[주간증시전망] - 뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zaHMwd1g2YURZZlZGNy16cENJS2U5RHA0ekNDVEd3TmdaeFJURmc1X2ZJcnpaY0J5NS1aZ2VCV2VVNWpoRmtXSEY2RGt0ZW01Mm9Nb2RYV1BnWU50YVBadtIBeEFVX3lxTFBvQXhqd1lVYTlTOE1odUR1U1k1YXZEMDl0RGgxZkNzbzBPM0JuLXMwc1JuWmV5N3RkR3ZlTHVfSWdlTDdHbTVGQ2NtNnNQblY1Ql9QUzloeFlEaVJiYlUtNjZxMllCRTVjdzNFdGdFcjVBdTJ3V0pIUQ?oc=5",
+     "source": "뉴시스",
+     "pubDate": "Sat, 28 Nov 2026 22:00:00 GMT"
     }
    ]
   },
@@ -410,16 +394,22 @@
    "query": "환율",
    "items": [
     {
+     "title": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목 - 오피니언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3LWJLNGtaTzU0Ni1aWW5LLWpydWgxcnIwLUpPMGh1RGNBYTM1OVg1N2RsQ2c0MDJ6Qk9iQTN4Xy0yUGVZNnJiMVpSYnFGZXBpQjNKTmZ4MVBoLTUwV3dFUDBTZkwySi1wVnlLLUJfaVUwQQ?oc=5",
+     "source": "오피니언뉴스",
+     "pubDate": "Sun, 29 Nov 2026 01:28:59 GMT"
+    },
+    {
      "title": "1달러에 300만 리알…美 ‘경제적 질식’에 이란 화폐 대폭락 - 에너지경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sY1BDNVZGUVJvejlORXd0amNTQ2Y3R3dRVjNLWjJrNWlDb1NERDNXQzRvU3VOSkd2bUpwc1kzMmZjNGNJa2xndTBjc3B4d2xxVDRiaDVpUnJpejhhTTFrU19Hbw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKemhHcUFoUjlhU1RuR00tRngwSk94ZXhZQzNVYWxxX0ViSnRscVM0QW9rN2xtY1ZjSFpqTy1ONTA0a0hlTEJoelprRjlOZWttRUl5Q29icjNLWk9sX3JaYjJ3?oc=5",
      "source": "에너지경제신문",
      "pubDate": "Sun, 29 Nov 2026 01:21:58 GMT"
     },
     {
-     "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\" - 연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHRfLW9tNFdIUnAtNkRLMXJ5bWt4Q1VVSktQdW5wMWMtRmFMSTlKVGdETEh3ZVNuNFZfcGVreUlNY21oU2NLMXVRbFc5cVZic2ZUSUpXN0owQ0FCVGZJQmhHdnVsT2M2M2dycjY4Unc?oc=5",
-     "source": "연합인포맥스",
-     "pubDate": "Sat, 28 Nov 2026 04:56:48 GMT"
+     "title": "캐나다 | 원화 환율 930원대 추락, 캐나다 달러 왜 힘 못 쓰나 - 밴쿠버 중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FWDF0OVRyeUtVc2VfVHAyMzV6dHNYSmVfV3czSFBpVndpUUo0c1FYdEtrWFE3a19pOXZsQVZna2NBMlZvazBpRnRfY1hMbFdzWXBXZlppNjFMUndiZnctb2dLb3UtZW1IYUYxcm9BcjFxM0lSZGZV?oc=5",
+     "source": "밴쿠버 중앙일보",
+     "pubDate": "Sun, 29 Nov 2026 00:23:16 GMT"
     },
     {
      "title": "역대급 배당에도 떨어진 환율…美 고용·외국인 수급 주시[주간외환전망] - 이데일리",
@@ -428,514 +418,28 @@
      "pubDate": "Sat, 28 Nov 2026 20:00:03 GMT"
     },
     {
+     "title": "국제유가 10% 빠졌는데 기름값은 제자리···환율·난방유 변수 - 뉴스웨이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oOGlBaHBSdVVuMUJybkVlSl9keTVUXzJYLURQU3FsYTBEeFlmcHpTZ1hqSVFxSTJDMUJFMUZ0VnJWSUNERkE2WlU0OFNiMDc4eXJlY2hLWjNoczJoWWJaenhCQ05XRDJhdmc?oc=5",
+     "source": "뉴스웨이",
+     "pubDate": "Sun, 29 Nov 2026 02:05:04 GMT"
+    },
+    {
+     "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\" - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSHRfLW9tNFdIUnAtNkRLMXJ5bWt4Q1VVSktQdW5wMWMtRmFMSTlKVGdETEh3ZVNuNFZfcGVreUlNY21oU2NLMXVRbFc5cVZic2ZUSUpXN0owQ0FCVGZJQmhHdnVsT2M2M2dycjY4Unc?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Sat, 28 Nov 2026 04:56:48 GMT"
+    },
+    {
+     "title": "2026년 11월 29일 오늘의 미국 달러 환율: 미국 달러는 3주 연속 상승했습니다. - Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRmJGWFRtZDRJUXpodFBQSm1oS2VIUmJ2cU80SkhJOW45Nnk4aFpmRENkT3lRcldzMlJpOWZseW9aVm9zbHFPRHdiaFVLbFJJd0ZOSmt4SGpXYWFycTdDQkdJOExRYmpYSzJSODItdVVvWW9uWHlFYkw4aGtPQ1FlV3VYeUlTQzVheWdaV09OTGx3ZF9EMEE?oc=5",
+     "source": "Vietnam.vn",
+     "pubDate": "Sun, 29 Nov 2026 01:50:47 GMT"
+    },
+    {
      "title": "美 제재에 이란 화폐가치 급락…달러당 300만 리알 - 서울경제TV",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XQnpCY3NRLWl4ZlVPU29XTks2VnVqVFJFQWhRYTZNWmNKdWRoU2t4MDJTcWtLZ1QyY3JfUkF4OTRXSFZKUXhZRkxjejBTMDA3RFBKMkFUX3ZyTzdUMF9sSTE4U04?oc=5",
      "source": "서울경제TV",
      "pubDate": "Sat, 28 Nov 2026 23:04:12 GMT"
-    },
-    {
-     "title": "캐나다 | 원화 환율 930원대 추락, 캐나다 달러 왜 힘 못 쓰나 - 밴쿠버 중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FWDF0OVRyeUtVc2VfVHAyMzV6dHNYSmVfV3czSFBpVndpUUo0c1FYdEtrWFE3a19pOXZsQVZna2NBMlZvazBpRnRfY1hMbFdzWXBXZlppNjFMUndiZnctb2dLb3UtZW1IYUYxcm9BcjFxM0lSZGZV?oc=5",
-     "source": "밴쿠버 중앙일보",
-     "pubDate": "Sat, 28 Nov 2026 06:43:43 GMT"
-    },
-    {
-     "title": "하나증권 \"환율·원자재·물류비 삼중고…세방전지, ESS로 실적 돌파구 찾는다\" | - 핀포인트뉴스",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EMFJoY004YnY5b1dsY1EySmk0N2NyZ3FmUzBrN3htRWJUby0yZ3Z3dURVRV9WQUtmSWhjUy03NTZCYUZfeHNRbGpnWDZKRTJvRlNoS0hzMkRweFIyWVQtaHpuTUpCUGdlZDZ0a2ZtbjViUzA3NlVr?oc=5",
-     "source": "핀포인트뉴스",
-     "pubDate": "Sat, 28 Nov 2026 05:51:36 GMT"
-    },
-    {
-     "title": "오늘(2026년 11월 28일) 미국 달러 환율: 3주 연속 상승. - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeU84ZUtjOUxSNXRPWW5oUnY4Q2tuLXVoS2NxcmR2MlIzMmo5TGNZcnk3UElVWnRQWnFqUF91ZnIxN0dIbUlwSldlM0lfcWNTS1BWNVFOZU82TjgxZ0hfY2VncGU4STdvb0RydmE0M1NJNXRQd0pNNFMyUWVJX3R2ZmV1ZE4?oc=5",
-     "source": "Vietnam.vn",
-     "pubDate": "Sat, 28 Nov 2026 02:39:33 GMT"
-    },
-    {
-     "title": "외국인·기관 동반 매수에 코스피 4.34% 상승 - 유스연합",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LQ200TzQyXzZxcXdoVHF3SDJYUkhSWUFfLUhfRXBKSXN1SC1HNXdzRWVnN0NRZnpEN01ULUs5Z0NBVmI5X05nZzVzQlpFUndheTJB?oc=5",
-     "source": "유스연합",
-     "pubDate": "Sat, 28 Nov 2026 03:54:50 GMT"
-    }
-   ]
-  }
- ],
- "naverCollectedAt": "2026-11-29T10:36+09:00",
- "naverNews": [
-  {
-   "query": "영화",
-   "items": [
-    {
-     "title": "\"친구야, 괜찮아?\"…학생들이 만든 생명존중 영상, 영화관서 상영",
-     "url": "https://www.news1.kr/society/education/6368724",
-     "pubDate": "Sun, 29 Nov 2026 09:00:00 +0900"
-    },
-    {
-     "title": "AI 영화 도전한 기성 감독들…\"창작성 넓어지는 경험 했죠\"",
-     "url": "https://www.yna.co.kr/view/AKR20261127168000005?input=1195m",
-     "pubDate": "Sat, 28 Nov 2026 07:31:00 +0900"
-    },
-    {
-     "title": "\"무슨 영화 좋아하세요?\" 질문에 선뜻 답하지 못하는 이유",
-     "url": "https://www.hankookilbo.com/news/article/A2026112610230000512?did=NA",
-     "pubDate": "Sun, 29 Nov 2026 07:00:00 +0900"
-    },
-    {
-     "title": "치킨집서 영화 속 미션, 편의점서 팝업 구경…유통업계가 매장을 바꾸는...",
-     "url": "https://www.segye.com/newsView/20261129501571?OutUrl=naver",
-     "pubDate": "Sun, 29 Nov 2026 08:12:00 +0900"
-    },
-    {
-     "title": "초·중·고생이 AI로 만든 '생명존중' 영상, 영화관 스크린 오른다",
-     "url": "https://www.fnnews.com/news/202611281646557338",
-     "pubDate": "Sun, 29 Nov 2026 09:01:00 +0900"
-    },
-    {
-     "title": "평범한 일상도 영화 한 장면으로…후지필름의 매력[잇:써봐]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01079126645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "pubDate": "Sun, 29 Nov 2026 00:02:00 +0900"
-    },
-    {
-     "title": "임영웅, 청주 영화관서 무대인사",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202611280118",
-     "pubDate": "Sat, 28 Nov 2026 20:22:00 +0900"
-    },
-    {
-     "title": "나경원 “162조 미래대응기금은 총선용 쌈짓돈…영화표나 뿌리겠다는 건...",
-     "url": "https://www.munhwa.com/article/11634772?ref=naver",
-     "pubDate": "Sat, 28 Nov 2026 18:45:00 +0900"
-    },
-    {
-     "title": "영화감독 대해스님 인터뷰",
-     "url": "https://www.newsis.com/view/NISI20261126_0021546818",
-     "pubDate": "Sat, 28 Nov 2026 15:48:00 +0900"
-    },
-    {
-     "title": "영화감독 대해스님 인터뷰",
-     "url": "https://www.newsis.com/view/NISI20261126_0021546827",
-     "pubDate": "Sat, 28 Nov 2026 15:48:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "드라마",
-   "items": [
-    {
-     "title": "'김연아·김예림 다음은 나' 신지아, 日 도쿄서 역전 드라마... 시니어 ...",
-     "url": "https://www.starnewskorea.com/sports/2026/11/28/2026112820090077092",
-     "pubDate": "Sat, 28 Nov 2026 20:55:00 +0900"
-    },
-    {
-     "title": "전국 9.8% 자체 최고…동시간대 1위 찍은 장나라 한국 드라마",
-     "url": "https://www.wikitree.co.kr/articles/1178567",
-     "pubDate": "Sat, 28 Nov 2026 11:32:00 +0900"
-    },
-    {
-     "title": "'재혼 황후' 신민아 “첫 한국 로판드라마, 우려 알고 있었다”",
-     "url": "https://news.jtbc.co.kr/article/NB12330192?influxDiv=NAVER",
-     "pubDate": "Fri, 27 Nov 2026 17:02:00 +0900"
-    },
-    {
-     "title": "홍우진, MBC 새 드라마 '너의 그라운드' 합류",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288742",
-     "pubDate": "Sun, 29 Nov 2026 09:08:00 +0900"
-    },
-    {
-     "title": "김정태 주연·연출작 ‘악인의 방식’, 오디션에만 2000명 몰렸다",
-     "url": "https://www.mk.co.kr/article/12220446",
-     "pubDate": "Sat, 28 Nov 2026 09:01:00 +0900"
-    },
-    {
-     "title": "인도, 넷플릭스에 '앙숙' 파키스탄 드라마 자국내 방영금지 요청",
-     "url": "https://www.yna.co.kr/view/AKR20261127068200104?input=1195m",
-     "pubDate": "Fri, 27 Nov 2026 11:06:00 +0900"
-    },
-    {
-     "title": "생존과 양심 사이…이레의 쓰라린 질주 ‘내일의 민재’ [MK무비]",
-     "url": "https://www.mk.co.kr/article/12219522",
-     "pubDate": "Sat, 28 Nov 2026 08:31:00 +0900"
-    },
-    {
-     "title": "분당 최고 5.7%로 이날 최고의 1분…종영 앞둔 한국 드라마",
-     "url": "https://www.wikitree.co.kr/articles/1178551",
-     "pubDate": "Sat, 28 Nov 2026 09:16:00 +0900"
-    },
-    {
-     "title": "강금실·강경화 논란에 드라마 '문무' 신라 외교가 김인문 소환 [시사뒷...",
-     "url": "https://www.imaeil.com/page/view/2026112714540511177",
-     "pubDate": "Fri, 27 Nov 2026 14:55:00 +0900"
-    },
-    {
-     "title": "'굿파트너2' 시청률 최고 12.2%",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202611290017",
-     "pubDate": "Sun, 29 Nov 2026 07:42:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "연예",
-   "items": [
-    {
-     "title": "\"고성방가 없어\" 김광규, 연희동 '연예인 아파트' 입성..土 예능 1위[종...",
-     "url": "https://www.starnewskorea.com/broadcast-show/2026/11/29/2026112910010618041",
-     "pubDate": "Sun, 29 Nov 2026 10:10:00 +0900"
-    },
-    {
-     "title": "무릎 꿇더니…연예인 하객 총출동한 '배우♥가수' 결혼식",
-     "url": "https://www.wikitree.co.kr/articles/1178702",
-     "pubDate": "Sun, 29 Nov 2026 09:26:00 +0900"
-    },
-    {
-     "title": "송도 떠난 김광규, '연예인 아파트' 살고 있었다…또 누가 사나 봤더니...",
-     "url": "https://www.tenasia.co.kr/article/2026112862454",
-     "pubDate": "Sun, 29 Nov 2026 06:29:00 +0900"
-    },
-    {
-     "title": "서현, 연예인 특혜 논란 연주회 언급...\"손 아플 때까지 연습\" ('전참시...",
-     "url": "https://www.mydaily.co.kr/page/view/2026112900090625865",
-     "pubDate": "Sun, 29 Nov 2026 08:38:00 +0900"
-    },
-    {
-     "title": "리사, 불륜도 견뎠지만…성우 남편과 이혼 발표 [IS해외연예]",
-     "url": "https://isplus.com/article/view/isp202611290027",
-     "pubDate": "Sun, 29 Nov 2026 10:31:00 +0900"
-    },
-    {
-     "title": "연예계 덮친 '11월의 저주'…고경표 이어 낸시랭도 음주운전 적발",
-     "url": "https://www.imaeil.com/page/view/2026112712041173740",
-     "pubDate": "Fri, 27 Nov 2026 12:05:00 +0900"
-    },
-    {
-     "title": "연예계 이별 폭풍 속 깜짝 재혼 [주간연예이슈]",
-     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/526179",
-     "pubDate": "Sun, 29 Nov 2026 08:02:00 +0900"
-    },
-    {
-     "title": "대리모 출산에 탈세 논란…연예계 퇴출된 유명 여배우가 5년만에 전한 ...",
-     "url": "https://www.mk.co.kr/article/12220644",
-     "pubDate": "Sat, 28 Nov 2026 09:23:00 +0900"
-    },
-    {
-     "title": "[단독] 카카오 인적분할 또 암초…이번엔 카카오엔터 ‘연예인 주주’ ...",
-     "url": "https://biz.chosun.com/stock/stock_general/2026/11/27/NVDH4YPE3FE4JNTCUXN74JPPMI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "pubDate": "Fri, 27 Nov 2026 11:08:00 +0900"
-    },
-    {
-     "title": "김광규, 송도 50평家 떠나 연희동 '연예인 아파트' 매입..\"임원희까지 두...",
-     "url": "https://www.sportschosun.com/entertainment/2026-11-28/202611280100176350016341",
-     "pubDate": "Sat, 28 Nov 2026 20:13:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "경제",
-   "items": [
-    {
-     "title": "포항시의회, 포스코 임금협상 최종 타결 환영…\"경제 회복 기대\"",
-     "url": "https://www.nocutnews.co.kr/news/6614075?utm_source=naver&utm_medium=article&utm_campaign=20261128214554",
-     "pubDate": "Sat, 28 Nov 2026 21:46:00 +0900"
-    },
-    {
-     "title": "'관세 부활' 미국 경제에 부메랑...\"가구당 연 900달러 부담\"",
-     "url": "https://www.ytn.co.kr/_ln/0104_202611271821022720",
-     "pubDate": "Fri, 27 Nov 2026 18:21:00 +0900"
-    },
-    {
-     "title": "“노후 준비는 40부터”…가장 확실한 전략은? [경제한방]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725315&ref=A",
-     "pubDate": "Sun, 29 Nov 2026 09:02:00 +0900"
-    },
-    {
-     "title": "군사로 밀착한 北·러, 이젠 경제로…전력·농업·과학기술까지 협력",
-     "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/28/2026112890011.html",
-     "pubDate": "Sat, 28 Nov 2026 07:58:00 +0900"
-    },
-    {
-     "title": "“대통령이 경제적 자해를 했다”…저축까지 관세인상 핑계삼은 트럼프",
-     "url": "https://www.mk.co.kr/article/12220521",
-     "pubDate": "Fri, 27 Nov 2026 22:24:00 +0900"
-    },
-    {
-     "title": "AI 특수에 대만 경제 13% 성장 전망…48년 만에 최고",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03542406645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "pubDate": "Fri, 27 Nov 2026 22:03:00 +0900"
-    },
-    {
-     "title": "대통령도 “돈 없다” 실토한 이란…경제상황 어떻길래 [오늘의world+]",
-     "url": "https://www.segye.com/newsView/20261127513418?OutUrl=naver",
-     "pubDate": "Sun, 29 Nov 2026 05:41:00 +0900"
-    },
-    {
-     "title": "[경제 포커스] 반도체 호황에 기댄 내년 성장률 4% 전망... “업황 변화...",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/11/29/GGKQAPQSBNB7LOD3TKW662VOKA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "pubDate": "Sun, 29 Nov 2026 06:02:00 +0900"
-    },
-    {
-     "title": "10년 만에 돌아온 '슈퍼 엘니뇨'…돈까지 녹는다[기후로운 경제생활]",
-     "url": "https://www.nocutnews.co.kr/news/6613678?utm_source=naver&utm_medium=article&utm_campaign=20261129050058",
-     "pubDate": "Sun, 29 Nov 2026 05:01:00 +0900"
-    },
-    {
-     "title": "주식 고점에 산 친구와 저점에 산 친구, 10년 뒤 차이는[경제적 본능]",
-     "url": "https://www.nocutnews.co.kr/news/6613968?utm_source=naver&utm_medium=article&utm_campaign=20261129050058",
-     "pubDate": "Sun, 29 Nov 2026 05:01:00 +0900"
-    }
-   ]
-  }
- ],
- "naverBlogs": [
-  {
-   "query": "공매도",
-   "items": [
-    {
-     "title": "공매도 하는 법, 시작 전에 반드시 확인해야 할 5가지",
-     "url": "https://blog.naver.com/mkh482/224485072835",
-     "blogger": "머니플러스",
-     "bloggerUrl": "https://blog.naver.com/mkh482",
-     "postdate": "20261123",
-     "summary": "공매도는 주가가 내려갈 때 수익이 나는 거래예요. 주식을 빌려서... 이 점이 공매도의 가장 큰 위험이에요. 개인은 대주 서비스로 해요 개인이 공매도하려면 증권사의 대주 서비스를 써야 해요. 신용대주나..."
-    },
-    {
-     "title": "공매도 뜻 쉽게 설명, 주식 초보도 이해하는 공매도 원리",
-     "url": "https://blog.naver.com/twism1/224487612683",
-     "blogger": "지미의 무비로그",
-     "bloggerUrl": "https://blog.naver.com/twism1",
-     "postdate": "20261123",
-     "summary": "주식 뉴스를 보다 보면 '공매도가 늘었다', '공매도 때문에 주가가 떨어졌다'라는 말을 자주 접하게 됩니다. 주식을 처음 시작한 사람이라면 공매도가 정확히 무엇인지, 왜 주가가 떨어질 때 돈을 벌 수 있다는..."
-    },
-    {
-     "title": "공매도 금지 다시 시작될까? 대만은 규제 강화, 한국은 왜 신중할까?",
-     "url": "https://blog.naver.com/bizzo21/224488276722",
-     "blogger": "우팸의 머니스토리",
-     "bloggerUrl": "https://blog.naver.com/bizzo21",
-     "postdate": "20261123",
-     "summary": "공매도 금지 다시 시작될까? 대만은 규제 강화, 한국은 왜... \"이렇게 주가가 떨어지는데 공매도라도 잠시 금지해야 하는 거 아니야?... 이런 상황에서 대만 정부가 공매도 규제를 강화했다는 소식이 전해지자..."
-    },
-    {
-     "title": "공매 뜻 공매도 차이 부동산 매각과 주식 거래 의미 구분",
-     "url": "https://blog.naver.com/health248/224490715087",
-     "blogger": "뚝프로 경제 알리미",
-     "bloggerUrl": "https://blog.naver.com/health248",
-     "postdate": "20261125",
-     "summary": "공매 뜻 공매도 차이 부동산 매각과 주식 거래 의미 구분 공매는 공공기관 등이 재산을 공개 경쟁 방식으로 매각하는 절차이고, 공매도는... 이름은 비슷하지만 공매는 재산 매각, 공매도는 주식 매도라는 점부터..."
-    },
-    {
-     "title": "공매도란? 공매도 뜻과 의미, 주식 거래 원리 쉽게 정리",
-     "url": "https://blog.naver.com/nsyncbye1004/224487657299",
-     "blogger": "즐거운 인플루언서 생활",
-     "bloggerUrl": "https://blog.naver.com/nsyncbye1004",
-     "postdate": "20261123",
-     "summary": "공매도란? 공매도 뜻과 의미, 주식 거래 원리 쉽게 정리 주식 투자를 하다 보면 뉴스에서 공매도라는 말을 자주 접하게 되는데요. 보통 주식은 가격이 오르면 수익을 얻지만, 공매도는 반대로 주가가 떨어질 때..."
-    },
-    {
-     "title": "공매도란 무엇일까? 주가가 하락할 때마다 금지 주장이 나오는 이유",
-     "url": "https://blog.naver.com/ring060/224488279382",
-     "blogger": "부의 서재",
-     "bloggerUrl": "https://blog.naver.com/ring060",
-     "postdate": "20261123",
-     "summary": "그중 대표적으로 거론되는 것이 바로 공매도 금지다. 주가가 계속 하락하는 상황에서 공매도가 주가 하락을 부추기는 것 아니냐는 우려 때문이다. 그렇다면 공매도란 무엇일까? 왜 주가가 하락할 때마다..."
-    },
-    {
-     "title": "“공매도 이제 못 하나?” 불법 공매도 3개월 집중감시 시작",
-     "url": "https://blog.naver.com/eunstar87/224489936097",
-     "blogger": "똑똑한 재테크노트",
-     "bloggerUrl": "https://blog.naver.com/eunstar87",
-     "postdate": "20261124",
-     "summary": "최근 국내 증시가 크게 흔들리면서 공매도에 대한 관심도 다시 커지고 있습니다. 주가가 급락할 때마다 개인투자자들 사이에서는 공매도... 불법 공매도를 3개월 동안 특별 집중감시하고, 의심 거래가 발견되면..."
-    },
-    {
-     "title": "공매도란 무엇인가? 주식 초보도 이해하는 뜻과 원리",
-     "url": "https://blog.naver.com/soyoung09262/224489646122",
-     "blogger": "오늘이 블로그",
-     "bloggerUrl": "https://blog.naver.com/soyoung09262",
-     "postdate": "20261127",
-     "summary": "바로 공매도입니다. 주가가 상승해야 수익을 얻는다고 생각하기 쉬운데, 공매도는 주가가 하락할 때 수익을 기대하는 거래 방식입니다. 그렇다면 공매도란 무엇이고, 주식을 가지고 있지 않은데 어떻게 먼저..."
-    },
-    {
-     "title": "주가가 떨어져야 돈을 번다? '공매도' 뜻과 원리 쉽게 이해하기",
-     "url": "https://blog.naver.com/wndud8354/224492527798",
-     "blogger": "꼬꼬비양의 사소한 일상",
-     "bloggerUrl": "https://blog.naver.com/wndud8354",
-     "postdate": "20261126",
-     "summary": "어느 날 일을 하다가 회사로 걸려온 전화에서도 공매도라는 말을 듣게 되었고, 뉴스에서도 공매도라는 단어가 자주 나오더라구요. 그런데 막상 듣고 보니 공매도가 뭐지? 하는 생각이 들었어요. 주식 공부를..."
-    },
-    {
-     "title": "공매도 뜻, 엔비디아 16조 손실 사태와 주가 폭등의 숨은 원리",
-     "url": "https://blog.naver.com/adbell0216/224491108948",
-     "blogger": "슬기로운 탐구생활",
-     "bloggerUrl": "https://blog.naver.com/adbell0216",
-     "postdate": "20261125",
-     "summary": "공매도 뜻, 엔비디아 16조 손실 사태와 주가 폭등의 숨은 원리 공매도 뜻을 검색하게 된 건 최근 엔비디아 관련 뉴스를 보면서일 거예요. 공매도 투자자들이 하루 만에 약 16조 원의 손실을 봤다는 소식이..."
-    }
-   ]
-  },
-  {
-   "query": "연금",
-   "items": [
-    {
-     "title": "\"국민연금 2배로 받기\" 60만원에서 120만원 받는 방법",
-     "url": "https://blog.naver.com/doomaker/224491170692",
-     "blogger": "모아이형의 재테크연구소",
-     "bloggerUrl": "https://blog.naver.com/doomaker",
-     "postdate": "20261125",
-     "summary": "노후에 매달 들어올 돈을 늘리려면, 지금까지 준비한 연금부터... 국민연금은 잊기 쉽다. 나중에 받겠거니 생각하고, 투자계좌만 들여다보게 되는 것이다. 국민연금에도 전략이 필요하다 국민연금은 지금..."
-    },
-    {
-     "title": "국민연금 유족연금 수급자격, 부부 모두 가입했다면 얼마나 받을까?",
-     "url": "https://blog.naver.com/jaso_/224492737088",
-     "blogger": "돈뚜기의 경제이야기",
-     "bloggerUrl": "https://blog.naver.com/jaso_",
-     "postdate": "20261126",
-     "summary": "평생 각자 국민연금을 꼬박꼬박 냈는데, 배우자가 먼저 떠나면 내 연금이 0원이 될 수도 있다는 사실... 결론부터 말씀드리면 현행법상 부부 모두 국민연금에 가입했더라도 둘 다 온전히 받는 건..."
-    },
-    {
-     "title": "퇴직연금 DB형 DC형 전환, 수익률보다 임금상승률이 중요하다",
-     "url": "https://blog.naver.com/mjso/224495907790",
-     "blogger": "오늘부터 투자와 연금",
-     "bloggerUrl": "https://blog.naver.com/mjso",
-     "postdate": "20261128",
-     "summary": "퇴직연금 DB에서 DC로 갈아타기, 언제 전환해야 유리할까? 퇴직연금 DB형을 DC형으로 전환해 ETF에... 퇴직연금 전환을 고민하고 있다면 주식시장 전망보다 앞으로 자신의 월급이 얼마나 오를지 먼저..."
-    },
-    {
-     "title": "유족연금을 선택했더니 평생 납부한 내 국민연금은 0원? 중복수급의....",
-     "url": "https://blog.naver.com/kihsu2010/224489779061",
-     "blogger": "Number One 경제",
-     "bloggerUrl": "https://blog.naver.com/kihsu2010",
-     "postdate": "20261124",
-     "summary": "국민연금 · 유족연금 · 노후준비 · 연금 중복수급 평생 직장생활을 하면서 국민연금을 꼬박꼬박 납부했습니다. 은퇴 후에는 내가 납부한 연금으로 노후를 보내고, 혹시 배우자에게 무슨 일이 생기면..."
-    },
-    {
-     "title": "톤틴연금이란? 가입방법과 해지하면 손해인 이유",
-     "url": "https://blog.naver.com/ggudis/224486696826",
-     "blogger": "꾸디의 차곡차곡 기록",
-     "bloggerUrl": "https://blog.naver.com/ggudis",
-     "postdate": "20261124",
-     "summary": "오늘은 톤틴연금을 정리해보려고 해요. 중간에 해지하면 정말... 저는 연금저축부터 시작했어요. 이 상품은 가입해 본 적이 없어서 공식 자료 기준으로 정리했어요. 톤틴연금은 오래 살수록 연금을 더..."
-    },
-    {
-     "title": "평생 부은 국민연금의 배신,\"왜 세금까지 내라는거야?\"",
-     "url": "https://blog.naver.com/jaso_/224488118976",
-     "blogger": "돈뚜기의 경제이야기",
-     "bloggerUrl": "https://blog.naver.com/jaso_",
-     "postdate": "20261123",
-     "summary": "연금 보험료를 보며 한숨 쉬어보신 적, 다들 한 번쯤 있으실 겁니다. 저 역시 30년 넘게 공기업에서 일하시고 퇴직하신 아버지와 연금... 평생 내 월급에서 꼬박꼬박 떼어간 돈인데, 정작 노후에 연금으로..."
-    },
-    {
-     "title": "“남편 연금만 믿었다가 큰일 날 뻔” 국민연금 추납 알아보는 50대 ....",
-     "url": "https://blog.naver.com/editor_mumu/224489575206",
-     "blogger": "에디터 김무무",
-     "bloggerUrl": "https://blog.naver.com/editor_mumu",
-     "postdate": "20261124",
-     "summary": "노령연금을 받기 위한 최소 가입기간이다. 50대 전업주부도 과거... 국민연금 추납은 실직이나 사업 중단으로 보험료 납부를... 사람도 연금액을 늘릴 목적으로 이용할 수 있다. 가장 중요한 조건은 신청..."
-    },
-    {
-     "title": "기초연금 지급일 2027년 인상과 금액 계산법 총정리",
-     "url": "https://blog.naver.com/explolinglife/224493505886",
-     "blogger": "탐구생활",
-     "bloggerUrl": "https://blog.naver.com/explolinglife",
-     "postdate": "20261126",
-     "summary": "기초연금 지급일 2027년 인상과 도입부 핵심 요약 혹시 매달 들어오는 지원금이 어떻게 달라질지 궁금하셨나요? 2027년 기초연금... 2027년 소득 구간별 기초연금 인상 금액 2027년에는 소득 수준에 따라..."
-    },
-    {
-     "title": "연금저축계좌개설 12월에 300만원, 세액공제 얼마?",
-     "url": "https://blog.naver.com/stpbystp_maktoob/224490262347",
-     "blogger": "원픽로그",
-     "bloggerUrl": "https://blog.naver.com/stpbystp_maktoob",
-     "postdate": "20261124",
-     "summary": "결론은 연금저축계좌개설을 12월에 해도 12월 31일까지 입금만 끝나면 올해 공제 대상이라는 거예요.... 12월에 열어도 올해 공제돼요 연금저축계좌개설은 증권사 연금저축펀드나 보험사 연금저축보험..."
-    },
-    {
-     "title": "2027년 국민연금 보험료율 10%, 월급 300만 원이면 1년에 9만 원 더 낼까....",
-     "url": "https://blog.naver.com/kindcpalab/224491881340",
-     "blogger": "이회계사의 부의 인사이트",
-     "bloggerUrl": "https://blog.naver.com/kindcpalab",
-     "postdate": "20261125",
-     "summary": "세전 월급은 똑같이 300만 원인데, 한 사람은 내년에 국민연금을... 국민연금을 계산할 때 쓰는 월소득도 300만 원이라면 내년에는 월 7... 급여명세서의 ‘국민연금’ 한 줄을 보면 답이 보여요. 회사가..."
-    }
-   ]
-  },
-  {
-   "query": "테슬라",
-   "items": [
-    {
-     "title": "스페이스X·테슬라 합병될까? 4700조 초거대 기업!",
-     "url": "https://blog.naver.com/hahaha0311/224493284612",
-     "blogger": "생생정보마트",
-     "bloggerUrl": "https://blog.naver.com/hahaha0311",
-     "postdate": "20261126",
-     "summary": "3초 만에 보는 핵심 요약 일론 머스크가 이끄는 스페이스X와 테슬라... 다만 테슬라 주주총회 과반 찬성과 미·중 규제당국의 안보·반독점... 스페이스X와 테슬라 이사회가 합병 협상을 전담할 특별위원회를..."
-    },
-    {
-     "title": "테슬라 FSD V15 업데이트 내용 총정리, 한국 적용은 언제?",
-     "url": "https://blog.naver.com/redwave102/224487584850",
-     "blogger": "IT 에스프레소",
-     "bloggerUrl": "https://blog.naver.com/redwave102",
-     "postdate": "20261122",
-     "summary": "테슬라 FSD v15 테슬라 FSD V15가 11월 21일 미국 얼리 액세스 회원부터 풀리기 시작했습니다. 5년 탄 모델... 테슬라 FSD V15 달라진 점 2. FSD V15 새 기능 3. 배포 일정과 가능 모델"
-    },
-    {
-     "title": "GTA6보다 현실 같다는 말까지 나온다고요? 테슬라 FSD V15 화면 뭐길래",
-     "url": "https://blog.naver.com/goqudeo46/224489812137",
-     "blogger": "카테크",
-     "bloggerUrl": "https://blog.naver.com/goqudeo46",
-     "postdate": "20261124",
-     "summary": "달리는 테슬라라고요? 이번 FSD V15, 화면부터 달라졌습니다. GTA6보다 현실 같다는 말까지 나온다고요? 테슬라 FSD V15 화면 뭐길래? 안녕하세요. 커피한잔 카테크입니다. 테슬라가 또 한 번 자동차 업계를"
-    },
-    {
-     "title": "2027 테슬라 모델 3 가격, 제원, 옵션, 보조금 총정리",
-     "url": "https://blog.naver.com/mobano/224486020632",
-     "blogger": "모바노",
-     "bloggerUrl": "https://blog.naver.com/mobano",
-     "postdate": "20261122",
-     "summary": "테슬라는 연식 변경을 따로 발표하지 않고 생산 중에 사양을... 그래서 지금 국내에 인도되는 테슬라 모델 3에는 2026년식과... 사진 및 정보 출처 테슬라 홈페이지 2027 테슬라 모델 3, 한눈에 보는..."
-    },
-    {
-     "title": "테슬라 모델 Y에 스타링크 탑재된다, 머스크의 2027년 계획",
-     "url": "https://blog.naver.com/shawn_0204/224490485246",
-     "blogger": "마슈마론 EV라이프",
-     "bloggerUrl": "https://blog.naver.com/shawn_0204",
-     "postdate": "20261124",
-     "summary": "테슬라가 스페이스X의 위성 인터넷 서비스인 스타링크를 차 안에 내장할 계획입니다. 머스크는 2027년 말부터 테슬라 전 차종에 스타링크를 제공할 수 있을 것으로 기대한다고 언급했습니다. 테슬라 사실..."
-    },
-    {
-     "title": "모르면 후회하는 테슬라 모델Y AWD 꿀팁 기능 설정 9가지",
-     "url": "https://blog.naver.com/jongy0644/224494734910",
-     "blogger": "복리를 쌓는 기록",
-     "bloggerUrl": "https://blog.naver.com/jongy0644",
-     "postdate": "20261127",
-     "summary": "테슬라 모델Y를 처음 타면 일반 내연기관 차량과 다른 조작 방식... 기능들이 테슬라에서는 조금 다르게 작동한다. 나도 모델Y AWD를... 이미 테슬라를 타고 있는 오너라면 본인이 놓치고 있는 기능이 있는지..."
-    },
-    {
-     "title": "테슬라 신차검수 접수 방법, 모델YL 퀵실버는 어디까지 봐주나요?",
-     "url": "https://blog.naver.com/carformance2020/224490111826",
-     "blogger": "테슬라 신차패키지 신차검수 성지 카포먼스",
-     "bloggerUrl": "https://blog.naver.com/carformance2020",
-     "postdate": "20261124",
-     "summary": "테슬라 앱에서 예약하나요? 카포먼스 용인본점에 전화나 카톡으로 테슬라 신차검수 접수를 미리 해두시면 차가 도착하는 날 도장과 도어 단차부터 실내 마감과 열선까지 함께 살펴드립니다. 인도 후 테슬라 앱..."
-    },
-    {
-     "title": "테슬라 FSD V15 업데이트, 리얼리티 뷰와 한국 적용에서 볼 점",
-     "url": "https://blog.naver.com/dawnmart/224488075598",
-     "blogger": "천추의 IT 이야기",
-     "bloggerUrl": "https://blog.naver.com/dawnmart",
-     "postdate": "20261123",
-     "summary": "테슬라 FSD V15가 해외에서 첫 배포를 시작했습니다. 차량 주변을... 사진 출처: 테슬라 공식 X 영상 FSD V15 첫 배포와 달라진 화면 미국 현지 시간 11월 21일 테슬라는 새 버전의 배포를 시작한다고 "
-    },
-    {
-     "title": "테슬라 출고기간 보는 법, 모델YL 인도 후 24시간 이내 신차검수",
-     "url": "https://blog.naver.com/carformance2021/224490103443",
-     "blogger": "테슬라 신차패키지 신차검수 성지 카포먼스 본점",
-     "bloggerUrl": "https://blog.naver.com/carformance2021",
-     "postdate": "20261124",
-     "summary": "내 테슬라 모델Y도 사흘이면 받을 수 있을까요? 안녕하세요, 카포먼스 용인본점입니다. 테슬라 출고기간은 주문 조건마다 다릅니다. 한... 테슬라 출고기간은 어디서 확인할까요? 테슬라 모델Y를 주문하셨다면..."
-    },
-    {
-     "title": "테슬라 성수 서비스센터 후기 | GPS·전방 카메라 보증수리",
-     "url": "https://blog.naver.com/into_the_green_days/224491006088",
-     "blogger": "조차장의 골프와 일상",
-     "bloggerUrl": "https://blog.naver.com/into_the_green_days",
-     "postdate": "20261125",
-     "summary": "조차장입니다⛳ FSD 쓰다가 계기판에 ‘GPS 위치 정확도 나쁨’ 경고가 떠서 테슬라 성수 서비스센터에... 번 더 확인 #테슬라성수서비스센터 #테슬라정비 #테슬라보증수리 #GPS오류 #전방카메라교체 #FSD사용후기"
     }
    ]
   }
