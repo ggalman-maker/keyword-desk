@@ -1,0 +1,927 @@
+{
+ "date": "2026-11-30",
+ "collectedAt": "2026-11-30T10:35+09:00",
+ "errors": [],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "위장 결혼",
+   "traffic": "200+",
+   "pubDate": "Sun, 29 Nov 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
+     "url": "https://www.hankyung.com/article/2026112973497",
+     "source": "한국경제"
+    },
+    {
+     "title": "\"45살 아내와 이혼하고 66살 장모와 결혼했습니다\"…이런 혼인신고 늘어난 이유",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60234",
+     "source": "주간조선"
+    },
+    {
+     "title": "“우크라이나 남성들 징집 피하려 장모와 위장결혼까지”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725409",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "인천광역시의회",
+   "traffic": "100+",
+   "pubDate": "Sun, 29 Nov 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6869453_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "인천시의원, 소방공무원에 “놈” 모욕성 발언 논란",
+     "url": "https://www.donga.com/news/Society/article/all/20261130/135111927/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "인천시의회 행안위, 소방관 모욕 발언 논란에 “사실 왜곡...정정·공식 사과해야”",
+     "url": "https://www.kyeonggi.com/article/20261129580127",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "김세진",
+   "traffic": "200+",
+   "pubDate": "Sun, 29 Nov 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "여자배구 신생팀 SOOP, 도로공사 꺾고 8경기 만에 창단 첫 승",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/6869474_36946.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "세터는 눈물, 감독은 물세례…역사적인 첫 승",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725472",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[사진]도로공사 마미, '이 악물고 때린다' - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/29/202611291728771527O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "부산 도시철도",
+   "traffic": "500+",
+   "pubDate": "Sun, 29 Nov 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "부산교통공사, 마술로 전한 승강기 안전수칙… 시민 참여 캠페인 열어",
+     "url": "https://www.asiae.co.kr/article/2026113009123922754",
+     "source": "아시아경제"
+    },
+    {
+     "title": "부산교통공사, 마술 공연으로 승강기 안전수칙 실천 유도",
+     "url": "https://m.joongdo.co.kr/view.php?key=20261130010010173",
+     "source": "중도일보"
+    },
+    {
+     "title": "부산교통공사, ‘승강기 안전 스토리텔링 매직쇼’ 개최",
+     "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=839888",
+     "source": "환경일보"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "대한민국 국회 법제사법위원회",
+   "traffic": "100+",
+   "pubDate": "Sun, 29 Nov 2026 16:10:00 -0800",
+   "news": []
+  },
+  {
+   "rank": 6,
+   "keyword": "토론토 블루제이스",
+   "traffic": "100+",
+   "pubDate": "Sun, 29 Nov 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "MLB 좌완 모레혼, 불펜 최고액 1천540억원에 토론토와 5년 계약",
+     "url": "https://www.yna.co.kr/view/AKR20261129012700007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "토론토가 미쳤어요! 1538억 역대 불펜 최고 계약, 이번 겨울 2876억 썼다 \"훌륭한 영입 성과\"",
+     "url": "https://www.chosun.com/sports/world-baseball/2026/11/29/MIZTQOBZGFSTSZBZMVTDKMRRGA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "추수감사절 연휴에도 멈추지 않은 FA 시장...이번주, 합의된 FA 계약 및 트레이드 총정리",
+     "url": "https://www.mlbkor.com/news/articleView.html?idxno=35555",
+     "source": "https://www.mlbkor.com/"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "원자력 발전소",
+   "traffic": "1000+",
+   "pubDate": "Sun, 29 Nov 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "고리 1호기 철거 본격화…1000조 원전 해체시장 조준",
+     "url": "https://www.hankyung.com/article/2026112972671",
+     "source": "한국경제"
+    },
+    {
+     "title": "특징주, 현대건설-원자력발전소 해체 테마 상승세에 2.85% ↑",
+     "url": "https://stock.mk.co.kr/news/view/1207902",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "폐원전 뜯었더니 1000조 쏟아졌다…'세계 최초' 노리는 한국 [김리안의 에네르기파WAR]",
+     "url": "https://www.hankyung.com/article/202611275161i",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "보험회사",
+   "traffic": "2000+",
+   "pubDate": "Sun, 29 Nov 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "0.80%→1.74%, 반년 만에 두 배 넘었다…보험사 연체율 끌어올린 中企대출",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=355828",
+     "source": "녹색경제신문"
+    },
+    {
+     "title": "건설·부동산 경기 부진, 금리 상승세 영향…3분기 보험사 대출채권 연체율 '껑충' [1분 브리프]",
+     "url": "https://view.asiae.co.kr/article/2026113007341349217",
+     "source": "아시아경제"
+    },
+    {
+     "title": "보험사 기업 부실채권비율 10년 최고…중소기업 연체율 1년 새 두 배 넘겨 By 알파경제 alphabiz",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2191468",
+     "source": "Investing.com 한국어"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "농지",
+   "traffic": "2000+",
+   "pubDate": "Sun, 29 Nov 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "‘농지법 처분 유예’ 발의…‘거래 절벽’은?",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725493",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "“불법이 더 유리”…농지특별법 ‘부담금 역전’ 논란",
+     "url": "https://www.sedaily.com/article/20120368",
+     "source": "서울경제"
+    },
+    {
+     "title": "[채수환 칼럼] 갈등이 있다고 덮으면 안 된다",
+     "url": "https://www.mk.co.kr/news/culture/12220093",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "페루",
+   "traffic": "10000+",
+   "pubDate": "Sun, 29 Nov 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "페루 사막지역서 홍수… 美서부는 맹독 바다뱀 비상",
+     "url": "https://www.chosun.com/international/international_general/2026/11/30/7MPMEA7AVZE5TOMZNCO76SQRUQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "침수된 집 안에서 가전제품 옮기는 주민들",
+     "url": "https://mobile.newsis.com/photo/NISI20261130_0002305629",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'메가 엘니뇨'가 몰고 온 물폭탄...해수 온도 7도 뛰자 발생한 재앙 [자막뉴스]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202611291051331104",
+     "source": "YTN"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "츄, 내달 8일 '크리스마스 트리'…작사·작곡 참여",
+    "url": "https://www.yna.co.kr/view/AKR20261130055300005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 10:16:16 +0900"
+   },
+   {
+    "title": "태연, 오늘 4집 '언스페셜'…\"뻔하지 않게, 지금의 정서 담아\"",
+    "url": "https://www.yna.co.kr/view/AKR20261130046000005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 10:01:44 +0900"
+   },
+   {
+    "title": "'암살자(들)', 한국영화제작가협회 작품상…유해진은 남우주연상",
+    "url": "https://www.yna.co.kr/view/AKR20261130044200005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 09:45:38 +0900"
+   },
+   {
+    "title": "TXT '퍼펙트 스톰', 美 빌보드 앨범 차트 3위",
+    "url": "https://www.yna.co.kr/view/AKR20261130042300005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 09:38:33 +0900"
+   },
+   {
+    "title": "[박스오피스] 김윤석·구교환 '폭설' 2주 연속 주말 1위…누적 관객 80만명",
+    "url": "https://www.yna.co.kr/view/AKR20261130037300005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 09:29:47 +0900"
+   },
+   {
+    "title": "전북은행, 내년 2월까지 금·토에 독립영화 무료 상영",
+    "url": "https://www.yna.co.kr/view/AKR20261130039300055",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 09:29:08 +0900"
+   },
+   {
+    "title": "라이즈·플레이브, 오늘 협업곡 '로키'…\"새롭고 설레는 경험\"",
+    "url": "https://www.yna.co.kr/view/AKR20261130036000005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 09:25:15 +0900"
+   },
+   {
+    "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
+    "url": "https://www.yna.co.kr/view/AKR20261130034600005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 09:24:56 +0900"
+   },
+   {
+    "title": "사랑의열매, 배우 차승원 모델로 연말 나눔 캠페인 광고",
+    "url": "https://www.yna.co.kr/view/AKR20261130036200371",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 09:24:52 +0900"
+   },
+   {
+    "title": "AI 활용곡 TV 음악프로 1위…일각선 \"땀흘린 아티스트 안쓰러워\"",
+    "url": "https://www.yna.co.kr/view/AKR20261130031200005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 30 Nov 2026 09:16:52 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "코스피 장중 3%대 상승…5,000선 회복 출발 - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pTmNxN3JTRWdDV2NwaGV1bzFkc2V0MDRRZHdxMnpJRFVuM3I0Q0VWSEpzWU5EaTRFdkotdm5tWWROU2lGbEQyUGZWdVlzMXZ1Q3dMNF9tZlZuYUk?oc=5",
+     "source": "KBS 뉴스",
+     "pubDate": "Mon, 30 Nov 2026 00:49:00 GMT"
+    },
+    {
+     "title": "코스피, 2%대 상승‥'5천피' 탈환 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qbS1oWXpxQllYdlYtdHAxM19mclFzMk81eGl4aUE4T0ZZVXQ5YlkyRjdkTjd1SkFxWEM5WnpkTHFQZElsbTJGM2xZZVpIaklTaXRRbzZnMVJyQ1A4SDZ1bk90YVA0UWVBRHNaQWM1ekhPSTg10gF0QVVfeXFMUE1PVGNpZzYyM2Vvb0RHdUU3dUN2bXo5ay01bU51b3pfOVdiWlVGbFExNTBxel9LamRKZ3BRbmxjY0JYSXpNSTk5T2NRRXBwN3FmOE5JamNqSHM3TkJ1N2tPWGt2Y1FkU3U1U3dSVHBFbVpyMms?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Mon, 30 Nov 2026 00:20:28 GMT"
+    },
+    {
+     "title": "코스피·코스닥, 상승 출발...'증시안정펀드' 기대감 - YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FSGlKYTFLVUptcE9teC00WXMzS0QxZUZtMWt5cDhidjdXSjJPRHNlTGtEdWRDRFRFVGJyZ3RNb0dnSWdwSjd6Q0pMenB1RHd4SkhYZUwwYnA5Qm01Tnc?oc=5",
+     "source": "YTN",
+     "pubDate": "Mon, 30 Nov 2026 00:29:00 GMT"
+    },
+    {
+     "title": "코스피, 2% 상승해 5012.87에 개장…AI주 반등 영향 - 전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qRXJZWUlaZVRlS2RzV1ZFWkRuSXVsbzFzUmgtc2xKNFNkc1YtZkhYUHo5cWJha3JSZkJRenQ5S3piX1g5VlJSWUdfR0tSZw?oc=5",
+     "source": "전자신문",
+     "pubDate": "Mon, 30 Nov 2026 00:21:58 GMT"
+    },
+    {
+     "title": "증안펀드 가동 기대감…코스피 '오천피' 회복 출발 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oNE5UYklvYjNQUXBtdndVdjl3XzNjWWVtUmdtcHd4QWpjNXBOa0JWcDJqUERXeF9zbmNBTUM1NUc2S0FTaW84R0lXSlYwS2RORE5WdnpITVdXRVdEMFBtYmNxTTNuajJOam5rN2FDVjM?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Mon, 30 Nov 2026 00:19:29 GMT"
+    },
+    {
+     "title": "[개장시황] 美 반도체 랠리·증안펀드 기대감…코스피 5000선 탈환 - 뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNWx1Tlk5cXJLWXlkaENreDJVbWJ0d1k5MkUzb2N6VlgyeFlCYkdNVW56NHBobEluOUJlRVc2UGhyblZKbURZWlRFeUt4a1UtR0dGcXgySl9nZWNr?oc=5",
+     "source": "뉴스핌",
+     "pubDate": "Mon, 30 Nov 2026 00:16:00 GMT"
+    },
+    {
+     "title": "증안펀드 기대에 코스피 3%대 급등…4거래일 만에 5000선 탈환 - 서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVkloLWlXWERyNUJ5dUJUblFmcks4UEtlX3phalhsaWRmRUJ6bUpWX2FrNDIwZWloTUNobkNtOWZIbURqcHNSWGZpNjhjVGJ5OVRvMng4RktpMVlfMG9DVjR6ZDk?oc=5",
+     "source": "서울경제TV",
+     "pubDate": "Mon, 30 Nov 2026 01:06:10 GMT"
+    },
+    {
+     "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRTNRVXVqa0FzU2xNLTQ1cmY3eFJWTFh0NEdkUHByZ0o5U0ZDRjVWRE4zVnVNODNZa2ZsOXQ5aVlqMXdNQWdKUnJydENJa21Wc1E?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Mon, 30 Nov 2026 00:44:41 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "증시안정펀드 가동 채비…규모 확대도 논의 - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xSUs2eTdfUkZMcmhyTEZudHZZVWF6ekEtY0JiYjNLVE5EZG1WMTFUNV9ZMk1zLXlGZjBOWTlSMkN5QkVTZFY0aTZ1YzhMdmF3R2Jqc2ctWDVMRzQ?oc=5",
+     "source": "KBS 뉴스",
+     "pubDate": "Sun, 29 Nov 2026 21:08:00 GMT"
+    },
+    {
+     "title": "코스피·코스닥, 상승 출발...'증시안정펀드' 기대감 - YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FSGlKYTFLVUptcE9teC00WXMzS0QxZUZtMWt5cDhidjdXSjJPRHNlTGtEdWRDRFRFVGJyZ3RNb0dnSWdwSjd6Q0pMenB1RHd4SkhYZUwwYnA5Qm01Tnc?oc=5",
+     "source": "YTN",
+     "pubDate": "Mon, 30 Nov 2026 00:29:00 GMT"
+    },
+    {
+     "title": "NH證 \"증시 반등 시작 증권주부터…배당·성장 여력 주목\" - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JOEFHSF9QeG83MnRLTDFnaWk1OWRWNEdVRGVYckV5ZTc3VXUxbW5XWXpldEpuMGRIZW9sUW9LNHJHa3dEV0w2MlJ1cHlDZHZlenFEVzhoZzl5Q2VUc3l2SnZWbU1obm1aUmNCZFNiWDU?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Sun, 29 Nov 2026 23:29:45 GMT"
+    },
+    {
+     "title": "'구원 투수' 증시안정펀드‥증액 규모는? - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aY2NUelZmRGlDM2dWc1hubHl5TGUzMjY4U1dNSDBkUzIwQTloWnFxZlc2MmZaVDBja1paZ2R4d3F0TDY3UkhtMlpyUXlzNmdSXzZkRjBIb0VLbWZ6SURKeE9OSk5IX3B6eERwdHFkVzlkVWQ2dzROdkVB0gF6QVVfeXFMTjBzeU45NEhrVVNYcXYxNjR6cU50d2FfNTNCZGJlS1FaZFRxTk1zWndXVDc2Tmx6bTR4Nmp1MmFfTjEzdjlNWllqY2k2RkpKZ2NXV1RjbWI3M0lsaHJkTzhwNXh4Y3ZjZUEwQzhNY3NldmI5TlBNRmFpTkE?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Sun, 29 Nov 2026 21:29:03 GMT"
+    },
+    {
+     "title": "日 증시, 美 강세장 훈풍에 1%대 상승 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxUVVqYjBvQXlaVXBfaHliYTdQNE1yRzBZU0RQSUM4WEpLMnBiRXBaUlZFQlVvdXk3MTVxMFBmMGpTN3pPa2JBSENIeVFaZWYtUFFNdnpFRlEyTnU3UVhieWVPM2pzdjd1TXo5bDItNFZjZw?oc=5",
+     "source": "KB Think",
+     "pubDate": "Mon, 30 Nov 2026 00:23:59 GMT"
+    },
+    {
+     "title": "코스피 5000선 돌파…반도체주 강세·증시 부양 기대감 [개장시황] - 에너지경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lb2VJNU9rV2FQcXRlMGVvM1p3emIyc1Y4aGNpakxkUWlxV1lxeWlYc29CZmFOdURjSy1CZ3BiM3J4Q0R0ay1xbVdiajBLUE5pTTRGREpkT1FLbjhvSjdwYkJkdw?oc=5",
+     "source": "에너지경제신문",
+     "pubDate": "Mon, 30 Nov 2026 00:28:04 GMT"
+    },
+    {
+     "title": "[증시 포인트] 코스피 5000선 안착 시도 전망 - 오피니언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00ZWZMUXZFQ2Vrc1lUT0lSUFN0X2psd1NfRHBDM2d6TE1kZl9scGVOY3Y3WkNPVzhOUEIxQnZlWWdmaUpQWEFibHRmbk1EakU2R0h4SjBpMHFaV001Zi1kUmVwTUt4Ym5pN0F5QVVWR29OZw?oc=5",
+     "source": "오피니언뉴스",
+     "pubDate": "Sun, 29 Nov 2026 23:33:37 GMT"
+    },
+    {
+     "title": "[AI MY 증시전망] 美 반도체주 랠리…\"코스피 상승 출발\" - 뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40dURLQWk5cm1pMFJsdThkYnF2RDhFd1JXLXBVc3d3S3ZUR21hQU10QTZmMGl2NW5ZdDhmLTd2UmZPbEdHVTE2NWwwZ20xMGl6SmpLVkN6OThXUDNY?oc=5",
+     "source": "뉴스핌",
+     "pubDate": "Sun, 29 Nov 2026 23:11:00 GMT"
+    }
+   ]
+  },
+  {
+   "query": "환율",
+   "items": [
+    {
+     "title": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aenctVTJybVliWHE3ejVXQ0tKeFlidUhhM1g0X21kUXBQdjJZcjV1NWJrMnBxazhreXJNZUtzd2xzZUhfN0R4NFp6VFdaeTlDem5ldHJRR0RBRnZTXzdSLXRtd21NYmItb3Nzb2dlbkw?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Mon, 30 Nov 2026 01:00:04 GMT"
+    },
+    {
+     "title": "[환율 전망] 배당은 해피 엔딩? 아직 남은 쿠키 영상 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMGQxY2UzZDJVU09ZZE4tdk4zLTNVbk52SmZZMkYxTGF6VFVKOWp3c2g3V0Fhd3FNWGV2ZlZtbE9jbHBHVGxkN0JEMmEwZFZmYk5mREpHOWJHWUo3dGtFdQ?oc=5",
+     "source": "KB Think",
+     "pubDate": "Mon, 30 Nov 2026 01:21:43 GMT"
+    },
+    {
+     "title": "원·달러 환율, 1.7원 내린 1336.2원 - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNDJJdmdDaGhIZk1DU1prSkYxWGtxUi14M0gzdV84dlNYcUw4cDFfQnJ3RURJam9XV2tMNVFvaTNacTk1YjVHZTJaZENZejFlMk80SkI4WHlOTGpUWmJfS2NDOEx5bTFwb2FxdFJRTWw4YUhSTHJPNEswcDVic0wwOVI4bVBCd9IBmgFBVV95cUxPcTd4aU16M2puWjJVR2hUc1ZpUUZMTmdqTnNwOHZPa19WZEplaVQ4UGZTNm9CSHhmZ3hTWm1UOHU5VGc3MEY1V1RwdDY0NGZfeTItVGRidFB0VFNRTlFrN05UY0QxWWhhekc4amRhd2xxdXE4aHY2VWdIN09QajdSbV9WRDRaZHBtWk5KSnFxTThzVF94VVFlbFZ3?oc=5",
+     "source": "Chosunbiz",
+     "pubDate": "Mon, 30 Nov 2026 00:35:00 GMT"
+    },
+    {
+     "title": "[표] LME 비철금속 및 환율 동향(11월 27일) - 철강금속신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ndWJpbXRHekdOZlhwcTI5aF9OaHFuT2REelMzLThab082MVVQVGZhMEFIcHhadUJSY1VDOGlENlgyTGNHa0xXWWxuRWRCUmN3em5JR2RaY0RNMVllOUpvUWdCS09yU0RuNFE?oc=5",
+     "source": "철강금속신문",
+     "pubDate": "Mon, 30 Nov 2026 00:17:55 GMT"
+    },
+    {
+     "title": "9월 말 은행권 보통주자본비율 13.87%…환율 하락에 자본건전성 개선 - 서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hQlNMY0daa1VuSGRCZ1dNRFFnbHVKNE1yLUprNFhub08xckJIZXhLTUdNcFZKUEVyTU1pcUJMakdaQUVUZTFCTXNYX0pmLVFWbXd1c19QTjRxMDFiQXVMeFZLSGI?oc=5",
+     "source": "서울경제TV",
+     "pubDate": "Sun, 29 Nov 2026 23:44:27 GMT"
+    },
+    {
+     "title": "은행 자본비율 16%대 회복…환율 하락에 한숨 돌려 - 금융소비자뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41cGMzQkd0eTRFV1FVRFpSSE5GNlI0UEtLTDRNa3d6UUxUZFVwQm9FMVdOUjdocFhWbVFWSVhlRXM2VEFsY2ZRd0w5NkFuOWxWSzNzWkJRM2lHSEV4OEF0d296TkhKNGJhUHc?oc=5",
+     "source": "금융소비자뉴스",
+     "pubDate": "Mon, 30 Nov 2026 00:46:43 GMT"
+    },
+    {
+     "title": "[주간환율전망] 수출업체 달러 매도에…상단 1350원 예상 - 자본시장뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVnB6UWM3SVJtWWlBNDBLUnQ0RGF4cTZ3V2JMRFdoWWUzQ3RZM2FvckRpeWwtZFdfb3BUUkRfb2pvWFJDbFlGbjFPd0VnWHZCNFN1SDk3a1FaZnpGN3R5TWZOeTJ4NjA?oc=5",
+     "source": "자본시장뉴스",
+     "pubDate": "Sun, 29 Nov 2026 22:30:00 GMT"
+    },
+    {
+     "title": "환율, 1330원대 중반으로 내려와…글로벌 증시 반등에 안전자산 선호 완화 - 뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40djcwOWtVQUhnRFpfYWpkaW5GUVFwNlAyT19FMEc5TEZ6a0Z1TTlCT1JScUZTakRTUmItQU5zanI2ejRXX0hCVFVPMmYzTlpGRi1IV01zUHVJSGY3ZkE?oc=5",
+     "source": "뉴스투데이",
+     "pubDate": "Mon, 30 Nov 2026 00:45:00 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-11-30T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "'암살자(들)', 한국영화제작가협회 작품상…유해진은 남우주연상",
+     "url": "https://www.yna.co.kr/view/AKR20261130044200005?input=1195m",
+     "pubDate": "Mon, 30 Nov 2026 09:45:00 +0900"
+    },
+    {
+     "title": "김향기, 타임루프 영화 '먼데이즈' 주연 발탁…현실 청춘 그린다",
+     "url": "https://star.ytn.co.kr/_sn/0117_202611301022434482",
+     "pubDate": "Mon, 30 Nov 2026 10:22:00 +0900"
+    },
+    {
+     "title": "한국영화제작가협회상, '암살자(들) 작품상",
+     "url": "https://kstar.kbs.co.kr/list_view.html?idx=415956",
+     "pubDate": "Mon, 30 Nov 2026 08:18:00 +0900"
+    },
+    {
+     "title": "한국영화제작가협회상 작품상에 '암살자(들)'",
+     "url": "https://view.asiae.co.kr/article/2026113009024789075",
+     "pubDate": "Mon, 30 Nov 2026 09:02:00 +0900"
+    },
+    {
+     "title": "유해진, 제13회 한국영화제작가협회상 남우주연상 영예",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/526446",
+     "pubDate": "Mon, 30 Nov 2026 08:18:00 +0900"
+    },
+    {
+     "title": "청룡서 찬밥 ‘암살자(들)’, 작품상·유해진 주연상…제작자들 사이선...",
+     "url": "https://www.mk.co.kr/article/12221296",
+     "pubDate": "Mon, 30 Nov 2026 08:51:00 +0900"
+    },
+    {
+     "title": "김향기, 타임루프 코미디 영화 ‘먼데이즈’ 주인공 낙점",
+     "url": "https://sports.donga.com/ent/article/all/20261130/135112457/1",
+     "pubDate": "Mon, 30 Nov 2026 08:12:00 +0900"
+    },
+    {
+     "title": "김향기, 끝없는 월요일에 갇힌다…영화 ‘먼데이즈(가제)’ 캐스팅",
+     "url": "https://sports.khan.co.kr/article/202611300838013?pt=nv",
+     "pubDate": "Mon, 30 Nov 2026 08:39:00 +0900"
+    },
+    {
+     "title": "김향기, 현실 직장인 변신…영화 ‘먼데이즈’ 주인공",
+     "url": "https://enter.etoday.co.kr/news/view/305971",
+     "pubDate": "Mon, 30 Nov 2026 09:32:00 +0900"
+    },
+    {
+     "title": "극장 티켓에 기대던 영화기금 흔들…지역영화 예산 4년째 '0원'",
+     "url": "https://www.sidae.com/article/2026112912592440923",
+     "pubDate": "Mon, 30 Nov 2026 05:20:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
+     "url": "https://www.hankyung.com/article/2026112973497",
+     "pubDate": "Sun, 29 Nov 2026 18:59:00 +0900"
+    },
+    {
+     "title": "최종회 14.3%로 올해 최고…자체 기록 세운 한국 드라마",
+     "url": "https://www.wikitree.co.kr/articles/1178897",
+     "pubDate": "Mon, 30 Nov 2026 09:26:00 +0900"
+    },
+    {
+     "title": "김유정의 뜨거운 ‘대한독립만세’…17.6%까지 치솟은 올해 tvN 시청률 ...",
+     "url": "https://www.mk.co.kr/article/12221323",
+     "pubDate": "Mon, 30 Nov 2026 09:24:00 +0900"
+    },
+    {
+     "title": "'100일의 거짓말' 자체 최고 14.3%로 종영⋯올해 tvN 드라마 최고 기록",
+     "url": "https://www.etoday.co.kr/news/view/2654448",
+     "pubDate": "Mon, 30 Nov 2026 08:52:00 +0900"
+    },
+    {
+     "title": "드라마 속 남친룩, 홈쇼핑서 바로 산다…티빙 메인에 '라이브 쇼핑' 신...",
+     "url": "https://www.mt.co.kr/tech/2026/11/30/2026113008324514900",
+     "pubDate": "Mon, 30 Nov 2026 08:41:00 +0900"
+    },
+    {
+     "title": "'100일의 거짓말' 김유정, 진선규 처단 결말⋯올해 tvN 드라마 최고 시청...",
+     "url": "http://www.joynews24.com/view/2031660",
+     "pubDate": "Mon, 30 Nov 2026 09:10:00 +0900"
+    },
+    {
+     "title": "티빙, 드라마 보다가 쇼핑까지…OTT에 커머스 심는다",
+     "url": "https://www.dailian.co.kr/news/view/1721065/?sc=Naver",
+     "pubDate": "Mon, 30 Nov 2026 09:04:00 +0900"
+    },
+    {
+     "title": "《별 그대》 열풍은 옛말…달라진 中 시장, K드라마의 새로운 승부수",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=395244",
+     "pubDate": "Mon, 30 Nov 2026 07:00:00 +0900"
+    },
+    {
+     "title": "일본 심장에서 ‘태극기 펄럭’…짜릿한 대역전 드라마, ‘피겨’ 신지...",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022456",
+     "pubDate": "Sun, 29 Nov 2026 15:36:00 +0900"
+    },
+    {
+     "title": "신지아, 짜릿한 역전 드라마 … 피겨 시니어 그랑프리 첫 金",
+     "url": "https://www.mk.co.kr/article/12221094",
+     "pubDate": "Sun, 29 Nov 2026 17:16:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "차태현, 74억 강남 주택 허물고 빌딩 올렸다…옆 건물 주인도 '유명 연예...",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300012&t=NN",
+     "pubDate": "Mon, 30 Nov 2026 07:19:00 +0900"
+    },
+    {
+     "title": "나태주 ‘트로트 부문 인기상’ [MK포토]",
+     "url": "https://www.mk.co.kr/article/12220980",
+     "pubDate": "Sun, 29 Nov 2026 15:30:00 +0900"
+    },
+    {
+     "title": "연예계 또 경사 났다…마크, 자필로 깜짝 결혼 발표 \"소중한 사람과 인...",
+     "url": "https://www.tvreport.co.kr/entertainment/article/1094798/",
+     "pubDate": "Mon, 30 Nov 2026 08:47:00 +0900"
+    },
+    {
+     "title": "'비치 보이스 창립 멤버' 마이크 러브, 별세…향년 85세 [N해외연예]",
+     "url": "https://www.news1.kr/entertain/overseas-entertain/6369593",
+     "pubDate": "Sun, 29 Nov 2026 16:55:00 +0900"
+    },
+    {
+     "title": "조엘, 한류연예대상 라이징 스타상 수상",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202611300077",
+     "pubDate": "Mon, 30 Nov 2026 08:12:00 +0900"
+    },
+    {
+     "title": "[전문] 연예계 결혼 소식 또 나왔다…오늘(29일) 깜짝 웨딩마치, 진달래...",
+     "url": "https://www.tenasia.co.kr/article/2026112969544",
+     "pubDate": "Sun, 29 Nov 2026 16:30:00 +0900"
+    },
+    {
+     "title": "[포토] 한류연예대상, 나는문어 안예은",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950115.html",
+     "pubDate": "Sun, 29 Nov 2026 16:34:00 +0900"
+    },
+    {
+     "title": "[HD포토] 나태주, '열정 눈빛' (대한민국 한류연예대상)",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288923",
+     "pubDate": "Sun, 29 Nov 2026 16:34:00 +0900"
+    },
+    {
+     "title": "블랙스완 ‘글로벌 한류 대상’ [MK포토]",
+     "url": "https://www.mk.co.kr/article/12220984",
+     "pubDate": "Sun, 29 Nov 2026 15:36:00 +0900"
+    },
+    {
+     "title": "사오리 ‘글로벌 방송인상’ [MK포토]",
+     "url": "https://www.mk.co.kr/article/12220965",
+     "pubDate": "Sun, 29 Nov 2026 15:24:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "李 대통령 지지율 3주 만에 하락…\"경제 취약층 이탈 확대\" [리얼미터]",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/30/2026113090065.html",
+     "pubDate": "Mon, 30 Nov 2026 08:04:00 +0900"
+    },
+    {
+     "title": "산업부, '통상법무정책' 발간…희토류 공급망 등 분석",
+     "url": "https://www.newsis.com/view/NISX20261129_0003887579",
+     "pubDate": "Mon, 30 Nov 2026 06:00:00 +0900"
+    },
+    {
+     "title": "‘1달러=3,000,000리알’… 박살난 이란 경제, 화폐가치 추락",
+     "url": "https://www.kmib.co.kr/article/20261130500032",
+     "pubDate": "Mon, 30 Nov 2026 05:41:00 +0900"
+    },
+    {
+     "title": "시총 미달해도 이익 내면… 상장 폐지 대상에서 제외 [경제 레이더]",
+     "url": "https://www.segye.com/newsView/20261129508885?OutUrl=naver",
+     "pubDate": "Mon, 30 Nov 2026 05:02:00 +0900"
+    },
+    {
+     "title": "진옥동 신한금융 회장, '사회연대경제 발전 유공' 대통령표창 수상",
+     "url": "https://www.mt.co.kr/finance/2026/11/30/2026112821224691497",
+     "pubDate": "Sun, 29 Nov 2026 12:00:00 +0900"
+    },
+    {
+     "title": "진옥동 회장, 사회연대경제 유공 대통령표창",
+     "url": "https://www.hankyung.com/article/2026112972221",
+     "pubDate": "Sun, 29 Nov 2026 18:01:00 +0900"
+    },
+    {
+     "title": "“제니·수지도 푹 빠졌다”…‘50명 한정’ 강남 프라이빗 공간의 정체",
+     "url": "https://www.mk.co.kr/article/12221260",
+     "pubDate": "Mon, 30 Nov 2026 07:28:00 +0900"
+    },
+    {
+     "title": "진천군, 금곡지구 경제자유구역 '시동'…타당성용역 입찰 공고",
+     "url": "https://www.yna.co.kr/view/AKR20261130037500064?input=1195m",
+     "pubDate": "Mon, 30 Nov 2026 09:40:00 +0900"
+    },
+    {
+     "title": "신협, 사회연대경제기업에 2376억 대출 공급…특화 금융상품 확대",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01754806645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Mon, 30 Nov 2026 10:05:00 +0900"
+    },
+    {
+     "title": "진옥동 신한금융 회장 ‘사회연대경제’ 대통령 표창",
+     "url": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130031003?wlog_tag3=naver",
+     "pubDate": "Mon, 30 Nov 2026 05:05:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "위장 결혼",
+   "items": [
+    {
+     "title": "[오늘의 역사] 11월 24일, YWCA 위장결혼식과 종의 기원 출간",
+     "url": "https://blog.naver.com/mokilove82/224489597167",
+     "blogger": "절오빠의 여행기",
+     "bloggerUrl": "https://blog.naver.com/mokilove82",
+     "postdate": "20261124",
+     "summary": "※ 위장결혼식이란? 민주화 집회 개최가 어려운 상황에서 결혼식 형식을 이용해 모임을 진행한 것을 말해요. ※ 대통령 직선제란? 국민이 직접 투표하여 대통령을 선출하는 제도예요. ③ 1995년｜5·18..."
+    },
+    {
+     "title": "우크라이나 위장결혼 논란, 아내와 이혼하고 장모와 결혼한 이유",
+     "url": "https://blog.naver.com/skycksgus/224497703826",
+     "blogger": "AI 브리핑 연구소",
+     "bloggerUrl": "https://blog.naver.com/skycksgus",
+     "postdate": "20261130",
+     "summary": "출처 : 연합뉴스, SBS, 이데일리, 전자신문 2026년 11월 29~30일 보도 #우크라이나위장결혼 #우크라이나 #우크라이나전쟁 #우크라이나결혼 #우크라이나장모 #위장결혼 #장모결혼 #혼인신고 #병역기피 #징집."
+    },
+    {
+     "title": "우크라이나 위장결혼 적발 시 실제 처벌 수위 총정리: 공전자기록 ....",
+     "url": "https://blog.naver.com/junlee448/224497333113",
+     "blogger": "초등학생의 일기",
+     "bloggerUrl": "https://blog.naver.com/junlee448",
+     "postdate": "20261129",
+     "summary": "출입국관리법 위반과 F-6 결혼비자 취소 위장결혼은 형법 외에 출입국관리법 위반 혐의도 함께 문제 돼. 허위 혼인관계를 근거로 결혼이민(F-6) 사증을 신청하거나 체류기간 연장 허가를 받았다면, 부정한..."
+    },
+    {
+     "title": "위장결혼 오해로 출입국 실태조사 통보를 받았다면? 현장 조사 대응....",
+     "url": "https://blog.naver.com/the-eumkorea/224482034794",
+     "blogger": "더-이음 행정사.공인중개사 사무소",
+     "bloggerUrl": "https://blog.naver.com/the-eumkorea",
+     "postdate": "20261118",
+     "summary": "결혼이민(F-6) 비자를 신청하거나 체류기간 연장을 진행하는 과정에서, 실제 사랑으로 맺어진 부부임에도 불구하고 출입국외국인청으로부터 '위장결혼 의심'을 받아 현장 실태조사 대상이 되는 사례가 적지..."
+    },
+    {
+     "title": "출입국사범 | 외국인전문변호사가 보는 위장결혼 제안, 한국인 배우....",
+     "url": "https://blog.naver.com/hrojclfpi/224494439926",
+     "blogger": "진정성과 실력으로 함께하는,법무법인 마중 1544-7114",
+     "bloggerUrl": "https://blog.naver.com/hrojclfpi",
+     "postdate": "20261127",
+     "summary": "법무법인 마중 | 광고책임변호사 변준우 #출입국사범 #외국인전문변호사 #위장결혼 #위장결혼처벌 #공전자기록불실기재 #허위초청 #결혼이민비자 #혼인무효 #출입국관리법 #외국인형사변호사 #법률상담..."
+    },
+    {
+     "title": "모르고 엮이면 인생 꼬인다… 국제결혼 위장결혼 리스크와 법적 책....",
+     "url": "https://blog.naver.com/dsa2750/224497354886",
+     "blogger": "송마켓",
+     "bloggerUrl": "https://blog.naver.com/dsa2750",
+     "postdate": "20261129",
+     "summary": "우크라이나 위장결혼은 목적과 무대에 따라 크게 한국 입국·체류 목적의 국제결혼 사기, 전쟁·징병·피난 관련 제도 악용, 그리고 전쟁 전사자 보상금을 노린 '검은 과부' 사기 등 여러 맥락에서 다뤄집니다...."
+    },
+    {
+     "title": "외국인 배우자의 위장결혼과 무단 가출, '혼인무효소송' 으로 해결....",
+     "url": "https://blog.naver.com/spdwsj/224488774961",
+     "blogger": "위드 행정사 탐정 블로그",
+     "bloggerUrl": "https://blog.naver.com/spdwsj",
+     "postdate": "20261123",
+     "summary": "국제결혼을 통해 진심으로 가정을 꾸리려 했으나, 외국인 배우자가 입국 직후 돌연 잠적하거나 취업만을 목적으로 접근한 '위장결혼'이었다는 사실을 뒤늦게 알게 되어 막막해하시는 분들이 많습니다. 이런..."
+    },
+    {
+     "title": "“징집 피하려고 아내와 이혼하고 장모와 결혼?”…우크라이나에서....",
+     "url": "https://blog.naver.com/hkim6785/224497268072",
+     "blogger": "세상이 궁금해",
+     "bloggerUrl": "https://blog.naver.com/hkim6785",
+     "postdate": "20261129",
+     "summary": "#우크라이나전쟁 #우크라이나징집 #우크라이나병역 #징집회피 #병역기피 #위장결혼 #장모와결혼 #아내와이혼 #황당한사건 #국제뉴스 #해외뉴스 #러시아우크라이나전쟁 #우크라이나군 #우크라이나동원법..."
+    },
+    {
+     "title": "일본에서 좋은 직장을 얻을 수 있다더니… 필리핀 여성들을 대상으....",
+     "url": "https://blog.naver.com/cf0821/224489596408",
+     "blogger": "필리핀 국제결혼, 서류, 비자, 초청/가격,가성비",
+     "bloggerUrl": "https://blog.naver.com/cf0821",
+     "postdate": "20261125",
+     "summary": "** **관련 보도:** ABS-CBN News, 2026년 11월 23일 / Radyo Pilipinas, 2026년 11월 23일 #필리핀소식 #필리핀뉴스 #마닐라뉴스 #필리핀여성 #국제결혼 #위장결혼 #해외취업"
+    },
+    {
+     "title": "전쟁이 얼마나 힘들었으면…우크라이나 위장결혼 논란 아내 대신 ....",
+     "url": "https://blog.naver.com/mamaustay/224497735497",
+     "blogger": "딸기떡",
+     "bloggerUrl": "https://blog.naver.com/mamaustay",
+     "postdate": "20261130",
+     "summary": "출처 : 중앙일보 관련 보도 및 네이버 뉴스 브리핑 #우크라이나 #러시아우크라이나전쟁 #우크라이나위장결혼 #장모와결혼 #군징집 #국제뉴스 #세계이슈 #전쟁장기화 #오늘의핫이슈"
+    }
+   ]
+  },
+  {
+   "query": "인천광역시의회",
+   "items": [
+    {
+     "title": "인천시의회 문학 K-컬처파크 복합돔 유치 결의와 최적지 입지 분석 ....",
+     "url": "https://blog.naver.com/itsueallimi/224490181687",
+     "blogger": "잇슈알리미",
+     "bloggerUrl": "https://blog.naver.com/itsueallimi",
+     "postdate": "20261124",
+     "summary": "인천시의회 문학 K-컬처파크 복합돔 최적지는 인천 인천광역시의회가 미추홀구 문학경기장 일원에 스포츠와 대중문화를 결합한 복합형 돔구장을 건립하고, 이를 대규모 문화 허브로 확장하는 문학 K-컬처파크..."
+    },
+    {
+     "title": "인천시의회 회의, 직접 볼 수 있을까? 방청 신청부터 입장까지",
+     "url": "https://blog.naver.com/icouncil103/224472665430",
+     "blogger": "인천광역시의회 공식 블로그",
+     "bloggerUrl": "https://blog.naver.com/icouncil103",
+     "postdate": "20261111",
+     "summary": "인천시의회 회의, 직접 볼 수 있을까? 본회의부터 위원회 회의까지! 시민 누구나 신청할 수 있는 인천광역시의회 방청 안내 의회 방청이란? 방청은 시민이 회의 현장에서 안건이 논의되는 과정과 시의원들의..."
+    },
+    {
+     "title": "2026 인천시의회 정책아이디어 공모｜접수방법·시상 알아보기",
+     "url": "https://blog.naver.com/bravake/224456538381",
+     "blogger": "마이 라이프 나의 인생아",
+     "bloggerUrl": "https://blog.naver.com/bravake",
+     "postdate": "20261028",
+     "summary": "2026 인천시의회 정책아이디어 공모전은 무엇인가요? 2026년 인천광역시의회 정책아이디어 공모전은 시민의 제안을 실제 자치입법과... 인천광역시 거주자만을 대상으로 하는 공모전이 아니므로 다른 지역에..."
+    },
+    {
+     "title": "인천시의회, 정무부시장 임명예정자 공식 정책 검증 장치 마련",
+     "url": "https://blog.naver.com/kingkim2020/224490315300",
+     "blogger": "경인글로벌뉴스",
+     "bloggerUrl": "https://blog.naver.com/kingkim2020",
+     "postdate": "20261124",
+     "summary": "시행 인천시의회 박종혁 의원. 사진=인천시의회DB [인천=김만수 기자] 인천시의회가 인사청문회... 대표발의한 ‘인천광역시의회 정무부시장 임명예정자 정책간담회 운영에 관한 조례안’을 수정가결했다...."
+    },
+    {
+     "title": "서해구 미니재개발 난개발 경고등 — 인천시의회가 꺼낸 ‘관리지....",
+     "url": "https://blog.naver.com/sonsk3940/224489603502",
+     "blogger": "인천서구 가좌석남원창 공장창고전문 팩토리송",
+     "bloggerUrl": "https://blog.naver.com/sonsk3940",
+     "postdate": "20261124",
+     "summary": "15일 인천시의회 도시건설위원회 김영상 의원(서해구2)이 인천시 도시균형국을 대상으로 한 2026년도... 제28260-2015-00067호 인천광역시 서해구 염곡로 85, 1층 ☎ 032-582-0064 /  01"
+    },
+    {
+     "title": "인천광역시의회 주간뉴스 [2026.11.09.~11.22.]",
+     "url": "https://blog.naver.com/icouncil103/224488693368",
+     "blogger": "인천광역시의회 공식 블로그",
+     "bloggerUrl": "https://blog.naver.com/icouncil103",
+     "postdate": "20261123",
+     "summary": "까지의 인천시의회 소식을 전해드립니다. 인천광역시의회 주간뉴스 2026.11.09.~11.22. 2026.11.09.... 최은희 인천광역시교육청 부교육감 접견 조강희 수도권매립지관리공사 사장 접견 2026년도..."
+    },
+    {
+     "title": "인천광역시의회 | 알쏭달쏭 의회용어",
+     "url": "https://blog.naver.com/icouncil103/224414983399",
+     "blogger": "인천광역시의회 공식 블로그",
+     "bloggerUrl": "https://blog.naver.com/icouncil103",
+     "postdate": "20260917",
+     "summary": "더 궁금한 용어가 있다면 인천광역시의회 홈페이지의 '의회용어사전'을 이용해 보세요. 앞으로도 시민 여러분이 의회 소식을 쉽고 가깝게 접할 수 있도록 알찬 정보를 전해드리겠습니다."
+    },
+    {
+     "title": "인천광역시의회 행정사무감사, 무엇을 살펴볼까요?",
+     "url": "https://blog.naver.com/icouncil103/224474262648",
+     "blogger": "인천광역시의회 공식 블로그",
+     "bloggerUrl": "https://blog.naver.com/icouncil103",
+     "postdate": "20261112",
+     "summary": "감사 결과에 따른 시정 및 처리 요구사항이 전달되면, 해당 기관은 처리 결과를 의회에 보고합니다. 인천광역시의회는 지적된 사항이 어떻게 처리되는지 확인합니다. 시민의 삶과 맞닿은 행정이 제대로..."
+    },
+    {
+     "title": "인천 연수구의회 자치도시위원회, 제285회 정례회서 생존수영·범죄....",
+     "url": "https://blog.naver.com/kingkim2020/224490225472",
+     "blogger": "경인글로벌뉴스",
+     "bloggerUrl": "https://blog.naver.com/kingkim2020",
+     "postdate": "20261124",
+     "summary": "사진=연수구의회DB [인천=김만수 기자] 인천시 연수구의회 자치도시위원회는 지난 23일 제285회 정례회... 먼저 구영미 의원이 대표발의한 ‘인천광역시 연수구 초등학생 생존수영교육 지원 조례안’은..."
+    },
+    {
+     "title": "인천 연수구의회 구영미 의원, ‘자율방범대 지원 강화’ 조례 일부....",
+     "url": "https://blog.naver.com/kingkim2020/224488930085",
+     "blogger": "경인글로벌뉴스",
+     "bloggerUrl": "https://blog.naver.com/kingkim2020",
+     "postdate": "20261123",
+     "summary": "사진=구영미 의원DB [인천=김만수 기자] 인천 연수구의회 구영미 의원이 지역사회 범죄예방과 주민 안전을 위해 활동하는 자율방범대의 지원을 강화하기 위해 ‘인천광역시 연수구 자율방범대 지원에 관한..."
+    }
+   ]
+  },
+  {
+   "query": "김세진",
+   "items": [
+    {
+     "title": "“첫 승 생각보다 빨리 왔다” SOOP 김세진 감독, 선수들을 향한 믿음....",
+     "url": "https://blog.naver.com/ryoo1173/224497164222",
+     "blogger": "이슈이슈의 블로그",
+     "bloggerUrl": "https://blog.naver.com/ryoo1173",
+     "postdate": "20261129",
+     "summary": "경기 결과만큼이나 인상적이었던 것은 김세진 감독의 경기 후 인터뷰였습니다. 첫 승이 생각보다 빨리 찾아왔다는 김세진 감독.... 김세진 감독 프로필 출생 : 1974년 1월 30일 나이 : 만 52세 출신 : 충청북"
+    },
+    {
+     "title": "SOOP 수퍼스 창단 첫 승, 김세진 감독의 짧은 서브가 6연승 도로공사....",
+     "url": "https://blog.naver.com/cbtc007/224497367907",
+     "blogger": "매치포인트",
+     "bloggerUrl": "https://blog.naver.com/cbtc007",
+     "postdate": "20261130",
+     "summary": "SOOP 수퍼스 김세진 감독은 창단 첫 승을 거둔 날에도 \"아직 갈 길이... 김세진 감독은 영상 분석으로 짧은 서브와 긴 서브, 노릴 자리를... 사진출처 : OSEN 김세진 감독에게 이런 출발이 처음은 아닙니다."
+    },
+    {
+     "title": "SOOP 초대 감독 김세진 프로필 OK저축은행 챔피언결정전 2연패",
+     "url": "https://blog.naver.com/shine_0615/224494135658",
+     "blogger": "오늘뭐떴지",
+     "bloggerUrl": "https://blog.naver.com/shine_0615",
+     "postdate": "20261127",
+     "summary": "삼성화재와 남자배구 국가대표에서 활약했던 김세진이 여자 프로배구 SOOP 수퍼스의 첫 감독을... 6월 4일에는 SOOP 수퍼스(SOOPers)라는 팀 이름과 김세진 감독의 선임을 발표했습니다. 김세진 감독은..."
+    },
+    {
+     "title": "\"박은서 왜 안쓰는거야?\" 여자배구 SOOP 김세진 감독이 말한 부상과 ....",
+     "url": "https://blog.naver.com/baseball1390/224489803351",
+     "blogger": "스포츠리포트",
+     "bloggerUrl": "https://blog.naver.com/baseball1390",
+     "postdate": "20261125",
+     "summary": "그리고 김세진 감독의 신뢰 속에 동료들이 버텨낸 1라운드의... 김세진 감독은 박은서가 대표팀 일정 당시 이미 통증을 안고 뛰었을... \"국대 가서 몸 부서져라 뛰었을 것\"… 김세진 감독의 배려와 동료들의..."
+    },
+    {
+     "title": "[속보]\"첫 승이 이렇게 힘들 줄이야..\" 7연패 끊은 여자배구 SOOP, 김세....",
+     "url": "https://blog.naver.com/jyjn0515/224497564276",
+     "blogger": "스포츠그램",
+     "bloggerUrl": "https://blog.naver.com/jyjn0515",
+     "postdate": "20261130",
+     "summary": "\"첫 승이 이렇게 힘들 줄이야..\" 7연패 끊은 여자배구 SOOP, 김세진... 경기 직후 김세진 감독은 선수들에게 사랑한다는 마음을 전했고... <김세진 감독의 첫 승.> 김세진 감독에게도 이번 승리는 남다른 의미"
+    },
+    {
+     "title": "연애박사 김세진, 연기가 너무 리얼해서 정체가 궁금해졌다",
+     "url": "https://blog.naver.com/haetnim1316/224454150701",
+     "blogger": "TV무비톡",
+     "bloggerUrl": "https://blog.naver.com/haetnim1316",
+     "postdate": "20261026",
+     "summary": "바로 김세진 역의 임진효인데요. 자칫 밋밋하게 흘러갈 수도 있는... 동료 김세진(임진효)이 끼어들면서 예상하지 못한 상황들이 벌어지고... 출처 일간스포츠 카이스트 또라이 김세진, 임진효는 정말 공대생..."
+    },
+    {
+     "title": "김세진 부인 재혼 나이 키 아들 근황, 가족과 감독 이력 정리",
+     "url": "https://blog.naver.com/suuin304/224473796223",
+     "blogger": "스포츠 인사이트",
+     "bloggerUrl": "https://blog.naver.com/suuin304",
+     "postdate": "20261112",
+     "summary": "김세진 부인 재혼 나이 키 아들 근황, 가족과 감독 이력 정리 김세진 부인과 재혼을 찾는다면 선수 출신 가족과 지도자 근황을... |김세진 부인은 진혜지 김세진의 부인은 배구 선수 출신..."
+    },
+    {
+     "title": "김세진 감독 드디어 첫 승! SOOP, 한국도로공사 꺾고 창단 첫 승 감격",
+     "url": "https://blog.naver.com/onne0v0/224497512010",
+     "blogger": "27분 전✔️",
+     "bloggerUrl": "https://blog.naver.com/onne0v0",
+     "postdate": "20261130",
+     "summary": "김세진 감독이 이끄는 SOOP은 개막 이후 이어진 7연패의 아픔을... 연합뉴스 +1 김세진 감독 첫 승! SOOP, 한국도로공사 꺾고 창단 첫 승... 김세진 감독이 이끄는 SOOP은 2026년 11월 29일 전남"
+    },
+    {
+     "title": "김연경 원더독스는 3연승, 김세진 SOOP은 6연패…두 배구단의 엇갈린 ....",
+     "url": "https://blog.naver.com/lifebystride/224489736320",
+     "blogger": "오늘도 운동합니다 ‘또운’",
+     "bloggerUrl": "https://blog.naver.com/lifebystride",
+     "postdate": "20261125",
+     "summary": "김연경 감독이 이끄는 필승 원더독스와 김세진 감독이 이끄는 신생... 팀, 김세진이 다시 세워야 하는 팀 두 팀은 출발점부터 차이가 있어요. 구분 원더독스 SOOP 수퍼스 감독 김연경 김세진 소속 예능..."
+    },
+    {
+     "title": "김세진 SOOP 첫 승, 여자배구 도로공사전 오드리아나 득점과 감독 인....",
+     "url": "https://blog.naver.com/tarotmastershine/224497807727",
+     "blogger": "LTE 정보레이더",
+     "bloggerUrl": "https://blog.naver.com/tarotmastershine",
+     "postdate": "20261130",
+     "summary": "개막 이후 7연패에 빠졌던 김세진 감독의 SOOP이 강호... 경기 종료 후 김세진 감독은 선수들에게 애정을 표현했고, 세터... 2세트, 김세진 감독의 교체 카드 적중 2세트에서는 고의정의 교체 투입이..."
+    }
+   ]
+  }
+ ]
+}
