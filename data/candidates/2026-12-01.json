@@ -1,0 +1,943 @@
+{
+ "date": "2026-12-01",
+ "collectedAt": "2026-12-01T10:36+09:00",
+ "errors": [],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "젠슨황 청문회",
+   "traffic": "500+",
+   "pubDate": "Mon, 30 Nov 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "젠슨황 美하원 청문회 정보委 제외…여야 4명만 비공개 질의(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261201003051071",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "젠슨 황, 민주당 관련 인사 영입해 대비...\"트럼프, 엔비디아 투자 천 억대 얽혀\"",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612010735391664",
+     "source": "YTN"
+    },
+    {
+     "title": "시장의 정치화[오승훈의 시론]",
+     "url": "https://www.munhwa.com/article/11635055",
+     "source": "문화일보"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "염태영",
+   "traffic": "100+",
+   "pubDate": "Mon, 30 Nov 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "[경기오피셜] 추미애 지사, 예산 심의 막판 국회 다시 찾아 “재정위기 극복 위해 국비 지원 절실” 호소",
+     "url": "https://gnews.gg.go.kr/news/news_detail_m.do?number=202611301602148918C071&s_code=C071",
+     "source": "경기도뉴스포털"
+    },
+    {
+     "title": "‘지역 상생’ 버거운 경기도… 기금 출연 제도의 역설",
+     "url": "https://www.kyeongin.com/article/1775692",
+     "source": "경인일보"
+    },
+    {
+     "title": "경기도 택시업계, 염태영 의원 중재로 단식농성 6일 만에 중단",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042621",
+     "source": "기호일보"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "게임",
+   "traffic": "1000+",
+   "pubDate": "Mon, 30 Nov 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "넷마블·카카오, 원화 스테이블코인으로 게임 결제 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261201030500017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "넷마블, 카카오그룹과 스테이블코인 생태계 구축 MOU 체결",
+     "url": "https://www.mt.co.kr/tech/2026/12/01/2026120109133699077",
+     "source": "머니투데이"
+    },
+    {
+     "title": "카카오그룹, 넷마블과 스테이블코인 게임 결제 맞손",
+     "url": "https://www.newspim.com/news/view/20261201000185",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "소방관",
+   "traffic": "100+",
+   "pubDate": "Mon, 30 Nov 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "소방공무원 앞에 두고 \"파이팅 안 하는 놈 뭐냐\"...인천시의원 모욕 공방",
+     "url": "https://news.jtbc.co.kr/article/NB12330444",
+     "source": "JTBC"
+    },
+    {
+     "title": "‘막말’ 논란에 고개 숙인 윤재상 인천시의원…“소방공무원께 깊이 사과”",
+     "url": "https://www.kyeonggi.com/article/20261130580760",
+     "source": "경기일보"
+    },
+    {
+     "title": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6869453_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "12월 달력",
+   "traffic": "200+",
+   "pubDate": "Mon, 30 Nov 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "캐논코리아, 12월 사진 강좌 공개…여행부터 새해 달력 제작까지",
+     "url": "https://www.mt.co.kr/tech/2026/12/01/2026120110083517764",
+     "source": "머니투데이"
+    },
+    {
+     "title": "내 사진으로 2027년 새해 달력 만든다…캐논코리아, 12월 사진 강의 오픈",
+     "url": "https://www.ddaily.co.kr/page/view/2026120109161073768",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "니콘이미징코리아, 겨울 촬영·사진 정리법 다루는 12월 ‘니콘스쿨’ 운영",
+     "url": "http://www.cdnews.co.kr/news/articleView.html?idxno=201427",
+     "source": "통신일보"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "트와이스",
+   "traffic": "200+",
+   "pubDate": "Mon, 30 Nov 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "트와이스 미나, 끈 하나로 아찔한 뒤태…파격 백리스 [DA★]",
+     "url": "https://sports.donga.com/ent/article/all/20261129/135108825/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매…다이어트 비법은",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886633",
+     "source": "뉴시스"
+    },
+    {
+     "title": "트와이스 미나, 서퍼 변신…비키니+한 뼘 쇼츠 입고 바다에 풍덩",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/27/GRQWGYJVGI2TKYJRG5QTCZBXGI/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "장례",
+   "traffic": "5000+",
+   "pubDate": "Mon, 30 Nov 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "“어머니, 저승에 가둔 느낌” 영정사진 검은 띠 후회한 사연",
+     "url": "https://www.joongang.co.kr/article/25483204",
+     "source": "중앙일보"
+    },
+    {
+     "title": "11월의 끝자락, 엄마의 기일에 부치는 안부",
+     "url": "https://brunch.co.kr/@00253398bd514bb/652",
+     "source": "브런치"
+    },
+    {
+     "title": "[겨를]생전 장례식",
+     "url": "https://www.khan.co.kr/article/202611251951005",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "지진해일",
+   "traffic": "100+",
+   "pubDate": "Mon, 30 Nov 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "美 알래스카 인근 규모 7.5 강진‥쓰나미 경보",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6869678_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[🔴속보] '불의 고리' 캄차카 규모 7.4 지진.. 짐작 불가능한 '대재앙' 오나 / SBS 실시간 라이브",
+     "url": "https://news.sbs.co.kr/news/live.do?videoId=MKeTxAZkXTg",
+     "source": "news.sbs.co.kr"
+    },
+    {
+     "title": "美 알래스카 알류샨 열도 인근서 규모 7.5 지진…쓰나미 경보 발령",
+     "url": "https://www.donga.com/news/Inter/article/all/20261130/135114642/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "일론 머스크",
+   "traffic": "500+",
+   "pubDate": "Mon, 30 Nov 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "스페이스X-테슬라 합병 추진...애먼 한국 테슬라 투자자 ‘세금폭탄’",
+     "url": "https://story.pay.naver.com/content/4072",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "머스크, 테슬라 의결권 20%→70%로?…스페이스X 합병 '노림수'",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01974566645674256",
+     "source": "마켓인"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 가시화…투자자가 주목할 세 가지는",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447323",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "봉화군",
+   "traffic": "200+",
+   "pubDate": "Mon, 30 Nov 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "제5회 봉화군체육회장배 청소년 어울림 한마당 개최",
+     "url": "https://www.hksisaeconomy.com/news/article.html?no=1308714",
+     "source": "한국시사경제"
+    },
+    {
+     "title": "제5회 봉화군체육회장배 청소년 어울림 한마당 개최",
+     "url": "http://www.kkongjinews.com/news/view.php?idx=266953",
+     "source": "꽁지환경늬우스"
+    },
+    {
+     "title": "봉화 법전면 닥종이사랑반, 전통 한지공예 전시회 개최",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=731778",
+     "source": "www.hidomin.com"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "[방송소식] 넷플릭스, 마약 실태 다큐 '약한 사람들' 29일 공개",
+    "url": "https://www.yna.co.kr/view/AKR20261201066600005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 10:27:02 +0900"
+   },
+   {
+    "title": "'가능한 사랑' 이창동 감독·오정미 작가, 美고담어워즈 각본상",
+    "url": "https://www.yna.co.kr/view/AKR20261201061100005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 10:26:23 +0900"
+   },
+   {
+    "title": "나치 2인자 괴링의 죄를 심판하라…영화 '뉘른베르크' 개봉",
+    "url": "https://www.yna.co.kr/view/AKR20261201063700005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 10:22:59 +0900"
+   },
+   {
+    "title": "'피의 게임5'부터 '무한상사'까지…웨이브 내년 라인업",
+    "url": "https://www.yna.co.kr/view/AKR20261201048700005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 10:21:57 +0900"
+   },
+   {
+    "title": "미스코리아 출신 방송인 박예빈, 전주시 홍보대사 위촉",
+    "url": "https://www.yna.co.kr/view/AKR20261201066700055",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 10:20:08 +0900"
+   },
+   {
+    "title": "[게시판] 유니세프, 가수 바다·유진·유노윤호와 자선바자회",
+    "url": "https://www.yna.co.kr/view/AKR20261201064400371",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 10:14:02 +0900"
+   },
+   {
+    "title": "[가요소식] 솔라·이창섭, 듀엣곡 '아침에 혼자 눈을 뜨더라도'",
+    "url": "https://www.yna.co.kr/view/AKR20261201046600005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 09:54:38 +0900"
+   },
+   {
+    "title": "임지연·위하준의 복수극…'얼라이크' 내년 방송",
+    "url": "https://www.yna.co.kr/view/AKR20261201052400005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 09:49:35 +0900"
+   },
+   {
+    "title": "전남광주 '작은학교 영화제' 3∼8일 개최…학생들이 직접 제작",
+    "url": "https://www.yna.co.kr/view/AKR20261201052800054",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 09:48:11 +0900"
+   },
+   {
+    "title": "오디션 '슈퍼스타K' 11년 만에 부활…\"새로운 슈퍼스타 기다려\"",
+    "url": "https://www.yna.co.kr/view/AKR20261201048600005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 1 Dec 2026 09:47:35 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fcExNMklfZHNfWEZlN19hQ3NMN3oyWG1UbXpNOXVWb2Fta3J6WjhZUkpXRldaR205azg1ZDRQTEE2M1VvQ09sclRsSExJMlVCTWRHeV9SUXN6dkNlVUpkdUNnU3VxbGlB0gFuQVVfeXFMUFVpd3paenhGOUJ2aTNmaFlSTmFoVEtHMkhrb0xDZVMzZ2k1dzIxQkpHTG1wWmNjZlp4VmNMSEltWkxETDdHeG1Gazc0eVRDZFBCTmhxYXRSaFhCazFpSXFKeUNqRnVKZHE3Y3UzM2c?oc=5",
+     "source": "머니투데이",
+     "pubDate": "Mon, 30 Nov 2026 23:04:18 GMT"
+    },
+    {
+     "title": "아리바이오 코스피 직행 노크…'5년 동맹' 삼진제약에 쏠린 눈 - 데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nenh3UU1VM2VXNVN6dnFyc3ktQW1fSlVJTEpoLTRNcXJCSllpTzNBTzlodHJiVVRSX3FvRGtCc1JGVUVNV3E2SlNTUGpnMjRzNjdDX1VB?oc=5",
+     "source": "데일리팜",
+     "pubDate": "Tue, 01 Dec 2026 01:25:30 GMT"
+    },
+    {
+     "title": "코스피, 美 기술주 강세에 1%대 상승 출발…코스닥은 약보합 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VakdQeV9uUjhVWjVGSmVlTDYwdTJXY05ZbWJqbHZyN252a0pkYWM4YjdSdUNMSUZydjNDSVBoeXpHbmVmeG96S29WSzRqN0Q3eWgwRkw0MGx5ajhQX0lVRFQ5UGZCQ2VEYlRzWUJRejA?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Tue, 01 Dec 2026 00:13:32 GMT"
+    },
+    {
+     "title": "[속보] 코스피, 1.04% 오른 5,275.40 개장 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42V09RRW53d0tEdjF6M0dJbmJ6X1BvNUpkSmpuVUhJMnhlQTBQSy1ac2J4a0FsMWVoaEpaT3h6dXVDWmI3SlVyQTZBaDJKM3VMOW1qX1VQS25taGJKYWZTT1dmVDViSlk?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Tue, 01 Dec 2026 00:14:00 GMT"
+    },
+    {
+     "title": "'증안펀드' 확대 추진에‥코스피 6% 급등 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwNTJCTGJLZGF3WjJVdnpBRnEzLThibjM2MGN4Uy10OEU1TTNNQ2JlbTU0TWN2Ti1uOTBadE52YnpFaHpTdHFmV3F2VlQ4eTZvYUtzRnJuam5YZU1lY2FyaGxyLWJ1Zm5YT1pqUC1YLVVQZm9DcVdMZkhR0gF6QVVfeXFMTWVZNVdIa3ZwbjdFSWhJUmo0bGZ2VkhGSHBSZy01Vm5CTzdrX2NGOWlFUUZYYTItVmFWWkQwUHhjNUw2RTlnR0ctR1Q0ZXRtWnVSMmlzUEpYa3FENHRBQ1pON2lPTDhvZHJpMmtPSFRacXdxalVTSXVDeEE?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Mon, 30 Nov 2026 21:49:19 GMT"
+    },
+    {
+     "title": "\"12월 코스피 최대 목표치 6,500로...포모 시달릴 필요 없어\" - YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0weUFhN2xtTHZfQjlic25vLXNFcWN2WE5abXlpX1IxMjlLMHZWQjMtdG5JT3I1TFFPWld6enNRaldaeFhaUGJCN0dmWTl1V0xBQjE0dkI1a2tLU2ZuNWc?oc=5",
+     "source": "YTN",
+     "pubDate": "Mon, 30 Nov 2026 21:36:00 GMT"
+    },
+    {
+     "title": "‘개미 5900억 순매수’ 코스피 장중 5300선 돌파…“오늘도 달릴 수 있을까” - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRjRwNDlXSFVQY012THpWV3VlTEl4cWw5NjkxQ3hmWmQ3aGs2azU1cENqckZpczdBTUpkUC15dVNzNUpUaXd0Q2VGZ2xEZXV0amc?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Tue, 01 Dec 2026 00:39:02 GMT"
+    },
+    {
+     "title": "코스피, 장초반 2% 가까이 오르다 탄력 둔화…보합권서 등락(종합) - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZnZ0SUFxaHJ4NGVxbWJOLXBLdDdtekhUdklnMVFzRTh3SzZRdFRmV3dBYTJXdTY0TUZUQUNvalR4Vkw0S1ZVaEpyQ01JeG1RZnhsRmdRTXo5WHfSAWBBVV95cUxPaDV1dmpRN3ctZ2VVVWF5bEROYUFLWlBHNW9rZ2lQQl9tc2swX25jZ2t4VnVGR0NKSllQYXpzdGZfMU9FZGM5N28yR3Z0NFhxZDduTUpiamZUdk1jbnUwcFI?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 01 Dec 2026 00:34:27 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "증시 휘청여도 초고가 주택엔 2.5조 쏠렸다…매수자금 5분의 1이 주식·코인 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zcXZXV0MweUdfMzFodmRVWUFIVHhPZ1RFc0w3RlhNclRoT0k0X2ZnU05NYTF2eVlxRXBJdDN4M3N1SUZuUVdPdFppY0M0VGhfbFVrODRXbDVoaTdrNlp4UFZ1Z2hBVEVzTERlWExsNDU?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Mon, 30 Nov 2026 23:54:09 GMT"
+    },
+    {
+     "title": "뉴욕증시, AI 관련주 반등에 상승 마감…나스닥 1.45%↑ - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9INFc2YWNVVTNwc2NIZGxnWTYzVGRMNjJWb0ZJY2ktSEpaSENEaEVuTFQzcVZmenlBUmM2VU0xRml3Sk5zVFZzT1k1ejdBOWx0aU5COEhyOUF4dkZvaWs1aE9aeW1fWU0?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Mon, 30 Nov 2026 22:20:00 GMT"
+    },
+    {
+     "title": "[머니톡스] 아시아 용들은 왜 증시기금 카드를 꺼내나 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZkthY2s4N3AxYVJZbFVFYWlLT0h3bUtCTlU3a1ptU2l3OUdUUUw1eGV2R0hDUjdiSEJyZUtLNzF3MFlpTmFvNTJ5a1hpX0RWOG9VZmkxWV9Sc3fSAWBBVV95cUxNZ2pwSFBzWW8zQTk1RWhnR0h2RXd2QnkzVWY1M0RZallERmZ3ZVFjWXNHWUpiU3lXRjU3SDFONG04RU9YSVdLSFRWc28xV1NwR296aE4ySXZzQzBoMnd0OV8?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 01 Dec 2026 01:20:05 GMT"
+    },
+    {
+     "title": "오늘의 증시 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUUJTU1g3akhMRDhOdDU3bXh3aG9TS1BDbFJTcE1KdmRIRDhPNTRXV3VnSW9lcmZJWkgwdzlTYk5vV3FZaUJwZEZvZUdUdWdIeEJ3NHAyMmFZSUI1WTVXNnU4MFRLSWg2SXBDS3Y5NHVRZXBhMjVB0gF3QVVfeXFMT1hPamcwYjZ1WEVQU1pCdTg2TFZxRWhJQ3g5ZmVTSkpET1ZRZXFFbGlwcWt2QlJxYmV3MmlyS0lUTy1BWjZlMTNWR180eDE0YU5fdWNfREZPaVBzTTZNYVcwb3B2TXJFbVl1QU03YkNTZVBWVktWclE?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Tue, 01 Dec 2026 00:44:43 GMT"
+    },
+    {
+     "title": "모건스탠리 “미국 증시, 다음 상승장 시작…저점 매수할 때” - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wWTdjamxIRnR5VHdTZFN0blVpZklfTUt3NnlJanFfOUtnOGwyMHFhc3E4UFhfcFN6ZXMxM0ZVVlRBNzBod0FubkVVVGJmdlpYMWdVc3RvOXhRcnc?oc=5",
+     "source": "KBS 뉴스",
+     "pubDate": "Tue, 01 Dec 2026 00:10:00 GMT"
+    },
+    {
+     "title": "[증시 포인트] 상승 흐름 지속 기대 - 오피니언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jX1lMam9iWkhFV0wwTWZaVlU2bkhaT2Nzb2tWV2N5X1hLcU9RU2l5ZThnb0xfU01wbktWMVVuSUdZLTVpR2YySGRjd1pvb1hmZTBXSjZvUXZZQ3o2WmRfclBzVXBnWERpalNjWFgtNURrZw?oc=5",
+     "source": "오피니언뉴스",
+     "pubDate": "Mon, 30 Nov 2026 23:39:29 GMT"
+    },
+    {
+     "title": "日 증시, 美 기술주 강세 따라 상승…차익실현에 오름폭은 제한적 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqRzE2M29LaHdxUEhZc0oyUkdnSlhodDVMZmpIeksyS1RxTWdoa3FWNUZhMlVYT1YzTlNfbThLSzdXb0NrTTlKbU1za1VtQnRLWGpPclFkTFZjRDc0RGQxeFdNcG5aeGpXY2M5WnFxMWl2Zw?oc=5",
+     "source": "KB Think",
+     "pubDate": "Tue, 01 Dec 2026 00:21:43 GMT"
+    },
+    {
+     "title": "실탄 두 배로 커지나… 18년 만의 '증시 구원투수' 등판 윤곽 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9paC1peF94R0hsRGZtS1FLd01hLUlNZGJLNTBxNDA5WjZEMzRvTzRhd3NhaEV2Wm5mcTluSXdKQ3BnRjVUbmhnQ3J6aUdyT0NCREZXemlxLUE1ajFyWlMyTnNIbElmWDBYQ2Rz0gFwQVVfeXFMUEczOEJKVkJxYkVNWlBfYzAtRE5hQXM0Sm15bWhSZDY5am1ndlVVNFpTeDJsUFFDSWxjWDN0LVlDQWhGeFRzM1p1ZzM5V1hUV0hHYm9yaXBKNXdHYVdobVRzd2pSc3otbnc1N2JzVklXaQ?oc=5",
+     "source": "머니투데이",
+     "pubDate": "Mon, 30 Nov 2026 22:38:16 GMT"
+    }
+   ]
+  },
+  {
+   "query": "환율",
+   "items": [
+    {
+     "title": "'올해 글로벌 최강' 원화, 절상 속도 둔화…환율 하락 기대는 여전 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hbTVZRmJkUG1wcFU5XzVId01IYlYzSm9KeHlxLTJCQzg1dzYzZDNwNk5oU25pdElTblZBc1NUVl9mVVlZMlJRQkdwSmJIeXlPMElYeUhZMHUyVmRQeTB0bGVLU2FzWTQ5TDRIcXBIMm9MUQ?oc=5",
+     "source": "KB Think",
+     "pubDate": "Mon, 30 Nov 2026 22:50:41 GMT"
+    },
+    {
+     "title": "원·달러 환율, 1.3원 오른 1326.1원 - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmR4NndNMi1lVklFMTVOc2VOdFNfR0pvZGVDQ25XY2VHMWt4dDJsZ1RUQUJWcGo0YkhFNmhlVF9CdVRPeElFbFV3ZTF4azhzaXRaRFltS3J6R0E2Z0FNcDFOTHlsRlNLZkJWRHlRamNURkZlYmFVUy1fdGJpQ3pQVDk5WW1yZ9IBmgFBVV95cUxOZlUxa3JkWmIyMWZUbVR6emhTa0FNNVVtem8zZ1A5Y2JJaUd3Qlo3SU83dld0dkVZRDdyc2tBa3pXWGVaaDg4OFZqUWkwenQ3OGp0S3IwdENtVVNvVU9MeWp4aG9HdndRUG5peEl3VTJMUmpIWUhUdGNiQkZTNkR6d0dFWGl4OXk5YTgwel9LOC1RRHRHdTFrSUdR?oc=5",
+     "source": "Chosunbiz",
+     "pubDate": "Tue, 01 Dec 2026 00:49:00 GMT"
+    },
+    {
+     "title": "바이오 덮친 원화 강세…셀트리온 3분기 외환손실 4328억 - 데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1VzU3YXpxWFR3d1ljQ1ZHZnhxOUd6SlRBSUZ6cGpnSjVpWExYekdkckxyU01DZUdKVkl3aWFTbkkxN3RUcUFVWU10UlZFZ1dsZGI4U3Z3?oc=5",
+     "source": "데일리팜",
+     "pubDate": "Mon, 30 Nov 2026 21:00:56 GMT"
+    },
+    {
+     "title": "[표] LME 비철금속 및 환율 동향(11월 30일) - 철강금속신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqSktkaTRTazJRbUNyWFZOM0NMN29QdTVnR21FeERFTkxpSkloMU0tckZZT0E4M3hMamR2WHJNejBiOS1FbWtsVk9PV08xdEVvdUlXQVluQWdKUEFKM0RRTVpRMnBucGlQdEE?oc=5",
+     "source": "철강금속신문",
+     "pubDate": "Tue, 01 Dec 2026 00:20:46 GMT"
+    },
+    {
+     "title": "이란 리알화 가치 사상최저로 추락…美봉쇄 속 경제난 심화 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvd29mdzQtZ3RtR1UzSHU4ZWNIdmZybnVJbmJrUXNoMUlyT1o4bE5HNHo4SURlQ0I3cGM2T1RSUW5STWhXZVlZRFlwNlJzV09yaU91MWJmcWd1TVHSAWBBVV95cUxOLUtvOUl1OFZxX0hsN08yMVVBWXVrN2pPdXRmaWU0N3hCTmY2emxtRTdyTTBUWEN0Wnk3TEh0OUhjVU5LOXQtaS1peUtfRncyOFNLZHVBb1NLUE1ZRk05eFE?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 01 Dec 2026 01:21:47 GMT"
+    },
+    {
+     "title": "달러·원 환율, 1324원선 소폭 하락…위험선호 회복에 하락 압력 - 동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKZmg0MWp4TnFPTm9KNWlRMHZjbHFQZXZtbVNGblZ5bldsVHkxaUdROEZESjQ3eDRKRXVGdFhDNlVaeEZ5Uk9FaDlIUmVmUWNZUDlqeWVuQVBXTGduTXNpSHEwSzdWMi1sRnNtYjZ6YWl2Zy1SYVHSAWZBVV95cUxPdEUtdEFRaXFJVEgxZDlDVXBJYnRQZ0lPWGtnSVkyVFQ4ZHpXQUdobkQ2SWNjaTdOb0JjcmJLd29KdlBmeU40WmFzWkNKMzQtUnRHQWZoWE55WnAtVGcyR0N0eXF1ZVE?oc=5",
+     "source": "동아일보",
+     "pubDate": "Tue, 01 Dec 2026 00:44:51 GMT"
+    },
+    {
+     "title": "\"기업 외화예금 증가…원·달러 환율 추가 하락 가능성\" - 뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNmxyOHVYZHRmTVoxbzNneEZ3dXFRcTRGQTljMUIwNThYbnF2eGdlN0JIdnhsdGt3bXJKMWMxQTZqTUx1bWhIWFB5MFdPYlhOQ3FCTlNvdGxNLWR6N1E?oc=5",
+     "source": "뉴스투데이",
+     "pubDate": "Tue, 01 Dec 2026 00:36:00 GMT"
+    },
+    {
+     "title": "달러-원, 뉴욕장서 1,320원 후반대 거래 | - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WUXhmTkxNV19mSzkzeEFUTlR0ZmZBc1NuVlBWdlBaWWVMbTFmM1M3aXlaUlNBWWJkOW4wLVYyNXRSc1NkR1hqQzh0NzFlWm5oSV83cFlkbi14NEUxWUx2akdsZWRJTkZ1QnRiXzdpem1yX2du?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Mon, 30 Nov 2026 14:49:48 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-01T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "'가능한 사랑' 이창동 감독·오정미 작가, 美고담어워즈 각본상",
+     "url": "https://www.yna.co.kr/view/AKR20261201061100005?input=1195m",
+     "pubDate": "Tue, 01 Dec 2026 10:26:00 +0900"
+    },
+    {
+     "title": "[현장]\"뷔페 즐기는 동안 100년 영화史 펼쳐진다\" 애슐리퀸즈, 미식에 전...",
+     "url": "https://www.newsis.com/view/NISX20261130_0003887920",
+     "pubDate": "Mon, 30 Nov 2026 14:49:00 +0900"
+    },
+    {
+     "title": "‘암살자(들)’, 한국영화제작가협회상 작품상",
+     "url": "https://www.khan.co.kr/article/202611302019045",
+     "pubDate": "Mon, 30 Nov 2026 20:19:00 +0900"
+    },
+    {
+     "title": "전남광주교육청, 작은학교 영화제 3일 개막",
+     "url": "https://www.sportsseoul.com/news/read/1653396?ref=naver",
+     "pubDate": "Tue, 01 Dec 2026 10:21:00 +0900"
+    },
+    {
+     "title": "삼성디스플레이, 영화인이 애용하는 日 에이조 모니터에 QD-OLED 공급",
+     "url": "https://biz.heraldcorp.com/article/10954608?ref=naver",
+     "pubDate": "Tue, 01 Dec 2026 08:07:00 +0900"
+    },
+    {
+     "title": "404석 뷔페에 펼쳐진 100년 영화史…이랜드, 수장고 속 문화유산 꺼냈다",
+     "url": "https://www.chosun.com/economy/industry-company/2026/11/30/YSYRO7JB6BGAZE2QW45KUYMR6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "pubDate": "Mon, 30 Nov 2026 15:37:00 +0900"
+    },
+    {
+     "title": "전남광주 작은학교 학생들이 만든 영화 관객들 만난다",
+     "url": "https://www.munhwa.com/article/11635266?ref=naver",
+     "pubDate": "Tue, 01 Dec 2026 09:06:00 +0900"
+    },
+    {
+     "title": "작은학교 학생들이 만든 영화 43편 관객과 만난다",
+     "url": "https://www.sidae.com/article/2026120109380985723",
+     "pubDate": "Tue, 01 Dec 2026 09:53:00 +0900"
+    },
+    {
+     "title": "교실은 촬영장, 학생들은 감독…작은학교는 지금 영화 촬영 중",
+     "url": "https://www.sedaily.com/article/20120999?ref=naver",
+     "pubDate": "Tue, 01 Dec 2026 09:03:00 +0900"
+    },
+    {
+     "title": "넷플릭스, WBD 영화 수장 영입...연 5편 제작 레이블 출범",
+     "url": "https://zdnet.co.kr/view/?no=20261201091425",
+     "pubDate": "Tue, 01 Dec 2026 10:11:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "남경주, 뮤지컬 아닌 '천원짜리 변호사' 드라마 변론…만장일치 유죄 '...",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-01/202612010100004950000085",
+     "pubDate": "Tue, 01 Dec 2026 10:21:00 +0900"
+    },
+    {
+     "title": "\"평범한 가장의 초상 울렸다\"…올해 방미통위 방송대상에 JTBC '김부장' ...",
+     "url": "https://www.newsis.com/view/NISX20261130_0003888361",
+     "pubDate": "Mon, 30 Nov 2026 12:00:00 +0900"
+    },
+    {
+     "title": "김유정의 뜨거운 ‘대한독립만세’…17.6%까지 치솟은 올해 tvN 시청률 ...",
+     "url": "https://www.mk.co.kr/article/12221323",
+     "pubDate": "Mon, 30 Nov 2026 09:24:00 +0900"
+    },
+    {
+     "title": "채종협, KBS 새 드라마 ‘무명의 등불’ 캐스팅… 데뷔 후 첫 사극 [공식...",
+     "url": "https://isplus.com/article/view/isp202612010017",
+     "pubDate": "Tue, 01 Dec 2026 08:29:00 +0900"
+    },
+    {
+     "title": "드라마 ‘얼라이크’, 임지연 1인 2역·위하준 변호사 변신",
+     "url": "https://enter.etoday.co.kr/news/view/306027",
+     "pubDate": "Tue, 01 Dec 2026 09:42:00 +0900"
+    },
+    {
+     "title": "임지연X위하준, tvN 드라마 확정… '얼라이크', 미스테리 복수극",
+     "url": "http://www.dispatch.co.kr/2351546",
+     "pubDate": "Tue, 01 Dec 2026 09:25:00 +0900"
+    },
+    {
+     "title": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
+     "url": "https://www.hankyung.com/article/2026112973497",
+     "pubDate": "Sun, 29 Nov 2026 18:59:00 +0900"
+    },
+    {
+     "title": "시청률 3.6%에도 케이블 1위 지켜낸 화제작 한국 드라마",
+     "url": "https://www.wikitree.co.kr/articles/1179243",
+     "pubDate": "Tue, 01 Dec 2026 09:18:00 +0900"
+    },
+    {
+     "title": "흥행 IP 귀환부터 오리지널 드라마까지…웨이브, 2027년 라인업 보니",
+     "url": "https://www.xportsnews.com/article/2224639",
+     "pubDate": "Tue, 01 Dec 2026 10:22:00 +0900"
+    },
+    {
+     "title": "'태양의 후예' OST 울린 도쿄…K-드라마 축제에 2300명",
+     "url": "https://www.fnnews.com/news/202612010901478228",
+     "pubDate": "Tue, 01 Dec 2026 09:11:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "[단독] \"태권도 배우듯 아이돌 준비해요\"…연예인 학원 3000곳 시대 열렸...",
+     "url": "https://www.tenasia.co.kr/article/2026111717794",
+     "pubDate": "Tue, 01 Dec 2026 06:01:00 +0900"
+    },
+    {
+     "title": "내 딸 미래는 걱정하면서…남경주 감싼 동료들, 여제자 인생은? [연예기...",
+     "url": "https://www.mk.co.kr/article/12221997",
+     "pubDate": "Mon, 30 Nov 2026 18:00:00 +0900"
+    },
+    {
+     "title": "차태현, 74억 강남 주택 허물고 빌딩 올렸다…옆 건물 주인도 '유명 연예...",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300012&t=NN",
+     "pubDate": "Mon, 30 Nov 2026 07:19:00 +0900"
+    },
+    {
+     "title": "\"연예인이 무슨 돈을 쉽게 벌어\"…스윙스, 딘딘 소신 발언 반박",
+     "url": "https://www.newsis.com/view/NISX20261130_0003889599",
+     "pubDate": "Mon, 30 Nov 2026 21:17:00 +0900"
+    },
+    {
+     "title": "이솔이, 또 '박성광♥' 없이 해외여행...日 지하철서 포착된 연예인 미...",
+     "url": "https://www.sportschosun.com/entertainment/2026-11-30/202611300100185240017238",
+     "pubDate": "Mon, 30 Nov 2026 19:23:00 +0900"
+    },
+    {
+     "title": "김지원 \"팬들의 연예인 되고 싶다\" 선물 같은 팬미팅 투어 성료",
+     "url": "http://www.joynews24.com/view/2032170",
+     "pubDate": "Tue, 01 Dec 2026 08:54:00 +0900"
+    },
+    {
+     "title": "‘2026 한류연예대상’ 김용빈·장윤정·도경수 영예",
+     "url": "https://sports.khan.co.kr/article/202611301611013?pt=nv",
+     "pubDate": "Mon, 30 Nov 2026 16:12:00 +0900"
+    },
+    {
+     "title": "[문화연예 플러스] 김남길 '8시간 공연'에 팬들 갑론을박",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869882_37012.html",
+     "pubDate": "Tue, 01 Dec 2026 07:01:00 +0900"
+    },
+    {
+     "title": "김의영 ‘아름다운 미소’ [MK포토]",
+     "url": "https://www.mk.co.kr/article/12221569",
+     "pubDate": "Mon, 30 Nov 2026 12:43:00 +0900"
+    },
+    {
+     "title": "\"부부가 연예인병\" 22기 경수, ♥옥순과 재혼 후 목격담에 '발끈'",
+     "url": "https://www.xportsnews.com/article/2224601",
+     "pubDate": "Tue, 01 Dec 2026 08:26:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "반도체 따라 韓 경제지표 '롤러코스터'",
+     "url": "https://www.hankyung.com/article/2026113098391",
+     "pubDate": "Mon, 30 Nov 2026 18:27:00 +0900"
+    },
+    {
+     "title": "경기도, 평화경제특구 후보지로 김포시 추가 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261201026700060?input=1195m",
+     "pubDate": "Tue, 01 Dec 2026 08:26:00 +0900"
+    },
+    {
+     "title": "김포시, 경기도 평화경제특구 추가 후보지로 선정",
+     "url": "https://www.newsis.com/view/NISX20261201_0003890000",
+     "pubDate": "Tue, 01 Dec 2026 09:25:00 +0900"
+    },
+    {
+     "title": "김정은 첫 국빈 방중⋯북중 경제협력·대미 전략 논의할 듯",
+     "url": "http://www.inews24.com/view/2032179",
+     "pubDate": "Tue, 01 Dec 2026 09:04:00 +0900"
+    },
+    {
+     "title": "기업 10곳 중 8곳 \"내년 수출 증가할 것\"…수익성 개선 기대는 적어",
+     "url": "https://view.asiae.co.kr/article/2026113014171964575",
+     "pubDate": "Tue, 01 Dec 2026 06:00:00 +0900"
+    },
+    {
+     "title": "경기도, 평화경제특구 후보지로 김포시 추가 선정",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726854&ref=A",
+     "pubDate": "Tue, 01 Dec 2026 09:47:00 +0900"
+    },
+    {
+     "title": "김민석 \"K보너스, 아이디어 차원\"…野 \"국민경제 망치는 길\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02328806645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Tue, 01 Dec 2026 10:03:00 +0900"
+    },
+    {
+     "title": "경기도, 평화경제특구 후보지에 김포 추가…도내 4곳으로",
+     "url": "https://www.hani.co.kr/arti/area/capital/1289901.html",
+     "pubDate": "Tue, 01 Dec 2026 10:28:00 +0900"
+    },
+    {
+     "title": "김포시, 평화경제특구 후보지 선정…2조5000억원 경제효과 기대",
+     "url": "https://www.news1.kr/local/incheon/6371524",
+     "pubDate": "Tue, 01 Dec 2026 10:03:00 +0900"
+    },
+    {
+     "title": "경기도, 평화경제특구 후보지로 김포시 추가…총 4곳 신청",
+     "url": "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/01/20261201500050?wlog_tag3=naver",
+     "pubDate": "Tue, 01 Dec 2026 10:18:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "젠슨황 청문회",
+   "items": [
+    {
+     "title": "젠슨 황 청문회 일정 및 한국시간 총정리, 엔비디아 주가 또 흔들릴....",
+     "url": "https://blog.naver.com/comesz/224495917653",
+     "blogger": "젊은베르의 주식이야기",
+     "bloggerUrl": "https://blog.naver.com/comesz",
+     "postdate": "20261128",
+     "summary": "다음 주 미국 증시에서 중요하게 봐야 할 일정 중 하나가 바로 '젠슨 황 청문회'입니다. 지난 11월 23일 엔비디아 CEO로 복귀하면서 시장의 불확실성이 어느 정도 해소되는 모습을 보였지만, 미국 의회의 조사는.."
+    },
+    {
+     "title": "젠슨 황 청문회 12월 3일, 사임→복귀 '11일 롤러코스터' 총정리｜상....",
+     "url": "https://blog.naver.com/picnik2611/224492495809",
+     "blogger": "관심과 진심사이",
+     "bloggerUrl": "https://blog.naver.com/picnik2611",
+     "postdate": "20261126",
+     "summary": "앨리스 황 관련 의혹을 언제 알았는지, 민주당 갈레고 의원은 \"정확한 시간 순서\"를... 이번 청문회가 '젠슨 황 개인'보다 엔비디아의 중국 수출 관리 체계를 묻는 자리가 될 거라고 봐요...."
+    },
+    {
+     "title": "젠슨 황 청문회 | 12월 3일 상원 청문회 한국 시간, 생중계, 쟁점 정리....",
+     "url": "https://blog.naver.com/aljal-ai-device/224497898220",
+     "blogger": "알잘 AI 디바이스 | 무료 AI 활용법",
+     "bloggerUrl": "https://blog.naver.com/aljal-ai-device",
+     "postdate": "20261130",
+     "summary": "젠슨 황 청문회는 미국 현지 12월 3일(목) 오전 10시에 열리는 상원 은행위원회 공개 청문회이고, 한국 시간으로는 12월 4일(금) 0시입니다. 증인은 젠슨 황 한 명이고 주제는 AI 칩 수출통제..."
+    },
+    {
+     "title": "젠슨황 청문회 전에 알아둘 쟁점과 일정 정리!",
+     "url": "https://blog.naver.com/road_to_fire_/224497243893",
+     "blogger": "road_to_fire_님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/road_to_fire_",
+     "postdate": "20261129",
+     "summary": "다음 주는 젠슨황 청문회 주간입니다. 엔비디아 CEO 젠슨황이 미국 의회에서 공개 청문회가 시작됩니다. 단순히 엔비디아 뿐만 아니라, AI산업의 주가가 크게 흔들릴 수도 있는 이슈인데요. 청문회 발언으로..."
+    },
+    {
+     "title": "젠슨황 청문회 일정 한국시간 12월 4일 금요일 0시",
+     "url": "https://blog.naver.com/madoros_log/224496852081",
+     "blogger": "마도로스의 알뜰 살림노트",
+     "bloggerUrl": "https://blog.naver.com/madoros_log",
+     "postdate": "20261129",
+     "summary": "젠슨황 청문회 공개 일정은 한국시간 12월 4일 금요일 0시입니다. 미국 날짜로는 12월 3일이고, 그보다 이틀 앞선 12월 1일에 비공개 면담이 한 번 더 있어요. 미국 현지 시각으로는 언제인가요? 12월 3일.."
+    },
+    {
+     "title": "젠슨 황 청문회 일정 총정리: 12월 1일 하원, 3일 상원에서 의회가 묻....",
+     "url": "https://blog.naver.com/jack0604/224489949083",
+     "blogger": "신동형의 ICT 미래 읽기",
+     "bloggerUrl": "https://blog.naver.com/jack0604",
+     "postdate": "20261124",
+     "summary": "젠슨 황 청문회 일정이 확정됐다. 엔비디아(NVIDIA) CEO로 복귀한 젠슨 황(Jensen Huang)은 12월 1일 미국 하원 3개 위원회의 비공개 면담에 나가고, 12월 3일 상원 은행위원회의 공개 청문회에 "
+    },
+    {
+     "title": "젠슨황 청문회 결과에 따른 세 가지 시나리오",
+     "url": "https://blog.naver.com/buja2ho/224496325632",
+     "blogger": "부자가 됩시다. 돈많은 부자요.",
+     "bloggerUrl": "https://blog.naver.com/buja2ho",
+     "postdate": "20261128",
+     "summary": "12월 젠슨 황 청문회가 중요한 이유 이번 미국 의회 조사는 개인의 사생활 문제만을 다루는 것이 아닙니다. 핵심은 미국의 첨단 AI 기술이 중국으로 유출됐는지, 엔비디아가 수출통제 규정을 제대로..."
+    },
+    {
+     "title": "“엔비디아 주주들 긴장” 젠슨 황 청문회, 12월 4일이 중요한 이유",
+     "url": "https://blog.naver.com/roh1231/224496888009",
+     "blogger": "캐시플로우",
+     "bloggerUrl": "https://blog.naver.com/roh1231",
+     "postdate": "20261130",
+     "summary": "함께보면 좋은 컨텐츠 BEST3 #젠슨황 #젠슨황청문회 #젠슨황청문회일정 #젠슨황청문회한국시간 #젠슨황청문회생중계 #젠슨황복귀 #엔비디아 #엔비디아주가 #엔비디아주가전망 #엔비디아청문회 #엔비디아악재..."
+    },
+    {
+     "title": "젠슨 황 청문회 일정·한국시간·생중계, 미국 의회가 밝히려는 5대 ....",
+     "url": "https://blog.naver.com/kiwitrust/224497882321",
+     "blogger": "이슈앤",
+     "bloggerUrl": "https://blog.naver.com/kiwitrust",
+     "postdate": "20261130",
+     "summary": "젠슨 황 청문회 일정과 한국시간, 생중계 어디서 볼까? 청문회 참고 이미지 미국 상원 은행위원회는 젠슨 황의 공개 청문회 일정을 공식 발표했습니다. 현재 공식 증인 명단에는 젠슨 황 한 명만 이름을..."
+    },
+    {
+     "title": "엔비디아 CEO 젠슨 황, 이사회에 불륜 고백한 진짜 이유 총정리",
+     "url": "https://blog.naver.com/jheda_2/224492818461",
+     "blogger": "오늘의 생활백과/알아두면 쓸모 있는 세상의 모든정보",
+     "bloggerUrl": "https://blog.naver.com/jheda_2",
+     "postdate": "20261126",
+     "summary": "이끄는 젠슨 황 CEO를 둘러싼 스캔들이 다시 수면 위로... 다음주 의회, 분위기는 심상치 않다 황 CEO는 다음주 상원 정보위원회를 포함해 의회 일정에 참석할 예정으로 알려졌습니다. 이번 청문회에..."
+    }
+   ]
+  },
+  {
+   "query": "염태영",
+   "items": [
+    {
+     "title": "[국회의원 염태영] 2026년 10월 국정감사 및 의정보고",
+     "url": "https://blog.naver.com/ytysuwon/224462020754",
+     "blogger": "안녕하세요, 염태영입니다.",
+     "bloggerUrl": "https://blog.naver.com/ytysuwon",
+     "postdate": "20261102",
+     "summary": "수원시(무) 국회의원 염태영입니다. 국정감사와 지역 현장을 오가며 국민의 삶과 맞닿은 민생... 방송이 주목한 염태영 2026 국회 국토교통위원회 염태영 국정감사 보고 불금정치 골목민생단 언론이..."
+    },
+    {
+     "title": "김승원 가족조합 특혜 의혹 뭐길래? 염태영 “명백한 허위사실” 주....",
+     "url": "https://blog.naver.com/rentdoctor/224410236222",
+     "blogger": "벌써1년렌트",
+     "bloggerUrl": "https://blog.naver.com/rentdoctor",
+     "postdate": "20260913",
+     "summary": "무엇이고 염태영 의원은 왜 주진우 의원에게 사과를 요구했을까요?... 수원시장이었던 염태영 더불어민주당 의원은 “명백한 허위사실”... 특히 당시 수원시장으로 재직했던 염태영 의원과 김 후보자 측의..."
+    },
+    {
+     "title": "염태영 의원, 민생 입법·도시정책으로 현장 리더십 발휘",
+     "url": "https://blog.naver.com/fmbkoreatv/224480723221",
+     "blogger": "파이낸스뉴스",
+     "bloggerUrl": "https://blog.naver.com/fmbkoreatv",
+     "postdate": "20261117",
+     "summary": "수원시장과 경기도 경제부지사를 거쳐 국회에 입성한 염태영 의원은... 염태영 더불어민주당 의원. (사진=연합뉴스) 도시의 문제를... 더불어민주당 염태영 국회의원(경기 수원시무)이다. 수원시장 시절 도시의..."
+    },
+    {
+     "title": "택배 야간배송 근로시간 법안, 염태영 안 vs 박홍배 안 차이",
+     "url": "https://blog.naver.com/joytocompany/224451066226",
+     "blogger": "핑크뚱땡이의 플레이 그라운드",
+     "bloggerUrl": "https://blog.naver.com/joytocompany",
+     "postdate": "20261023",
+     "summary": "염태영 의원 안: 시간 수치가 법에 없고, 국토교통부장관·대통령령에 위임하는 구조 박홍배 의원 안... 두 법안은 무엇을 정하는가 염태영 안: 시간 기준은 위임, 수치는 없음 염태영 의원(더불어민주당)이..."
+    },
+    {
+     "title": "새벽배송 제한 법안이란?｜염태영·박홍배 의원안 비교와 택배업계 ....",
+     "url": "https://blog.naver.com/clsrn253/224481032422",
+     "blogger": "THE ONE LOGIS",
+     "bloggerUrl": "https://blog.naver.com/clsrn253",
+     "postdate": "20261117",
+     "summary": "이와 관련해 염태영 의원안과 박홍배 의원안이 발의되면서... 염태영·박홍배 의원안, 무엇이 다를까? 이번에 발의된 두 법안은... 구분 염태영 의원안 박홍배 의원안 관련 법안 생활물류서비스산업발전법..."
+    },
+    {
+     "title": "261020 #염태영 < 국정감사 6일차, \"위기의 경기도정, 소통과 협치에 적....",
+     "url": "https://blog.naver.com/ytysuwon/224447548314",
+     "blogger": "안녕하세요, 염태영입니다.",
+     "bloggerUrl": "https://blog.naver.com/ytysuwon",
+     "postdate": "20261020",
+     "summary": "< 국정감사 6일차, \"위기의 경기도정, 소통과 협치에 적극 나서주길...\" > 오늘 저는 경기도 감사에 나섰습니다. 최근 여러 리스크에 빠진 추미애 지사님께 국감 자리를 빌어 진심으로 고언을 드렸습니다...."
+    },
+    {
+     "title": "민주당 지방정부 100일 ‘전수 점검’ 나서나…염태영 “잘못된 부....",
+     "url": "https://blog.naver.com/youcandonews/224411549518",
+     "blogger": "월드장애인사랑뉴스 공식블로그",
+     "bloggerUrl": "https://blog.naver.com/youcandonews",
+     "postdate": "20260914",
+     "summary": "가동 - 염태영 국회의원 “잘한 일은 확산하고 부족하거나 잘못된... 염태영 국회의원 / 월드장애인사랑뉴스 더불어민주당 참좋은지방정부위원회 위원장인 염태영 국회의원은 민주당 소속 지방정부가 선거..."
+    },
+    {
+     "title": "K자치연구원, '염태영 국회의원' 초청강연으로 첫걸음을 내딛다",
+     "url": "https://blog.naver.com/local_g_lab_2026/224420774555",
+     "blogger": "K자치연구원",
+     "bloggerUrl": "https://blog.naver.com/local_g_lab_2026",
+     "postdate": "20260923",
+     "summary": "K자치연구원, 염태영 국회의원 초청강연으로 첫걸음을 내딛다... 공식행사로 염태영 국회의원 초청강연회를 개최했습니다. 김포 고촌의... 있는 염태영 의원을 모셨습니다. 오랫동안 지방자치 현장에서 활동하며..."
+    },
+    {
+     "title": "할 수 있다!이재명 김민석 우성빈 염태영 신인규 민주당티비 민티07 ....",
+     "url": "https://blog.naver.com/daehyun2332/224428658511",
+     "blogger": "어그래",
+     "bloggerUrl": "https://blog.naver.com/daehyun2332",
+     "postdate": "20261001",
+     "summary": "1. 농지 전수 조사와 부동산 투기 근절 1.1. 농지 전수 조사의 배경 및 목적 1.농지 투기 문제의 심각성 농사를 짓겠다고 땅을 사놓고 실제 농사를 짓지 않는 사례가 많으며, 이는 부동산 투기로 간주된다...."
+    },
+    {
+     "title": "김승원 후보자 논란 수원시로 불똥 튀나… 염태영 \"주진우 명예훼손....",
+     "url": "https://blog.naver.com/dhgytjr55/224411711480",
+     "blogger": "경기IN 블로그 (진실을 쫓는 신문)",
+     "bloggerUrl": "https://blog.naver.com/dhgytjr55",
+     "postdate": "20260914",
+     "summary": "주진우 '민주당 시장 특혜' 제기… 염태영 \"지정 당시 시장 공석, 허위사실\" 정면 반박 ▲ 염태영 의원이... (사진=염태영 의원 SNS 캡처) 【경기IN=오효석 기자】 김승원 법무부 장관 후보자의 배우자와 자녀들"
+    }
+   ]
+  },
+  {
+   "query": "게임",
+   "items": [
+    {
+     "title": "2026년 11월 4주차, 모바일 게임 순위와 추천 TOP 10",
+     "url": "https://blog.naver.com/wnghdua2/224496849954",
+     "blogger": "제이호의 게임 세상",
+     "bloggerUrl": "https://blog.naver.com/wnghdua2",
+     "postdate": "20261129",
+     "summary": "여러분 안녕하세요, 네이버 게임 인플루언서 제이호입니다. 매주 다양한 신작과 업데이트 소식이 이어지면서 모바일 게임 순위에도 조금씩 변화가 나타나고 있는데요. 평소 즐겨 하던 게임이 이번..."
+    },
+    {
+     "title": "12월 출시될 신작 닌텐도 스위치 2 게임 9종 레이맨 레전드 리톨드 레....",
+     "url": "https://blog.naver.com/voodoo7/224494089022",
+     "blogger": "티파의 게임 라이프",
+     "bloggerUrl": "https://blog.naver.com/voodoo7",
+     "postdate": "20261127",
+     "summary": "신작 게임을 기대할 수 있을 것같다. 2026년은 닌텐도 스위치 2에게... 신작 게임들이 여전히 많이 남아 있는 편이다. 사실 올해가 끝나기 전에 유저들이 기대할 만한 또 다른 스위치 2 독점 게임이 하나 더..."
+    },
+    {
+     "title": "보드게임 초등저학년 추천 8종 | 스마트폰 대신 수학적으로 놀아주....",
+     "url": "https://blog.naver.com/slow_everywhere/224489949311",
+     "blogger": "인천에서 ,8세육아,재테크",
+     "bloggerUrl": "https://blog.naver.com/slow_everywhere",
+     "postdate": "20261124",
+     "summary": "주말 저녁, 아이가 심심하다고 하면 요즘은 태블릿보다 보드게임... 없는 게임만 골랐어요. 아래 8종은 모두 크리에이터샵 '놀면서 머리 좋아지는 7~10세 보드게임' 컬렉션에 담아 둔 상품이에요. 이 글의..."
+    },
+    {
+     "title": "헝거게임 순서 시리즈 기본정보 개봉순 연대순 6편 보는 순서 알려....",
+     "url": "https://blog.naver.com/raintaro/224490379578",
+     "blogger": "모세스 (MOSES) 의 음악 여행",
+     "bloggerUrl": "https://blog.naver.com/raintaro",
+     "postdate": "20261124",
+     "summary": "헝거게임 시리즈는 생존 경쟁과 독재 권력에 맞서는 저항을 그린... 헝거게임 50번째 추첨의 날 쿠키 영상 기본정보 결말 해석 평점 후기 https://m.blog.naver.com/raintaro/224487502"
+    },
+    {
+     "title": "게임개발자 되는법, 게임 만들기만 잘하면 될까?",
+     "url": "https://blog.naver.com/jukim7204/224494778433",
+     "blogger": "고시고시",
+     "bloggerUrl": "https://blog.naver.com/jukim7204",
+     "postdate": "20261127",
+     "summary": "게임 하나 제대로 만들면 게임회사에 취업할 수 있지 않을까? 게임 클라이언트 개발자로 일한 지 어느덧 3년 차에 접어든 저도 취준생 시절에는 그렇게 생각했어요. 나름대로 완성도 높은 게임을 만들어 놓고..."
+    },
+    {
+     "title": "11월 마지막주 출시예정 콘솔 신작 스팀게임 추천 숨은 기대작은?",
+     "url": "https://blog.naver.com/gamebiruy/224487316059",
+     "blogger": "비류의 게임스토리",
+     "bloggerUrl": "https://blog.naver.com/gamebiruy",
+     "postdate": "20261122",
+     "summary": "11월 마지막주 출시예정 콘솔 신작 스팀게임 추천 숨은 기대작은? 이번 주에는 다양한 장르의 PC 및 콘솔 신작 게임들이 출시를... PvP 게임 알케론 등 여러 작품이 눈길을 끌고 있습니다. 나 혼자만 레벨업..."
+    },
+    {
+     "title": "닌텐도 스위치 게임 추천12월 출시 예정작 5가지",
+     "url": "https://blog.naver.com/rlarjsdn5589/224490376225",
+     "blogger": "크위스의 게임 블로그",
+     "bloggerUrl": "https://blog.naver.com/rlarjsdn5589",
+     "postdate": "20261124",
+     "summary": "오늘은 스위치 게임 추천으로 12월 출시 예정작 5가지를 소개해 드리겠습니다. 닌텐도 스위치 게임 추천 12월 출시 예정작... 퍼즐 게임을 좋아하시는 분들이라면 기대해 볼 만합니다. 출시일 2026년 12월..."
+    },
+    {
+     "title": "2026년 11월 3주차, 모바일 게임 추천과 순위 TOP 10",
+     "url": "https://blog.naver.com/wnghdua2/224486995416",
+     "blogger": "제이호의 게임 세상",
+     "bloggerUrl": "https://blog.naver.com/wnghdua2",
+     "postdate": "20261122",
+     "summary": "안녕하세요, 네이버 게임 인플루언서 제이호입니다. 매주 다양한 신작과 인기 게임이 경쟁하는 모바일 게임 시장! 이번 주에는 어떤 게임이 가장 많은 관심을 받았을까요? 2026년 11월 3주차 순위를..."
+    },
+    {
+     "title": "닌텐도스위치 게임순위 26년 11월 4주 차 겝빈 블로그!",
+     "url": "https://blog.naver.com/dbs_jln/224492274336",
+     "blogger": "겝빈",
+     "bloggerUrl": "https://blog.naver.com/dbs_jln",
+     "postdate": "20261126",
+     "summary": "게임을 즐기면 좋을지 행복한 고민을 하고 있답니다! 평소 즐겨 하던 게임도 좋지만, 이번 기회에 새로운 작품을 시작해 보는 것도 괜찮을 것 같더라고요. 그래서 오늘은 요즘 인기 있는 닌텐도 스위치 게임..."
+    },
+    {
+     "title": "밸런스게임 질문(커플, 친구, 음식) 30개",
+     "url": "https://blog.naver.com/dbongpalb/224488311050",
+     "blogger": "간만이네 이야기 :)",
+     "bloggerUrl": "https://blog.naver.com/dbongpalb",
+     "postdate": "20261124",
+     "summary": "이럴 때 가볍게 시작하기 좋은 놀이가 바로 밸런스게임입니다. 밸런스게임은 두 가지 선택지 중 하나를 반드시 골라야 하는 게임입니다. 정답이 없다는 점이 가장 큰 매력이죠. 특히 선택한 이유를 설명하다..."
+    }
+   ]
+  }
+ ]
+}
