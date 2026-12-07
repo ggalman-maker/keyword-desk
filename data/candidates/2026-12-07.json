@@ -1,0 +1,943 @@
+{
+ "date": "2026-12-07",
+ "collectedAt": "2026-12-07T10:36+09:00",
+ "errors": [],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "피클",
+   "traffic": "500+",
+   "pubDate": "Sun, 6 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612070914437002",
+     "source": "YTN"
+    },
+    {
+     "title": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\"",
+     "url": "https://www.yna.co.kr/view/AKR20261207049900030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한 달 새 설치 19배 증가…네이버·쿠팡은 왜 '피클' 막았나",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879583",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "샘 올트먼",
+   "traffic": "2000+",
+   "pubDate": "Sun, 6 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+     "source": "AI타임스"
+    },
+    {
+     "title": "샘 올트먼 \"AI 특이점 임박…기존 반도체 가치 달라질 수도\" [IT썰]",
+     "url": "https://www.mt.co.kr/tech/2026/12/07/2026120708320681109",
+     "source": "머니투데이"
+    },
+    {
+     "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+     "url": "https://news.hada.io/topic?id=38436",
+     "source": "GeekNews"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "애널리스트",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "[속보] 한준호 \"학벌로 사람 평가하는 우리 사회 시선서 자유롭지 못했다\"",
+     "url": "https://news.jtbc.co.kr/article/NB12331656",
+     "source": "JTBC"
+    },
+    {
+     "title": "한준호 “학벌로 평가하는 시선에서 자유롭지 못했다” [지금뉴스]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731610",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "오세훈도 편입 이력 숨겼다?…서울시, 민주당 주장에 반박",
+     "url": "https://www.kyeonggi.com/article/20261206580296",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "김시우",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "“우즈에겐 그 자체로 큰 승리였다”…얼마만의 72홀 완주인가",
+     "url": "https://www.joongang.co.kr/article/25485170",
+     "source": "중앙일보"
+    },
+    {
+     "title": "셰플러, 히어로 월드 챌린지 3번째 우승…김시우 공동 3위",
+     "url": "https://www.yna.co.kr/view/AKR20261207013900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "우즈, 골프 황제가 돌아왔다…첫날 최하위",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730709",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "qwen4",
+   "traffic": "100+",
+   "pubDate": "Sun, 6 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
+     "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
+     "source": "AMD"
+    },
+    {
+     "title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead",
+     "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
+     "source": "Wccftech"
+    },
+    {
+     "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+     "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+     "source": "VentureBeat"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "오클라호마시티 대 la 레이커스",
+   "traffic": "1000+",
+   "pubDate": "Sun, 6 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Los Angeles Lakers 45 - Oklahoma City Thunder 47: 2nd 4:35",
+     "url": "https://sports.yahoo.com/nba/los-angeles-lakers-oklahoma-city-thunder-2026120625/",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "JJ Redick has blunt response to Lakers’ chaotic OKC delay",
+     "url": "https://sports.yahoo.com/nba/articles/jj-redick-blunt-response-lakers-232813270.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Los Angeles Lakers' plane diverted to Kansas City due to severe weather",
+     "url": "https://www.kmbc.com/article/los-angeles-lakers-plane-diverted-kansas-city-tornado-warning/74624414",
+     "source": "KMBC"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "teams",
+   "traffic": "100+",
+   "pubDate": "Sun, 6 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Key for each team to win the CFP title and what could stop them",
+     "url": "https://www.espn.com/college-football/story/_/id/50694144/cfp-how-win-title",
+     "source": "ESPN"
+    },
+    {
+     "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket",
+     "url": "https://foxbaltimore.com/sports/sports-unlimited/georgia-utah-notre-dame-and-wake-forest-top-college-football-playoff-bracket",
+     "source": "WBFF"
+    },
+    {
+     "title": "CFP highlights: Georgia, Utah, Notre Dame and Wake Forest top the playoff bracket",
+     "url": "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
+     "source": "AP News"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "최저임금",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "\"월급 300만원인데 더 떼간다고?\"…새해 달라지는 10가지",
+     "url": "https://www.hankyung.com/article/202612049551H",
+     "source": "한국경제"
+    },
+    {
+     "title": "2027년부터 바뀝니다… 새해부터 달라지는 제도 7가지 총정리",
+     "url": "https://www.wikitree.co.kr/articles/1180812",
+     "source": "위키트리"
+    },
+    {
+     "title": "2027 최저임금 10,700원, 적용까지 26일… PC방 ‘인건비 계산서’ 다시 뽑아야",
+     "url": "https://www.ilovepcbang.com/news/articleView.html?idxno=204055",
+     "source": "아이러브PC방"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "경제학자",
+   "traffic": "500+",
+   "pubDate": "Sun, 6 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "[임기범의 AI 혁신 스토리] AI 시대, 자격증이 보증하는 것",
+     "url": "https://www.yna.co.kr/view/AKR20261207033000371",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"세무사처럼 외운 지식으로 승부하는 직업부터 AI로 대체될 것\"",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/07/GNSDGMZXMMYGMOJVGFRDEM3BGE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[브릿지 칼럼] 연공의 나라에 도착한 AI",
+     "url": "https://www.viva100.com/article/20261206500044",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "청룡영화상 남우주연상",
+   "traffic": "100+",
+   "pubDate": "Sun, 6 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "송윤아, ♥설경구 청룡영화제 4번째 남우주연상 축하…남편 위한 케이크",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6377368",
+     "source": "뉴스1"
+    },
+    {
+     "title": "송윤아, '♥설경구' 자랑…청룡 최초 남우주연상 4회 수상 \"감사함으로 가득\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/MJSDCNRXMZSTIZJZME2GINRXG4/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "백상 땐 ‘동지’, 4년 뒤 청룡에선 ‘영원한 동지’…송윤아, ♥설경구 수상 케이크 공개",
+     "url": "https://www.mk.co.kr/news/entertain/12226980",
+     "source": "매일경제"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "'2026 한국아나운서대상'에 김보민 KBS 아나운서",
+    "url": "https://www.yna.co.kr/view/AKR20261207053500005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 10:11:44 +0900"
+   },
+   {
+    "title": "'가능한 사랑' 美 LA비평가협회 작품상 등 3관왕…전도연 주연상(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261207017551005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 10:07:11 +0900"
+   },
+   {
+    "title": "영화·공연 예매 때 '시야 제한석' 미리 알려준다",
+    "url": "https://www.yna.co.kr/view/AKR20261207040700002",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 10:00:01 +0900"
+   },
+   {
+    "title": "진천종박물관, 교육기관에 종 관련 애니메이션 무료 제공",
+    "url": "https://www.yna.co.kr/view/AKR20261207046500064",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 09:50:49 +0900"
+   },
+   {
+    "title": "김남길·이주빈, ENA '사짜변호사' 주연…내년 하반기 첫선",
+    "url": "https://www.yna.co.kr/view/AKR20261207039200005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 09:40:10 +0900"
+   },
+   {
+    "title": "영화와 미식의 만남…속초 국제 음식영화제 10∼13일 개최",
+    "url": "https://www.yna.co.kr/view/AKR20261207032500062",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 09:23:07 +0900"
+   },
+   {
+    "title": "박은빈·김재원의 궁중 로맨스…'궁에는 개꽃이 산다' 내년 방송",
+    "url": "https://www.yna.co.kr/view/AKR20261207032100005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 09:19:38 +0900"
+   },
+   {
+    "title": "[테크스냅] 코바코 공익광고 '사회통합'편, 공공브랜드대상 최우수상",
+    "url": "https://www.yna.co.kr/view/AKR20261207027400017",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 09:11:13 +0900"
+   },
+   {
+    "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
+    "url": "https://www.yna.co.kr/view/AKR20261207019300005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 08:43:00 +0900"
+   },
+   {
+    "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
+    "url": "https://www.yna.co.kr/view/AKR20261207019200005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 7 Dec 2026 08:33:26 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "코스피, 강세 출발 후 장초반 상승폭 축소…삼전닉스 강보합(종합) - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZWNmZzdqYi03THFvWFU0M3BMdGFkTmZVYlBJWlZFczFuY3JZbGFYU0lvcTdHUGRpY2hDYjNId0dGa2RVNjVidU5kRk5VM3JhOHF0ZTVucWlsSzjSAWBBVV95cUxOOXZWSWFZOGtybTdUdTdrRDVOVzRNcnVmUWhXX0lwUWxYa1dUdng4S1BNWDB3d2ZqXzFMbnFrZ3R1ZHJiVGIwZ1RlSTZBVXNyZFVDaU5WUVdEQ21ITWpLZVo?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Mon, 07 Dec 2026 00:31:01 GMT"
+    },
+    {
+     "title": "코스피, 1.9% 오른 5341.38 출발...증권가는 AI 거품 논란에 신중론 - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXR6MWdnU3hnOFpZSEdSZU1VZzh0MkZUVWZxR0NCU0xUTU1zNVhPSldQa3FiYlY1aDB6QjgtWm81aTYwMS1QVUQ4bmdQaURSQUpYVF8yMFVCUjBQNjJWX1dFMlFnWmpaVmZmNjhSSXlXbExLOF9kNmNVRkNoM3hlTg?oc=5",
+     "source": "조선일보",
+     "pubDate": "Mon, 07 Dec 2026 00:04:00 GMT"
+    },
+    {
+     "title": "코스피, 오픈AI 충격 딛고 강세 출발…FOMC 앞 반등 - 서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3QWhqQ0loV1dqNHdFYmczaEZyVmFQbmF0VWZubDJGUGZ6cWZ5eWwya2NPOGFoX3psd0o0X3dHOG5rWGt4MjlNVVBUZzktS1lOWGd1VFF5b1FlbUJzaFJ5b3Qzemk?oc=5",
+     "source": "서울경제TV",
+     "pubDate": "Mon, 07 Dec 2026 00:55:34 GMT"
+    },
+    {
+     "title": "[속보] 코스피, 1.90% 오른 5,341.38 개장 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VcDVvOXhIZWdvSU1fVkgxaVBoZXVjUzZNTUstaFVaVE9EY0xtQ2c4cnV4X3FwWGVKajY2M2h3NmNzVGJRVXFqTXpFSkp4RzJQU0VieGQ1U0tnV3ZZR1JaWTVMZkkwdVE?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Mon, 07 Dec 2026 00:08:00 GMT"
+    },
+    {
+     "title": "코스피 1%대 상승 출발…코스닥도 1%대 올라 - 중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43NGpCQkhDUFhEdzJySC0ySnk0SG9YblRUSURBemxkQ2REeHltYnhNWEhnTXR1cTJhUjJMSkZ0d3Z3ZUhZNS13TG9ucXNhSnpacXEzd01R?oc=5",
+     "source": "중앙일보",
+     "pubDate": "Mon, 07 Dec 2026 00:14:31 GMT"
+    },
+    {
+     "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdG54eEx4cm50dGlMYmxSM09vX0s2VlNQYk95cmhDVER5YWZDOHZOVFBjTG9YTXI5YWhRTHpzbkJITDgwc2N4UnVmWVFYdHEzbDUwOHlaMGI0SU9SdWc?oc=5",
+     "source": "YTN",
+     "pubDate": "Mon, 07 Dec 2026 00:44:00 GMT"
+    },
+    {
+     "title": "급락했던 코스피 반등 출발…외국인 1700억원대 순매도 - 강원도민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lLTJISlcyNWN6bmYxZHZwdkx4Zm9VQ3A1blJ0Z3pleFExLUp5ZmNtY0NwOFNyWGZ0OWlrRm9FakZXUkVoOWZib2drUGI0SjZhMmk5dnhmMms1enZUNm5WRkduV2FSNmM?oc=5",
+     "source": "강원도민일보",
+     "pubDate": "Mon, 07 Dec 2026 00:48:48 GMT"
+    },
+    {
+     "title": "오픈AI發 충격에도 코스피 장초반 강세 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JYU5STmJrNS1STnA3V2FGYlFkTVVTR244aHRTRnUzZWcxcXZIbUMwSVc5bThwY29qQjdNcmlGT0p5dDZxWFExcXdVU2kwTV8zVGEwdHZkZ3p4NGp6bXpmVWluS21XS2di0gFuQVVfeXFMTWgyWWprNE9NcGhpYjVqMGJ0Tm5fa0VPVWY3cGg0YUZJY2g1dVB5Q1BtZmJzUU53NTdQTUtvelhBU1pfYkp5UkJFU3pfTEFUdy1PSlplejJOVlRQNjdGOENKV1RCSlJOODJ3S1pUV0E?oc=5",
+     "source": "머니투데이",
+     "pubDate": "Mon, 07 Dec 2026 00:35:56 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5",
+     "source": "조선일보",
+     "pubDate": "Sun, 06 Dec 2026 23:47:00 GMT"
+    },
+    {
+     "title": "오늘의 증시 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tU1lwdEF3YU81c2R2czI1cXRoaDBidkhaOFZHY1lIZkNSVzhzWE9UWGVuQmhwNE9SZk5kZDNTYnpJNGxnN0FPbTZscWExVEJaVnd2UHVUdXU0bjRtbG5ibnZfbHZxUFBnR3lYUEIycndwWVc5QTFz0gF3QVVfeXFMTmVxd3lvVzVLdHpWY2JwYnExVHBIci10cl95VUo0dzVaRjlnVW1kdzRXMldURmxUNXVTdkQyV1VLSmcwbWluOHdxTHo0cElobnd3U1JaQTVEdTg5cy1uejNtZ001M09zSWF1UUxNU25vMWJPN0VINWM?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Mon, 07 Dec 2026 00:40:35 GMT"
+    },
+    {
+     "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yc09VWFlFNUxmOGRuckJocGwybk9TamJmWDBJWTJNOFY1UmVDQUdRc0dpc3F1TkQyVEN1bmVhY28xaldSQ2RtQm40MkZwcmNjdkFUcVpWQU1rVlXSAWBBVV95cUxPYjhrZTFXVHNfMk5RM1l4a0lWYTdma1FDdklEaC1WV0FFZ09xb2NWc0JzeXJ4RVRPdWxKVmF2cmlvYTJTbXNGMDJkWUpqakF0Y1lYMjIwWkxoMFBIcjktbGU?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Sun, 06 Dec 2026 23:17:54 GMT"
+    },
+    {
+     "title": "미국 증시 악재에도 코스피·코스닥 상승 출발 - YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdG54eEx4cm50dGlMYmxSM09vX0s2VlNQYk95cmhDVER5YWZDOHZOVFBjTG9YTXI5YWhRTHpzbkJITDgwc2N4UnVmWVFYdHEzbDUwOHlaMGI0SU9SdWc?oc=5",
+     "source": "YTN",
+     "pubDate": "Mon, 07 Dec 2026 00:44:00 GMT"
+    },
+    {
+     "title": "초대형 IPO에 자사주 매입도 급감…美 증시 주식 공급 과잉 경고 - 한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNElzRzNpeDV0MllfU2dGdGdIeEpVaVJaeDF0WG8wTzY0RmY5WXdDVi15QXlvVEZGdWx2LUpXNUQ2QkJFMDhJUnl6NGROcGp4OWVrdkpzc2k2dw?oc=5",
+     "source": "한국경제",
+     "pubDate": "Sun, 06 Dec 2026 23:19:38 GMT"
+    },
+    {
+     "title": "[증시 포인트] 빅이벤트 앞두고 제한적 흐름 전망 - 오피니언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zRU0wbTNzNTVEaFQ2UFgwX1Vib1ZLYXN0amRzU3NrOHZiclladzBtb05OZHlld0ZEVVRGZnB2MVdicmdDeVotN18xc0JkX05JTjdQRFVfQnBtc0NJNjhlSW9ocDliWW9SczhxOThGMUpPQQ?oc=5",
+     "source": "오피니언뉴스",
+     "pubDate": "Sun, 06 Dec 2026 23:32:25 GMT"
+    },
+    {
+     "title": "미 증시 23시간 거래, 월가는 ’글쎄’…’리스크 관리·인력은?’ - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2U0l2R3VyajRRTVlWVmZGeFpRZFkxNmZId29lbUN0Ynh3dnNiWGVMcFdtYURoejZwUlJJU1gyOXJ4VEMyRUFUc1hyb2F6c1VKc0FCUWx1Y1N4S1dUV2lBSV9fLVM2NE0?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Mon, 07 Dec 2026 01:16:00 GMT"
+    },
+    {
+     "title": "일본 증시, 강세 출발…닛케이 1%대 상승 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4YzNIM0lKNmZ3amF2ZHRBTk5pV01BM2dtRTByQVFvNm9FaF8waTZCRTlWUHhEUUVRVFRpMXg1Sk42MXd3THBNcnY3MDFyZ3A3QW9XdHpoVnM0X0ZNN2N1bzBqSkxlX0x4UHFiTUdIVXJQQQ?oc=5",
+     "source": "KB Think",
+     "pubDate": "Mon, 07 Dec 2026 00:14:40 GMT"
+    }
+   ]
+  },
+  {
+   "query": "환율",
+   "items": [
+    {
+     "title": "원·달러 환율, 5.2원 내린 1317.5원 - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtldw?oc=5",
+     "source": "Chosunbiz",
+     "pubDate": "Mon, 07 Dec 2026 00:23:00 GMT"
+    },
+    {
+     "title": "[표] LME 비철금속 및 환율 동향(12월 4일) - 철강금속신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQk9rbzljb1JWM2xTMkxxYk93VUh3VEtRUVFQbkI0dk5paWM4Q3NiWDA4dkxXNGJRSEdCd3R2UEhqUmpseENYc2dvMUwxMlhleFQxbVFoWG9sV1lfWTdCeVFxQU5WUWFHYlE?oc=5",
+     "source": "철강금속신문",
+     "pubDate": "Mon, 07 Dec 2026 00:15:35 GMT"
+    },
+    {
+     "title": "\"내년 말 환율 1200원대로 내려간다\" - 이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnNVRVNQZmJCMWFodXM0elZmTnJ3S3BEZzN3ZHhQUkZZV0dfQmJHOExQM0JIaFhNSWtUaVV3NnJPcUl1UUszN2xKMjRrb0JYVzlSUXFaVnQyNFlSSGN0YmI5Sk9RaGR0cHRWWThWcFpfRmxJaVpSMjB1Ry04MmpyUw?oc=5",
+     "source": "이데일리",
+     "pubDate": "Sun, 06 Dec 2026 20:00:06 GMT"
+    },
+    {
+     "title": "[외환] 약한 美 고용 소화하며 1,310원대로…5.80원↓ - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUSkhLOU5FUlhmdmZUSTZtTVV4a0V0SkpIemVLZGd3QTVXbEF3Nkl2R3U0Uy0xa19kOWFkRkh2WVJMUkpkMTQ3TGk5aXJ3QnlnYlRsRUstVzQzSnVqSnVySUNMRVFBWHFad3Njemp4cXdJZw?oc=5",
+     "source": "KB Think",
+     "pubDate": "Mon, 07 Dec 2026 00:19:13 GMT"
+    },
+    {
+     "title": "원·달러 환율, 1318.2원…달러, 美 고용 부진에 하락 - 조세일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05eXRWSl8zRmVlUS1zMVpoWjViVzNpRGR2eE1ZRTVybWpTMzdhTzEtcFY2aWNrZVZTcXMtM2tQd3dTY0ttXzZaZUNDNmFkb1VkWUJQM1Nmd1lJLUdURVl3?oc=5",
+     "source": "조세일보",
+     "pubDate": "Sun, 06 Dec 2026 22:51:54 GMT"
+    },
+    {
+     "title": "iM증권 \"이번주 환율 1300~1350원 전망, 12월 FOMC에서 추가 금리인상 신호 주목\" - 비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FNlNEaHBzVDRWTXhoYnBrWkp2OTdlR0dqNTJMTDJXZl94TWdWaGdDTnRsX05NbGl1NVBJcnJxUE5zU2RqLVBtZlAtdXdlMnNoUFpCSm5Scnh0M05zVzBEeVZDa2RQb3l3ZzRSWVlQU3hYQW8?oc=5",
+     "source": "비즈니스포스트",
+     "pubDate": "Mon, 07 Dec 2026 00:03:15 GMT"
+    },
+    {
+     "title": "환율, 1310원대 후반에서 횡보…美 고용 부진에 긴축 우려 완화 - 뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMb0s1MWJTS25GN3BRZW9hWmZqblhPT29iWXhnWUgyay1oQk1WdklKTFhoMHkxZnJKT2dhazBNeDBPbmxoWkFuMWlSb1ZWUWVEOVdfb2N3ZXc4TnNQdVE?oc=5",
+     "source": "뉴스투데이",
+     "pubDate": "Mon, 07 Dec 2026 00:21:00 GMT"
+    },
+    {
+     "title": "연말 네고 수요에 저점 테스트⋯\"1310원대 지지선 확인\" [환율전망] - 이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sSEYxbVRQcU1HZU9sXzYzWjdqNFRPVE4tQ3I0UVZNYTl1WVRXVDNYR0dxNjI1b2hVaTd6TXR2aFFnMjlFeEdiS0tUaHZMUGxlVGs2Qg?oc=5",
+     "source": "이투데이",
+     "pubDate": "Sun, 06 Dec 2026 22:38:00 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-07T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "전도연, 美 LA비평가협회 주연상…'가능한 사랑' 또 2관왕",
+     "url": "https://www.yna.co.kr/view/AKR20261207017500005?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 08:12:00 +0900"
+    },
+    {
+     "title": "\"같은 돈 냈는데 앞이 잘 안 보여\"…영화·공연 예매 달라진다",
+     "url": "https://www.mt.co.kr/economy/2026/12/07/2026120709065536088",
+     "pubDate": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+     "title": "영화·공연 예매 시 '시야제한석' 사전 안내 의무화 된다",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871454_36932.html",
+     "pubDate": "Mon, 07 Dec 2026 10:32:00 +0900"
+    },
+    {
+     "title": "'가능한 사랑', 美 LA영화비평가협회 작품상·전도연 주연상까지 3관왕",
+     "url": "https://www.news1.kr/entertain/movie/6377896",
+     "pubDate": "Mon, 07 Dec 2026 10:03:00 +0900"
+    },
+    {
+     "title": "영화관 대신 이케아…판교 현대백화점의 달라진 풍경",
+     "url": "https://economist.co.kr/article/view/ecn202612040030",
+     "pubDate": "Mon, 07 Dec 2026 09:06:00 +0900"
+    },
+    {
+     "title": "영화·공연 예매시 시야제한석 사전에 안내한다",
+     "url": "https://www.fnnews.com/news/202612070952176659",
+     "pubDate": "Mon, 07 Dec 2026 10:01:00 +0900"
+    },
+    {
+     "title": "서울스카이, 영화 듄: 파트 3와 협업한 테마 공간 운영",
+     "url": "https://www.newsis.com/view/NISI20261207_0021558535",
+     "pubDate": "Mon, 07 Dec 2026 10:02:00 +0900"
+    },
+    {
+     "title": "공정위, 영화·공연 시야제한석 사전 안내 의무화 추진",
+     "url": "https://www.etoday.co.kr/news/view/2657566",
+     "pubDate": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+     "title": "'0.1초 차이' 영화보다 더 영화같은 구조 장면 [자막뉴스]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202612070846396530",
+     "pubDate": "Mon, 07 Dec 2026 08:46:00 +0900"
+    },
+    {
+     "title": "‘가능한 사랑’ 이창동, LA영화비평가협회상 2등 감독상 선정…각본상...",
+     "url": "https://sports.donga.com/ent/article/all/20261207/135152967/1",
+     "pubDate": "Mon, 07 Dec 2026 08:04:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "박은빈·김재원, MBC 새 드라마 '궁에는 개꽃이 산다' 출연",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01856486645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Mon, 07 Dec 2026 10:16:00 +0900"
+    },
+    {
+     "title": "‘궁개꽃’ 박은빈, 잔혹한 후비 된다…김재원과 파격 궁중 로맨스",
+     "url": "https://www.mk.co.kr/article/12227395",
+     "pubDate": "Mon, 07 Dec 2026 08:39:00 +0900"
+    },
+    {
+     "title": "[어떻게 생각하십니까] K드라마 ‘위기’ 어떻게 풀어야 할까",
+     "url": "https://www.chosun.com/culture-life/k-culture/2026/12/06/YEGMAYMQXNHM5H2HC5J6DX4RUI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "pubDate": "Sun, 06 Dec 2026 17:23:00 +0900"
+    },
+    {
+     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
+     "url": "https://www.yna.co.kr/view/AKR20261207019300005?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 08:43:00 +0900"
+    },
+    {
+     "title": "국힘 \"한준호, 사기 범죄 드라마\" vs 민주 \"저열한 정치 공세\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234731",
+     "pubDate": "Sat, 05 Dec 2026 13:37:00 +0900"
+    },
+    {
+     "title": "김수현 근황…드라마 복귀?",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612060036",
+     "pubDate": "Sun, 06 Dec 2026 10:52:00 +0900"
+    },
+    {
+     "title": "野 \"한준호, 범죄 드라마 수준\"…與 \"저열한 정치공세\"",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026120513214982372",
+     "pubDate": "Sat, 05 Dec 2026 13:22:00 +0900"
+    },
+    {
+     "title": "“드라마 너무 많이 봤다”…현직 변호사, 남경주 재판 ‘대참사’ 일갈",
+     "url": "https://www.sportsseoul.com/news/read/1654673?ref=naver",
+     "pubDate": "Mon, 07 Dec 2026 10:08:00 +0900"
+    },
+    {
+     "title": "손태영, 美 드라마 보조출연 경험 공개 \"200달러 안 되게 받아\"",
+     "url": "https://news.jtbc.co.kr/article/NB12331594?influxDiv=NAVER",
+     "pubDate": "Sun, 06 Dec 2026 16:35:00 +0900"
+    },
+    {
+     "title": "“꼭 돌아오겠다” 눈물의 약속, 대구의 왕은 떠날 수 없었다…가슴 찡...",
+     "url": "https://sports.khan.co.kr/article/202612062200006?pt=nv",
+     "pubDate": "Sun, 06 Dec 2026 22:00:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "이정현, 27일 비연예인 연인과 결혼한다",
+     "url": "https://www.newsis.com/view/NISX20261206_0003897294",
+     "pubDate": "Sun, 06 Dec 2026 09:17:00 +0900"
+    },
+    {
+     "title": "연예계 배우 부부 또 탄생했다…44세 음문석, ♥7살 연하 김하얀와 결혼",
+     "url": "https://www.tenasia.co.kr/article/2026120728674",
+     "pubDate": "Mon, 07 Dec 2026 08:16:00 +0900"
+    },
+    {
+     "title": "韓연예인 사진 들고 와 \"이 가방 살래요\" 우르르...日도쿄에 뜬 '더현대...",
+     "url": "https://www.mt.co.kr/living/2026/12/07/2026120615002258470",
+     "pubDate": "Mon, 07 Dec 2026 06:00:00 +0900"
+    },
+    {
+     "title": "1억도 힘든데 무려 '10억'… 톱 연예인, 초대형 기부 소식 전했다",
+     "url": "https://www.wikitree.co.kr/articles/1180899",
+     "pubDate": "Mon, 07 Dec 2026 08:52:00 +0900"
+    },
+    {
+     "title": "가수가 노래하는 동안, 추리단도 경쟁한다…‘복면가왕’의 두 번째 경...",
+     "url": "https://www.sportsseoul.com/news/read/1654670?ref=naver",
+     "pubDate": "Mon, 07 Dec 2026 10:30:00 +0900"
+    },
+    {
+     "title": "'미스터 션샤인' 이정현, 27일 결혼⋯비연예인 연인과 1년 열애 결실",
+     "url": "https://www.etoday.co.kr/news/view/2657314",
+     "pubDate": "Sun, 06 Dec 2026 12:32:00 +0900"
+    },
+    {
+     "title": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
+     "url": "https://www.tenasia.co.kr/article/2026120620774",
+     "pubDate": "Sun, 06 Dec 2026 14:30:00 +0900"
+    },
+    {
+     "title": "\"커닝해서 대학 간 사람 안다\"…박명수, 연예인 '부정입학' 고백 충격",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050014&t=NN",
+     "pubDate": "Sat, 05 Dec 2026 11:12:00 +0900"
+    },
+    {
+     "title": "‘복면가왕’ 떨어지면 망신? 김구라, 몸사리는 유명 가수들에 일침 “...",
+     "url": "https://www.newsen.com/news_view.php?uid=202612061613286110",
+     "pubDate": "Mon, 07 Dec 2026 06:00:00 +0900"
+    },
+    {
+     "title": "이영자, '연예대상' 불참하는 이유 \"후배들을 위해서, 공로상도 받았겠...",
+     "url": "https://www.xportsnews.com/article/2226620",
+     "pubDate": "Mon, 07 Dec 2026 06:44:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+     "url": "https://www.yna.co.kr/view/AKR20261206026300003?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+     "title": "[속보]“반도체가 중심” 내년 한국경제 3.9% 성장",
+     "url": "https://magazine.hankyung.com/business/article/202612073551b",
+     "pubDate": "Mon, 07 Dec 2026 10:25:00 +0900"
+    },
+    {
+     "title": "한경연, 韓 경제 2년 연속 3.9% 성장 전망…반도체 쏠림은 '심화'",
+     "url": "https://www.mt.co.kr/industry/2026/12/07/2026120708232420079",
+     "pubDate": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+     "title": "4.2% vs 2.9%…내년 한국 경제, 어떻게 될까",
+     "url": "https://www.nocutnews.co.kr/news/6617695?utm_source=naver&utm_medium=article&utm_campaign=20261207063935",
+     "pubDate": "Mon, 07 Dec 2026 04:31:00 +0900"
+    },
+    {
+     "title": "한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다",
+     "url": "https://www.mk.co.kr/article/12227356",
+     "pubDate": "Mon, 07 Dec 2026 05:58:00 +0900"
+    },
+    {
+     "title": "\"20대 비정규직 늘고 월급은 줄었다\"…5년 새 실질임금 1.6%↓",
+     "url": "https://www.hankyung.com/article/2026120619567",
+     "pubDate": "Sun, 06 Dec 2026 11:51:00 +0900"
+    },
+    {
+     "title": "\"美 AI경제 승자는 '베테랑'\"…고연차 구인 18% 급증",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20261207054427qv6",
+     "pubDate": "Mon, 07 Dec 2026 05:45:00 +0900"
+    },
+    {
+     "title": "한경연 \"내년 韓 경제성장률 3.9% 전망…반도체 빼면 1.6%\"",
+     "url": "https://www.news1.kr/industry/general-industry/6377468",
+     "pubDate": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+     "title": "\"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+     "url": "https://www.fnnews.com/news/202612070957249408",
+     "pubDate": "Mon, 07 Dec 2026 10:07:00 +0900"
+    },
+    {
+     "title": "'포스트 트럼프' 노리는 J.D. 밴스, 경제 포퓰리즘 승부수",
+     "url": "https://view.asiae.co.kr/article/2026120708164442133",
+     "pubDate": "Mon, 07 Dec 2026 08:16:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "피클",
+   "items": [
+    {
+     "title": "\"피클 AI 사용법\" 가입 전화예약 KTX 예매, 100%안전하게 쓰는 방법은?",
+     "url": "https://blog.naver.com/carttalk/224499226363",
+     "blogger": "똑똑한 차 정보 \"카똑\"",
+     "bloggerUrl": "https://blog.naver.com/carttalk",
+     "postdate": "20261201",
+     "summary": "피클 AI 사용법 가입 전화예약 KTX 예매, 100%안전하게 쓰는 방법은?... 바로 피클 AI 이야기인데요. 이번 글에서는 한국 계정으로 무료 이용이 가능한 피클 AI 사용법을 처음부터 끝까지 아주 꼼꼼하게 정리"
+    },
+    {
+     "title": "피클 AI 초대장 발급방법, 공유, 초대 보내는 방법 완벽 정리",
+     "url": "https://blog.naver.com/lenajung8201/224499424454",
+     "blogger": "아는 즐거움의 일상 : )",
+     "bloggerUrl": "https://blog.naver.com/lenajung8201",
+     "postdate": "20261201",
+     "summary": "바로 피클 AI(Pickle: 나만의 AI 에이전트)예요. 텍스트로 답변만... 현재 피클 AI는 초기 서버 안정화와 서비스 고도화를 위해 초대장(초대... 오늘은 피클 AI 초대장을 구하는 방법부터 기존 가입자가 "
+    },
+    {
+     "title": "피클 AI 개인정보 안전할까? 앱 연결, 권한, 주의사항 정리.",
+     "url": "https://blog.naver.com/goodmorningrunner/224503740659",
+     "blogger": "행운몽이의 행운이 따라오는 이야기",
+     "bloggerUrl": "https://blog.naver.com/goodmorningrunner",
+     "postdate": "20261204",
+     "summary": "요즘 관심이 높아진 피클 AI(Pickle AI) 이야기예요. 그런데 편리하다는... 피클 공식 도움말과 개인정보 보호 안내를 기준으로 앱 권한부터 계정 연결, 안전하게 사용하는 방법까지 하나씩 살펴볼게요. 피클 A"
+    },
+    {
+     "title": "피클 AI 초대장 사용법 가격 전화까지, 무료인데 5,900원 나오는 이유",
+     "url": "https://blog.naver.com/tariat/224503234721",
+     "blogger": "테리엇's 코딩 연구소",
+     "bloggerUrl": "https://blog.naver.com/tariat",
+     "postdate": "20261204",
+     "summary": "그런데 막상 앱을 깔면 피클 ai 초대장이 있어야 한다는 안내부터 만나게 됩니다. 무료라는데 5... 피클 AI 초대장 받기 바로가기 피클 ai 초대장, 없으면 가입을 못 할까 피클은 미국 샌프란시스코의 Pickle"
+    },
+    {
+     "title": "피클 AI 비서 사용법, 초대장부터 전화 기능·가격·개발 회사까지",
+     "url": "https://blog.naver.com/pandasmartnote/224501578981",
+     "blogger": "스마일판다",
+     "bloggerUrl": "https://blog.naver.com/pandasmartnote",
+     "postdate": "20261202",
+     "summary": "피클 AI는 전화와 예약, 쇼핑까지 대신 처리하는 개인용 AI 비서예요.... 요즘 관심을 받고 있는 피클 AI는 답변뿐 아니라 실제 행동까지 맡길 수 있는 서비스예요. 피클 AI는 어떤 회사에서 만들었나요? 피클은"
+    },
+    {
+     "title": "피클 AI 비서 사용법 전화 예약 주문 기능",
+     "url": "https://blog.naver.com/jinigo365/224499778369",
+     "blogger": "맛줍지니",
+     "bloggerUrl": "https://blog.naver.com/jinigo365",
+     "postdate": "20261201",
+     "summary": "피클 AI 비서는 식당 예약부터 고객센터 전화, 상품 주문까지 사용자가... 피클 AI 사용법과 주요 기능, 실제 이용자들의 활용 사례를 정리해 봤어요. 1. 피클 AI 비서란? 피클 AI 공식 홈페이지 피클은 미국"
+    },
+    {
+     "title": "피클(Pickle) 앱 사용법 총정리｜채팅·음성통화·제안 카드로 일상 일....",
+     "url": "https://blog.naver.com/now2yunjei/224501295988",
+     "blogger": "현재윤제",
+     "bloggerUrl": "https://blog.naver.com/now2yunjei",
+     "postdate": "20261202",
+     "summary": "저도 피클(Pickle)이라는 앱을 쓰면서 정리해야 할 일, 찾아봐야 할 정보, 사진과 파일까지 한곳에서... ① 피클은 어떤 앱인가요 피클은 휴대폰에서 대화하듯 일을 맡기는 개인 AI 비서 앱입니다. 화면 아래에."
+    },
+    {
+     "title": "피클 논란 총정리",
+     "url": "https://blog.naver.com/keheehee2/224500917850",
+     "blogger": "세상을 읽는 눈",
+     "bloggerUrl": "https://blog.naver.com/keheehee2",
+     "postdate": "20261202",
+     "summary": "피클(Pickle)은 현재 한국에서 폭발적인 인기를 끌고 있는 개인용 AI 비서 앱임. 최근 가장 화제가 되고... 총정리 '피클' 이용자 한 달 새 39배 폭증…쿠팡도 접속 막았다 '피클' 이용자 한 달 새 39배"
+    },
+    {
+     "title": "피클 AI 사용법, 전화·예약까지 해 주는 AI 비서 초대장부터 주의할 ....",
+     "url": "https://blog.naver.com/littleorbit-/224499011852",
+     "blogger": "작은궤도 리틀오빗의 AI·IT 쉽게 쓰는 법",
+     "bloggerUrl": "https://blog.naver.com/littleorbit-",
+     "postdate": "20261201",
+     "summary": "피클 AI는 말로 부탁하면 예약·주문·전화까지 대신 해 주는 AI 비서... ┃ 피클 AI, 챗GPT와 뭐가 달라요 챗GPT 같은 AI는 묻는 말에 글로 답해 주는 대화형이에요. 피클은 웹사이트에 들어가 사람처럼 직"
+    },
+    {
+     "title": "피클 AI 사용법 총정리, 초대장 받는법 보내는법과 무료 사용량까지(....",
+     "url": "https://blog.naver.com/alphachat/224504936061",
+     "blogger": "기리기리 A To Z",
+     "bloggerUrl": "https://blog.naver.com/alphachat",
+     "postdate": "20261205",
+     "summary": "피클 AI 사용법 총정리, 초대장 받는법 보내는법과 무료 사용량까지... 앱 피클이 관심을 받고 있습니다. 저도 지난번 당근을 통해... 피클 AI는 어떤 앱일까? 질문에 답하는 것을 넘어 직접 행동하는 AI 비서 "
+    }
+   ]
+  },
+  {
+   "query": "샘 올트먼",
+   "items": [
+    {
+     "title": "샘 올트먼 재산과 인생 총정리, 오픈AI 지분 0%인데 재산이 4조 원인 ....",
+     "url": "https://blog.naver.com/econ_kimssy/224504613000",
+     "blogger": "김씨언니의 경제이야기",
+     "bloggerUrl": "https://blog.naver.com/econ_kimssy",
+     "postdate": "20261205",
+     "summary": "인물 열전 No.12 재산 31억 달러(약 4조 1,000억 원), 오픈AI 지분은 0 샘 올트먼 AI로 그린 일러스트이며 실제 사진이 아닙니다. 2026년 12월 4일 기준, 재산 수치는 주가에 따라 바뀔 수 있습"
+    },
+    {
+     "title": "“AI 시대를 움직이는 남자” 챗GPT 샘 올트먼이 졸업하지 않고 떠난 ....",
+     "url": "https://blog.naver.com/economicworld/224494587345",
+     "blogger": "economicworld님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/economicworld",
+     "postdate": "20261127",
+     "summary": "궁금한 내용을 질문하고 글을 작성하거나 업무에 필요한 아이디어를 얻을 때 챗GPT를 활용하는 사람들이 많아졌습니다 인공지능 기술이 일상생활 깊숙이 들어오면서 오픈AI의 샘 올트먼에게도 관심이..."
+    },
+    {
+     "title": "샘 올트먼은 돈을 어디에 투자했을까? 재산 4조 5천억, 레딧·핵융합....",
+     "url": "https://blog.naver.com/nezzinuna/224475143870",
+     "blogger": "이득생활연구소",
+     "bloggerUrl": "https://blog.naver.com/nezzinuna",
+     "postdate": "20261113",
+     "summary": "챗GPT로 전 세계를 뒤흔든 샘 올트먼. 그런데 정작 오픈AI 지분은 직접 보유하지 않는 것으로 알려져 있습니다. 그럼에도 추정 재산은 약 4조 5,000억 원. 도대체 어디에 투자해서 이렇게 큰 부자가 됐을까요?."
+    },
+    {
+     "title": "샘올트먼, 앱이 아니라 운영체제를 짓는 사람",
+     "url": "https://blog.naver.com/beyondwork2/224502629037",
+     "blogger": "비욘드워크",
+     "bloggerUrl": "https://blog.naver.com/beyondwork2",
+     "postdate": "20261203",
+     "summary": "이 글은 책이 그리는 샘 올트먼의 사고 구조를 운영체제라는 비유를 중심으로 정리합니다. 앱과 운영체제의 차이 운영체제(OS)는 컴퓨터에서 모든 프로그램이 그 위에서 돌아가도록 자원과 규칙을 관리하는..."
+    },
+    {
+     "title": "AI 시대, 결국 돈 버는 사람은 따로 있다. 샘 올트먼이 주목한 인간의....",
+     "url": "https://blog.naver.com/moneyflow84/224502619825",
+     "blogger": "월빠의 기록",
+     "bloggerUrl": "https://blog.naver.com/moneyflow84",
+     "postdate": "20261203",
+     "summary": "최근 샘 올트먼, 다리오 아모데이, 유발 하라리 등 AI 시대를 이끄는 인물들의 발언과 연구 사례를 엮은 유튜브 영상을 보며 많은 생각이 들었다. 기술이 빠르게 변할수록 결국 사람에게 남는 핵심 역량이..."
+    },
+    {
+     "title": "샘 올트먼 프로필 나이·학력·재산, 스탠퍼드 중퇴 후 오픈AI CEO까지",
+     "url": "https://blog.naver.com/wiki-plus/224461219852",
+     "blogger": "위키플러스",
+     "bloggerUrl": "https://blog.naver.com/wiki-plus",
+     "postdate": "20261101",
+     "summary": "샘 올트먼 CEO 챗GPT(ChatGPT)로 세계 인공지능 산업의 변화를 이끌고 있는 샘 올트먼은 오픈AI(OpenAI)의 공동창업자이자 최고경영자입니다. 1985년생으로 2026년 현재 만 41세인 그는 미국 스탠"
+    },
+    {
+     "title": "오픈AI 샘 올트먼 CEO는 누구? AI의 폭발적 성장과 초지능의 위험 사이....",
+     "url": "https://blog.naver.com/jieum2/224499457028",
+     "blogger": "In my Life",
+     "bloggerUrl": "https://blog.naver.com/jieum2",
+     "postdate": "20261201",
+     "summary": "챗GPT를 만든 오픈AI의 샘 올트먼은 생성형 AI 시대의 대중화를 이끈 핵심 인물이자, 실리콘밸리 스타트업 생태계와 거대 기술 담론의 코어에 서 있는 기업가이다. 초기 스타트업 창업과 액셀러레이터..."
+    },
+    {
+     "title": "오픈AI 샘 올트먼 해임부터 복귀까지, 긴박했던 5일간의 이야기",
+     "url": "https://blog.naver.com/k22955/224491218588",
+     "blogger": "k22955님의블로그",
+     "bloggerUrl": "https://blog.naver.com/k22955",
+     "postdate": "20261125",
+     "summary": "사진 설명: 오픈AI의 최고경영자 샘 올트먼 2023년 11월, 전 세계 인공지능 업계의 관심이 한 기업에 집중됐다. 챗GPT를 개발한 오픈AI가 최고경영자인 샘 올트먼을 갑작스럽게 해임했기 때문이다. 챗GPT의.."
+    },
+    {
+     "title": "샘 올트먼 누구? 챗GPT 만든 CEO 경력·재산·근황 정리",
+     "url": "https://blog.naver.com/redhock/224475369948",
+     "blogger": "청산에 살어리랏다",
+     "bloggerUrl": "https://blog.naver.com/redhock",
+     "postdate": "20261115",
+     "summary": "샘 올트먼은 챗GPT를 만든 회사 오픈AI의 최고경영자(CEO)입니다. 1985년생, 올해 만 41세예요. 대학을 그만두고 창업했고, 미국 최대 창업 지원 기관인 'Y콤비네이터' 대표를 거쳤어요. 2019년부터 오픈"
+    },
+    {
+     "title": "샘 올트먼 \"글쓰기는 생각하기 위한 도구예요\" AI 시대에도 글을 써....",
+     "url": "https://blog.naver.com/babydreamer5/224476069694",
+     "blogger": "영어뉴스와 미드영어",
+     "bloggerUrl": "https://blog.naver.com/babydreamer5",
+     "postdate": "20261113",
+     "summary": "샘 올트먼 \"글쓰기는 생각하기 위한 도구예요\" AI 시대에도 글을 써야 하는 이유 샘 올트먼이 한 영어 인터뷰에서 AI 시대의 글쓰기를 이렇게 말했어요. 글을 대신 써 주는 AI가..."
+    }
+   ]
+  },
+  {
+   "query": "애널리스트",
+   "items": [
+    {
+     "title": "프로그래머·애널리스트에서 아나운서·행안부 장관 후보자까지! 한....",
+     "url": "https://blog.naver.com/leessabbu/224505029578",
+     "blogger": "이사부의돈이야기",
+     "bloggerUrl": "https://blog.naver.com/leessabbu",
+     "postdate": "20261205",
+     "summary": "프로그래머·애널리스트에서 아나운서·행안부 장관 후보자까지!... 코스닥증권시장 애널리스트, MBC 아나운서, 그리고 청와대 행정관... 코스닥증권시장 애널리스트 증권시장 분석 업무 수행 · 시황 방송..."
+    },
+    {
+     "title": "[투자의 기본] 국내외 증권사 리포트 용어 총정리｜PER·PBR·ROE부터 ....",
+     "url": "https://blog.naver.com/gung_gun/224502217212",
+     "blogger": "캐시카우",
+     "bloggerUrl": "https://blog.naver.com/gung_gun",
+     "postdate": "20261203",
+     "summary": "월가 애널리스트의 숨은 표현까지 증권사 리포트, 이제는... 이번 글에서는 국내 증권사와 미국 월가 애널리스트들이 자주... (최선호주) 애널리스트가 가장 선호하는 종목 투자 의견과 근거를 함께..."
+    },
+    {
+     "title": "애널리스트 추천주 12종목 매수가·목표가·손절가 총정리 (9/29)",
+     "url": "https://blog.naver.com/daon_stock/224426651894",
+     "blogger": "다온의 주식방",
+     "bloggerUrl": "https://blog.naver.com/daon_stock",
+     "postdate": "20260930",
+     "summary": "오늘은 2026년 9월 29일 올라온 애널리스트 추천주 12종목을... (같은 날 조기준 애널리스트도 켐트로닉스를 추천했는데... 본문에서 참고로만 짚어드릴게요!) 오늘의 애널리스트 추천주..."
+    },
+    {
+     "title": "애널리스트 뜻 연봉, 하는 일부터 되는 법까지",
+     "url": "https://blog.naver.com/ecokinder/224421428845",
+     "blogger": "Real Economy",
+     "bloggerUrl": "https://blog.naver.com/ecokinder",
+     "postdate": "20261106",
+     "summary": "주식시장이나 기업 뉴스를 보다 보면 “애널리스트가 목표주가를 제시했다\"라는 표현을 자주 보게 됩니다. 애널리스트는 단순히 주가를... 이번 글에서는 애널리스트가 하는 일, 국내 연봉 수준, 필요한..."
+    },
+    {
+     "title": "애널리스트가 되기 위해선? (feat. 메타인지)",
+     "url": "https://blog.naver.com/hb981224/224500042180",
+     "blogger": "AI의 어깨에 올라서보자!",
+     "bloggerUrl": "https://blog.naver.com/hb981224",
+     "postdate": "20261201",
+     "summary": "이때 처음으로 애널리스트를 꿈꾸게 되었고, 당시의 계기는 단순히... 나에게 애널리스트는 해당 섹터를 한정적으로, 대한민국에서... 그러나 적어도 애널리스트가 똑똑해보여서라는 솔직하지 못한 이유는..."
+    },
+    {
+     "title": "오늘의 애널리스트 추천주 19종목 총정리 (9/18)",
+     "url": "https://blog.naver.com/daon_stock/224418282713",
+     "blogger": "다온의 주식방",
+     "bloggerUrl": "https://blog.naver.com/daon_stock",
+     "postdate": "20260921",
+     "summary": "올라온 애널리스트 추천주를 몽땅 모아왔어요. 19종목, 총... 오늘의 애널리스트 추천주 한눈에 보기 (22건 요약표) 종목(코드) 애널리스트(소속) 매수가 / 목표가 / 손절가 금일종가..."
+    },
+    {
+     "title": "애널리스트 리포트 읽을 때 볼 4가지는?",
+     "url": "https://blog.naver.com/society2153/224500972943",
+     "blogger": "찬란하게 날아올라",
+     "bloggerUrl": "https://blog.naver.com/society2153",
+     "postdate": "20261202",
+     "summary": "관심 종목을 검색하다 애널리스트 리포트를 열면 첫 장의 투자의견과 목표주가부터 눈에 들어와요.... 애널리스트 리포트는 무엇을 담나요? 애널리스트 리포트는 기업과 산업을 분석해 향후 실적 전망과 그..."
+    },
+    {
+     "title": "삼성전자 7만 원론의 진실과 2027년 한국 반도체 시장 총정리: 이주완....",
+     "url": "https://blog.naver.com/gkausehlsek_ysh/224499192205",
+     "blogger": "지금 밸류는?",
+     "bloggerUrl": "https://blog.naver.com/gkausehlsek_ysh",
+     "postdate": "20261201",
+     "summary": "2026년 12월 1일 기준 이주완 인더스트리 애널리스트의 초약세 논리, 2027년 공식 실적 컨센서스... 이주완 인더스트리 애널리스트 상세 프로필 및 주요 경력 이주완 애널리스트는 여의도 증권사..."
+    },
+    {
+     "title": "“사라고 추천한 날 본인은 팔았다?” 현대차증권 애널리스트 2명 ....",
+     "url": "https://blog.naver.com/samecircle/224503966267",
+     "blogger": "From Lab to World",
+     "bloggerUrl": "https://blog.naver.com/samecircle",
+     "postdate": "20261204",
+     "summary": "현대차증권 애널리스트 2명 적발…충격적인 거래 내역 “이 종목 좋습니다. 매수하세요.” 그런데 정작 해당 종목을 추천한 애널리스트가... 현대차증권 전직 애널리스트 2명이 가족 명의 계좌와 회사에..."
+    },
+    {
+     "title": "증권사 리포트는 온통 '매수'인데… 주가는 왜 떨어질까? 증권사가 ....",
+     "url": "https://blog.naver.com/korjap9633/224503090170",
+     "blogger": "경제 프라임 비즈톡",
+     "bloggerUrl": "https://blog.naver.com/korjap9633",
+     "postdate": "20261205",
+     "summary": "그건 바로, 증권사의 수익 구조와 기업과의 관계, 애널리스트의 업무 환경 등이 복합적으로 작용하기... 둘째, 애널리스트의 정보 접근성 때문이다. 애널리스트는 기업설명회와 경영진 인터뷰, 담당자와의..."
+    }
+   ]
+  }
+ ]
+}
