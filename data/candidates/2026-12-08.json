@@ -1,0 +1,892 @@
+{
+ "date": "2026-12-08",
+ "collectedAt": "2026-12-08T10:36+09:00",
+ "errors": [
+  "뉴스 수집 실패(증시): <HTTPError 429: 'Too Many Requests'>"
+ ],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "뉴올리언스 대 골든 스테이트",
+   "traffic": "1000+",
+   "pubDate": "Mon, 7 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Warriors vs. Pelicans Prediction, Odds and Best NBA Prop Bets for Monday, Dec. 7",
+     "url": "https://www.si.com/betting/warriors-vs-pelicans-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "How to watch Warriors vs. Pelicans",
+     "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-pelicans-210000794.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Golden State Warriors face New Orleans Pelicans with Steph Curry's return still uncertain",
+     "url": "https://www.foxnews.com/outkick-betting/golden-state-warriors-face-new-orleans-pelicans-steph-curry-return-uncertain",
+     "source": "Fox News"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "지성오",
+   "traffic": "500+",
+   "pubDate": "Mon, 7 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "[속보] 대전 강도살인 피의자 신상공개…32세 지성오",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261208090505d1i",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "대전서 여성 돈 빼앗고 흉기로 살해한 피의자 신상공개…32살 지성오",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8732740",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "대전 30대 여성 강도살인범 ‘지성오’…신상공개심의위 “범행 잔인”",
+     "url": "https://www.koreadaily.com/article/20261207161344140",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "비(rain)",
+   "traffic": "500+",
+   "pubDate": "Mon, 7 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "결혼 10년 차에도 달달하네…김태희, 비 콘서트 1열서 떼창 포착",
+     "url": "https://www.mk.co.kr/news/hot-issues/12227597",
+     "source": "매일경제"
+    },
+    {
+     "title": "[단독] '볼캡 푹' 김태희, 10살 큰딸 손잡고 ♥︎비 콘서트 직관 떼창..\"끼 보통 아냐\" (종합)",
+     "url": "https://www.chosun.com/entertainments/music/2026/12/07/MI2DSOLGMEZTIYZSMI3WEN3BMQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "김태희, 일반석서 남편 무대 감상…소녀팬 눈빛 가득",
+     "url": "https://www.newsis.com/view/NISX20261207_0003898780",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "인플루언서",
+   "traffic": "200+",
+   "pubDate": "Mon, 7 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "\"우린 백발의 인플루언서\" 인터넷 방송 뛰어든 5060",
+     "url": "https://www.chosun.com/national/national_general/2026/12/08/GPNKVHE2WRBPHABJ3HZC2HGWSU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "“신체 사진 보내면 즉시 서버 입장”⋯ 미성년 부르는 플랫폼",
+     "url": "https://www.kmib.co.kr/article/20261207501617",
+     "source": "국민일보"
+    },
+    {
+     "title": "[단독] 미성년 성착취 ‘중간책’ 열에 아홉은 10∼20대 [심층기획-열다섯, 아무도 지키지 못했다]",
+     "url": "https://www.segye.com/newsView/20261206508696",
+     "source": "세계일보"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "코디 폰세",
+   "traffic": "200+",
+   "pubDate": "Mon, 7 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "'폰세 신화' 또 나올 수 있나? 美 매체 \"한화로 간 숄튼스, 가치 보여준다면 ML 재도전도 가능해\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/07/202612071721773422O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "폰세의 재림인가…한화 154km 새 외국인 에이스에 \"가치 끌어올리면 ML 컴백도 가능하다\" 美 전망",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023789",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "\"실망스러웠다, 폰세가 일찍 다치면서…\" 충격의 꼴찌 추락, 자신만만했던 토론토 투수코치 '괴로움 토로'",
+     "url": "https://www.mt.co.kr/sports/2026/12/06/202612051619771691O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "기후변화",
+   "traffic": "100+",
+   "pubDate": "Mon, 7 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "현대위아, CDP 기후변화 대응평가 3년 연속 A등급",
+     "url": "https://www.yna.co.kr/view/AKR20261208025300003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "GC녹십자, CDP 기후변화 'A등급'·에코바디스 '실버' 획득",
+     "url": "https://www.etnews.com/20261208000063",
+     "source": "전자신문"
+    },
+    {
+     "title": "SK에코플랜트, AI 인프라 사업 확대에 ESG 경쟁력 강화…기후변화 평가 최고등급",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=356679",
+     "source": "녹색경제신문"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "손지해",
+   "traffic": "1000+",
+   "pubDate": "Mon, 7 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "프로농구 LG, SK 완파하고 단독 5위…'생일' 양준석 3점포 3방",
+     "url": "https://www.yna.co.kr/view/AKR20261207164000007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "프로농구 LG, 24점 차로 SK 완파…'승률 5할' 고지 눈앞에",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881886&plink=RSSLINK&cooper=GSTAND",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "[사진] 손지해 치어리더, 신나게",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/07/MI3TQNRXHAYGKZJYMQZDCMBUGU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "노무라 증권",
+   "traffic": "2000+",
+   "pubDate": "Mon, 7 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "“67만전자·470만닉스 간다더니”…6개월 만에 말 바꾼 노무라",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04352566645676224&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "‘67만전자·470만닉스’ 목표 철회한 노무라…“59만전자·380만닉스 간다”",
+     "url": "https://stock.mk.co.kr/news/view/1212486",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "“67만전자·470만닉스 전망 접었다”…노무라, 반년 만에 목표가 하향",
+     "url": "https://m.ddaily.co.kr/page/view/2026120714391260292",
+     "source": "디지털데일리"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "인공지능",
+   "traffic": "2000+",
+   "pubDate": "Mon, 7 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "우리은행, 통합 AI 거버넌스 시스템 구축…위험관리 일원화",
+     "url": "https://www.yna.co.kr/view/AKR20261208055800002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "금융업무 한곳서 관리…우리銀, 통합AI 거버넌스 가동",
+     "url": "https://www.mt.co.kr/finance/2026/12/08/2026120809373295934",
+     "source": "머니투데이"
+    },
+    {
+     "title": "우리은행, '통합 AI 거버넌스' 구축…AI 위험관리 체계 강화",
+     "url": "https://news.tf.co.kr/read/economy/2398070.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "마이클세일러",
+   "traffic": "100+",
+   "pubDate": "Mon, 7 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "스트래티지, 비트코인 반등에도 보통주 희석 부담에 하락 전환",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01177526645676552",
+     "source": "마켓인"
+    },
+    {
+     "title": "Strategy Inc, MSTR 주식 3억1970만 달러 매각…비트코인·현금 보유 현황 공개",
+     "url": "https://kr.investing.com/news/sec-filings/article-93CH-2201457",
+     "source": "Investing.com 한국어"
+    },
+    {
+     "title": "마이크로스트래티지, 2024년 최저가 비트코인 매수",
+     "url": "https://kr.beincrypto.com/microstrategy-bitcoin-lowest-price-since-2024/",
+     "source": "BeInCrypto"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
+    "url": "https://www.yna.co.kr/view/AKR20261208046700005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 10:28:46 +0900"
+   },
+   {
+    "title": "제2의 빅뱅·블핑 찾는다…YG, 2년 만에 전국 투어 오디션",
+    "url": "https://www.yna.co.kr/view/AKR20261208052400005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 10:02:19 +0900"
+   },
+   {
+    "title": "[게시판] JYP, 부패 방지 국제 인증 최신 규격으로 갱신",
+    "url": "https://www.yna.co.kr/view/AKR20261208048800005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 09:50:08 +0900"
+   },
+   {
+    "title": "[인사] KBS",
+    "url": "https://www.yna.co.kr/view/AKR20261208051600005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 09:49:04 +0900"
+   },
+   {
+    "title": "[가요소식] 이무진, 새 디지털 싱글 '파스텔' 발표",
+    "url": "https://www.yna.co.kr/view/AKR20261208049500005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 09:48:17 +0900"
+   },
+   {
+    "title": "JYP 박진영 프로듀서, 단국대병원에 아동 치료비 2억원 기부",
+    "url": "https://www.yna.co.kr/view/AKR20261208039100063",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 09:12:54 +0900"
+   },
+   {
+    "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
+    "url": "https://www.yna.co.kr/view/AKR20261208025200371",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 08:51:20 +0900"
+   },
+   {
+    "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
+    "url": "https://www.yna.co.kr/view/AKR20261208003400075",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 03:01:07 +0900"
+   },
+   {
+    "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+    "url": "https://www.yna.co.kr/view/AKR20261207166053075",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 01:07:32 +0900"
+   },
+   {
+    "title": "K팝 아이돌 그룹 작명 공식은…\"3∼4음절에 예술적 지향 담아\"",
+    "url": "https://www.yna.co.kr/view/AKR20261207129700005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 8 Dec 2026 00:00:02 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "코스피, 2.11% 내린 5,113.64 출발 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Lc0hhbld2ZDdyNzNPSWg4RXNObWx6T0xYd1RQb2c4azJpYjlHdl9vRTFqNjF2Y29NRF9EZWljZFVTZkk0MkxPM1dncGFERFd3WHI3Y3NydFBERnpVWEZLdlAyR2xEYVE?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Tue, 08 Dec 2026 00:07:00 GMT"
+    },
+    {
+     "title": "[인터뷰] KB운용 정상우 \"코스피 7000 넘으면 본전 고민 커질 것\" - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0OTF5dlMzWXo5TEpnaTZ2Q1h6b3ZrcGVnb2hkX3hBMlpyb2J1akRDZXc1TFdXbVJWZXI3TUs1RGtoU214NnVOclRaZ0gzWmxSd0dKUmtvS1Q1SXV4RUZqSjFsaTBjNUZGYXBoblJCY3Y?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Mon, 07 Dec 2026 23:51:21 GMT"
+    },
+    {
+     "title": "코스피, 5200선 아래서 출발…삼전닉스 동반 하락 - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQSWl6VHk3VXR6Si0tYzRrX1Z4bkFfbE1IRFZHdm9qc0JQdEUzY3Q3a2ctcEg3NlYtNzJBeExPancwYlpSa2k2RkI5REtVaXB1YTlMOXlwTVk5QnlkaUFDeS1RYXJ3Zw?oc=5",
+     "source": "KBS 뉴스",
+     "pubDate": "Tue, 08 Dec 2026 01:12:00 GMT"
+    },
+    {
+     "title": "코스피·코스닥 동반 약세 출발...반도체주 내림세 - YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xM2pGUDJuVEVKbjJwanNDZm10amxEZzRZazZJdWNqeW5sTmVaaXJYR1dCLXRpb1hvSjVqcEluY3MyYmZ4Mzl5VlBoY2pNS1c0OXAtUnU1eENSTUc1TVE?oc=5",
+     "source": "YTN",
+     "pubDate": "Tue, 08 Dec 2026 00:44:00 GMT"
+    },
+    {
+     "title": "코스피, 미국발 AI 쇼크에 1.4% 하락 출발…반도체주 줄줄이 약세 - 강원도민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qRm1LLUxyTWR4Zjg3eW9IOVp1MWJEeDE2VzdUWHVRanBLR2dRa1lLWmwxbXUwVEJ3RWZIQlBaZXNyUmJEUkxaOFRTZHVoa0VBb1dsMlJJMTg0MFpEMHhuTDZLc29KTVk?oc=5",
+     "source": "강원도민일보",
+     "pubDate": "Tue, 08 Dec 2026 00:45:10 GMT"
+    },
+    {
+     "title": "코스피 반등, 외인 손에 달렸다 - 머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56alYxX0VXMGlOT1pwM0NQS0pXbzlET2ZhbUR4WUJ1SXNEb2hmQTFwTDVSMDVLSXJxX3hqek02Wm9HbEl0U0RWVThYZ09XVHduVVF4RkpTeGtXejJzQ2ZsN1dqMzU1UDdu0gFuQVVfeXFMUG85elcyNXZFeVZTMW9rNTZpaEpjaHIwOGxTX1h2YThQN2M0VnhueTUyZ0hFYmNzNkFHSXFDLXBFM1Ffc0IwM0pEaEdKTi16ZklQRVFnbU1oQjBYdzd4WXVRcFJOMTk1RENPMnZ5b3c?oc=5",
+     "source": "머니투데이",
+     "pubDate": "Mon, 07 Dec 2026 22:44:09 GMT"
+    },
+    {
+     "title": "'뉴욕증시 반도체 급락' 영향에 코스피 2% 하락 출발 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJdUtqSVBCUVc4X3FZR3hKWVJDekJlVkxnc1NkM2N0dWVUNzJwSl9yM3I3Qkt3Zy1ZM2Z0SGVlLVp5UUVyQngwb0tacExISmhwMkdtbHdURXRuTjB4eURacXFFaGFpX0xFazIwRTdObS13YldX0gF0QVVfeXFMTWd5OWdOcUk2LURlTGQ5a2dTSFZwdlgwNmV3RlVzODhSVjItYkJvOFd1cGw1Sk5jMjhYeEVzaHlJRlJqS1NhYmNHQUxFY3NBVW5MdXY2aEpyaXk3bVN1R25mMDktUUsxVHNEWkRINHd3ZGFEZ20?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Tue, 08 Dec 2026 00:40:40 GMT"
+    },
+    {
+     "title": "코스피, 美 AI주 급락 영향에 하락 출발…삼전닉스 1%대 약세(종합) - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mVE9LaWx5QWFicGxWRndGZXk3ZmdBNlRIdDVzRThycURmTGhISlBVTkJzZV81TktDYjdSMTNZMTRrU0RranpKVENSQzhwWmNqd0I3YXpSLXhTLU3SAWBBVV95cUxOT2I1OS13cDBSdFhyWVMtRi1TVkdCQzJBTTZSbjVRMWU4X0wxUzZKanVuSU9qQ2d2VS1maG9mdklyc2l5T1NscjVSN3VnV3hhcG0xRjdSd0xKaDl1SnJfV18?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 08 Dec 2026 00:21:19 GMT"
+    }
+   ]
+  },
+  {
+   "query": "환율",
+   "items": [
+    {
+     "title": "반도체가 끌어내린 환율, 다섯 달 새 240원 하락… 수출 기업은 엔저까지 이중 부담 - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjBsMmNkNlRrNEJIRUc4TWhmdzZMdjljQ3RrejFVNzJMM19aRzJRSGpzMEs0Q1dNS3RobG9MNS1taVJlbjJIWFYxaUluVzAyRGhESUlncXdsbzhEd2QtWGc4NjJtbDlFSjlwNmNTeE13TzBLa0hLdU1KTlIybm4zLTVCbHBaOV8xWHBj?oc=5",
+     "source": "조선일보",
+     "pubDate": "Mon, 07 Dec 2026 22:46:00 GMT"
+    },
+    {
+     "title": "하나은행 본점 외벽 가득 채운 환율 데이터 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rSHRWMGZLR3FqYWozRmYzY2lvalV3WGVSd3ZJVWdZVHY0NmZlZ0I4M2N1VEdaR21PR0g4SWlHR3dFQmNEODZXTW9vM0ZBOWdrOUpPRm1kRnpld3E0VU9VZllUOFhzc2tMSHIzUkxBNWd6dw?oc=5",
+     "source": "KB Think",
+     "pubDate": "Mon, 07 Dec 2026 23:44:37 GMT"
+    },
+    {
+     "title": "달러 쌓아둔 삼양식품 환율 따라 순이익 출렁…美 가격 인상 주목 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WZFAyYjFLRjlHSHhSM3l6OUx4YlN0eFFqamRjQXhnazd4NkxVZjV6ZlA4TEtydUVrUjFQMjNjSk9LU3VlcWtiRU5XTFNmQ1VDSGZCLTJUUEQ1cTgzbDFMMy11NkdqeXRLOTJTbTRzM2Q?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Tue, 08 Dec 2026 00:15:07 GMT"
+    },
+    {
+     "title": "[표] LME 비철금속 및 환율 동향(12월 7일) - 철강금속신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QNjd5bTBZR2NIMThORkY4M3ByalBiLXdOSGQ3MGlULTdteWNQNjBGdjlDbm5RT19jT3MxODZULWpmSmstRVNhd3M3SGxaQTZpQmpIQlBYWGhBdnR4V2tGUVVjbmZfU2xZSnc?oc=5",
+     "source": "철강금속신문",
+     "pubDate": "Tue, 08 Dec 2026 00:03:00 GMT"
+    },
+    {
+     "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Mon, 07 Dec 2026 08:09:11 GMT"
+    },
+    {
+     "title": "[IB토마토]제주항공, 부채비율 반토막에도…환율에 흔들리는 순익 - 뉴스토마토",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45SzJDMlJjNTg1NUZmSXBTRnlhaDdTNWdwSWlPV0Jra2JodkRnZGJQUUV1VjJpeG44ZkF2QWhRbWl3amVkSy1sN25WX3c0emlrZzNqc3FpSUpSWXhxTVo1aw?oc=5",
+     "source": "뉴스토마토",
+     "pubDate": "Mon, 07 Dec 2026 23:00:00 GMT"
+    },
+    {
+     "title": "하락하는 달러/원 환율 - 뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53bS1TeW4tVFdtdWxQWHJybl84NkVIX21kNnNHRVFrTG9zaWY5TVEzc3gzV0F6djYyR0FWSlVPWVBzZTdlQU5Td1UzaDVWUnE3dm4wdjIydl9PbXlo?oc=5",
+     "source": "뉴스핌",
+     "pubDate": "Tue, 08 Dec 2026 00:33:00 GMT"
+    },
+    {
+     "title": "환율 변동성 속 생존 해법, 50% 내외 분산 환헤지 - 중소기업신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbWZsdDVCYUk1Q201MzAtcVJxVF9KRDB0eFRlNmlvWThSNlk1ZjZGNG9USXV2QWpzdDdaUzdTT2tmQ1lHdWVzaU9uakxfQ0QtVzNTUEtmWUZvQzZ3UmZKQ085Z2diRmV0am45Z2JR?oc=5",
+     "source": "중소기업신문",
+     "pubDate": "Mon, 07 Dec 2026 23:48:29 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-08T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "전도연, 美 LA비평가협회 주연상…'가능한 사랑' 또 2관왕",
+     "url": "https://www.yna.co.kr/view/AKR20261207017500005?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 08:12:00 +0900"
+    },
+    {
+     "title": "전도연, 골든글로브 여우주연상 후보…韓 영화사 첫 기록",
+     "url": "https://www.donga.com/news/Culture/article/all/20261207/135159167/1",
+     "pubDate": "Mon, 07 Dec 2026 22:51:00 +0900"
+    },
+    {
+     "title": "영화 ‘가능한 사랑’ 전도연, 한국 배우 최초 ‘美 골든글로브 여우주...",
+     "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563401",
+     "pubDate": "Tue, 08 Dec 2026 07:13:00 +0900"
+    },
+    {
+     "title": "“마약왕 구하라” 영화 같은 총격전…무장 갱단, 볼리비아 병원 급습",
+     "url": "https://www.mk.co.kr/article/12228402",
+     "pubDate": "Tue, 08 Dec 2026 06:33:00 +0900"
+    },
+    {
+     "title": "영화 같은 일... '마약왕' 구하러 타국 병원 덮친 32명 브라질 갱단",
+     "url": "https://www.hankookilbo.com/news/article/A2026120807300000724?did=NA",
+     "pubDate": "Tue, 08 Dec 2026 08:18:00 +0900"
+    },
+    {
+     "title": "\"같은 돈 냈는데 앞이 잘 안 보여\"…영화·공연 예매 달라진다",
+     "url": "https://www.mt.co.kr/economy/2026/12/07/2026120709065536088",
+     "pubDate": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+     "title": "‘가능한 사랑’, 美 골든글로브 4개 부문 후보…역대 한국 영화 최다",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135159569/1",
+     "pubDate": "Tue, 08 Dec 2026 07:40:00 +0900"
+    },
+    {
+     "title": "영화 흥행에 책도 역주행…종합 베스트셀러 1위 '프로젝트 헤일메리'",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338989",
+     "pubDate": "Mon, 07 Dec 2026 18:05:00 +0900"
+    },
+    {
+     "title": "김혜경 여사, 위안부 소재 영화 '여전히 찬란하게' 관람…\"미안한 마음...",
+     "url": "https://view.asiae.co.kr/article/2026120720381241390",
+     "pubDate": "Mon, 07 Dec 2026 22:08:00 +0900"
+    },
+    {
+     "title": "영화 '여전히 찬란하게' 특별 시사회 참석한 김혜경 여사",
+     "url": "https://www.newsis.com/view/NISI20261207_0021559691",
+     "pubDate": "Mon, 07 Dec 2026 21:36:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "드라마로 옮겨진 호그와트 마법학교…'해리포터' 성탄절에 첫선",
+     "url": "https://www.yna.co.kr/view/AKR20261207166100085?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 22:34:00 +0900"
+    },
+    {
+     "title": "윤보미, 드라마 ‘하얀 스캔들’ 배우 김유미 役 낙점",
+     "url": "https://sports.khan.co.kr/article/202612080928003?pt=nv",
+     "pubDate": "Tue, 08 Dec 2026 09:29:00 +0900"
+    },
+    {
+     "title": "남경주 재판 드라마 틀고 탄원서 낭독…\"쇼를 해라, 변호 대참사\" 직격",
+     "url": "https://www.news1.kr/society/general-society/6378643",
+     "pubDate": "Tue, 08 Dec 2026 05:00:00 +0900"
+    },
+    {
+     "title": "사제복 입은 이준혁 온다…SBS 엑소시즘 드라마 ‘각성’, 1월 15일 첫방",
+     "url": "https://www.sportsseoul.com/news/read/1655042?ref=naver",
+     "pubDate": "Tue, 08 Dec 2026 10:14:00 +0900"
+    },
+    {
+     "title": "윤보미, MBC 드라마 '하얀 스캔들' 합류",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296194",
+     "pubDate": "Tue, 08 Dec 2026 08:30:00 +0900"
+    },
+    {
+     "title": "박은빈·김재원, MBC 새 드라마 '궁에는 개꽃이 산다' 출연",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01856486645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Mon, 07 Dec 2026 10:16:00 +0900"
+    },
+    {
+     "title": "[청주소식]9~11일 드라마 촬영…성화터널 '부분 통제' 등",
+     "url": "https://www.newsis.com/view/NISX20261207_0003898405",
+     "pubDate": "Mon, 07 Dec 2026 11:13:00 +0900"
+    },
+    {
+     "title": "‘궁개꽃’ 박은빈, 잔혹한 후비 된다…김재원과 파격 궁중 로맨스",
+     "url": "https://www.mk.co.kr/article/12227395",
+     "pubDate": "Mon, 07 Dec 2026 08:39:00 +0900"
+    },
+    {
+     "title": "버스 하차 중 쓰러진 승객, 돕고 보니 母였다 \"이런 드라마 같은 일이.....",
+     "url": "https://www.starnewskorea.com/broadcast-show/2026/12/08/2026120809112655206",
+     "pubDate": "Tue, 08 Dec 2026 09:28:00 +0900"
+    },
+    {
+     "title": "김재원 박은빈과 드라마 주연 캐스팅…'궁개꽃' 만남",
+     "url": "https://www.maxmovie.com/news/articleView.html?idxno=503339",
+     "pubDate": "Mon, 07 Dec 2026 15:46:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "리센느 원이·미나미 ‘MBC 방송연예대상’ 뜬다",
+     "url": "https://sports.khan.co.kr/article/202612080951003?pt=nv",
+     "pubDate": "Tue, 08 Dec 2026 09:52:00 +0900"
+    },
+    {
+     "title": "리센느 원이, '2026 MBC 연예대상' 시상자 출격",
+     "url": "https://news.tf.co.kr/read/entertain/2398059.htm",
+     "pubDate": "Tue, 08 Dec 2026 09:53:00 +0900"
+    },
+    {
+     "title": "리센느 미나미 이어 원이까지…'MBC 방송연예대상' 출격",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/527409",
+     "pubDate": "Tue, 08 Dec 2026 09:05:00 +0900"
+    },
+    {
+     "title": "‘MBC 방송연예대상’ 리센느 미나미 MC 발탁→원이 시상자 출격",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135159978/1",
+     "pubDate": "Tue, 08 Dec 2026 09:09:00 +0900"
+    },
+    {
+     "title": "리센느 원이, '2026 MBC 방송연예대상' 시상자 출격",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612080104",
+     "pubDate": "Tue, 08 Dec 2026 09:06:00 +0900"
+    },
+    {
+     "title": "리센느 원이, '2026 MBC 방송연예대상' 시상",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296246",
+     "pubDate": "Tue, 08 Dec 2026 09:14:00 +0900"
+    },
+    {
+     "title": "리센느 원이, '2026 MBC 방송연예대상' 시상자 합류…미나미 이어 출격",
+     "url": "http://www.tvdaily.co.kr/read.php3?aid=17966882401812613010",
+     "pubDate": "Tue, 08 Dec 2026 09:09:00 +0900"
+    },
+    {
+     "title": "리센느 미나미 MC→원이 시상자 출격…'MBC 방송연예대상' 빛낸다",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024093",
+     "pubDate": "Tue, 08 Dec 2026 10:16:00 +0900"
+    },
+    {
+     "title": "어깨동무 연예인봉사단, 장애·비장애 예술인 자선콘서트 성료",
+     "url": "https://www.kmib.co.kr/article/20261207500460",
+     "pubDate": "Mon, 07 Dec 2026 13:32:00 +0900"
+    },
+    {
+     "title": "지일주, ♥비연예인 예비신부 얼굴 '직접 공개'…해외 팬들까지 \"WOW\"",
+     "url": "https://www.tenasia.co.kr/article/2026120744474",
+     "pubDate": "Mon, 07 Dec 2026 16:20:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+     "url": "https://www.yna.co.kr/view/AKR20261206026300003?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+     "title": "LG엔솔 '공장 멈춰 세운' 사이버 공격…경제안보 이슈로 번지나",
+     "url": "https://economist.co.kr/article/view/ecn202612070050",
+     "pubDate": "Mon, 07 Dec 2026 17:37:00 +0900"
+    },
+    {
+     "title": "韓경제 내년에도 3.9% 성장 전망…'반도체 쏠림 완화'는 과제",
+     "url": "https://www.mt.co.kr/industry/2026/12/08/2026120714385655685",
+     "pubDate": "Mon, 07 Dec 2026 16:02:00 +0900"
+    },
+    {
+     "title": "한경연 \"내년 경제 성장률 3% 후반\"…반도체 빼면 반토막",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5234975",
+     "pubDate": "Mon, 07 Dec 2026 13:22:00 +0900"
+    },
+    {
+     "title": "“2027년 한국 경제 3.9% 성장… 반도체 빼면 1.6%”",
+     "url": "https://www.segye.com/newsView/20261207515104?OutUrl=naver",
+     "pubDate": "Tue, 08 Dec 2026 06:07:00 +0900"
+    },
+    {
+     "title": "반도체 호황에…한경연, 내년 韓 경제성장률 3.9% 전망",
+     "url": "http://www.inews24.com/view/2034827",
+     "pubDate": "Mon, 07 Dec 2026 19:08:00 +0900"
+    },
+    {
+     "title": "\"경제학자 84%, 12월 美연준 25bp 금리 인상 예상\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02978246645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Mon, 07 Dec 2026 15:37:00 +0900"
+    },
+    {
+     "title": "한경연 “내년 한국 경제 3.9% 성장”…반도체 빼면 1.6%",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026120710231150031",
+     "pubDate": "Mon, 07 Dec 2026 10:24:00 +0900"
+    },
+    {
+     "title": "한국경제연구원, 내년 韓경제 3.9% 성장 전망⋯\"수출·설비투자가 견인...",
+     "url": "https://www.nocutnews.co.kr/news/6617933?utm_source=naver&utm_medium=article&utm_campaign=20261207111736",
+     "pubDate": "Mon, 07 Dec 2026 11:18:00 +0900"
+    },
+    {
+     "title": "한경연 \"내년 韓 경제성장률 3.9%…반도체 빼면 1.6%\"(종합)",
+     "url": "https://www.news1.kr/industry/general-industry/6378368",
+     "pubDate": "Mon, 07 Dec 2026 14:43:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "뉴올리언스 대 골든 스테이트",
+   "items": [
+    {
+     "title": "골든스테이트 \"51점 차로 이겼는데 21점 차 패배?\" 커리 빠지자 드러....",
+     "url": "https://blog.naver.com/arca-77/224481007572",
+     "blogger": "밤비캐스터",
+     "bloggerUrl": "https://blog.naver.com/arca-77",
+     "postdate": "20261117",
+     "summary": "같은 상대인데 점수표가 뒤집혔어요 골든스테이트 경기 결과를 처음 보고 상대 팀부터 다시 확인했어요 얼마 전 51점 차로 이겼던 뉴올리언스에 이번에는 21점 차로 졌거든요 같은 상대에게 이렇게 다른..."
+    },
+    {
+     "title": "12월 08일 뉴올리언스 펠리컨스 vs 골든스테이트 워리어스 | 커리 복....",
+     "url": "https://blog.naver.com/ggiggi_1004/224507050713",
+     "blogger": "MATCH REPORT 끼끼맨",
+     "bloggerUrl": "https://blog.naver.com/ggiggi_1004",
+     "postdate": "20261207",
+     "summary": "Store #뉴올리언스펠리컨스 #골든스테이트워리어스 #NBA #자이언 #스테픈커리 #NBA분석 #몇대몇 #스포츠분석 #MATCHREPORT #NBA분석 #NBA경기분석 #NBA픽 #NBA예상 #NBA프리뷰 #NBA경"
+    },
+    {
+     "title": "[NBA] 뉴올리언스 vs 골든스테이트 예상 라인업·관전 포인트 | 12월 8....",
+     "url": "https://blog.naver.com/splashduo/224507342835",
+     "blogger": "스플래시 듀오의 스포츠 랩 : 호랑이들의 분석과 일상",
+     "bloggerUrl": "https://blog.naver.com/splashduo",
+     "postdate": "20261207",
+     "summary": "항목 뉴올리언스 골든스테이트 공격 효율 (100포제션당) 112.3점 (리그 22위) 약 112.2점 (추산) 수비 효율 (100포제션당) 118.8점 (리그 26위) 약 113.1점 (추산) 순효율 -6.5 (리그"
+    },
+    {
+     "title": "NBA 골든스테이트 에이스 스테판 커리 9경기 결장 끝 8일 뉴올리언스....",
+     "url": "https://blog.naver.com/syj0722_/224505820129",
+     "blogger": "너의 속도로 피어나는 봄",
+     "bloggerUrl": "https://blog.naver.com/syj0722_",
+     "postdate": "20261206",
+     "summary": "돌아온 3점슛의 신 스테판 커리, 8일 코트 복귀를 기다리며 9경기 3승 6패의 악몽을 끝내고 다시 골든스테이트의 심장을 뛰게 할 스테판 커리 선수의 8일 뉴올리언스전 화려한 복귀 무대를 전 세계 농구 팬들과..."
+    },
+    {
+     "title": "26.12.08(화) NBA 미리보기: 뉴올리언스 펠리컨스 vs 골든스테이트 워리....",
+     "url": "https://blog.naver.com/kkla9544/224508112755",
+     "blogger": "AI 스포츠분석",
+     "bloggerUrl": "https://blog.naver.com/kkla9544",
+     "postdate": "20261208",
+     "summary": "골든스테이트는 평균 111.8점을 내주고, 뉴올리언스는 120.8점을 내줍니다. 실점이 9점 차이 나고, 득실 마진도 -0.9 대 -6.6입니다. 뉴올리언스는 홈에서 4승 9패로 약합니다. 최근 10경기도 3승..."
+    },
+    {
+     "title": "인디애나 마이애미 뉴올리언스 골든스테이트 분석 12월 8일",
+     "url": "https://blog.naver.com/ktaewoo2262/224507646331",
+     "blogger": "토토즐 : 스포츠 팬 커뮤니티",
+     "bloggerUrl": "https://blog.naver.com/ktaewoo2262",
+     "postdate": "20261207",
+     "summary": "--- ② 뉴올리언스 골든스테이트 분석 - NBA, 12월 8일 10:00 뉴올리언스 골든스테이트 경기는 부상자가 많은 원정팀과 하위권 홈팀의 만남이에요. 원정팀 골든스테이트 워리어스는 11승 10패로 서부 9위.."
+    },
+    {
+     "title": "12월 8일 토론토VS샬럿, 시카고불스VS브루클린, 뉴올리언스VS골든스테....",
+     "url": "https://choborini.tistory.com/5092",
+     "blogger": "스포츠분석초보린이",
+     "bloggerUrl": "https://choborini.tistory.com/",
+     "postdate": "20261207",
+     "summary": "펠리컨스 승 언더 해당 분석은 참고용 정보이며 스포츠 경기 결과를 보장하지 않습니다. 베팅은 본인의 판단과 책임하에 진행하시기 바랍니다. #토론토VS샬럿, #시카고불스VS브루클린, #뉴올리언스VS골든스테이트"
+    },
+    {
+     "title": "11.30 NBA 포틀랜드 vs 뉴올리언스 프리뷰 | 포틀랜드의 외곽 화력과 자....",
+     "url": "https://blog.naver.com/kkndna/224497175415",
+     "blogger": "거북이픽스터",
+     "bloggerUrl": "https://blog.naver.com/kkndna",
+     "postdate": "20261129",
+     "summary": "다만 뉴올리언스의 최근 10경기에는 골든스테이트전 51점 차, 브루클린전 34점 차, 멤피스전 31점 차 패배가 포함돼 있습니다. 일부 대패가 평균 수치를 크게 악화시킨 만큼 효율 격차 전체를 이번 경기의..."
+    },
+    {
+     "title": "샌프란시스코 골든스테이트 워리어스 농구 경기 일정 및 티켓 예매 ....",
+     "url": "https://blog.naver.com/somvely_v/224504316126",
+     "blogger": "BELLA의 그냥 일기",
+     "bloggerUrl": "https://blog.naver.com/somvely_v",
+     "postdate": "20261204",
+     "summary": "특히 골든스테이트 워리어스는 스테판 커리 가 뛰는 팀이라 농구를 잘 몰라도 직관하는 것 자체가... (수) 뉴올리언스 오후 7:00 25일 (목) 댈러스 오후 7:00 2월에는 홈경기 일정이 많이 없는 편인 것 같아"
+    },
+    {
+     "title": "12.8 NBA_ 골든스테이트 VS 뉴올리언즈 戰 승부 예측 분석, 중계정보",
+     "url": "https://blog.naver.com/hms3913/224507749542",
+     "blogger": "데일리 인포 브리핑 아카이브 실시간 검색 이슈",
+     "bloggerUrl": "https://blog.naver.com/hms3913",
+     "postdate": "20261207",
+     "summary": "12월 8일 오전 10시, 골든스테이트 vs 뉴올리언스 NBA 승부예측과 중계 총정리 2026년 12월 8일 화요일... 빅데이터가 예측한 양 팀의 예상 스코어는 117 대 113으로 골든스테이트가 4점 차 신승을 "
+    }
+   ]
+  },
+  {
+   "query": "지성오",
+   "items": [
+    {
+     "title": "[속보] 대전 강도살인 피의자 신상공개, 32세 지성오…61만원 빼앗고 ....",
+     "url": "https://blog.naver.com/jesma1210/224508190631",
+     "blogger": "라이프헬퍼",
+     "bloggerUrl": "https://blog.naver.com/jesma1210",
+     "postdate": "20261208",
+     "summary": "12월 8일 대전경찰청이 공개한 피의자는 32세 지성오입니다. 피해 여성과 지성오는 일면식도 없는... 대전 강도살인 피의자 지성오 신상공개 대전경찰청은 12월 8일 오전 9시부터 강도살인 혐의를 받는 지성오의..."
+    },
+    {
+     "title": "대전 30대 여성 강도살인 피의자 32세 지성오 신상공개…범행 동기와....",
+     "url": "https://blog.naver.com/news33net/224508192559",
+     "blogger": "창업일보",
+     "bloggerUrl": "https://blog.naver.com/news33net",
+     "postdate": "20261208",
+     "summary": "32세 지성오 신상공개…범행 동기와 처벌 수위는? 지난 1일 대전 서구 도안동에서 30대 여성의 금품을 빼앗고 살해한 혐의를 받는 지성오... 받는 지성오(32)의 신상이 공개됐다. 대전경찰청은 8일 오전 9시 공식"
+    },
+    {
+     "title": "대전 도안동 30대 여성 강도살인범은 32세 지성오…경찰, 머그샷 신....",
+     "url": "https://blog.naver.com/hms3913/224508161676",
+     "blogger": "데일리 인포 브리핑 아카이브 실시간 검색 이슈",
+     "bloggerUrl": "https://blog.naver.com/hms3913",
+     "postdate": "20261208",
+     "summary": "대전 서구 도안동 30대 여성 강도살인 피의자 신상공개, 32세 지성오... 32세 지성오의 이름과 나이, 그리고 범죄자 인상착의 기록사진인... 있지만, 지성오 본인이 서면으로 이의가 없다는 의사를 밝히면서..."
+    },
+    {
+     "title": "대전 강도살인 피의자 32세 지성오 신상공개…\"우발적\" 진술에도 계....",
+     "url": "https://blog.naver.com/jjubika1/224508159540",
+     "blogger": "스페셜타임스",
+     "bloggerUrl": "https://blog.naver.com/jjubika1",
+     "postdate": "20261208",
+     "summary": "대전 강도살인 피의자는 32세 지성오로, 8일 오전 신상이... 이름은 지성오, 나이는 32세입니다. 경찰은 8일 오전 자체 누리집에... ▶ 오후 6시 10분쯤의 범행 혐의 지성오에게 적용된 혐의의 내용은 이렇습니"
+    },
+    {
+     "title": "지성오 프로필, 나이 32세 대전 강도살인 피의자는 누구인가",
+     "url": "https://blog.naver.com/leechanhyun_/224508155986",
+     "blogger": "한 사람의 생애, 그 시대의 기록.",
+     "bloggerUrl": "https://blog.naver.com/leechanhyun_",
+     "postdate": "20261208",
+     "summary": "이름은 지성오, 나이는 32세입니다. 사건 발생부터 신상공개까지 어떤 일이 있었던 것일까요? 지성오 프로필 이름은 지성오입니다. 나이는 32세이며 현재 강도살인 혐의로 구속된 상태입니다. 출생지와 학력..."
+    },
+    {
+     "title": "대전 강도살인 피의자 32세 지성오 신상공개, 61만 원 빼앗고 여성 살....",
+     "url": "https://blog.naver.com/min6834/224508179404",
+     "blogger": "Trend Journal",
+     "bloggerUrl": "https://blog.naver.com/min6834",
+     "postdate": "20261208",
+     "summary": "구속된 지성오(32)의 이름과 나이, 얼굴 사진을 공개했다.... 경찰 조사에 따르면 피의자 지성오는 피해 여성으로부터 현금과... ● 대전 강도살인 피의자 지성오 신상공개 대전서부경찰서는 12월 7일..."
+    },
+    {
+     "title": "대전 칼부림 신상 공개, 32세 지성오 누구? 도안동 30대 여성 살해 사....",
+     "url": "https://blog.naver.com/hana1434/224508201191",
+     "blogger": "세상 모든 핫이슈",
+     "bloggerUrl": "https://blog.naver.com/hana1434",
+     "postdate": "20261208",
+     "summary": "피의자는 32세 지성오로, 경찰은 신상정보공개심의위원회를 거쳐 얼굴과 이름, 나이를 공개했는데요.... 받는 지성오의 신상정보를 공개했습니다. 지성오는 1994년생으로 올해 32세입니다. 신상정보 공개 기간은..."
+    },
+    {
+     "title": "대전서부경찰서, 도안동 강도살인 혐의로 구속된 지성오 신상정보 ....",
+     "url": "https://blog.naver.com/factalgorithm/224508189184",
+     "blogger": "Fact Algorithm",
+     "bloggerUrl": "https://blog.naver.com/factalgorithm",
+     "postdate": "20261208",
+     "summary": "지성오(32)의 신상정보가 2026년 12월 8일 공개됐습니다. 사진 출처: 대전경찰청 대전서부경찰서는 이날 대전경찰청 홈페이지에 지성오의... 지성오가 신상정보 공개 결정에 이의를 제기하지 않아 경찰은..."
+    },
+    {
+     "title": "대전 강도살인 사건 지성오 신상 공개…32세 피의자, 일면식 없는 여....",
+     "url": "https://blog.naver.com/have_cloud/224508175982",
+     "blogger": "한편",
+     "bloggerUrl": "https://blog.naver.com/have_cloud",
+     "postdate": "20261208",
+     "summary": "대전 강도살인 사건 지성오 신상 공개…32세 피의자, 일면식 없는... 대전경찰청은 2026년 12월 8일 강도살인 혐의를 받는 32세 지성오의... 지성오는 경찰 조사에서 채무 문제로 돈이 필요해 범행했다는 취지로"
+    },
+    {
+     "title": "“61만 원 빼앗고 결국 살해”…대전 30대 여성 강도살인 지성오 얼....",
+     "url": "https://blog.naver.com/jjjhoonsv/224508179810",
+     "blogger": "경제를 읽는 생활",
+     "bloggerUrl": "https://blog.naver.com/jjjhoonsv",
+     "postdate": "20261208",
+     "summary": "대전서 30대 여성 돈 빼앗고 살해한 피의자 신상공개 대상은 32세 지성오이고, 이름과 나이, 머그샷이... 32세 지성오로, 대전서부경찰서가 12월 8일 공개를 마쳤어요. 지성오는 강도살인 혐의로 3일 구속됐어요."
+    }
+   ]
+  },
+  {
+   "query": "비(rain)",
+   "items": [
+    {
+     "title": "2026 비(RAIN) 12월 콘서트 일정 총정리｜THE SMOKE 서울 공연·티켓 가격·....",
+     "url": "https://blog.naver.com/chayk3/224505402385",
+     "blogger": "별님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/chayk3",
+     "postdate": "20261205",
+     "summary": "비(RAIN) 콘서트 일정 및 예매 공연명: 2026 비 (RAIN) CONCERT [THE SMOKE] 공연 일정: 1회차: 2026년 12월 5일(토) 오후 6시 (18:00) (※ 현재 시간 기준 종료) 2회차"
+    },
+    {
+     "title": "2026 비(RAIN) 콘서트 THE SMOKE, 공연 일정부터 티켓 가격·예매 정보까지",
+     "url": "https://blog.naver.com/travelsince/224505285617",
+     "blogger": "방방콕콕구석구석여행",
+     "bloggerUrl": "https://blog.naver.com/travelsince",
+     "postdate": "20261205",
+     "summary": "대한민국을 대표하는 솔로 퍼포먼스 가수 비(RAIN·정지훈)가 12월 서울 올림픽공원 올림픽홀에서 단독 콘서트 THE SMOKE를 개최한다. 강렬한 댄스 퍼포먼스와 독보적인 무대 장악력으로 사랑받아 온..."
+    },
+    {
+     "title": "비가 올 것 같다 영어로 It looks like rain.",
+     "url": "https://blog.naver.com/red1004_001/224479490479",
+     "blogger": "100시간영어",
+     "bloggerUrl": "https://blog.naver.com/red1004_001",
+     "postdate": "20261117",
+     "summary": "It looks like rain. 비 올 것 같아. Don't worry. I have an umbrella. 걱정 마. 나 우산 있어. That's my umbrella. 그거 내 우산이야. ㅋㅋ 이 남자 뭐야?"
+    },
+    {
+     "title": "2026 비 콘서트 일정·티켓 가격·예매｜RAIN THE SMOKE 올림픽공원 올림....",
+     "url": "https://blog.naver.com/huiminquan0620/224503892211",
+     "blogger": "열다섯 살 차이 남매",
+     "bloggerUrl": "https://blog.naver.com/huiminquan0620",
+     "postdate": "20261204",
+     "summary": "이번에는 대한민국을 대표하는 퍼포먼스 가수 비(RAIN)의 서울 단독 콘서트 소식을 준비했어요. '태양을 피하는 방법', 'It's Raining', 'Rainism', '널 붙잡을 노래'까지! 노래 제목만 들어도 "
+    },
+    {
+     "title": "It's raining strongly? 비가 많이 올 때는 strongly가 아니라 heavily | 영어 서....",
+     "url": "https://blog.naver.com/jayouink2/224503224683",
+     "blogger": "곽승범 영어 자료실 | 잠실고 영어 1타",
+     "bloggerUrl": "https://blog.naver.com/jayouink2",
+     "postdate": "20261204",
+     "summary": "03 rain heavily 점검 3단계 STEP 1 비·눈이 얼마나 오는지를 나타내는 말인지 확인한다 비가 많이 오다 → 양이 많음 STEP 2 비·눈은 heavily / heavy, 바람은 strongly / s"
+    },
+    {
+     "title": "비 RAIN 콘서트 오늘 시작! 2026 THE SMOKE 서울 공연시간·티켓 가격·주....",
+     "url": "https://blog.naver.com/ajunice7999/224504807575",
+     "blogger": "정말좋은타이어 삼송점 - TIRE GARAGE",
+     "bloggerUrl": "https://blog.naver.com/ajunice7999",
+     "postdate": "20261205",
+     "summary": "가수 비(RAIN)의 콘서트를 기다리셨다면 오늘 공연 일정을 확인해 보시기 바랍니다. 2026 비 콘서트 THE SMOKE가 12월 5일부터 6일까지 서울 올림픽공원 올림픽홀에서 개최됩니다. ■ 2026 비..."
+    },
+    {
+     "title": "이번 주말에 비가 온다던데 영어로 It's supposed to rain this weekend.",
+     "url": "https://blog.naver.com/red1004_001/224480434582",
+     "blogger": "100시간영어",
+     "bloggerUrl": "https://blog.naver.com/red1004_001",
+     "postdate": "20261118",
+     "summary": "There's a 70% chance of rain. 비 올 확률이 70%래. There's a chance of snow tomorrow. 내일 눈이 올 수도 있대. ◈ 요점 정리 ✔ It's supposed to"
+    },
+    {
+     "title": "☔️ 비 (RAIN) ☔️ ️ Song by 강인한(STRONG)",
+     "url": "https://blog.naver.com/kjmk1972/224505290218",
+     "blogger": "잡동사니",
+     "bloggerUrl": "https://blog.naver.com/kjmk1972",
+     "postdate": "20261205",
+     "summary": "☔️ 비 (RAIN) ☔️ ️ Song by 강인한(STRONG) ️ 비가 내리면 생각나는 사람이 있습니다. 잊었다고 생각했는데… 괜찮아졌다고 생각했는데… 창문을 두드리는 빗소리에 가슴속 깊이 묻어두었던..."
+    },
+    {
+     "title": "비가 많이 와요 영어로 heavy rain과 날씨 표현 8개 [초급 15]",
+     "url": "https://blog.naver.com/tellme0618/224494901563",
+     "blogger": "클로이의 영어발전소",
+     "bloggerUrl": "https://blog.naver.com/tellme0618",
+     "postdate": "20261129",
+     "summary": "안녕하세요, 클로이예요 :) There's heavy rain outside. Let's stay indoors. 밖에 비가 많이... 02 heavy rain · 폭우 There's heavy rain outsid"
+    },
+    {
+     "title": "2026 비 (RAIN) CONCERT [THE SMOKE] 비 콘서트 후기 | 올림픽공원 올림픽홀 ....",
+     "url": "https://blog.naver.com/s20_h22/224507118456",
+     "blogger": "스히네",
+     "bloggerUrl": "https://blog.naver.com/s20_h22",
+     "postdate": "20261207",
+     "summary": "근데 이번에 좋아하게 된건 아니고 꾸준히 좋았는데 볼 기회가 없는거였는데 앞으로 비 콘서트는 와야겠당 ^>^ ㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎ 이게 올림픽홀이 다른 운동경기장 공연장에 비해서 딱 정면으로 좌석이..."
+    }
+   ]
+  }
+ ]
+}
