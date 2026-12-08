@@ -443,5 +443,485 @@
     }
    ]
   }
+ ],
+ "naverCollectedAt": "2026-12-08T20:59+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "전도연, 美 LA비평가협회 주연상…'가능한 사랑' 또 2관왕",
+     "url": "https://www.yna.co.kr/view/AKR20261207017500005?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 08:12:00 +0900"
+    },
+    {
+     "title": "전도연, 골든글로브 여우주연상 후보…韓 영화사 첫 기록",
+     "url": "https://www.donga.com/news/Culture/article/all/20261207/135159167/1",
+     "pubDate": "Mon, 07 Dec 2026 22:51:00 +0900"
+    },
+    {
+     "title": "“마약왕 구하라” 영화 같은 총격전…무장 갱단, 볼리비아 병원 급습",
+     "url": "https://www.mk.co.kr/article/12228402",
+     "pubDate": "Tue, 08 Dec 2026 06:33:00 +0900"
+    },
+    {
+     "title": "영화 ‘가능한 사랑’ 전도연, 한국 배우 최초 ‘美 골든글로브 여우주...",
+     "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563401",
+     "pubDate": "Tue, 08 Dec 2026 07:13:00 +0900"
+    },
+    {
+     "title": "영화 같은 일... '마약왕' 구하러 타국 병원 덮친 32명 브라질 갱단",
+     "url": "https://www.hankookilbo.com/news/article/A2026120807300000724?did=NA",
+     "pubDate": "Tue, 08 Dec 2026 08:18:00 +0900"
+    },
+    {
+     "title": "\"같은 돈 냈는데 앞이 잘 안 보여\"…영화·공연 예매 달라진다",
+     "url": "https://www.mt.co.kr/economy/2026/12/07/2026120709065536088",
+     "pubDate": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+     "title": "‘가능한 사랑’, 美 골든글로브 4개 부문 후보…역대 한국 영화 최다",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135159569/1",
+     "pubDate": "Tue, 08 Dec 2026 07:40:00 +0900"
+    },
+    {
+     "title": "'가능한 사랑', 골든 글로브 4개 부문 후보…한국 영화 역대 최다 노미...",
+     "url": "https://star.ytn.co.kr/_sn/0117_202612080935164471",
+     "pubDate": "Tue, 08 Dec 2026 09:35:00 +0900"
+    },
+    {
+     "title": "영화 흥행에 책도 역주행…종합 베스트셀러 1위 '프로젝트 헤일메리'",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338989",
+     "pubDate": "Mon, 07 Dec 2026 18:05:00 +0900"
+    },
+    {
+     "title": "김혜경 여사, 위안부 소재 영화 '여전히 찬란하게' 관람…\"미안한 마음...",
+     "url": "https://view.asiae.co.kr/article/2026120720381241390",
+     "pubDate": "Mon, 07 Dec 2026 22:08:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "‘대한독립만세’ 외치던 김유정, 종영 후 일본行…네티즌 갑론을박",
+     "url": "https://www.mk.co.kr/article/12229003",
+     "pubDate": "Tue, 08 Dec 2026 16:56:00 +0900"
+    },
+    {
+     "title": "수백억 들인 “시그널2”... 조진웅 리스크 극복 가능할까",
+     "url": "https://www.hankyung.com/article/202612086443i",
+     "pubDate": "Tue, 08 Dec 2026 15:33:00 +0900"
+    },
+    {
+     "title": "배정남, 몸 사리지 않는 액션까지…드라마 '신의 구슬'",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900040",
+     "pubDate": "Tue, 08 Dec 2026 14:16:00 +0900"
+    },
+    {
+     "title": "드라마로 옮겨진 호그와트 마법학교…'해리포터' 성탄절에 첫선",
+     "url": "https://www.yna.co.kr/view/AKR20261207166100085?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 22:34:00 +0900"
+    },
+    {
+     "title": "윤보미, 드라마 ‘하얀 스캔들’ 배우 김유미 役 낙점",
+     "url": "https://sports.khan.co.kr/article/202612080928003?pt=nv",
+     "pubDate": "Tue, 08 Dec 2026 09:29:00 +0900"
+    },
+    {
+     "title": "독립운동 드라마 종영 후 일본여행…김유정 행보에 '갑론을박'",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120815080174779",
+     "pubDate": "Tue, 08 Dec 2026 15:54:00 +0900"
+    },
+    {
+     "title": "사제복 입은 이준혁 온다…SBS 엑소시즘 드라마 ‘각성’, 1월 15일 첫방",
+     "url": "https://www.sportsseoul.com/news/read/1655042?ref=naver",
+     "pubDate": "Tue, 08 Dec 2026 10:14:00 +0900"
+    },
+    {
+     "title": "남경주 재판 드라마 틀고 탄원서 낭독…\"쇼를 해라, 변호 대참사\" 직격",
+     "url": "https://www.news1.kr/society/general-society/6378643",
+     "pubDate": "Tue, 08 Dec 2026 05:00:00 +0900"
+    },
+    {
+     "title": "이준, 데뷔 18년 차에 겹경사…드라마·예능에 광고까지 꿰찼다",
+     "url": "https://www.tenasia.co.kr/article/2026120866244",
+     "pubDate": "Tue, 08 Dec 2026 18:32:00 +0900"
+    },
+    {
+     "title": "\"사극 드라마 아닌 영화급\"..'신의 구슬', 시작부터 몰아친 거대 스케일",
+     "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/08/2026120815313822370",
+     "pubDate": "Tue, 08 Dec 2026 15:40:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "[티조챗] 토스트 '알바 영웅' 탄생…\"연예인 광고 필요없어\" \"일머리 감...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890145.html",
+     "pubDate": "Tue, 08 Dec 2026 14:43:00 +0900"
+    },
+    {
+     "title": "미나미 진행·원이 시상…리센느, 'MBC 연예대상' 빛낸다",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6379716",
+     "pubDate": "Tue, 08 Dec 2026 14:25:00 +0900"
+    },
+    {
+     "title": "리센느 원이·미나미 ‘MBC 방송연예대상’ 뜬다",
+     "url": "https://sports.khan.co.kr/article/202612080951003?pt=nv",
+     "pubDate": "Tue, 08 Dec 2026 09:52:00 +0900"
+    },
+    {
+     "title": "리센느 원이, '2026 MBC 연예대상' 시상자 출격",
+     "url": "https://news.tf.co.kr/read/entertain/2398059.htm",
+     "pubDate": "Tue, 08 Dec 2026 09:53:00 +0900"
+    },
+    {
+     "title": "미나미는 MC, 원이는 시상자..'대세' 리센느 'MBC 방송연예대상' 빛낸다",
+     "url": "https://www.starnewskorea.com/broadcast-show/2026/12/08/2026120815505056701",
+     "pubDate": "Tue, 08 Dec 2026 16:29:00 +0900"
+    },
+    {
+     "title": "‘2026 MBC 방송연예대상’ 리센느 미나미 MC 이어 원이 시상자 나선다",
+     "url": "https://isplus.com/article/view/isp202612080120",
+     "pubDate": "Tue, 08 Dec 2026 14:02:00 +0900"
+    },
+    {
+     "title": "리센느 원이, 'MBC 방송연예대상' 시상자 합류…미나미는 MC",
+     "url": "http://www.celuvmedia.com/article.php?aid=1796703445532237006",
+     "pubDate": "Tue, 08 Dec 2026 13:24:00 +0900"
+    },
+    {
+     "title": "리센느 미나미 이어 원이까지…'MBC 방송연예대상' 출격",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/527409",
+     "pubDate": "Tue, 08 Dec 2026 09:05:00 +0900"
+    },
+    {
+     "title": "‘MBC 방송연예대상’ 리센느 미나미 MC 발탁→원이 시상자 출격",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135159978/1",
+     "pubDate": "Tue, 08 Dec 2026 09:09:00 +0900"
+    },
+    {
+     "title": "리센느 원이, '2026 MBC 방송연예대상' 시상자 출격",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612080104",
+     "pubDate": "Tue, 08 Dec 2026 09:06:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "대한민국, OECD 가입 30년만 '경제·혁신' 17위→7위로",
+     "url": "https://www.mt.co.kr/industry/2026/12/08/2026120809245788593",
+     "pubDate": "Tue, 08 Dec 2026 11:00:00 +0900"
+    },
+    {
+     "title": "美, 텍사스 발전사업에 76억弗 요구…정부 \"송금 여부 검토\"(종합)",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900802",
+     "pubDate": "Tue, 08 Dec 2026 17:25:00 +0900"
+    },
+    {
+     "title": "韓 경제·혁신 OECD 17위→공동 7위…30년간 상승폭 1위",
+     "url": "https://www.fnnews.com/news/202612081048204378",
+     "pubDate": "Tue, 08 Dec 2026 11:18:00 +0900"
+    },
+    {
+     "title": "'OECD 가입 30년' 한국, 경제·혁신 역량 17위→7위…상승폭 최대",
+     "url": "https://www.nocutnews.co.kr/news/6618604?utm_source=naver&utm_medium=article&utm_campaign=20261208130848",
+     "pubDate": "Tue, 08 Dec 2026 13:09:00 +0900"
+    },
+    {
+     "title": "추경호 대구시장, SK에 투자 요청…최태원 회장과 경제 간담회",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "pubDate": "Tue, 08 Dec 2026 13:21:00 +0900"
+    },
+    {
+     "title": "오세훈, 中상하이 찾아 '경제외교'…韓 기업 활로 모색",
+     "url": "https://www.yna.co.kr/view/AKR20261208021500004?input=1195m",
+     "pubDate": "Tue, 08 Dec 2026 11:15:00 +0900"
+    },
+    {
+     "title": "서울·상하이, 디지털경제·금융·과학기술 협력 확대…서울 기업 중국...",
+     "url": "https://www.segye.com/newsView/20261208513618?OutUrl=naver",
+     "pubDate": "Tue, 08 Dec 2026 16:00:00 +0900"
+    },
+    {
+     "title": "추경호 대구시장, 최태원 회장과 지역 경제 활성화 방안 논의",
+     "url": "https://www.chosun.com/national/regional/2026/12/08/NR2ARAHZUNGFVG2FRVXB7PIUNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "pubDate": "Tue, 08 Dec 2026 17:44:00 +0900"
+    },
+    {
+     "title": "\"中, 세계 제조업 30% 장악\"…관세 등 급제동시 '경제위기' 경고",
+     "url": "https://view.asiae.co.kr/article/2026120810175089022",
+     "pubDate": "Tue, 08 Dec 2026 11:19:00 +0900"
+    },
+    {
+     "title": "반도체만 웃는 '4% 성장' 착시…내년 경제 5대 변수는?",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02335366645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Tue, 08 Dec 2026 10:30:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "개인택시",
+   "items": [
+    {
+     "title": "2027년 개인택시 양수교육, 언제 신청해야 받을 수 있을까?",
+     "url": "https://blog.naver.com/jjfy1/224501137571",
+     "blogger": "운전면허 행정정보 남부행정사",
+     "bloggerUrl": "https://blog.naver.com/jjfy1",
+     "postdate": "20261202",
+     "summary": "한편 최근 3년 동안 법인택시 운전경력이 365일 이상인 사람은 별도의 2일 경력자 교육 대상이 될 수 있는걸 확인합시다. 7. 이번에도 추첨에서 떨어졌다면 개인택시 양수교육 일정에 맞춰 신청했지만..."
+    },
+    {
+     "title": "개인택시 5일 교육을 수료하고도 1년 넘겨 버렸다면, 40시간을 처음....",
+     "url": "https://blog.naver.com/k-young2024/224502621460",
+     "blogger": "즐거운 인생",
+     "bloggerUrl": "https://blog.naver.com/k-young2024",
+     "postdate": "20261203",
+     "summary": "운수사업법 시행규칙 제19조제9항·제10항, 국토교통부 고시 제2026-660호(2026. 11. 24. 일부개정) ㅤ #개인택시양수교육 #개인택시재교육 #개인택시양도양수 #택시양수교육2일 #개인택시면허 #국토교통부"
+    },
+    {
+     "title": "2027년 1분기 개인택시 양수교육 공고 총정리 (접수 12/7~12/11)",
+     "url": "https://blog.naver.com/koryeo3737/224500939741",
+     "blogger": "고려자동차상사(영업용의 모든것)",
+     "bloggerUrl": "https://blog.naver.com/koryeo3737",
+     "postdate": "20261202",
+     "summary": "함께보면 좋은글 : \" \" #개인택시양수교육 #개인택시면허 #개인택시양수 #택시양수교육 #한국교통안전공단 #교통안전체험교육센터 #상주교통안전체험교육센터 #화성교통안전체험교육센터..."
+    },
+    {
+     "title": "개인택시 매매계약 전 확인해야 할 사항",
+     "url": "https://blog.naver.com/junoswon/224474438859",
+     "blogger": "서울개인택시 매매 전문",
+     "bloggerUrl": "https://blog.naver.com/junoswon",
+     "postdate": "20261207",
+     "summary": "개인택시 매매계약 전 확인해야 할 사항 안녕하세요. 서울 개인택시 매매 전문 한일동성자동차입니다. 개인택시 거래 조건을 상담한 뒤에는 계약서를 작성하게 됩니다. 이때 가격과 잔금 날짜만 확인하고..."
+    },
+    {
+     "title": "로보택시 시대에도 택시면허 유지 추진! 개인택시 면허값은 어떻게 ....",
+     "url": "https://blog.naver.com/number1taxi/224502113736",
+     "blogger": "남바원택시",
+     "bloggerUrl": "https://blog.naver.com/number1taxi",
+     "postdate": "20261203",
+     "summary": "법인택시와 개인택시는 사업 구조가 근본적으로 다릅니다. 법인택시는 회사가 면허와 차량을 보유하고 운전기사를 고용하는 방식이지만, 개인택시는 사업자가 직접 면허를 취득하고 차량을 운행해 소득을..."
+    },
+    {
+     "title": "서울 개인택시 면허 500대 신규 발급…1억 1,300만원 시세 무너질까?",
+     "url": "https://blog.naver.com/number1taxi/224501458637",
+     "blogger": "남바원택시",
+     "bloggerUrl": "https://blog.naver.com/number1taxi",
+     "postdate": "20261202",
+     "summary": "더욱이 기존 법인택시 장기근속자에게 개인택시 신규 면허를 우선 발급한다면 법인택시 운전자가 개인택시로 이동하는 결과가 나타날 수 있습니다. 운행시간이 늘어나지 않는다면 전체 택시 운전자 수는..."
+    },
+    {
+     "title": "2027년 1분기 개인택시 양수교육 총정리｜12월 7일 접수 시작! 달라지....",
+     "url": "https://blog.naver.com/number1taxi/224502104087",
+     "blogger": "남바원택시",
+     "bloggerUrl": "https://blog.naver.com/number1taxi",
+     "postdate": "20261203",
+     "summary": "한국교통안전공단 #교통안전체험교육센터 #택시운전자격증 #개인택시창업 #개인택시면허 #개인택시양도양수 #개인택시시세 #서울개인택시 #인천개인택시 #개인택시정보 #남바원택시 #조덕연"
+    },
+    {
+     "title": "개인택시 양도·양수 절차, 상담부터 운행 준비까지",
+     "url": "https://blog.naver.com/junoswon/224474425961",
+     "blogger": "서울개인택시 매매 전문",
+     "bloggerUrl": "https://blog.naver.com/junoswon",
+     "postdate": "20261202",
+     "summary": "개인택시 양도·양수 절차, 상담부터 운행 준비까지 안녕하세요. 서울 개인택시 매매 전문... 양도자는 면허 취득일과 양도 사유를, 양수자는 운전경력과 택시운전자격, 검사·교육 준비 상황을 확인해야 합니다...."
+    },
+    {
+     "title": "2027년 1분기 개인택시 양수교육 최신공고! 변경사항 총정리",
+     "url": "https://blog.naver.com/bangtaxi/224502398198",
+     "blogger": "인천개인택시매매ㅣ방순만의 타봤수다",
+     "bloggerUrl": "https://blog.naver.com/bangtaxi",
+     "postdate": "20261203",
+     "summary": "개인택시 양수교육 신청자격 ✔️공통적으로 유효한 택시운전자격증 보유 ✔️ 5일 교육 (일반 과정) - 교육 신청일 기준 최근 3년간 1년 이상의 일반택시 운전경력이 있는 사람 - 기존 5일 교육 수료 후..."
+    },
+    {
+     "title": "\"1억이나 주고 택시를 사야 하나\" 개인택시 vs 법인택시 수입",
+     "url": "https://blog.naver.com/jinii_1000/224506337842",
+     "blogger": "돈 되는 생활 경제",
+     "bloggerUrl": "https://blog.naver.com/jinii_1000",
+     "postdate": "20261207",
+     "summary": "구분 개인택시 법인택시 근무 형태 개인사업자 근로자 초기 투자비 면허·차량 구입비 별도 차량 구입 불필요 수입 매출에서 비용 차감 급여·성과급 근무시간 자율적 조절 회사 근무 일정 차량 유지비..."
+    }
+   ]
+  },
+  {
+   "query": "정년",
+   "items": [
+    {
+     "title": "65세 정년연장 언제? 법안 주요 내용 총정리",
+     "url": "https://blog.naver.com/hitpoint123/224501695093",
+     "blogger": "아주 작은 소식",
+     "bloggerUrl": "https://blog.naver.com/hitpoint123",
+     "postdate": "20261202",
+     "summary": "더불어민주당 정년연장 특별위원회가 노사 합의 불발 끝에 2026년 12월 2일 활동을 종료하고, 12월 3일 자체 정년연장 법안을 발의하기로 했습니다. 이번 법안은 2037년까지 법정 정년을 65세로 단계적..."
+    },
+    {
+     "title": "정년연장 시행시기 언제? 65세 정년연장 정부안 내용·출생연도별 적....",
+     "url": "https://blog.naver.com/whwlsgml21/224494091804",
+     "blogger": "똔똔의 경제",
+     "bloggerUrl": "https://blog.naver.com/whwlsgml21",
+     "postdate": "20261127",
+     "summary": "정년연장 시행시기는 언제일까요? 2026년 11월 27일 기준 65세 정년연장 논의 내용과 단계별 시행시기, 출생연도별 예상 적용 대상, 공무원·공무직 정년연장 여부까지 정리했습니다. 현재 더불어민주당..."
+    },
+    {
+     "title": "정년연장 시행시기 확정 전, 68~73년생 정년 직접 세는 법",
+     "url": "https://blog.naver.com/kims89_/224502387153",
+     "blogger": "정보냠냠",
+     "bloggerUrl": "https://blog.naver.com/kims89_",
+     "postdate": "20261203",
+     "summary": "정년연장 시행시기는 12월 3일 발의된 것으로 보도된 고령자고용법 개정안 기준 2028년 재고용 의무, 2029년 법정 정년 61세, 2037년... 사진: Juwon Photo / Wikimedia Commons "
+    },
+    {
+     "title": "정년연장 시행시기, 2037년 65세 법안으로 확정될까 — 정부안 정리",
+     "url": "https://blog.naver.com/msj42789/224503198447",
+     "blogger": "msj42789님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/msj42789",
+     "postdate": "20261203",
+     "summary": "정년연장이라고 하면 많은 분들이 '내년부터 바로 65세로 올라간다'고... 벌써 정년이 연장된 것처럼 말씀하시는 분들이 많았어요. 하지만 지금 상황은 그렇지 않아요. 정년연장은 아직 법으로 확정되지 않았고..."
+    },
+    {
+     "title": "정년연장 65세 추진배경과 현황, 시행 시기 및 출생연도별 적용 전망",
+     "url": "https://blog.naver.com/mikydac/224504610017",
+     "blogger": "마음부자 미키",
+     "bloggerUrl": "https://blog.naver.com/mikydac",
+     "postdate": "20261206",
+     "summary": "최근 정년연장 65세 관련 소식이 전해지면서 직장인들의 관심이 높아지고 있습니다. 2026년 12월 5일 기준으로 65세 정년연장 법안이 발의됐지만, 현재 법정 정년 기준은 여전히 60세 이상입니다. 이번..."
+    },
+    {
+     "title": "정년연장 65세 시행시기, 출생연도별 적용 대상과 예상 일정",
+     "url": "https://blog.naver.com/m_master2491/224502133456",
+     "blogger": "자산건축가 박정우 소장",
+     "bloggerUrl": "https://blog.naver.com/m_master2491",
+     "postdate": "20261206",
+     "summary": "퇴직까지 얼마 남지 않은 직장인이라면 최근 정년연장 소식에 관심이 많으실 텐데요. 법정 정년을 60세에서 65세로 높이는 입법 논의가 이어지고 있습니다. 정년연장 방안으로는 2029년부터 단계적으로..."
+    },
+    {
+     "title": "직업군인도 정년 65세 될까? 일반 직장인과 다른 계급정년",
+     "url": "https://blog.naver.com/millennialhubbie/224502757009",
+     "blogger": "따뜻한 경제 이야기",
+     "bloggerUrl": "https://blog.naver.com/millennialhubbie",
+     "postdate": "20261203",
+     "summary": "더불어민주당 정년연장특별위원회가 12월 3일 오후 고령자고용법 개정안을 발의할 예정임. 법정 정년을 2029년 61세로 올린 뒤... 군인 정년은 군인사법 제8조에서 따로 정하고 있어서임. 군인 정년은..."
+    },
+    {
+     "title": "65세 정년 추진 핵심 총정리: 단계적 정년 연장 시행 시기부터 국민....",
+     "url": "https://blog.naver.com/lose2050/224502144428",
+     "blogger": "40대 주부의 꿀팁",
+     "bloggerUrl": "https://blog.naver.com/lose2050",
+     "postdate": "20261203",
+     "summary": "현행 만 60세인 법정 정년을 2037년까지 만 65세로 단계적 연장하는... 단계적 정년 연장 로드맵과 출생연도별 적용 기준부터 국민연금... 단계적 정년 연장 시행 로드맵 이번 법안의 핵심은 급격한 정년..."
+    },
+    {
+     "title": "정년연장 1973년생 적용될까? 65세 정년연장 시행 시기와 국민연금 총....",
+     "url": "https://blog.naver.com/sb47sd/224502726865",
+     "blogger": "구미베어93 블로그",
+     "bloggerUrl": "https://blog.naver.com/sb47sd",
+     "postdate": "20261203",
+     "summary": "법정 정년을 현행 만 60세에서 만 65세로 단계적으로 연장하는 입법이... 정년연장특별위원회는 노사 합의가 불발되자 자체 중재안을 확정하고 12월 3일 법안을 발의하기로 했습니다. 이번 정년연장..."
+    },
+    {
+     "title": "“65세 정년연장 확정 아니었다?” 정년연장법에 정부가 선 그은 이....",
+     "url": "https://blog.naver.com/thrudwo1223/224503819291",
+     "blogger": "✅바른세무회계 소경재세무사✅",
+     "bloggerUrl": "https://blog.naver.com/thrudwo1223",
+     "postdate": "20261204",
+     "summary": "65세 정년연장, 내년부터 시행되는 걸까? 최근 직장인들 사이에서 가장 관심이 큰 노동정책 중 하나가 바로 65세 정년연장입니다. 현재 법정 정년은 60세 이상으로 정하도록 규정돼 있습니다. 그런데 국민연금..."
+    }
+   ]
+  },
+  {
+   "query": "파산",
+   "items": [
+    {
+     "title": "개인파산 신청부터 면책결정까지전체 절차와 소요 기간",
+     "url": "https://blog.naver.com/parksch0128/224502760387",
+     "blogger": "개인회생파산119",
+     "bloggerUrl": "https://blog.naver.com/parksch0128",
+     "postdate": "20261203",
+     "summary": "개인파산 신청부터 면책결정까지전체 절차와 소요 기간 감당하기 힘든... 개인파산 및 면책입니다. 하지만 제도가 생소하고 절차가 복잡해 보여서 시작조차 망설이는 분들이 매우 많습니다. 오늘은 개인파산..."
+    },
+    {
+     "title": "대구 법인파산, 폐업신고만 하면 회사 채무도 정리될까?",
+     "url": "https://blog.naver.com/gunbam34/224499890977",
+     "blogger": "새길",
+     "bloggerUrl": "https://blog.naver.com/gunbam34",
+     "postdate": "20261204",
+     "summary": "법인 폐업과 법인파산의 차이, 대표자 연대보증 및 채무 정리 방법 안녕하세요. 대구 개인회생·개인파산·법인파산 관련 법률정보를 전해드리는 새길 법률연구소입니다. 경기침체와 매출 감소, 인건비 상승..."
+    },
+    {
+     "title": "빚을 갚기 어려운 상황이라면? 개인파산 Q&A 핵심 가이드",
+     "url": "https://blog.naver.com/hongeulpyo_lawoffice/224504081390",
+     "blogger": "부산개인회생·파산 전문 법무사홍을표사무소",
+     "bloggerUrl": "https://blog.naver.com/hongeulpyo_lawoffice",
+     "postdate": "20261204",
+     "summary": "개인파산 및 면책을 고려해 볼 수 있습니다. 개인파산은 단순히 빚을 탕감받는 것 이상의 의미를... 오늘은 개인파산을 준비하시는 분들이 가장 궁금해하는 핵심 질문 4가지를 정리해 드립니다. Q. 소득이..."
+    },
+    {
+     "title": "개인파산 신청 후 진행과정, 통장·급여 압류 범위 등 정리",
+     "url": "https://blog.naver.com/archimall/224495903762",
+     "blogger": "WHY DAILY",
+     "bloggerUrl": "https://blog.naver.com/archimall",
+     "postdate": "20261128",
+     "summary": "지난 6,7편에서 대법원 전자소송을 통해 나홀로 파산·면책... 오늘은 파산신청 접수 후 면책 확정까지 진행 타임라인과 진행 과정 중... 파산신청 접수 후 최종 면책까지 5단계 진행 타임라인 전자소송으로..."
+    },
+    {
+     "title": "개인파산 신청했는데 갑자기 취업했다면? 월급 200만원 생기면 면책 ....",
+     "url": "https://blog.naver.com/ssangrim2/224504764922",
+     "blogger": "크레딧크루",
+     "bloggerUrl": "https://blog.naver.com/ssangrim2",
+     "postdate": "20261205",
+     "summary": "개인파산을 신청할 당시에는 직장이 없었습니다. 몇 년 동안 빚을 갚지 못했고 생활비조차 부족해 법원에 파산·면책을 신청했습니다.... 이제 개인파산을 취소해야 할까요? 취업했다는 사실을 알리면 면책이..."
+    },
+    {
+     "title": "개인파산신청자격과 신청 방법, 법원에 내는 서류까지 정리",
+     "url": "https://blog.naver.com/10thousandwater/224503892059",
+     "blogger": "덕수의 사생활",
+     "bloggerUrl": "https://blog.naver.com/10thousandwater",
+     "postdate": "20261204",
+     "summary": "소득이 조금 있어도 개인파산을 신청할 수 있을까요? 개인이 부담하는... 법원은 파산을 선고할지와 남은 빚에 대한 책임을 면제할지를 각각 심사합니다. 2026년 12월 3일 한국시간 기준으로 개인파산신청자격과..."
+    },
+    {
+     "title": "의정부 법인파산 전문변호사 법인파산 신청 필요한 경우",
+     "url": "https://blog.naver.com/choishin1999/224500730532",
+     "blogger": "★부부합동법률사무소 최신★ 최미라,신문석변호사",
+     "bloggerUrl": "https://blog.naver.com/choishin1999",
+     "postdate": "20261202",
+     "summary": "의정부지방법원 법인파산관재인으로 10년 이상 법인 파산 관재업무를 했다. 고로 나는 경기북부 관할의 파산회사의 관재업무를 오래 수행한, 도산법은 꽤 아는 의정부의 법인파산전문변호사다. 요즘..."
+    },
+    {
+     "title": "개인파산 신청방법과 자격조건, 면책 절차와 주의사항까지 정리",
+     "url": "https://blog.naver.com/reviewer1yuna/224501692450",
+     "blogger": "가성비알리미",
+     "bloggerUrl": "https://blog.naver.com/reviewer1yuna",
+     "postdate": "20261202",
+     "summary": "개인파산 신청방법과 조건 개인파산 신청방법과 조건 감당하기 어려운 채무가 쌓여 정상적인 생활과... 개인파산입니다. 개인파산은 소득이나 재산으로 빚을 갚기 어려운 지급불능 상태의 채무자가 법원의..."
+    },
+    {
+     "title": "개인파산 신청자격, 빚 1억이면 다 받아줄까?",
+     "url": "https://blog.naver.com/momrich40/224492898604",
+     "blogger": "croissance",
+     "bloggerUrl": "https://blog.naver.com/momrich40",
+     "postdate": "20261130",
+     "summary": "빚이 1억원을 넘으면 개인파산을 신청할 수 있을까요? 개인파산 신청자격에는 빚이 얼마인지 따지는... 결론: 개인파산은 빚 액수가 아니라 지급불능 상태인지로 판단해요 구분: 파산신청 기각과..."
+    },
+    {
+     "title": "개인파산 보정명령 대응 방법: 기각 피하는 소명자료 작성법",
+     "url": "https://blog.naver.com/parksch0128/224506966091",
+     "blogger": "개인회생파산119",
+     "bloggerUrl": "https://blog.naver.com/parksch0128",
+     "postdate": "20261207",
+     "summary": "개인파산 보정명령 대응 방법: 기각 피하는 소명자료 작성법 개인파산 신청서를 접수한 뒤... 개인파산 보정명령이란 무엇인가요? 보정명령은 제출된 서류만으로는 채무자의 지급불능 상태나 재산 내역을..."
+    }
+   ]
+  }
  ]
 }
