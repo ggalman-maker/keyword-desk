@@ -1,0 +1,927 @@
+{
+ "date": "2026-12-09",
+ "collectedAt": "2026-12-09T10:36+09:00",
+ "errors": [],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "싼타페",
+   "traffic": "200+",
+   "pubDate": "Tue, 8 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "현대차, 더 뉴 싼타페 디자인 최초 공개 | 뉴스 | 현대자동차그룹",
+     "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal",
+     "source": "Hyundai Motor Group"
+    },
+    {
+     "title": "사진 보자마자 \"와!\" 감탄…확 달라진 싼타페에 주가도 들썩",
+     "url": "https://www.hankyung.com/article/2026120983536",
+     "source": "한국경제"
+    },
+    {
+     "title": "현대자동차, 더 뉴 싼타페 페이스리프트(MX5 PE) 디자인 최초 공개 - H-엣지 라이팅 강조 디자인, 플레오스 커넥트 적용 및 XRT 트림",
+     "url": "https://blog.naver.com/PostView.naver?blogId=racer_r1&logNo=224509461897&redirect=Dlog",
+     "source": "Naver Blog"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "국시원",
+   "traffic": "1000+",
+   "pubDate": "Tue, 8 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "보건의료인국가시험원, 시험 현장 점검…전파탐지기 등 운영",
+     "url": "https://www.yna.co.kr/view/AKR20261208134900530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'부정행위 꼼짝마'…국시원, 국가시험 현장 점검 실시",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900553",
+     "source": "뉴시스"
+    },
+    {
+     "title": "한지아 의원, 보건의료 국가시험 공정성 강화법 대표발의",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=809101",
+     "source": "일간투데이"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "교수",
+   "traffic": "200+",
+   "pubDate": "Tue, 8 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
+     "url": "https://www.khan.co.kr/article/202612071106001",
+     "source": "경향신문"
+    },
+    {
+     "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
+     "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[송신용의 세종속살이] 돌아온 靑, ‘무치지치’ 끊어낼 공간으로",
+     "url": "https://www.dt.co.kr/article/12099596",
+     "source": "www.dt.co.kr"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "위원장",
+   "traffic": "100+",
+   "pubDate": "Tue, 8 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "K-자본시장특별위원회",
+     "url": "https://www.newsis.com/view/NISI20261208_0021559903",
+     "source": "뉴시스"
+    },
+    {
+     "title": "민주당, 일반주주 권익 강화…주총 제도 손질",
+     "url": "https://www.kyeonggi.com/article/20261208580522",
+     "source": "경기일보"
+    },
+    {
+     "title": "與 자본시장특위 \"내년 주총 시즌 전 개혁 법안 처리\"",
+     "url": "https://www.yna.co.kr/view/AKR20261208071600001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "렛츠런파크 영천",
+   "traffic": "100+",
+   "pubDate": "Tue, 8 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "‘말 산업 1번지’ 고삐 당기는 지자체들",
+     "url": "https://go.seoul.co.kr/news/newsView.php?id=20261209019004",
+     "source": "서울Pn"
+    },
+    {
+     "title": "경마공원 넘어 말산업 중심지로…영천, 마사회 유치 총력",
+     "url": "https://www.koreadaily.com/article/20261207070657642",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "전북대·남원시, 전북권 말산업 발전 위해 맞손",
+     "url": "https://m.gkg.co.kr/a.html?uid=197043",
+     "source": "전북금강일보"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "메이저 리그 사커",
+   "traffic": "100+",
+   "pubDate": "Tue, 8 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "'이제야 제대로 된 감독 만나나 했더니' 美언론 \"압박+활동량 부족한 손흥민, 새로 부임한 낭시 감독과 안맞을 수 있어\" 충격 분석→새로운 스타 영입 제기+재계약 협상도 지지 부진",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/09/MZRTONZTMJRGKZBZHEYGIOJYGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "충격 \"손흥민과 동행 글쎄\" 흥부 듀오 '해체 위기' 있었다! LAFC, 부앙가 이적 타진... \"재계약 후회했나\" 美 보도",
+     "url": "https://www.mt.co.kr/sports/2026/12/08/2026120815245179726",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'손흥민, 이제 MLS에서도 안 통하나' 763명 중 756위 굴욕→\"리그 속도 못 따라가는 노쇠한 선수\" 혹평... 새 감독 전술 적응에도 '물음표'",
+     "url": "https://www.koreadaily.com/article/20261207201214057",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "청송군",
+   "traffic": "200+",
+   "pubDate": "Tue, 8 Dec 2026 15:20:00 -0800",
+   "news": []
+  },
+  {
+   "rank": 8,
+   "keyword": "아성다이소",
+   "traffic": "500+",
+   "pubDate": "Tue, 8 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "160만개 팔린 다이소 '대란템'의 정체…올해 가장 많이 팔린 화장품",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60526",
+     "source": "주간조선"
+    },
+    {
+     "title": "재입고 기다려 산 것만 129만건…다이소몰서 뭐가 잘 팔렸나",
+     "url": "https://www.donga.com/news/Economy/article/all/20261208/135163941/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "“1인당 2개 제한” 돈 있어도 못 산다더니...다이소서 올해 가장 많이 팔린 ‘5000원 대란템’",
+     "url": "https://www.sedaily.com/article/20124275",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "5세대 이동 통신",
+   "traffic": "100+",
+   "pubDate": "Tue, 8 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
+     "url": "https://zdnet.co.kr/view/?no=20261208152554",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "통신서비스 | 5G SA 전국망 상용화, 2027년 성장은 AI 데이터센터와 보안이 관건",
+     "url": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261208165534197ww",
+     "source": "네이버 프리미엄콘텐츠"
+    },
+    {
+     "title": "LG유플러스 5G 슬라이싱, 경기장 넘어 산업 현장으로···기업용 시장 안착 과제",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750246",
+     "source": "폴리뉴스 Polinews"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "러블리즈",
+   "traffic": "500+",
+   "pubDate": "Tue, 8 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "결혼 발표 러블리즈 진, 갑자기 사과 \"비하 의도 없어\"",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901079",
+     "source": "뉴시스"
+    },
+    {
+     "title": "러블리즈 진, 결혼 발표 나흘 만에 사과…카리나 언급 때문?",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120819475972384",
+     "source": "머니투데이"
+    },
+    {
+     "title": "러블리즈 진, 결혼 발표 4일 만에 갑자기 사과문…카리나 언급 논란 의식",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6380463",
+     "source": "뉴스1"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
+    "url": "https://www.yna.co.kr/view/AKR20261209060400005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 10:24:50 +0900"
+   },
+   {
+    "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
+    "url": "https://www.yna.co.kr/view/AKR20261209056100017",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 10:10:07 +0900"
+   },
+   {
+    "title": "티빙 KBO 중계 3년…경기당 평균 이용자 42% 증가",
+    "url": "https://www.yna.co.kr/view/AKR20261209054200007",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 09:55:52 +0900"
+   },
+   {
+    "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
+    "url": "https://www.yna.co.kr/view/AKR20261209052400371",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 09:53:07 +0900"
+   },
+   {
+    "title": "[방송소식] 김윤석·김선호 주연 tvN '의원님이 보우하사' 1월 첫선",
+    "url": "https://www.yna.co.kr/view/AKR20261209050700005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 09:50:57 +0900"
+   },
+   {
+    "title": "송강호·이민호, 산골 촌부 형제로 호흡…영화 '허깨비' 주연",
+    "url": "https://www.yna.co.kr/view/AKR20261209049000005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 09:46:37 +0900"
+   },
+   {
+    "title": "횡성여성영화제 10일 개막…여성의 삶과 인권 조명",
+    "url": "https://www.yna.co.kr/view/AKR20261209043800062",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 09:30:29 +0900"
+   },
+   {
+    "title": "'파괴지황'에 이도현·전소니 출연…내년 방송",
+    "url": "https://www.yna.co.kr/view/AKR20261209032200005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 08:53:14 +0900"
+   },
+   {
+    "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
+    "url": "https://www.yna.co.kr/view/AKR20261208143400005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 08:00:00 +0900"
+   },
+   {
+    "title": "[우리품의 아프리카인](64) 15세에 홀로 한국 온 이집트 소녀 자나",
+    "url": "https://www.yna.co.kr/view/AKR20261204099600898",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 9 Dec 2026 07:00:05 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "[마켓뷰] 美 FOMC 발표 앞둔 코스피…추가 상승? vs 차익실현? - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUXhBLUp1NmItWGtuNHM1OVAtS2RmWk91dFdUVlhnZHRRNFVaQTlZT2dRTF9WaDZ6TVdZOUp0bS15VWx2X0VqWW1FcXNaQWxJN19nRFNsdkVaNnPSAWBBVV95cUxPdmkzckpGYk1fZEEwVDE0eUNPR2E0UUhlMVZTRnRmNjI2U3VPMFA3UnZxekZxZXhYMmR4TGE4SDYzRjhMOTdkZ19DUXQ3Ul9SUXphRllmS1lOYnZISjl1WHY?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 08 Dec 2026 23:04:57 GMT"
+    },
+    {
+     "title": "코스피, 1%대 하락 출발…코스닥도 1%대 약세 - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Nl9jcFZYT2FtWHNSVTlMSldBYXRla0lyU0NVa3NwVXZ5SVNaeEFKc0JoM1lKT1F1MGxYbDNwZEoxT1VSN1VneTJjajBTaTZTOFRvcFduZGZwc0k?oc=5",
+     "source": "KBS 뉴스",
+     "pubDate": "Wed, 09 Dec 2026 00:34:00 GMT"
+    },
+    {
+     "title": "코스피, FOMC 경계감에 1.6% 내린 5200선 출발…삼전·닉스 동반 약세 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rVlFlQ0kxVFVsYmdIX1psTlVZcno5Nm1LLUVadHkxMXdHTTNZMksxckVJc2NxU09oZXp4OUJ5NFdvcjFlek9PWXpHcnRqYy0xa3c?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Wed, 09 Dec 2026 00:27:27 GMT"
+    },
+    {
+     "title": "[속보] 코스피, 1.63% 내린 5,241.31 개장 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VYnd2a0VWaWxwaU5taDhxbXRCU3ZjYkhZckRJdHktR1ZuY3pnYVVyV3FQS1Y4aFhxVlhLYXdBLWlEWGs3NjVpRno5TFdHWHExUGdPRW9YYWVfbnQzTzFjYjhfMDlJRzA?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Wed, 09 Dec 2026 00:11:00 GMT"
+    },
+    {
+     "title": "미 연준 금리 결정 앞둔 코스피, 1%대 하락 출발‥코스닥 동반 하락 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94UjR1NUJKVE0wR2VRa1g2YUZieTdOR2tZclRzSmxxTGsyNmlqaERhbkxybmJTYUVDU3pYY2JNYTBXZ2d4VVNlcnNPa3IySzY5V0kzOHp4NVg0eHU3MGpKRzlYZjBIWjBuSjRFVVRScHNBaktu0gF0QVVfeXFMTzV6aFVhWTdmUkhMdGJTRnhqNG01bnNXNmRoYkFPUy0tM0UxUndtUWtVc29CWUNHVzd3OEhfUy1KS19sTktUcVZYN1Z0dlhFODM4eVNoa0dmUWJINTFXdTBxQ2l0c2pUYXU0OEJNeW5zdmpsczQ?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Wed, 09 Dec 2026 00:14:33 GMT"
+    },
+    {
+     "title": "코스피 반등에도 외국인 매도 계속...오늘 증시는? - YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WZGJkRDRvekhOM24xMzdlcnBhVDN2YUJjZUIzZ1ZVTnZEbkRnYWJVTUVhVGVzMWhSX3M0MllIZ0lCRGprUE5oYlhCdUEwZkRfS1hQQ0VpYzJwRWdfVlE?oc=5",
+     "source": "YTN",
+     "pubDate": "Wed, 09 Dec 2026 00:08:00 GMT"
+    },
+    {
+     "title": "JP모건, 코스피 목표치 42% ‘하향 조정’...\"변동성·투자자 심리 부담\" - JTBC",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MVJxLUZnTWszSjdjR3hLUHFmelVhNjhEUTZqRVBGQ05IeEJMRjVTSzNwcTNOb2haeFFjSGdPZzJzQjZWbFZWVTU5ZV9QckFaYVRFNw?oc=5",
+     "source": "JTBC",
+     "pubDate": "Wed, 09 Dec 2026 00:40:00 GMT"
+    },
+    {
+     "title": "[증시-마감] 외국인 1조원 '팔자'에도 코스피 2% 반등…코스닥도 3%↑ - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41U3BHSkRoQ3ZlYmx3SmxabkFpb3F6OXFoVi1YbGx1SjhaUTZadHQwMHhzZXhCdlo1S3FrRF9BeW5CS251YWI3ZXptTnJtMl9EcC1sV3ZCa1JhM0tkSjRabU9lNE5vVk82NW81SUczbjY?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Tue, 08 Dec 2026 06:58:59 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "1%대 약세 출발한 증시...FOMC 앞두고 관망 심리 - YTN",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51SU11SzRZQ2lucFBvUHBOU1pWTml6Q0ItS3B3RkFyWmlpSHFsWk12dzlHUFFXQWtzbTIydlRCLWFpSkJFTVg2ZVZkeW9TcUZEd0RMQXhfNHBKcWM4VTJpUll2amZpRVpOZ2hVSU11QQ?oc=5",
+     "source": "YTN",
+     "pubDate": "Wed, 09 Dec 2026 00:41:00 GMT"
+    },
+    {
+     "title": "출발증시 1부 - 한국경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWEl1a3hValc1a2lGb3RJZG9Zd0ZnZnZzdURwVGxodFVCLUk5WmZtQnpDeE9sZ0tpazNhRGI3REtyTjhsTGNFMlN4cmFOeDlaY0sxMXAwTDJ2MDBIQlhkVjBVVUhwckRtTHVvTldISnY1UkhnQ2c0WUlJOVVVRDQ4aGZVQmpOSmp5TTZzTFg5Z1NqLVRDdjhQeTM4OWVmYjhaQ1RJ?oc=5",
+     "source": "한국경제TV",
+     "pubDate": "Tue, 08 Dec 2026 23:56:55 GMT"
+    },
+    {
+     "title": "[AI MY 뉴스] 9일 중국증시 '정책 기대감·기술주 반등, 연말 랠리 시동걸까' - 뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tYzU0Y21SbkhUM0I2UWdvUF9ocWt5VnFQbnVaQkpFSmpPbHl5b0NYUzFpaFZFdDhPNEdVdmMtTVhtSl9jNEJjV3Y0elNNYkY3R3FhMUMyc1hXWkhS?oc=5",
+     "source": "뉴스핌",
+     "pubDate": "Tue, 08 Dec 2026 23:25:00 GMT"
+    },
+    {
+     "title": "오늘의 증시 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGOWtaTjl6eDV0Yk9qbXVWOXZwWXUwTUV1Z0VJeFJVZEpNNDdXbUlpUXdYMGloQTdrbHVWbDVxUjBmQ2Vocm5rUW9mWFlHOGRuQXB5UGhVQ0Z0NTlKYk5Xc1Ntcl9xTU5fWVgwVFlqWi02OXFVMlUw0gF3QVVfeXFMTXQ4WHhkQl8za2psMjhiTV94cTBiRWJuZVRqLXB0MFhUMFlFemlNZ1NpMVk4ZF9XSV9ya0l2cjV6MERqdmJHb0xjcXRNQV9lek1udkVQMW9xTUN1V0g5MWE0Y2dVMDBpRHQzU3hhVWNialNDVGdwMmc?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Wed, 09 Dec 2026 00:42:44 GMT"
+    },
+    {
+     "title": "증시 변동성 확대에…증권플러스 신규 가입자 94% 급증 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12Y2RDOHJsOGduOUhlSnQzaXU4QkloU0c5RUFMTzY0M3FzRmNnbWhxSmQ4c1Y1bXFNdF8zNXRTREVVaEVpclhjbE9PeGZ5M3R6SmM3MkRTbmpRV1HSAWBBVV95cUxQNWpWNjI4T1ZoMmktM3k4UFVsSWpETjc3V2JvUmlMdVViUWtCZExjazFydjBRbElZWUR5WUNlLUNnREJTdkRScnJ3RXJVSDYyWm16dV9GcUFGNy1ZdlpfbEY?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Wed, 09 Dec 2026 00:38:56 GMT"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시, 기술주 강세에 사흘만에 반등 마감 - 연합뉴스 한민족센터",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUzJnb1ZWa0hlcXNmbmZDcmU1S0ltQndHbElZc3dpVnZiSEt6a3Y0UUF2OXZmQjA3eHRJdnVSM0tyRTAzaGtIV09ZR3JTVUFTeFlNcGVRdGxhRGs1NHJRVDJZNUZ4M2x5VHplMTVxMUdFTFps?oc=5",
+     "source": "연합뉴스 한민족센터",
+     "pubDate": "Tue, 08 Dec 2026 22:53:07 GMT"
+    },
+    {
+     "title": "[뉴욕증시] 반도체 비껴간 기술주 매수세…3대 지수 동반 강세 마감 | - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13UThjWVlHR0tNSmhuYWNSd2x6TFNsQ0NFZkFMTnVFT1VwVjUyU3p6b2V6LWtMNlUxR1lsSm1xWUJHQXdtMmlhRy0zcG5kSC1Fci1XclBlSU1LRDVXMFYwb1BhN0l3dXpVUkUwbTNuOVp4Rzcx?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Tue, 08 Dec 2026 21:43:30 GMT"
+    },
+    {
+     "title": "[글로벌증시] 기술주 반등에 뉴욕증시 3대 지수 일제 상승 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaWl0STBMZVFsakgyM0FmQmxPelRib1F2U2JYMmkyX3FIeWFhY19UeGFISTEyMWFNakZ6YnlZQU9oaVVib1hDbnA4NG5URTFLdmp2cllCeVRlZkZJcWMzM3VwNFhSdzA?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Tue, 08 Dec 2026 21:52:00 GMT"
+    }
+   ]
+  },
+  {
+   "query": "환율",
+   "items": [
+    {
+     "title": "원·달러 환율, 0.2원 내린 1320원 - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdG5qd2tEWDd4VzhFQ2NwcHpxZm0wZ3ppdWVyMHE1cTJmQ3VMbEY1RTlKZmNPTUxjRDkwVjlCb1dBQzRSdUJ2cnZEYXJvMlVHOTdyb3NKV2x0aHRrYlR5bThqclJlbnhHcWdESFNKV3d5UUFzVnJzaUhtMWZaZTVSNXMxdWQ1UdIBmgFBVV95cUxOa1NsZ2xKMGdia2JiT2FtZ1VUY3gwZzlGX2J5SUxRRkZ3X1pVNFk1YVlueEE1eTdMNmZZOUxiVnpBVU9ZdnZ0YzJVVUJfUXhNb0NQcHNHYnU2aFlCZHhFU2FkYmxGNzVkckF5ODNnVlhNU0tjcEoyUUVibHNzRzBMSFN4cDZqVTM1SjRPWEdYVXdaa2x6aVVFSl9R?oc=5",
+     "source": "Chosunbiz",
+     "pubDate": "Wed, 09 Dec 2026 00:26:00 GMT"
+    },
+    {
+     "title": "[표] LME 비철금속 및 환율 동향(12월 8일) - 철강금속신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aTkliNkJBY1dBeloyWlhJY21TNExQNFJwZG1OTnNrdFdWTi1jUXQ5b0o0YnpqVWI3U18xM0kzaTRHa21fVjFIa21Tdkl4RFdpemltQ3dPYmNvUE1mUEhSUGRaNnVDMjFuYkE?oc=5",
+     "source": "철강금속신문",
+     "pubDate": "Wed, 09 Dec 2026 00:46:23 GMT"
+    },
+    {
+     "title": "IBK증권 \"환율 하락에도 관광객 증가…호텔 실적 성장 전망\" - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oam9MTk11RW5QWE0teF9qMEE0SmJXS0tjLWpONjY4Y2JxeWZCYUFYMHk1SzRuNFRsME1BRnhSUHVnM1daU3ZRUWVOMlJKSmdHWWc?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Tue, 08 Dec 2026 23:35:44 GMT"
+    },
+    {
+     "title": "환율, 1320원대로 반등…美 FOMC 앞두고 경계감 확대 - 뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnLUE1bXAwLVJ5enFtRkNTUG1iNlAxekpwXzgtMUNxTENldXJ5NEtpRG5UNmlRTWRZSEViRjFWYWdzTk5yamNjVmhWOExzclFHYnNuUENSRElUUEQ4d1E?oc=5",
+     "source": "뉴스투데이",
+     "pubDate": "Wed, 09 Dec 2026 00:37:00 GMT"
+    },
+    {
+     "title": "원·달러 환율, 1319.0원…달러, 美 FOMC 경계 속 강보합 - 조세일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlT3NrZ2M1eFBqRnhDNms2R3JCTFdrMGtRYjhDY1V5b19QdGVORThwX1ZkUXJwWXl3dm45TDFfQkpnaHhaMXNfYW5KT2pva1hJVGhmTFIySVFCOTcyaWlJ?oc=5",
+     "source": "조세일보",
+     "pubDate": "Tue, 08 Dec 2026 22:56:21 GMT"
+    },
+    {
+     "title": "달러·원 환율, FOMC 경계감 속 1320원대 출발…\"외인 투심 위축\" - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15eF9CVjRzVkN1VzhjanVUaGFlX1VsLVFQajlfVDNJZEV4R2ZfUFJQVkN0dFdaWmxUbUZzblRNWmFpS0VwM1dQUk92ZFN1OHBJRFFKS0NXYVFwTFE?oc=5",
+     "source": "뉴스1",
+     "pubDate": "Wed, 09 Dec 2026 00:23:34 GMT"
+    },
+    {
+     "title": "‘1200원대’ 환율 다시 볼 수 있을까···반도체 덕에 강해진 원화 - 경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWUjJlb2xCZVZBc1JTMWVVeEVtZFFVMW9zMUEwQXhJREpLaU50b1BwSm5kQWwycXoxSXhSQjdHM1RxV3FoUmpZTlFZa0RBQTJUaFdwQmREOEg4QQ?oc=5",
+     "source": "경향신문",
+     "pubDate": "Tue, 08 Dec 2026 08:19:00 GMT"
+    },
+    {
+     "title": "달러·원 환율, FOMC 경계감 속 1320.5원 소폭 상승 출발 - https://www.2news.co.kr/",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sb2ZWbFdFUUp0ZU5QeHdPTnFlYi1sdThRN1NYeER2VzNtZGY5Nlk0a2NUamxYbVhNU1o3b0l2Wk1TbU15TjVnc19ON005cTVFQUxxR3hUeGFuQnI1a09ZRGNyMHprSzdq?oc=5",
+     "source": "https://www.2news.co.kr/",
+     "pubDate": "Wed, 09 Dec 2026 00:29:00 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-09T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "'문화가 있는 날' 매주 하니…참여자 57% \"더 자주 이용\"",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901311",
+     "pubDate": "Wed, 09 Dec 2026 09:29:00 +0900"
+    },
+    {
+     "title": "송강호·이민호, 산골 촌부 형제로 호흡…영화 '허깨비' 주연",
+     "url": "https://www.yna.co.kr/view/AKR20261209049000005?input=1195m",
+     "pubDate": "Wed, 09 Dec 2026 09:46:00 +0900"
+    },
+    {
+     "title": "만화와 영화 넘나든 거장…'다크나이트 리턴즈' 프랭크 밀러 별세",
+     "url": "https://www.mt.co.kr/world/2026/12/09/2026120908402679576",
+     "pubDate": "Wed, 09 Dec 2026 08:57:00 +0900"
+    },
+    {
+     "title": "이민호, 송강호 동생된다…영화 '허깨비' 캐스팅 확정",
+     "url": "https://star.ytn.co.kr/_sn/0117_202612090954328116",
+     "pubDate": "Wed, 09 Dec 2026 09:54:00 +0900"
+    },
+    {
+     "title": "이민호, 송강호 동생 된다…영화 ‘허깨비’ 출연 확정",
+     "url": "https://sports.donga.com/ent/article/all/20261209/135166615/1",
+     "pubDate": "Wed, 09 Dec 2026 08:50:00 +0900"
+    },
+    {
+     "title": "쿠팡, 경북도와 문화격차 해소 '맞손'…뮤지컬·영화 관람 지원",
+     "url": "https://www.news1.kr/industry/distribution/6380604",
+     "pubDate": "Wed, 09 Dec 2026 09:03:00 +0900"
+    },
+    {
+     "title": "송강호·이민호, 영화 '허깨비'서 형제 호흡",
+     "url": "https://view.asiae.co.kr/article/2026120908281404912",
+     "pubDate": "Wed, 09 Dec 2026 08:28:00 +0900"
+    },
+    {
+     "title": "이민호, 송강호와 형제된다…영화 ‘허깨비’ 출연 확정 [공식]",
+     "url": "https://isplus.com/article/view/isp202612090014",
+     "pubDate": "Wed, 09 Dec 2026 08:33:00 +0900"
+    },
+    {
+     "title": "이민호, 영화 '허깨비' 합류..송강호와 산골 촌부 형제로 호흡 [공식]",
+     "url": "https://www.starnewskorea.com/movie/2026/12/09/2026120908203882781",
+     "pubDate": "Wed, 09 Dec 2026 08:23:00 +0900"
+    },
+    {
+     "title": "쿠팡, 경상북도와 ‘맞손’…지역 주민에 뮤지컬·영화 관람 지원",
+     "url": "https://www.sedaily.com/article/20124494?ref=naver",
+     "pubDate": "Wed, 09 Dec 2026 09:55:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "뉴진스 민지, 드라마 '서울예전'으로 연기 데뷔",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612090138",
+     "pubDate": "Wed, 09 Dec 2026 09:24:00 +0900"
+    },
+    {
+     "title": "‘대한독립만세’ 외치던 김유정, 종영 후 일본行…네티즌 갑론을박",
+     "url": "https://www.mk.co.kr/article/12229003",
+     "pubDate": "Tue, 08 Dec 2026 16:56:00 +0900"
+    },
+    {
+     "title": "[단독]수지, 뱀파이어·황제 이을 새 차기작 나왔다…드라마 '나나와 나...",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024380",
+     "pubDate": "Wed, 09 Dec 2026 10:16:00 +0900"
+    },
+    {
+     "title": "‘배우 전향’ 뉴진스 민지, 첫 드라마 ‘서울예전’? 소속사 “결정된...",
+     "url": "https://isplus.com/article/view/isp202612090018",
+     "pubDate": "Wed, 09 Dec 2026 08:41:00 +0900"
+    },
+    {
+     "title": "뉴진스 민지, 새 드라마 '서울예전' 출연할까…\"결정된 작품 無\" [공식입...",
+     "url": "http://www.tvdaily.co.kr/read.php3?aid=17967724761812774002",
+     "pubDate": "Wed, 09 Dec 2026 08:41:00 +0900"
+    },
+    {
+     "title": "수백억 들인 “시그널2”... 조진웅 리스크 극복 가능할까",
+     "url": "https://www.hankyung.com/article/202612086443i",
+     "pubDate": "Tue, 08 Dec 2026 15:33:00 +0900"
+    },
+    {
+     "title": "배정남, 몸 사리지 않는 액션까지…드라마 '신의 구슬'",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900040",
+     "pubDate": "Tue, 08 Dec 2026 14:16:00 +0900"
+    },
+    {
+     "title": "이도현·전소니, MBC 새 드라마 '파괴지황' 주연…내년 방송",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091457",
+     "pubDate": "Wed, 09 Dec 2026 10:24:00 +0900"
+    },
+    {
+     "title": "드라마로 옮겨진 호그와트 마법학교…'해리포터' 성탄절에 첫선",
+     "url": "https://www.yna.co.kr/view/AKR20261207166100085?input=1195m",
+     "pubDate": "Mon, 07 Dec 2026 22:34:00 +0900"
+    },
+    {
+     "title": "이도현, 조폭 출신 형사 된다…MBC 새 드라마 ‘파괴지황’ 캐스팅",
+     "url": "https://www.sportsseoul.com/news/read/1655348?ref=naver",
+     "pubDate": "Wed, 09 Dec 2026 09:13:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "[티조챗] 토스트 '알바 영웅' 탄생…\"연예인 광고 필요없어\" \"일머리 감...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890145.html",
+     "pubDate": "Tue, 08 Dec 2026 14:43:00 +0900"
+    },
+    {
+     "title": "\"아줌마가 막아줄게, 뛰어가\"...성희롱 당한 중학생 구해준 연예인 정체",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090036&t=NN",
+     "pubDate": "Wed, 09 Dec 2026 09:42:00 +0900"
+    },
+    {
+     "title": "미나미 진행·원이 시상…리센느, 'MBC 연예대상' 빛낸다",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6379716",
+     "pubDate": "Tue, 08 Dec 2026 14:25:00 +0900"
+    },
+    {
+     "title": "리센느 원이·미나미 ‘MBC 방송연예대상’ 뜬다",
+     "url": "https://sports.khan.co.kr/article/202612080951003?pt=nv",
+     "pubDate": "Tue, 08 Dec 2026 09:52:00 +0900"
+    },
+    {
+     "title": "이은지 웨딩드레스 자태에 연예계 술렁…“깜짝이야, 진짜 가는 줄”",
+     "url": "https://www.segye.com/newsView/20261209502412?OutUrl=naver",
+     "pubDate": "Wed, 09 Dec 2026 07:34:00 +0900"
+    },
+    {
+     "title": "리센느 원이, '2026 MBC 연예대상' 시상자 출격",
+     "url": "https://news.tf.co.kr/read/entertain/2398059.htm",
+     "pubDate": "Tue, 08 Dec 2026 09:53:00 +0900"
+    },
+    {
+     "title": "한창 잘나가다가 돌연 잠적… '은퇴설'까지 돌았던 연예인, 근황 전했다",
+     "url": "https://www.wikitree.co.kr/articles/1181598",
+     "pubDate": "Wed, 09 Dec 2026 09:48:00 +0900"
+    },
+    {
+     "title": "미나미는 MC, 원이는 시상자..'대세' 리센느 'MBC 방송연예대상' 빛낸다",
+     "url": "https://www.starnewskorea.com/broadcast-show/2026/12/08/2026120815505056701",
+     "pubDate": "Tue, 08 Dec 2026 16:29:00 +0900"
+    },
+    {
+     "title": "‘2026 MBC 방송연예대상’ 리센느 미나미 MC 이어 원이 시상자 나선다",
+     "url": "https://isplus.com/article/view/isp202612080120",
+     "pubDate": "Tue, 08 Dec 2026 14:02:00 +0900"
+    },
+    {
+     "title": "리센느 원이, 'MBC 방송연예대상' 시상자 합류…미나미는 MC",
+     "url": "http://www.celuvmedia.com/article.php?aid=1796703445532237006",
+     "pubDate": "Tue, 08 Dec 2026 13:24:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "ADB, 한국 경제성장률 3.8% 전망치 상향…내년 3.2%",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733854&ref=A",
+     "pubDate": "Wed, 09 Dec 2026 09:01:00 +0900"
+    },
+    {
+     "title": "美재무 \"이란 경제붕괴 '대공황'…美 공격하면 파괴적 대응\"",
+     "url": "https://www.yna.co.kr/view/AKR20261209001900071?input=1195m",
+     "pubDate": "Wed, 09 Dec 2026 01:55:00 +0900"
+    },
+    {
+     "title": "이형일 \"美 통상 불확실성 상존…불리한 대우 없도록 역량 집중\"",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901229",
+     "pubDate": "Wed, 09 Dec 2026 08:39:00 +0900"
+    },
+    {
+     "title": "명목 GDP 47년 만에 최고…반도체가 끌어올린 한국 경제",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2090198",
+     "pubDate": "Wed, 09 Dec 2026 08:30:00 +0900"
+    },
+    {
+     "title": "ADB, 한국 경제성장률 '올해 3.8%·내년 3.2%'로 상향",
+     "url": "http://www.joseilbo.com/news/news_read.php?uid=581381&class=1&grp=",
+     "pubDate": "Wed, 09 Dec 2026 09:11:00 +0900"
+    },
+    {
+     "title": "[그래픽] 주요 기관 2026년 한국 경제성장률 전망",
+     "url": "https://www.news1.kr/photos/8254139",
+     "pubDate": "Wed, 09 Dec 2026 09:11:00 +0900"
+    },
+    {
+     "title": "ADB, 내년 韓 경제 성장률 전망 2.3%→3.2%로 상향",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/09/BX3IE4BRGVDZLFKYVCORTLVMPE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "pubDate": "Wed, 09 Dec 2026 09:03:00 +0900"
+    },
+    {
+     "title": "美 재무장관 \"이란 경제 대공황 수준…보복 공격 때 파괴적 대응\"",
+     "url": "https://view.asiae.co.kr/article/2026120904273016417",
+     "pubDate": "Wed, 09 Dec 2026 04:27:00 +0900"
+    },
+    {
+     "title": "미 재무 \"이란 경제 '대공황' 상태\"...이란, 연료난에 임시공휴일 선포",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612090709024595",
+     "pubDate": "Wed, 09 Dec 2026 07:09:00 +0900"
+    },
+    {
+     "title": "美재무 \"이란 경제, 붕괴 가속 단계…다음 100일은 심판\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01308726645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Wed, 09 Dec 2026 05:44:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "싼타페",
+   "items": [
+    {
+     "title": "\"이렇게 나오면 쏘렌토 긴장하겠는데?\" 현대 싼타페 풀체인지 디자....",
+     "url": "https://blog.naver.com/messyen/224504331033",
+     "blogger": "카이의 IT실험실",
+     "bloggerUrl": "https://blog.naver.com/messyen",
+     "postdate": "20261204",
+     "summary": "현대 싼타페의 다음 세대는 어떤 모습일까요? 2000년 첫 등장 이후 국내 중형 SUV 시장을 대표해 온 싼타페는 2023년 5세대 MX5를 출시하며... 벌써부터 차세대 싼타페 풀체인지에 관심이 쏠리는 이유입니다."
+    },
+    {
+     "title": "“누구나 아는, 나만 모르는?” 현대 싼타페 CM 중고 시세 연식별 총....",
+     "url": "https://blog.naver.com/tank96/224504053245",
+     "blogger": "탁씨재테크",
+     "bloggerUrl": "https://blog.naver.com/tank96",
+     "postdate": "20261206",
+     "summary": "중고 가격표 2026년 12월 4일 엔카 싼타페 CM은 152대였다. 첫 페이지... 연식과 디자인 2세대 싼타페 CM은 2005년 11월에 나왔다. 1세대보다... 2009년 7월에는 부분변경 모델인 싼타페 더 스"
+    },
+    {
+     "title": "\"쏘렌토 계약하려던 분들 잠깐!\" 2027 더 뉴 싼타페 페이스리프트 최....",
+     "url": "https://blog.naver.com/klk110707/224504494408",
+     "blogger": "라이언의 IT & CAR",
+     "bloggerUrl": "https://blog.naver.com/klk110707",
+     "postdate": "20261204",
+     "summary": "더 뉴 싼타페 예상도 2023년 8월 출시된 5세대 싼타페가 약 3년 4개월 만에 새로운 모습으로 돌아온다. 현대자동차가 지난 12월 3일 싼타페의 페이스리프트 모델인 '더 뉴 싼타페'의 전면부와 후면부 티저 이미지"
+    },
+    {
+     "title": "더 뉴 싼타페(MX5) 티저 공개, H-엣지 라이팅으로 뒷모습 바뀐다",
+     "url": "https://blog.naver.com/sanai-/224505171370",
+     "blogger": "FIRSTHAND ୨୧",
+     "bloggerUrl": "https://blog.naver.com/sanai-",
+     "postdate": "20261205",
+     "summary": "현대차가 2026년 12월 3일 5세대 싼타페(MX5)의 부분변경 모델 더 뉴 싼타페 티저를 공개했어요. 앞뒤... 한눈에 보는 핵심 내용 ㉠ 더 뉴 싼타페 티저는 2026년 12월 3일 앞모습·뒷모습 2장이 공개됐"
+    },
+    {
+     "title": "2023 싼타페 중고 구매 전 부분변경 티저 정리",
+     "url": "https://blog.naver.com/hsb4526/224503475953",
+     "blogger": "카 인사이트",
+     "bloggerUrl": "https://blog.naver.com/hsb4526",
+     "postdate": "20261204",
+     "summary": "이 글 요약 ✓ 더 뉴 싼타페 티저 공개는 2026년 12월 3일, 전체 공개는 이달 중 ✓ 판매량은 2025년 5만7,889대로 전년 대비 약 25% 감소 ✓ 중고 2023 싼타페는 보증 기간과 정비 이력부터 확인"
+    },
+    {
+     "title": "더 뉴 싼타페 페이스리프트 티저 공개,실내 변화와 하이브리드·EREV ....",
+     "url": "https://blog.naver.com/blchic/224505598651",
+     "blogger": "여름은 덥다",
+     "bloggerUrl": "https://blog.naver.com/blchic",
+     "postdate": "20261206",
+     "summary": "더 뉴 싼타페 페이스리프트 티저 공개,실내 변화와 하이브리드·EREV 전망 현대자동차가 중형 SUV 싼타페의 부분변경 모델인 ‘더 뉴 싼타페’의 디자인 티저를 공개했습니다. 5세대 MX5가 2023년 8월 출시된 이"
+    },
+    {
+     "title": "싼타페 부분변경 12월 공개 H 엣지 라이팅과 출시일",
+     "url": "https://blog.naver.com/skandnd/224498812784",
+     "blogger": "엔지니어의 IT•가전•자동차 분석",
+     "bloggerUrl": "https://blog.naver.com/skandnd",
+     "postdate": "20261202",
+     "summary": "싼타페 부분변경은 현대차가 12월 3일 티저를 먼저 공개했고... 표지 사진: 현대자동차그룹 (현행 싼타페)  바쁘면 이것만 ✔ 12월... 01 싼타페 부분변경 출시일, 지금까지 나온 일정 날짜 내용 12월 3일."
+    },
+    {
+     "title": "\"스마트키가 만능은 아니네?\" 싼타페 트렁크 자동열림의 비밀",
+     "url": "https://blog.naver.com/popularity_lee/224506209924",
+     "blogger": "자동차와 전자 기기들 / 최신 기술 정보",
+     "bloggerUrl": "https://blog.naver.com/popularity_lee",
+     "postdate": "20261206",
+     "summary": "함께 보면 좋은 글 \" \" 싼타페 뒤에 짐을 들고 서 있는데... 2026년형 싼타페 MX5 설명서를 기준으로 확인 순서를 정리했어요. 바쁘신... #싼타페트렁크 #싼타페스마트테일게이트 #트렁크안열림 #자동차관리 함"
+    },
+    {
+     "title": "싼타페 사전등록, 더 뉴 싼타페 페이스리프트 달라진 점 살펴보기",
+     "url": "https://blog.naver.com/frozenturtle/224507898693",
+     "blogger": "고글이의 IT리뷰",
+     "bloggerUrl": "https://blog.naver.com/frozenturtle",
+     "postdate": "20261208",
+     "summary": "현대차가 12월 3일 더 뉴 싼타페 티저를 공개하면서 같은 날 싼타페 사전등록, 얼리패스를... 싼타페 사전등록(얼리패스)은 12월 3일부터 계약 개시 당일까지 현대닷컴에서 받습니다. 2. 하이브리드는 11월..."
+    },
+    {
+     "title": "더 뉴 싼타페 티저 공개｜싼타페 부분변경 디자인, 현행 비교와 세....",
+     "url": "https://blog.naver.com/hyundai-carmaster/224502343439",
+     "blogger": "현대자동차 양촌대리점 최승화",
+     "bloggerUrl": "https://blog.naver.com/hyundai-carmaster",
+     "postdate": "20261203",
+     "summary": "오늘(12월 3일) 현대자동차가 싼타페 부분변경 모델 '더 뉴 싼타페(The new SANTA FE)'의 티저 이미지를 처음 공개했습니다. 2023년 8월 5세대 '디 올 뉴 싼타페'가 나온 지 약 3년 만의 변화인"
+    }
+   ]
+  },
+  {
+   "query": "국시원",
+   "items": [
+    {
+     "title": "국시원 홈페이지 바로가기 원서접수 합격자 발표 면허증 발급 메뉴",
+     "url": "https://blog.naver.com/qlavs1614/224506035150",
+     "blogger": "생활 길잡이",
+     "bloggerUrl": "https://blog.naver.com/qlavs1614",
+     "postdate": "20261206",
+     "summary": "국시원은 한국보건의료인국가시험원의 줄임말로 의사, 간호사, 약사 같은 보건의료인 국가시험을... 발급까지 국시원 홈페이지 이용 순서를 정리했습니다. ▶️ 국시원 홈페이지 바로가기 국시원 홈페이지 메뉴..."
+    },
+    {
+     "title": "국시원 홈페이지 바로가기 보건의료인 국가시험 일정 원서접수 및 ....",
+     "url": "https://blog.naver.com/minuvox/224508551227",
+     "blogger": "놓치면 안되는 생활 정보",
+     "bloggerUrl": "https://blog.naver.com/minuvox",
+     "postdate": "20261208",
+     "summary": "국시원 홈페이지 바로가기 보건의료인 국가시험 일정 원서접수 및... 이 글에서는 국시원 홈페이지를 중심으로 보건의료인 국가시험 일정 확인, 원서접수 및 합격자 조회 기준을 정리했습니다. 국시원..."
+    },
+    {
+     "title": "2027년 보건의료인 면허증 발급 방법! 국시원 교부 신청 절차 및 제출....",
+     "url": "https://blog.naver.com/yynnttt12/224501408316",
+     "blogger": "어제, 오늘, 내일",
+     "bloggerUrl": "https://blog.naver.com/yynnttt12",
+     "postdate": "20261202",
+     "summary": "국시원 교부 신청 절차 및 제출서류 안내... 보건의료인 면허증 교부 신청 방법 먼저 국시원 홈페이지에 접속하여 합격자... 함께 국시원에 제출해야 합니다. 직종별 면허증 발급 제출서류 기본적으로 면허..."
+    },
+    {
+     "title": "한국보건의료인국가시험원(국시원)에서 주관하는 2026년 12월 이후 ....",
+     "url": "https://blog.naver.com/echangwoo/224507186911",
+     "blogger": "경비지도,사회복지,요양보호,직업훈련,사회봉사",
+     "bloggerUrl": "https://blog.naver.com/echangwoo",
+     "postdate": "20261207",
+     "summary": "한국보건의료인국가시험원(국시원)에서 주관하는 2026년 12월... 2027년 1~2월 세부 시험일정은 국시원 공지사항을 통해 사전... 현재 국시원이 공지한 2027년도 상반기 보건의료인국가시험..."
+    },
+    {
+     "title": "국시원 홈페이지 접속 및 기출문제 찾는 방법은?",
+     "url": "https://blog.naver.com/joayonado/224467111282",
+     "blogger": "moving",
+     "bloggerUrl": "https://blog.naver.com/joayonado",
+     "postdate": "20261106",
+     "summary": "국시원 홈페이지 접속 및 기출문제 찾는 방법은? 의사, 간호사, 약사... 1.국시원 홈페이지 접속 및 기출문제 메뉴는 어디에 있나요? 가장... 국시원 홈페이지 홈페이지 메인 화면에 도착했다면 상단 메뉴를..."
+    },
+    {
+     "title": "2027년 요양보호사 자격증 시험일정 및 응시자격｜국시원 원서접수 ....",
+     "url": "https://blog.naver.com/hking0924/224508767541",
+     "blogger": "정보 박스",
+     "bloggerUrl": "https://blog.naver.com/hking0924",
+     "postdate": "20261208",
+     "summary": "응시자격｜국시원 원서접수 방법 2027년 요양보호사 자격증 취득을... 때문에 국시원에서 세부일정을 확인해야 합니다. 2027년 시험을... 2027년 월별 정확한 시험 날짜와 변경사항은 아래 국시원 공식..."
+    },
+    {
+     "title": "국시원 홈페이지 바로가기부터 위생사 기출문제·실기시험 앞치마 ....",
+     "url": "https://blog.naver.com/hproms/224494503163",
+     "blogger": "세상 돌아가는 이야기",
+     "bloggerUrl": "https://blog.naver.com/hproms",
+     "postdate": "20261127",
+     "summary": "국시원 올해 간호사 국가시험 정신간호학 만점자는 1,263명으로... 국시원(한국보건의료인국가시험원)이 국회에 낸 자료에서 이 수치가 드러나며 시험 보안에 관심이 커졌습니다. 이 글에서는 국시원..."
+    },
+    {
+     "title": "국시원 홈페이지 간호사 메뉴, 최신 기준 찾는 법",
+     "url": "https://blog.naver.com/fourbill/224472658407",
+     "blogger": "포실",
+     "bloggerUrl": "https://blog.naver.com/fourbill",
+     "postdate": "20261111",
+     "summary": "국시원 홈페이지 간호사 정보는 시험정보 메뉴에서 찾습니다. 공식 주소는 www.kuksiwon.or.kr이고, 2026년... 시험 점수, 합격자 조회는 아래 국시원 바로가기를 통해 간편하게 조회를 할 수 있습니다."
+    },
+    {
+     "title": "국시원 사진규격·사진변경 총정리: 간호사 국시 원서 낸 뒤 사진 바....",
+     "url": "https://blog.naver.com/todayz777/224453781838",
+     "blogger": "문서·사진 생활 꿀팁",
+     "bloggerUrl": "https://blog.naver.com/todayz777",
+     "postdate": "20261110",
+     "summary": "간호사 국시 원서 접수가 10월 20일에 끝났어요. 마감에 쫓겨 예전 사진을 급하게 올렸다면 조금 마음에 걸리실 거예요.  국시원... 국시원 안내를 다시 확인해서 규격, 시험별 변경 마감, 바꾸는 순서를..."
+    },
+    {
+     "title": "왜 간호사 국가고시 문제지는 시험 끝나고 못 가져갈까? 국시원이 ....",
+     "url": "https://blog.naver.com/sesangsisa/224505642422",
+     "blogger": "세상시사 - 3시",
+     "bloggerUrl": "https://blog.naver.com/sesangsisa",
+     "postdate": "20261206",
+     "summary": "한국보건의료인국가시험원(국시원)이 문제지를 회수하고 외부... 국시원의 보건의료인 국가시험 문제는 교수와 전문가들이 출제... '문제은행' 고갈 방지와 평가의 질 유지 국시원은 검증된 양질의 문제를..."
+    }
+   ]
+  },
+  {
+   "query": "교수",
+   "items": [
+    {
+     "title": "레이튼 교수와 증기의 신세계 게임 정보 및 예약 특전 총정리",
+     "url": "https://blog.naver.com/game_mayo/224503291438",
+     "blogger": "마요의 게임 속 모험",
+     "bloggerUrl": "https://blog.naver.com/game_mayo",
+     "postdate": "20261204",
+     "summary": "바로 레이튼 교수와 증기의 신세계인데요. 12월 10일 목요일 닌텐도 스위치2, 닌텐도 스위치, PS5, PC... 한국어 지원과 플레이 전 알아둘 점 ① 레이튼 교수와 증기의 신세계 레이튼 교수와 증기의 신세계는."
+    },
+    {
+     "title": "[레이튼 교수: 스토리]이상한마을, 악마의상자, 최후의 시간여행 스....",
+     "url": "https://blog.naver.com/h_yo1/224505178716",
+     "blogger": "뚜벅초의 나홀로여행",
+     "bloggerUrl": "https://blog.naver.com/h_yo1",
+     "postdate": "20261205",
+     "summary": "뚜벅초입니닷 12월 10일에 나올 \"레이튼 교수와 증기의 신세계\" 가격은 83,390원으로 스위치... 스포일러 주의 [ 레이튼 교수와 이상한 마을 ] 레이튼 교수가 편지를 받으며 이야기가 시작 라인포드 가문의 친척"
+    },
+    {
+     "title": "장훈 별세, 중앙대 명예교수 누구? 향년 64세 정치학자 사망 원인(+프....",
+     "url": "https://blog.naver.com/alphachat/224506739729",
+     "blogger": "기리기리 A To Z",
+     "bloggerUrl": "https://blog.naver.com/alphachat",
+     "postdate": "20261207",
+     "summary": "장훈 별세, 중앙대 명예교수 누구? 향년 64세 정치학자 사망 원인... 명예교수가 향년 64세로 별세했습니다. 대학에서 후학을 양성하는... 장훈 중앙대 명예교수 누구? 한국 민주주의와 정당 정치를 연구한..."
+    },
+    {
+     "title": "레이튼 교수와 증기의 신세계 논란이 된 스팀 스트리밍 제한 조치의....",
+     "url": "https://blog.naver.com/voodoo7/224505786088",
+     "blogger": "티파의 게임 라이프",
+     "bloggerUrl": "https://blog.naver.com/voodoo7",
+     "postdate": "20261206",
+     "summary": "레벨-5는 레이튼 교수와 증기의 신세계에 지나치게 엄격한... 이 일본 개발사는 제한 조치의 배경을 설명하는 한편 레이튼 교수와... 레벨-5는 마침내 레이튼 교수와 증기의 신세계의 구체적인 출시일을 2026년..."
+    },
+    {
+     "title": "장훈 교수 별세 향년 64세, 중앙대 명예교수 프로필·사망 원인·주요....",
+     "url": "https://blog.naver.com/lkj513/224506525267",
+     "blogger": "리포터J｜알짜배기 정보통",
+     "bloggerUrl": "https://blog.naver.com/lkj513",
+     "postdate": "20261206",
+     "summary": "한국 민주주의와 정당정치를 연구해 온 정치학자 장훈 중앙대학교 명예교수가 향년 64세를 일기로... ■ 장훈 중앙대 명예교수 별세 향년 64세 유족에 따르면 장훈 교수는 2026년 12월 4일 오후 1시 8분께 인천"
+    },
+    {
+     "title": "“입으로는 뱉는 말이 다 진심은 아니다” 이호선 교수가 말한 진짜....",
+     "url": "https://blog.naver.com/zoe_peak/224501266848",
+     "blogger": "건강한 상식의 peak!",
+     "bloggerUrl": "https://blog.naver.com/zoe_peak",
+     "postdate": "20261202",
+     "summary": "'건강한 상식의 피크' 조이입니다 :) 이호선 교수가 인간관계에서... 이호선 교수가 이야기한 진짜 속마음 구별법에는 생각해 볼 부분이 꽤 많았어요. 입으로는 축하한다면서 눈빛은 왜 다를까? 이호선 교수는..."
+    },
+    {
+     "title": "수원 이교수한정식 맛집 정갈한 상차림과 프라이빗 룸식당에서 믿....",
+     "url": "https://blog.naver.com/sajalife_/224505542516",
+     "blogger": "유짱 리빙앤라이프",
+     "bloggerUrl": "https://blog.naver.com/sajalife_",
+     "postdate": "20261205",
+     "summary": "수원 이교수한정식 맛집 정갈한 상차림과 프라이빗 룸식당에서... 이교수 한정식에서 엄마와 함께 믿음코스 2인을 맛보고 왔어요. 룸... 이교수 한정식 주소 : 경기 수원시 팔달구 권광로285번길 9 영업 : 11:3"
+    },
+    {
+     "title": "이호선 교수 섭외 후기, 한 해의 가장 따뜻했던 인문학 특강",
+     "url": "https://blog.naver.com/datecar_2015/224503798491",
+     "blogger": "Made in Heaven Agency 공식 대리점",
+     "bloggerUrl": "https://blog.naver.com/datecar_2015",
+     "postdate": "20261204",
+     "summary": "이호선 교수 섭외 후기 인문학 특강 *세부 영상 및 내용은 공개가 불가한 점 양해 바랍니다 이호선교수섭외 12월의 첫날을 이호선 교수님과 함께했습니다. 충주시장상권활성화재단에서 마련한 이번 강연은..."
+    },
+    {
+     "title": "환희, 인간이 꿈꾸는 세계 강화자교수 데뷔 55주년 기념 송년음악회 ....",
+     "url": "https://blog.naver.com/cha52195219/224505471705",
+     "blogger": "차은선의 작곡교실",
+     "bloggerUrl": "https://blog.naver.com/cha52195219",
+     "postdate": "20261205",
+     "summary": "환희, 인간이 꿈꾸는 세계 강화자 교수 데뷔 55주년 기념 송년음악회... 성악가이자 교육자이며 베세토오페라단 단장인 강화자 교수의... 55년의 무게를 지휘봉에 싣다 — 강화자 교수 이날의 주인공은 강화자..."
+    },
+    {
+     "title": "석좌교수란? 뜻과 일반 교수와의 차이, 선정 기준 정리",
+     "url": "https://blog.naver.com/elon0101/224438240299",
+     "blogger": "몸튼튼 마음튼튼 황금열쇠",
+     "bloggerUrl": "https://blog.naver.com/elon0101",
+     "postdate": "20261011",
+     "summary": "뉴스나 대학 소식에서 \"전직 장관이 석좌교수로 임용됐다\", \"기업이 기금을 내 석좌교수직을 만들었다\"는 표현을 자주 접합니다. 석좌교수란 대학이나 연구기관이 학문적·사회적으로 뛰어난 업적을 가진..."
+    }
+   ]
+  }
+ ]
+}
