@@ -1,0 +1,943 @@
+{
+ "date": "2026-12-10",
+ "collectedAt": "2026-12-10T10:36+09:00",
+ "errors": [],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "크래프톤",
+   "traffic": "100+",
+   "pubDate": "Wed, 9 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "[체험기] 챗GPT에 하던 질문, 크래프톤 '라온-1 미니'에 해봤다",
+     "url": "https://www.dailian.co.kr/news/view/1724667/%EC%B2%B4%ED%97%98%EA%B8%B0-%EC%B1%97GPT-%ED%95%98%EB%8D%98-%EC%A7%88%EB%AC%B8-%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4-2026",
+     "source": "데일리안"
+    },
+    {
+     "title": "게임 경계 허무는 크래프톤…AI부터 영상 콘텐츠까지 '파격 확장'",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=219776",
+     "source": "SR타임스"
+    },
+    {
+     "title": "데이터센터 짓는 크래프톤, NHN과 '동맹'일까 '경쟁'일까",
+     "url": "https://news.bizwatch.co.kr/article/mobile/2026/12/02/0024",
+     "source": "비즈워치"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "장종훈",
+   "traffic": "200+",
+   "pubDate": "Wed, 9 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "프로야구 한화, 2027년 코치진 구성 완료...강인권 1군 수석코치",
+     "url": "https://www.ytn.co.kr/_ln/0107_202612091359389697",
+     "source": "YTN"
+    },
+    {
+     "title": "'류지현 감독 체제' 한화, 2027시즌 코치진 보직 확정",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901594",
+     "source": "뉴시스"
+    },
+    {
+     "title": "한화, 2027시즌 코칭스태프 구성 마쳐…1군 수석 강인권",
+     "url": "https://www.news1.kr/sports/baseball/6381091",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "서울지하철",
+   "traffic": "5000+",
+   "pubDate": "Wed, 9 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "[속보] 서울 지하철 광나루역 선로 연기 발생...일부 구간 운행 중지",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612100851271827_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "출근길 5호선 선로에 연기…군자~강동 1시간 만에 운행 재개",
+     "url": "https://news.jtbc.co.kr/article/NB12332253",
+     "source": "JTBC"
+    },
+    {
+     "title": "[속보]5호선 지하철 군자∼강동역 양방향 운행 중단···선로 연기",
+     "url": "https://www.khan.co.kr/article/202612100850001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "도지코인",
+   "traffic": "500+",
+   "pubDate": "Wed, 9 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "[시세] 도지코인(DOGE) 반등장 탔다…0.0493달러 지킬까",
+     "url": "https://www.coinreaders.com/277568",
+     "source": "코인리더스"
+    },
+    {
+     "title": "CMC 데이터에서 DOGE, 어림수 가격대를 넘어서며 +1.77% 상승 | 주요 뉴스 | 코인마켓캡",
+     "url": "https://coinmarketcap.com/ko/top-stories/6b153d9c3c07e08d7a420f5d/",
+     "source": "CoinMarketCap"
+    },
+    {
+     "title": "도지코인 6년 가까운 최저치서 반등…고래들은 왜 1억 3,000만DOGE 팔았나",
+     "url": "https://www.coinreaders.com/276938",
+     "source": "코인리더스"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "성희롱",
+   "traffic": "1000+",
+   "pubDate": "Wed, 9 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "SM \"하츠투하츠 향한 성희롱·악플 고소장 제출…무관용 원칙으로 대응\"",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6381956",
+     "source": "뉴스1"
+    },
+    {
+     "title": "SM, 하츠투하츠 악성 게시물에 법적 대응…\"수사기관에 고소장 제출\"",
+     "url": "https://www.newspim.com/news/view/20261210000377",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "하츠투하츠, 성희롱·모욕글 고소…가짜뉴스·음모론도 대응",
+     "url": "https://www.dispatch.co.kr/2352065",
+     "source": "디스패치"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "전시 작전통제권",
+   "traffic": "200+",
+   "pubDate": "Wed, 9 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "전작권 전환후 '병렬형 절충안'?…한미 軍당국 본격 논의 수순",
+     "url": "https://www.yna.co.kr/view/AKR20261209154200504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "美의회, 한미 전작권 전환 견제 강화… 주한미군 감축 제한도",
+     "url": "https://www.donga.com/news/Inter/article/all/20261210/135173111/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "美국방수권법안, 韓군함건조 허용카드 '대통령 면제권' 남겨둬",
+     "url": "https://stock.mk.co.kr/news/view/1214559",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "세계 경제",
+   "traffic": "100+",
+   "pubDate": "Wed, 9 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "日 명목 GDP 700조 엔 첫 돌파 예상",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6872039_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "한때 2위가 어쩌다…엔저·저성장에 발목잡힌 日, 내년 GDP 세계 6위로 하락 전망[나우, 어스]",
+     "url": "https://biz.heraldcorp.com/article/10964311",
+     "source": "헤럴드경제"
+    },
+    {
+     "title": "日 명목 GDP 700조엔 첫 돌파 예상…달러 기준 순위 6위 그칠 듯",
+     "url": "https://www.yna.co.kr/view/AKR20261209044300073",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "훈련기",
+   "traffic": "200+",
+   "pubDate": "Wed, 9 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "영국 공군 노후 훈련기 최대 50대 교체 추진에 KAI T-50·TF-50 수주전 합류",
+     "url": "https://www.g-enews.com/article/World/2026/12/202612070555374183fbbec65dfb_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "베트남에서 제작된 최신 훈련기를 자세히 살펴보겠습니다.",
+     "url": "https://www.vietnam.vn/ko/can-canh-nhung-chiec-may-bay-huan-luyen-hien-dai-san-xuat-tai-viet-nam",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "2026년 베트남 국제 방산전시회: 베트남에서 제작된 TP-150 항공기 3대가 전시될 예정입니다.",
+     "url": "https://www.vietnam.vn/ko/trien-lam-quoc-phong-quoc-te-viet-nam-2026-se-trung-bay-3-may-bay-made-in-vietnam-tp-150",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "노동자",
+   "traffic": "100+",
+   "pubDate": "Wed, 9 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "일 늘었는데 사람은 안 늘리고 과도 연장근무…노동부 50곳 적발",
+     "url": "https://www.yna.co.kr/view/AKR20261209158700530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "주 52시간 넘기고 수당 체불까지…위반 사업장 50곳 적발",
+     "url": "https://www.mt.co.kr/economy/2026/12/10/2026121008564290010",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'장시간 노동' 의심 사업장 절반은 법 위반…월 40시간 초과도",
+     "url": "https://www.newsis.com/view/NISX20261210_0003902933",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "김세의",
+   "traffic": "1000+",
+   "pubDate": "Wed, 9 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "보석 석방되자 후원금부터 챙긴 김세의…은현장이 준비해둔 ‘한 수’",
+     "url": "https://weekly.khan.co.kr/article/202612082122001",
+     "source": "주간경향"
+    },
+    {
+     "title": "\"1천만 원까지?\" 슈퍼챗 켠 김세의‥다시 구속?",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871702_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "공소청, '쯔양 명예훼손' 김세의 구속영장 발부 요청",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612072316074226",
+     "source": "YTN"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "인기 유튜버 쯔양, 홍성서 김장 봉사하고 3천만원 후원",
+    "url": "https://www.yna.co.kr/view/AKR20261210077100063",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 10:27:04 +0900"
+   },
+   {
+    "title": "공간으로 구현한 인기 애니…부산서 '귀멸의 칼날: 전집중展'",
+    "url": "https://www.yna.co.kr/view/AKR20261210076900005",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 10:25:39 +0900"
+   },
+   {
+    "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+    "url": "https://www.yna.co.kr/view/AKR20261210071600005",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 10:14:58 +0900"
+   },
+   {
+    "title": "[가요소식] 아이칠린, 오늘 신곡 '미러'…내달 첫 정규앨범",
+    "url": "https://www.yna.co.kr/view/AKR20261210068900005",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 10:05:15 +0900"
+   },
+   {
+    "title": "[테크스냅] 넷플릭스, 정부 자살예방 캠페인 확산 동참",
+    "url": "https://www.yna.co.kr/view/AKR20261210059600017",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 10:04:26 +0900"
+   },
+   {
+    "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+    "url": "https://www.yna.co.kr/view/AKR20261210053600005",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 09:34:03 +0900"
+   },
+   {
+    "title": "아우디 브랜드 홍보대사에 '100일의 거짓말' 배우 박진영",
+    "url": "https://www.yna.co.kr/view/AKR20261210049800003",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 09:26:11 +0900"
+   },
+   {
+    "title": "[가요소식] 이승윤, 내일 연말 단독 콘서트 '0'",
+    "url": "https://www.yna.co.kr/view/AKR20261210049100005",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 09:17:24 +0900"
+   },
+   {
+    "title": "'춤추는 대수사선' 서장역 日배우 기타무라 소이치로 별세",
+    "url": "https://www.yna.co.kr/view/AKR20261210035100073",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 08:32:19 +0900"
+   },
+   {
+    "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
+    "url": "https://www.yna.co.kr/view/AKR20261210033900075",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 10 Dec 2026 08:30:23 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "미 기준금리 인상에도 강세 출발...코스피 3%대 개장 - YTN",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5POXluQ09mSXhVTmtXdlNxQnNOdzBmZzItZVNKLVFVV0RUQkJ3cVViYUJ5b2ZPbE53NkhRX05pS1pqWnVMUDI5eWh1X3JoZDQ1Z01XNmxha0dhTkw5VFdYTE9hNklRTFpfQUJpMHV1MA?oc=5",
+     "source": "YTN",
+     "pubDate": "Thu, 10 Dec 2026 00:41:00 GMT"
+    },
+    {
+     "title": "외국인 '1조' 팔아도 버텼다…증시에 200조 쓴 '큰손' 정체 - 한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CeWJLaXpmdzY2U2lPcFJNYjVhNXA5Ri1MN2ZhWW9HUklDS0M3ZzNUS1pqTnNaQm5tckNwZ1RobDFpS0Z6d3d1OFJjZV9fbmYyRnJDb2dtQktXUQ?oc=5",
+     "source": "한국경제",
+     "pubDate": "Thu, 10 Dec 2026 00:43:00 GMT"
+    },
+    {
+     "title": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WSjFMb2F5MzF0ak13MXYyckhmak9pNEJzM0JyVFBjZlJEdmdYYXdQQ2l0T01OeFJxTjhkTWtmanAybnl4WWpmZmUtVjJtdnUyTnc?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Thu, 10 Dec 2026 00:37:13 GMT"
+    },
+    {
+     "title": "[롤러코스터 韓증시] 더 많이 벌어도 더 싸진 코스피…무너진 밸류에이션 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmeFRXcFJkUGFISGd5UEw2V0F4cUZsU0xiMVV6dHptV1lWeGFjNHdhQUdKbFFIMHFjSGRPNFBraHBLdzdWSjlKcEhITXB3YlM2dlhMRXNuVmdlOHN2UVVKd1YtWUpoZ1lJS2ZtM2tPMUY?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Wed, 09 Dec 2026 23:50:21 GMT"
+    },
+    {
+     "title": "코스피, 3% 안팎 오르며 5,400대 안착 시도…코스닥도 2%대 상승 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1RXJfdW0yUjlWWGFrb0hoejJXZzNDeWRiUUlHOUhCWDRqaFJFRU9oM1A0Z1d4YjJSSjF2V2RuNS12cFI2TDlSMXVCUUpzYTNpa0tfMWVIS194MVnSAWBBVV95cUxNNHBiVzdMclhsLXE1NUpIZV9QQnhYbFVvazBuQXhXcFFqV3ZPNklZLU1vZlhOOHlVQlNxNlUxUm15UkFMQkFlZlctMENTWEVCclpWSkFZOXg4SVlpQXhLU0M?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Thu, 10 Dec 2026 00:05:28 GMT"
+    },
+    {
+     "title": "코스피, 5,400선 반등 출발…코스닥도 상승 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JWnlvdWhwWWVGcGVzVXh1SHdSMUYyOEVrYjBueTh2c0NKT3UwSkxsOE0wSkMxbEl1WXQtby1oMnQ5cEtNN2RQTWE3bEpHMHR0R21xcXQzZjBjZGh4RnhTM1daS2ZWbEU?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Thu, 10 Dec 2026 00:54:00 GMT"
+    },
+    {
+     "title": "미 연준 금리 인상에도 코스피 3% 상승 출발‥삼성전자 4%↑·SK하이닉스 5%↑ - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JWXd4MEJjWUVCRWdYYXVyaGdaMDdVUHZFRUFfU2RVTUpublJuYS0welhzUTMxQmRpazdMLXUxWkc4dkhVRWNtdmktXzFoUnIwanBid0VWU3FIdnNNX3JnMHVPa2xSX2NybzlVQlVUZDVYUTVJ0gF0QVVfeXFMUFAxeFdLRDNVcm5rMWJjSlI2NUdGZW9yNXZaQkZENVFOd1dRZFZmNjhJRm56c3lRQkZ5U004OGtENkZBQVlmOE81TWRyTlJVNUdQZU1tSXVMNnZBUmk0blB6R055N3hDZi1JUGZFRk5FZTRNRzg?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Thu, 10 Dec 2026 00:23:55 GMT"
+    },
+    {
+     "title": "코스피, 美 금리 인상에도 2.44% 상승 출발 - 전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KYzl4SGhRQTZLNjhpSU9xWW9iMFAzMDNlV3FwSGI4WWUwVUJFZE9OcGswWFpqOU5SdG1tOHB4QkU4bVl1eXNtakdud2hZQQ?oc=5",
+     "source": "전자신문",
+     "pubDate": "Thu, 10 Dec 2026 00:43:36 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "[AI MY 뉴스] 10일 중국증시 '연준 추가 금리 인상 부담 속 AI·반도체 선별 매수' - 뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hMm1TUlExV3N4TjRsUUQwamxISFYtalpXSVZnUlI3OG0yRFVBSktkYU8wTGlfb2s4QXYyVnMxSkY2dzlBRGpNZjFfRFhRUlZhTnVxWGdSdm1ld3Y0?oc=5",
+     "source": "뉴스핌",
+     "pubDate": "Wed, 09 Dec 2026 22:57:00 GMT"
+    },
+    {
+     "title": "[롤러코스터 韓증시] 반년 만에 두 배 뛴 코스피…글로벌 위상 달라졌다 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WakFUODlxcTdPdHYtZWcxNWZQUDZGR3lNNDVDMVVlenNjc3VJMnhoV3RIZDJSNEpWcWFkamJBSjJaQVlYS1N0Z2lSWFpWTWJ2Vi1HMWtQQzBxTWNWaTBWZ0RVajhrcG9YY25XcEFpQlE?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Wed, 09 Dec 2026 23:50:14 GMT"
+    },
+    {
+     "title": "증시의 ‘버팀목’ SK하이닉스 자사주 매입 85% 끝나…외국인·개인 매도 속 수급 공백 우려 - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSV9LSUh3Uk9sRHo5ZDIzeGZRc1FlLUdtR3RmRzJyRmZXS3d0ZEhOSzdTT2F6dWpvbU55QzlqWlE2TW9lYTRpYU5DVFg0MXhWS1YwNmVBX1VMU1lrVGNOX05FZ3JKX0ZEUGU5ZlJvZk5CU2hYU3hNbVRDRXNGcUo4Sg?oc=5",
+     "source": "조선일보",
+     "pubDate": "Wed, 09 Dec 2026 23:32:00 GMT"
+    },
+    {
+     "title": "오늘의 증시 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HaTFxOXlMWDZ3a3gtUXBaLWw2UU43Sk5aYVhzRjRpT0kySFB6bHlJU2tveFd0c0tHVU1yVmFkejNVamVfdUkwU011WUtKTzdCRzlNNE1iSmtMc1JPUjJpejUyYTdwNUgwdzVRVFdvOUtPZEJwM1B30gF3QVVfeXFMTXJsaW1qUkxBMzk4dURyZXVMOHRFcGw1YndtUi05RXl1QnVBT2d0bXNVMDd6RXM2NHI4N1ZrMGVaSlpwdmtlLWRidlJ2UDh2am54NTN2NHdIQ2w3a3N4anY0RTgxZnBTWFZWU3JONF9GX3IxSUpuWUk?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Thu, 10 Dec 2026 00:42:18 GMT"
+    },
+    {
+     "title": "외국인 '1조' 팔아도 버텼다…증시에 200조 쓴 '큰손' 정체 - 한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CeWJLaXpmdzY2U2lPcFJNYjVhNXA5Ri1MN2ZhWW9HUklDS0M3ZzNUS1pqTnNaQm5tckNwZ1RobDFpS0Z6d3d1OFJjZV9fbmYyRnJDb2dtQktXUQ?oc=5",
+     "source": "한국경제",
+     "pubDate": "Thu, 10 Dec 2026 00:43:00 GMT"
+    },
+    {
+     "title": "뉴욕증시, 연준 금리 인상에 보합권 마감…다우 0.01%↓ - 경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zOFFFeWd6RTB5TENpQlVnVl9YOVB0WDZSMGh2aGVuZjNqaWhwZlJxa0ZwejVFRGFraWJGbmh3N0IySTVpNzNDLXY1YW5YWmpla0NiR1JjNVlnZw?oc=5",
+     "source": "경향신문",
+     "pubDate": "Wed, 09 Dec 2026 22:42:00 GMT"
+    },
+    {
+     "title": "[3분증시] ​​​​미 연준 금리 인상 여파…뉴욕증시 혼조 마감 - 연합뉴스 한민족센터",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdGh1QVVnMnJkWVRIOF9Ya0lUREIzUFNIT25KNmNPMk03RXpUSnh0b1pBQlNvRW9mNThkMFlkU3BHeUNXNUVLQTVCUlV2cDB4eVA2SVlJbVRWdXFCR2FRenJJd0dqRmxBZFNudGQ3T016UDFM?oc=5",
+     "source": "연합뉴스 한민족센터",
+     "pubDate": "Wed, 09 Dec 2026 22:59:23 GMT"
+    },
+    {
+     "title": "미 기준금리 인상에도 반도체주 반등...오늘 증시는? - YTN",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZnl2U21YVjk4NmI4ekNaNHlYOXhCeGFPWHZKZ00takRURkVaRTVGVXVHZVJBakFCSFdUbUF6elZvVVhZQnlDWlVjbHBlM2Ixd3ozd0RYaDFtdzRJdlpFRzJKRFU5SVZUWHVYckN0SE9jUndZbFE?oc=5",
+     "source": "YTN",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT"
+    }
+   ]
+  },
+  {
+   "query": "환율",
+   "items": [
+    {
+     "title": "원·달러 환율, 1.8원 내린 1318.1원 - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYjA4SjV4WnJLaENTWjFndnlJbmlRbkktUlJWdTZRdWJYUWNqa0JBWHNDQ1ZlcG0zTlNGNGV2NXZLMXNUUjBncTZuV1RRLWhoMkYzUFFXbDZOWXNrbWRtYnBfejMwcVRCSGNaaHNrUmVHbG53QVc4UnA2TDN5a0cwWWZUWUVvd9IBmgFBVV95cUxNd01EeWdPNTdXd2lJdW1sWUZuTFFsSC15Qjc0RUlLMGcwbEJZMEp2eXotYVMyT1QtUWtIU1FvNkxvYWQ1Nm9XNFdCazVmSEpvdUgxMk9RMENBOThCaHhWWFVxZVlGd0xFNU9aZHdxYkV6SzU2RkViNVRyYThDVFFRQW1Rd2tEbHFQWnFTVmpUb19qczQ4MHhzbGd3?oc=5",
+     "source": "Chosunbiz",
+     "pubDate": "Thu, 10 Dec 2026 00:27:00 GMT"
+    },
+    {
+     "title": "[표] LME 비철금속 및 환율 동향(12월 9일) - 철강금속신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5USWZUc09TcUlPc2xEWWJsMjJnY3JnVmFxU0ZQU1VKeVQtWjFSNlFDVjNYeWN6UHUzaFJkVE02X1VlMXVQMHNrbnNZUHZvTjlZVlRKbHJsTHdLb2R6YnR3aEozc2lLcGJKZnc?oc=5",
+     "source": "철강금속신문",
+     "pubDate": "Thu, 10 Dec 2026 01:27:07 GMT"
+    },
+    {
+     "title": "달러·원 환율, FOMC 불확실성 해소에 하락…1310원대 진입 - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Kc0YyZzZ4QklBdzlIOC01VDF2a0I4bU1takJjQWhoaHQ1dld3Um1NVDZVOVJrUE9yUU02SlRYcFBDQ2d6WE9zQUo2Q1VpNUlFOGxCQXQ4ZnZoTTA?oc=5",
+     "source": "뉴스1",
+     "pubDate": "Thu, 10 Dec 2026 00:22:49 GMT"
+    },
+    {
+     "title": "북중 무역 기대에도 北 위안 환율 급락…5개월 만에 1만원 아래로 - 데일리NK",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBTTloTE0xWG53M2dvbkNWUlhZVHpLQVE2NVZDaS0tb3BZd0RDbElmU295Vm1aWlBUTHlGMFNBZVBfRnpyZHZ6bmp2RQ?oc=5",
+     "source": "데일리NK",
+     "pubDate": "Wed, 09 Dec 2026 22:58:48 GMT"
+    },
+    {
+     "title": "[곽세연의 프리즘] 채권·외환 당국 잘했다 | - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YNGZNMVRQcWJOSk5SQ3NXV2NUN1lKTHpEVDJVNDJDSXZsclRQZ0xfQUZydFAwWkcyVGUyaFJVTEJvNERSZnNnMkdxd2ZiN3Z1dWlUd2ZXcFRNOThrS0Q0Vm1XSGhRUEU5WFJCNmhwX0dHVWdo?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Wed, 09 Dec 2026 23:33:22 GMT"
+    },
+    {
+     "title": "원·달러 환율, 1325.5원…달러, 美 금리인상에도 약보합 - 조세일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XTi1xTlJxY1RESmpOTFZmQl9ETFBVTGhQZ3llUTJNNF90THVCc2FkSG5IOUtwdS1uQkFJTXFlMnJueW4zdzM4NEdkWTZ3U3V0RGdYa0ZfVTBpb2xXVXFn?oc=5",
+     "source": "조세일보",
+     "pubDate": "Wed, 09 Dec 2026 22:55:57 GMT"
+    },
+    {
+     "title": "[외환] FOMC서 워시 발언에 안도…코스피 강세 속 1,310원대 후반 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iR3VtY0JYeTJycFdoTjE2LV9tRFZjSWN4Y2xjaC1kUy0zT1NBUXRpMHdmXzRVal94OUVTb3FVMHdla3RvTXdyYVZCX2NNdlFPVXNFUGhRMGFoWXV3T0R4ZHBwaGhBSi1RbEFuSzQtSzU5QQ?oc=5",
+     "source": "KB Think",
+     "pubDate": "Thu, 10 Dec 2026 00:20:18 GMT"
+    },
+    {
+     "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbXNidVMwWUZXVHJPVWt0dTFnYXhjd0ZLRk9aeEs5YTdKR1hWRU14cFNVNDA3d2ZHWXc1c2hPMGlib3VObldNOXFyVHFqY1A2aUlveENFajhxY1nSAWBBVV95cUxQazByNW1YaktGd04xNXJpNi1MaVFTekRRcVZ2Smt2SndMR2JLc09GWWtqRWx5Z3FiSnNpWmVSXzVoY2lMYzZuaU9rRzM0RmZiTGVoSHpqQVVZbTFDNVdaSms?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Wed, 09 Dec 2026 07:13:22 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-10T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
+     "url": "https://www.yna.co.kr/view/AKR20261210033900075?input=1195m",
+     "pubDate": "Thu, 10 Dec 2026 08:30:00 +0900"
+    },
+    {
+     "title": "배우 황정민 스토커 '구속'…영화 '크로스2'로 활동 재개",
+     "url": "https://www.nocutnews.co.kr/news/6619337?utm_source=naver&utm_medium=article&utm_campaign=20261209143701",
+     "pubDate": "Wed, 09 Dec 2026 14:38:00 +0900"
+    },
+    {
+     "title": "오바마픽 올해의 영화에 '가능한 사랑'…추천도서엔 '아메리칸 학원'",
+     "url": "https://www.news1.kr/world/usa-canada/6381448",
+     "pubDate": "Wed, 09 Dec 2026 16:14:00 +0900"
+    },
+    {
+     "title": "오바마도 봤다…올해의 영화로 '가능한 사랑' 추천",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090195&t=NN",
+     "pubDate": "Wed, 09 Dec 2026 19:43:00 +0900"
+    },
+    {
+     "title": "'문화가 있는 날' 매주 하니…참여자 57% \"더 자주 이용\"",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901311",
+     "pubDate": "Wed, 09 Dec 2026 09:29:00 +0900"
+    },
+    {
+     "title": "전도연, 올해의 여성영화인상 대상 수상…눈물 펑펑",
+     "url": "https://sports.khan.co.kr/article/202612100931003?pt=nv",
+     "pubDate": "Thu, 10 Dec 2026 09:32:00 +0900"
+    },
+    {
+     "title": "오바마, 소설 ‘아메리칸 학원·영화 ‘가능한 사랑’ 강추",
+     "url": "https://www.segye.com/newsView/20261209505443?OutUrl=naver",
+     "pubDate": "Wed, 09 Dec 2026 10:16:00 +0900"
+    },
+    {
+     "title": "‘기생충’ 추천했던 오바마, 올해는 ‘가능한 사랑’ 추천영화 목록에...",
+     "url": "https://www.seoul.co.kr/news/life/2026/12/09/20261209500195?wlog_tag3=naver",
+     "pubDate": "Wed, 09 Dec 2026 15:36:00 +0900"
+    },
+    {
+     "title": "만화와 영화 넘나든 거장…'다크나이트 리턴즈' 프랭크 밀러 별세",
+     "url": "https://www.mt.co.kr/world/2026/12/09/2026120908402679576",
+     "pubDate": "Wed, 09 Dec 2026 08:57:00 +0900"
+    },
+    {
+     "title": "[포토] 2026 올해의 여성영화인상 기념촬영",
+     "url": "https://isplus.com/article/view/isp202612090183",
+     "pubDate": "Wed, 09 Dec 2026 20:52:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "\"재벌 로맨스 다 어디 갔지?\"…中, AI 숏드라마 20만편 삭제",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02187766645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Thu, 10 Dec 2026 09:27:00 +0900"
+    },
+    {
+     "title": "'MBC 드라마 딸' 이세영, 김성주와 '2026 MBC 연기대상' MC 확정",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/527666",
+     "pubDate": "Thu, 10 Dec 2026 09:44:00 +0900"
+    },
+    {
+     "title": "유연석, ENA 드라마 '나의 트로이카' 주연",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297894",
+     "pubDate": "Thu, 10 Dec 2026 10:14:00 +0900"
+    },
+    {
+     "title": "일본 인기 드라마 '춤추는 대수사선' 서장 역 배우 기타무라 소이치로 ...",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2090495",
+     "pubDate": "Thu, 10 Dec 2026 09:06:00 +0900"
+    },
+    {
+     "title": "오예주, SBS 금토드라마 ‘각성’ 공하랑 역 낙점",
+     "url": "https://sports.khan.co.kr/article/202612091819003?pt=nv",
+     "pubDate": "Wed, 09 Dec 2026 18:20:00 +0900"
+    },
+    {
+     "title": "드라마 각성, 첫 방송일·출연진?",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612090257",
+     "pubDate": "Wed, 09 Dec 2026 16:48:00 +0900"
+    },
+    {
+     "title": "드라마는 끝났지만 역사는 남았다…‘100일의 거짓말’ 속 실제 이야기",
+     "url": "https://www.segye.com/newsView/20261201515336?OutUrl=naver",
+     "pubDate": "Thu, 10 Dec 2026 05:28:00 +0900"
+    },
+    {
+     "title": "[공식] 'MBC 드라마 딸' 이세영, 김성주와 '2026 MBC 연기대상' 2MC…30일...",
+     "url": "https://www.mydaily.co.kr/page/view/2026121009005248319",
+     "pubDate": "Thu, 10 Dec 2026 09:09:00 +0900"
+    },
+    {
+     "title": "‘대한독립만세’ 외치던 김유정, 종영 후 일본行…네티즌 갑론을박",
+     "url": "https://www.mk.co.kr/article/12229003",
+     "pubDate": "Tue, 08 Dec 2026 16:56:00 +0900"
+    },
+    {
+     "title": "이세영, 김성주와 'MBC 연기대상' MC⋯'MBC 드라마의 딸' 귀환",
+     "url": "http://www.joynews24.com/view/2035827",
+     "pubDate": "Thu, 10 Dec 2026 09:14:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "'연예인인 줄'…나는솔로 34기 영철, 라이브 외모에 술렁",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612100048",
+     "pubDate": "Thu, 10 Dec 2026 07:52:00 +0900"
+    },
+    {
+     "title": "2026 KBS연예대상, 신동엽-성시경-나연 황금MC 라인업",
+     "url": "https://kstar.kbs.co.kr/list_view.html?idx=416672",
+     "pubDate": "Thu, 10 Dec 2026 10:13:00 +0900"
+    },
+    {
+     "title": "성시경→리센느…‘2026 KBS 연예대상’ 축하 공연 라인업 공개",
+     "url": "https://sports.donga.com/ent/article/all/20261210/135173947/1",
+     "pubDate": "Thu, 10 Dec 2026 08:25:00 +0900"
+    },
+    {
+     "title": "[티조챗] 토스트 '알바 영웅' 탄생…\"연예인 광고 필요없어\" \"일머리 감...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890145.html",
+     "pubDate": "Tue, 08 Dec 2026 14:43:00 +0900"
+    },
+    {
+     "title": "인순이·성시경, KBS 연예대상 40주년 축하무대",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297723",
+     "pubDate": "Thu, 10 Dec 2026 08:14:00 +0900"
+    },
+    {
+     "title": "성리·박서진·성시경·리센느 ‘2026 KBS 연예대상’ 축하 무대",
+     "url": "https://enter.etoday.co.kr/news/view/306450",
+     "pubDate": "Thu, 10 Dec 2026 09:12:00 +0900"
+    },
+    {
+     "title": "어깨동무 연예인 봉사단, ‘제1회 문화나눔대상’ 개최",
+     "url": "https://www.munhwa.com/article/11637513?ref=naver",
+     "pubDate": "Wed, 09 Dec 2026 16:39:00 +0900"
+    },
+    {
+     "title": "연예계 대표 마당발 자랑하더니…\"생일 파티에 1명만 참석\" 눈물 ('라스...",
+     "url": "https://www.tenasia.co.kr/article/2026120990564",
+     "pubDate": "Wed, 09 Dec 2026 14:30:00 +0900"
+    },
+    {
+     "title": "어깨동무 연예인봉사단, 첫 '문화나눔대상' 개최",
+     "url": "https://www.m-joongang.com/news/articleView.html?idxno=403405",
+     "pubDate": "Wed, 09 Dec 2026 15:12:00 +0900"
+    },
+    {
+     "title": "14.3% 시청률 찍고…독립유공자 후손 위해 5100만원 기부한 '남자 연예인...",
+     "url": "https://www.wikitree.co.kr/articles/1181950",
+     "pubDate": "Thu, 10 Dec 2026 09:24:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "트럼프, 금리 올린 Fed에 격분…\"美 경제 죽이려 한다\"",
+     "url": "https://www.hankyung.com/article/2026121005987",
+     "pubDate": "Thu, 10 Dec 2026 07:39:00 +0900"
+    },
+    {
+     "title": "\"연준이 美경제 죽인다\"…트럼프, 금리 인상 맹비난",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01754806645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Thu, 10 Dec 2026 07:46:00 +0900"
+    },
+    {
+     "title": "트럼프, 연준 금리인상에 \"美 경제 죽여버리려 해\"",
+     "url": "https://www.nocutnews.co.kr/news/6619709?utm_source=naver&utm_medium=article&utm_campaign=20261210074610",
+     "pubDate": "Thu, 10 Dec 2026 07:47:00 +0900"
+    },
+    {
+     "title": "워시 의장 \"대통령과 매우 좋은 관계\"…트럼프 \"美 경제 죽이려한다\"",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/10/2026121090067.html",
+     "pubDate": "Thu, 10 Dec 2026 07:29:00 +0900"
+    },
+    {
+     "title": "연준, 금리 0.25%포인트 인상…트럼프 “연준이 미국 경제 죽여” 강력...",
+     "url": "https://www.segye.com/newsView/20261210503229?OutUrl=naver",
+     "pubDate": "Thu, 10 Dec 2026 08:36:00 +0900"
+    },
+    {
+     "title": "“美 경제 강하다고 죽이려 한다”… 트럼프, 연준 금리 인상 맹비난",
+     "url": "https://biz.chosun.com/international/international_general/2026/12/10/HYY4ZP7V3NAPXGQXQDEIQ4UX24/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "pubDate": "Thu, 10 Dec 2026 08:18:00 +0900"
+    },
+    {
+     "title": "백악관 압박에도 기준금리 인상…트럼프 \"연준이 경제 죽이려 해\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5235547",
+     "pubDate": "Thu, 10 Dec 2026 08:06:00 +0900"
+    },
+    {
+     "title": "CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원",
+     "url": "https://www.yna.co.kr/view/AKR20261210050900030?input=1195m",
+     "pubDate": "Thu, 10 Dec 2026 09:48:00 +0900"
+    },
+    {
+     "title": "ADB, 한국 경제성장률 3.8% 전망치 상향…내년 3.2%",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733854&ref=A",
+     "pubDate": "Wed, 09 Dec 2026 09:01:00 +0900"
+    },
+    {
+     "title": "\"강한 경제 죽이려고\"...트럼프, 연준 금리 인상에 '격분'",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100020&t=NN",
+     "pubDate": "Thu, 10 Dec 2026 07:38:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "크래프톤",
+   "items": [
+    {
+     "title": "크래프톤 AI 투자 5,270억 원, 크래프톤 그리드와 GPU 확보 총정리",
+     "url": "https://blog.naver.com/news33net/224500004377",
+     "blogger": "창업일보",
+     "bloggerUrl": "https://blog.naver.com/news33net",
+     "postdate": "20261201",
+     "summary": "크래프톤 AI 투자 5,270억 원, 크래프톤 그리드와 GPU 확보 총정리 \"게임 회사가 왜 갑자기... \" 오늘 크래프톤 소식을 접하고 이런 생각 하신 분들 많으실 것 같아요. 12월 1일 이사회에서 AI 신사업 "
+    },
+    {
+     "title": "배틀그라운드로 번 돈 5,270억원, 크래프톤은 왜 AI에 투자할까?",
+     "url": "https://blog.naver.com/bunid2525/224500412038",
+     "blogger": "BuniD 경제 Life",
+     "bloggerUrl": "https://blog.naver.com/bunid2525",
+     "postdate": "20261202",
+     "summary": "크래프톤이 AI 인프라에 5,270억원을 쓴다. GPU 클러스터 확보에 2,770억원을, 신설 법인 크래프톤그리드 출자에 2,500억원을 배정했고, 두... 구분 GPU·부대설비 취득 크래프톤그리드 출자 금액 2,7"
+    },
+    {
+     "title": "크래프톤 주가 전망 11월 5일3,000억 자사주 소각에 16% 급등, 지금 들....",
+     "url": "https://blog.naver.com/haumphoto/224465484091",
+     "blogger": "김의철의 가족 보장자산 노트",
+     "bloggerUrl": "https://blog.naver.com/haumphoto",
+     "postdate": "20261105",
+     "summary": "크래프톤 주가 전망 11월 5일 3,000억 자사주 소각에 16% 급등, 지금 들어가도 될까? 11월 5일 오늘의 종목은 크래프톤(259960)입니다. 크래프톤 주가는 11월 4일 212,000원, 전일 대비 16."
+    },
+    {
+     "title": "배틀그라운드 크래프톤, 5270억 들여 AI 데이터센터 짓는 이유 정리",
+     "url": "https://blog.naver.com/magicicetn0_/224502488942",
+     "blogger": "magicicetn0_님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/magicicetn0_",
+     "postdate": "20261203",
+     "summary": "배틀그라운드로 유명한 크래프톤이 최근 AI 데이터센터에 5270억원을 투자한다고 발표하면서 업계가... 크래프톤은 이번 투자로 100% 자회사인 '크래프톤 그리드(KRAFTON GRID)'를 새로 세우고, 이 법인이"
+    },
+    {
+     "title": "크래프톤 채용 \"장학금 1,000만 원에 인턴?\" 평균 연봉 1억 2,900만 정체",
+     "url": "https://blog.naver.com/pangshop121/224506246658",
+     "blogger": "네모아빠 의 경제",
+     "bloggerUrl": "https://blog.naver.com/pangshop121",
+     "postdate": "20261206",
+     "summary": "게임업계 평균 연봉 1위 기업인 크래프톤에서 2027년 AI 펠로우십... 크래프톤 2027 AI 펠로우십 무슨 프로그램이고 혜택은? 이번 크래프톤 AI 펠로우십은 딥러닝 분야의 연구를 수행하는 학사 과정 인재를.."
+    },
+    {
+     "title": "크래프톤 3분기 실적 총정리: 누적 매출 3조 6,330억 원인데 영업이익....",
+     "url": "https://blog.naver.com/news33net/224471821362",
+     "blogger": "창업일보",
+     "bloggerUrl": "https://blog.naver.com/news33net",
+     "postdate": "20261110",
+     "summary": "크래프톤 3분기 실적 총정리: 누적 매출 3조 6,330억 원인데... \" 크래프톤 실적 기사를 보다가 이런 의문이 드셨다면 정확히 보신... 오늘은 크래프톤이 10일 기업설명회(IR)에서 공개한 3분기 경영실적을."
+    },
+    {
+     "title": "NeurIPS 2026 구두 발표 논문이 뭐길래? 크래프톤 소형 AI 모델 라온-1 나....",
+     "url": "https://blog.naver.com/news33net/224506935472",
+     "blogger": "창업일보",
+     "bloggerUrl": "https://blog.naver.com/news33net",
+     "postdate": "20261207",
+     "summary": "크래프톤 소형 AI 모델 라온-1 나노 총정리 \"스마트폰에서도... 마침 크래프톤이 이 질문에 대한 연구로 세계 3대 AI 학회 중 하나인... 크래프톤 논문이 NeurIPS 2026 구두 발표 논문에 뽑혔고, 이 "
+    },
+    {
+     "title": "크래프톤은 왜 게임 대신 데이터센터를 짓나? 5,270억의 용도 (feat. 크....",
+     "url": "https://blog.naver.com/dkswjdgns95/224501218001",
+     "blogger": "트루먼의 월드와이드",
+     "bloggerUrl": "https://blog.naver.com/dkswjdgns95",
+     "postdate": "20261202",
+     "summary": "12월 1일 크래프톤이 이사회를 열고 5,270억 원을 쓰기로 했다. 한... 자료 : 크래프톤 타법인주식및출자증권취득결정·유형자산취득결정 공시(2026.12.01) 크래프톤은 같은 날 두 건의 공시를 냈다. 하나는"
+    },
+    {
+     "title": "크래프톤 9714억 벌고도 684억 적자?…배틀그라운드 잘나가는데 무슨 ....",
+     "url": "https://blog.naver.com/hongja707/224473192894",
+     "blogger": "돈의 흐름을 읽고, 현실의 가치를 찾다",
+     "bloggerUrl": "https://blog.naver.com/hongja707",
+     "postdate": "20261111",
+     "summary": "배틀그라운드로 유명한 국내 게임회사 크래프톤이 예상 밖의 성적표를 공개했습니다. 11월 10일... ┃ 크래프톤 매출은 늘었는데 이익은 줄었다 크래프톤은 11월 10일 올해 3분기 연결 기준 잠정 실적을..."
+    },
+    {
+     "title": "크래프톤 AI 투자, 왜 데이터센터일까?",
+     "url": "https://blog.naver.com/good-my/224502219964",
+     "blogger": "good-my님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/good-my",
+     "postdate": "20261203",
+     "summary": "크래프톤이 2026년 12월 1일 이사회에서 AI 인프라에 총 5,270억... 이 글에서는 크래프톤 AI 투자의 내용, 최근 실적과 원인, 주가... 자회사 '크래프톤 그리드' 출자 2,500억 원, 합계 5,27"
+    }
+   ]
+  },
+  {
+   "query": "장종훈",
+   "items": [
+    {
+     "title": "한화 장종훈 7년 만의 복귀, 홈런왕이 1군 아닌 잔류군 타격코치로 ....",
+     "url": "https://blog.naver.com/analysis_lab/224510198044",
+     "blogger": "분석핑이 다 분석하겠다요!",
+     "bloggerUrl": "https://blog.naver.com/analysis_lab",
+     "postdate": "20261209",
+     "summary": "2027시즌 한화 이글스 잔류군 타격코치로 돌아온 장종훈 코치를... 오른 장종훈 코치의 길이 가장 아래 단계에서 시작하는 잔류군... 장종훈 코치는 김성갑 총괄코치가 이끄는 잔류군에서 타격을..."
+    },
+    {
+     "title": "장종훈 코치 한화 복귀, 연습생 신화 340홈런 영구결번 35번 커리어 ....",
+     "url": "https://blog.naver.com/todays-wave/224510738772",
+     "blogger": "오늘의 파동",
+     "bloggerUrl": "https://blog.naver.com/todays-wave",
+     "postdate": "20261210",
+     "summary": "장종훈 코치가 한화 이글스로 돌아왔습니다. 한화는 9일 2027시즌 코칭스태프를 발표하며 장종훈 코치에게 잔류군 타격코치를... ▍핵심 요약 ① 장종훈 코치, **2027시즌 한화 잔류군 타격코치**로..."
+    },
+    {
+     "title": "한화 장종훈코치 돌아온다",
+     "url": "https://blog.naver.com/smarter0921/224510404809",
+     "blogger": "아름다운 계룡산",
+     "bloggerUrl": "https://blog.naver.com/smarter0921",
+     "postdate": "20261210",
+     "summary": "한화 '영구결번 35번' 장종훈, 7년만에 독수리 품으로 장종훈 한화이글스의 첫 번째 영구결번(35번)이자 구단 역사를 상징하는 '레전드' 장종훈이 연말 겹경사를 맞았다. 장종훈은 7년 만의 친정팀 복귀..."
+    },
+    {
+     "title": "한화 영구결번 장종훈, 단순한 코치 복귀인 줄 알았는데 \"이 소식\"까....",
+     "url": "https://blog.naver.com/tjdnjswl77/224510269739",
+     "blogger": "데일리 스포츠",
+     "bloggerUrl": "https://blog.naver.com/tjdnjswl77",
+     "postdate": "20261209",
+     "summary": "바로 한화의 영구결번 35번 주인공 장종훈 이야기입니다. 무려 7년 만에... 저는 이번 소식에서 단순한 코치 복귀보다 장종훈이라는 이름이 한화에 갖는 의미가 더 크게 느껴졌습니다. 그런데 장종훈이 왜 구단..."
+    },
+    {
+     "title": "한화 레전드 장종훈 코치로 복귀 ㅎㄷㄷㄷ",
+     "url": "https://blog.naver.com/insightful69/224509846332",
+     "blogger": "돈센스의 진짜 인사이트",
+     "bloggerUrl": "https://blog.naver.com/insightful69",
+     "postdate": "20261209",
+     "summary": "한화 코치진에 장종훈이 합류합니다. 장종훈. 한화의 영구결번이자 레전드. 그리고 한화이글스 통산... 그런 장종훈이 한화 코치로 합류합니다. 한 시즌 41홈런을 친 장종훈이 한화로 돌아왔습니다. 그가 내년..."
+    },
+    {
+     "title": "한화 영구결번 35번 장종훈이 돌아왔다…340홈런 레전드가 맡은 곳은....",
+     "url": "https://blog.naver.com/ahslahsl7420/224510301255",
+     "blogger": "ahslahsl7420님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/ahslahsl7420",
+     "postdate": "20261210",
+     "summary": "성장한 장종훈의 영구결번이기 때문입니다. 그런 장종훈이 다시 한화로 돌아왔습니다. 지난 12월 9일... 장종훈의 새로운 보직은 잔류군 타격코치입니다. 출발선부터 달랐던 340홈런의 주인공 지금은..."
+    },
+    {
+     "title": "\"그런데 왜 1군이 아닐까?\" 340홈런의 전설 장종훈을 7년 만에 불러들....",
+     "url": "https://blog.naver.com/dhsemfdl4/224510645857",
+     "blogger": "쁘띠청년",
+     "bloggerUrl": "https://blog.naver.com/dhsemfdl4",
+     "postdate": "20261210",
+     "summary": "한화는 12월 9일 2027시즌 코칭스태프 구성을 발표하면서 장종훈을... 장종훈은 한국 프로야구 역사에서 빼놓을 수 없는 인물입니다.... 이번 복귀에서 주목해야 할 부분은 장종훈의 이름보다 그에게 주어진..."
+    },
+    {
+     "title": "월급 30만 원 배팅볼 투수였던 청년, 한국 야구 홈런 역사를 새로 쓰....",
+     "url": "https://blog.naver.com/honeyproducer/224510111748",
+     "blogger": "스포츠피디",
+     "bloggerUrl": "https://blog.naver.com/honeyproducer",
+     "postdate": "20261210",
+     "summary": "사나이, 장종훈인데요. 1987년부터 2005년까지 19시즌 동안 오직... 못한 장종훈은 1986년 신생팀 빙그레 이글스에 계약금 없이 월급... 하지만 장종훈은 남들이 모두 퇴근한 밤마다 홀로 방망이를..."
+    },
+    {
+     "title": "한화 환호! \"연습생 신화가 돌아왔다\" 영구결번 장종훈 잔류군 타격....",
+     "url": "https://blog.naver.com/jumun0054/224510607998",
+     "blogger": "BEST GOAL",
+     "bloggerUrl": "https://blog.naver.com/jumun0054",
+     "postdate": "20261210",
+     "summary": "장종훈이 다시 한화 유니폼을 입는다. 그런데 앉을 자리가 1군... 9일 한화가 내놓은 2027시즌 코치진 명단에 장종훈의 이름이 있었다.... 장종훈은 세광고를 졸업하고도 어느 구단의 지명도 받지 못했다...."
+    },
+    {
+     "title": "한화 장종훈 코치 7년 만의 복귀, 영구결번 35번이 맡은 자리는 1군 ....",
+     "url": "https://blog.naver.com/demiyum/224510410442",
+     "blogger": "오늘의 라커룸",
+     "bloggerUrl": "https://blog.naver.com/demiyum",
+     "postdate": "20261210",
+     "summary": "2025년 한국시리즈 5차전, 장종훈은 대전 홈구장에서 시타자로... 35번의 무게 명단을 받아 들고 제 눈이 먼저 간 이름은 장종훈이었어... 장종훈은 잔류군으로 가요. 1군과 퓨처스(2군) 말고 선수들의 육성과."
+    }
+   ]
+  },
+  {
+   "query": "서울지하철",
+   "items": [
+    {
+     "title": "서울 지하철 1호선부터 9호선까지 개통 순서 ! 앞으로 생길 노선은?",
+     "url": "https://blog.naver.com/han282942/224469123416",
+     "blogger": "han한본부장",
+     "bloggerUrl": "https://blog.naver.com/han282942",
+     "postdate": "20261110",
+     "summary": "서울 지하철이 처음 생긴 게 언제인지 알고 계시나요? 바로 1974년 8월 15일, 서울역에서 청량리역까지 약 7.8km를 연결하는 지하철 1호선이 개통되면서 서울 지하철의 역사가 시작됐답니다. 지금으로부터..."
+    },
+    {
+     "title": "악명과 낭만이 공존하는 지하철, 서울 지하철 2호선 완벽 가이드",
+     "url": "https://blog.naver.com/kihsu2010/224488407910",
+     "blogger": "Number One 경제",
+     "bloggerUrl": "https://blog.naver.com/kihsu2010",
+     "postdate": "20261123",
+     "summary": "서울 지하철 2호선 출근 시간 강남역과 신도림역의 혼잡한 풍경, 홍대입구의 젊은 거리, 성수동의 감성적인 카페거리, 잠실의 대형 쇼핑시설까지... 2호선은 단순히 사람을 실어 나르는 교통수단을 넘어 서울의..."
+    },
+    {
+     "title": "지하철 파업 12월 10일 시작? 서울 지하철과 코레일 상황 정리",
+     "url": "https://blog.naver.com/dlacogus5/224507362043",
+     "blogger": "직장인 부자 리치워커 직투",
+     "bloggerUrl": "https://blog.naver.com/dlacogus5",
+     "postdate": "20261207",
+     "summary": "최근 11월 서울 지하철 파업이 예고됐다가 극적으로 철회된 데 이어, 이번에는 전국철도노동조합이 12월 10일 총파업을 예고했다. 그런데 두 소식을 같은 파업으로 생각하면 혼란스럽다. 서울 지하철 노사..."
+    },
+    {
+     "title": "서울 지하철 5~8호선 주요 25개 역사 핵심 디지털 매체, CM보드(CM Board)....",
+     "url": "https://blog.naver.com/new-ad1/224508738174",
+     "blogger": "new-ad1님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/new-ad1",
+     "postdate": "20261208",
+     "summary": "서울 지하철 5·6·7·8호선은 강남·여의도·광화문· 가산디지털단지 등 서울의 핵심 업무 지구와 대규모 주거 단지를 촘촘하게 연결하는 황금 노선입니다 . 하루 수백만 명의 출퇴근 직장인과 지역 주민이..."
+    },
+    {
+     "title": "서울 지하철 5호선 연장 예타 통과, 신설역 10개｜추가역 쟁점·개통 ....",
+     "url": "https://blog.naver.com/junvley_/224503661947",
+     "blogger": "모두의지도사",
+     "bloggerUrl": "https://blog.naver.com/junvley_",
+     "postdate": "20261205",
+     "summary": "서울 지하철 5호선 연장이 지금 어디까지 왔는지 정리해드릴게요 5호선 서울 지하철 5호선 연장, 지금 어디까지 왔나요?  서울 지하철 5호선 김포·검단 연장은 2026년 3월 예비타당성조사를..."
+    },
+    {
+     "title": "지하철 파업 총정리, 서울지하철 타결, 철도노조 12월 10일 총파업 예....",
+     "url": "https://blog.naver.com/good422/224505477991",
+     "blogger": "하나씩 덕지덕지 모으는 경제노트",
+     "bloggerUrl": "https://blog.naver.com/good422",
+     "postdate": "20261205",
+     "summary": "서울지하철은 막판 타결 3. 철도노조 준법투쟁과 지연 상황 4. 12월 10일 총파업 예고와 쟁점 5. 체크 포인트 6. 마무리 1. 한눈에 보기 항목 내용  서울지하철 11월 25일 임단협 타결, 정상 운행  철도"
+    },
+    {
+     "title": "서울 지하철이 여기까지? 제5차 국가철도망에서 주목할 지역들",
+     "url": "https://blog.naver.com/yhkimck/224506885970",
+     "blogger": "브라이트의 부동산 인사이트",
+     "bloggerUrl": "https://blog.naver.com/yhkimck",
+     "postdate": "20261207",
+     "summary": "서울 지하철 2호선이 김포까지, 6호선은 남양주까지 연장된다면 어떨까요? GTX-D·E·F 노선까지 더해지면 수도권의 출퇴근 지도는 얼마나 달라질까요? 지난 2026년 12월 4일 국토교통부와 한국교통연구원이 제5차"
+    },
+    {
+     "title": "11.25.(수)부터 서울 지하철 파업 예고  서울시 비상수송대책 안내 | ....",
+     "url": "https://blog.naver.com/haechiseoul/224490202287",
+     "blogger": "서울특별시 공식블로그",
+     "bloggerUrl": "https://blog.naver.com/haechiseoul",
+     "postdate": "20261124",
+     "summary": "11월 25일(수)부터 서울 지하철 파업이 예고됐습니다  서울시는 시민들의 출퇴근길 교통 불편을 최소화하기 위해 비상수송대책을 마련했는데요. 출근시간대 지하철 1~8호선 운행률 100% 유지부터 서울..."
+    },
+    {
+     "title": "서울지하철노선도 크게보기, PDF·JPG 다운로드와 경로 검색은 달라요",
+     "url": "https://blog.naver.com/thedamsostory/224458496571",
+     "blogger": "영암 월출산 더담소",
+     "bloggerUrl": "https://blog.naver.com/thedamsostory",
+     "postdate": "20261030",
+     "summary": "작은 글씨 때문에 목적지를 찾기 어렵다면 서울지하철노선도 크게보기는 서울시 노선도 이미지나 PDF·JPG 파일을 이용하는 방법이 편리해요. 다만 전체 노선도를 보는 것과 실제 이동 경로를 찾는 것은 조금..."
+    },
+    {
+     "title": "CNN이 극찬한 서울지하철",
+     "url": "https://blog.naver.com/pjycs/224448455048",
+     "blogger": "완성전엔 모든게 미완성 이었다",
+     "bloggerUrl": "https://blog.naver.com/pjycs",
+     "postdate": "20261021",
+     "summary": "못했던 편리함이 외국인의 눈에는 특별한 장점으로 보일 수 있다는 사실이 새삼 반갑습니다. #서울지하철 #서울지하철장점 #CNN외신보도 #세계최고지하철 #외국지하철비교 #대중교통 #지하철스크린도어 #서울교통"
+    }
+   ]
+  }
+ ]
+}
