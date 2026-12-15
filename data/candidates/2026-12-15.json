@@ -1,7 +1,415 @@
 {
  "date": "2026-12-15",
- "errors": [],
- "naverCollectedAt": "2026-12-15T00:57+09:00",
+ "collectedAt": "2026-12-15T10:35+09:00",
+ "errors": [
+  "뉴스 수집 실패(환율): <HTTPError 429: 'Too Many Requests'>"
+ ],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "패딩",
+   "traffic": "2000+",
+   "pubDate": "Mon, 14 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "\"12월에 이게 웬일이야\"…여름용품 때아닌 특수 맞은 까닭 [장서우의 하입:hype]",
+     "url": "https://www.hankyung.com/article/202612149227i",
+     "source": "한국경제"
+    },
+    {
+     "title": "‘슈퍼 엘니뇨’에 따뜻한 겨울…패딩 대신 ‘퍼 재킷’ 불티",
+     "url": "https://www.mk.co.kr/news/business/12232070",
+     "source": "매일경제"
+    },
+    {
+     "title": "포근한 겨울에 매출 ‘꽁꽁’…의류업계 울상",
+     "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075083",
+     "source": "경상일보"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "올랜도 대 필라데피아",
+   "traffic": "500+",
+   "pubDate": "Mon, 14 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain",
+     "url": "https://www.espn.com/nba/story/_/id/50773253/sourcesmagic-wagner-7-10-days-due-ankle-sprain",
+     "source": "ESPN"
+    },
+    {
+     "title": "Live updates: Sixers look to end three-game losing skid in rematch vs. Magic",
+     "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-magic-live-updates-joel-embiid-lebron-james-tyrese-maxey/774469/",
+     "source": "NBC Sports Philadelphia"
+    },
+    {
+     "title": "Franz Wagner Injury Update | Orlando Magic",
+     "url": "https://orlandomagic.com/news/franz-wagner-injury-update-left-ankle-sprain-20261213",
+     "source": "NBA.com"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "지상파",
+   "traffic": "500+",
+   "pubDate": "Mon, 14 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "한국 방송사 100년 앞두고…지상파 3사 모두 ‘여성 보도국장’ 시대",
+     "url": "https://www.khan.co.kr/article/202612150110001",
+     "source": "경향신문"
+    },
+    {
+     "title": "100년만 처음? KBS 첫 女보도국장…지상파 모두 女수장",
+     "url": "https://www.munhwa.com/article/11638646",
+     "source": "문화일보"
+    },
+    {
+     "title": "KBS, 보도국장에 송현정 임명…사상 첫 여성 수장",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03876966645678520&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "윤태화",
+   "traffic": "200+",
+   "pubDate": "Mon, 14 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "천명훈·빽가·솔지·설하윤·타쿠야까지…‘아침마당’ 프로필·나이 총정리",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782093",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "'결혼 1년만 이혼' 윤태화 \"누군가 만나는 게 조심스러워\" (아침마당)",
+     "url": "https://www.xportsnews.com/article/2229049",
+     "source": "www.xportsnews.com"
+    },
+    {
+     "title": "‘결혼 1년만 이혼’ 윤태화 ‘아침마당’ 짝짓기 방송에 난감 “이런 곳인 줄 몰라”",
+     "url": "https://www.newsen.com/news_view.php?uid=202612150748220310",
+     "source": "뉴스엔"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "정형식",
+   "traffic": "1000+",
+   "pubDate": "Mon, 14 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "헌재 “曺탄핵 매주 평의, 필요땐 수시로”… 주심 재판관 정계선",
+     "url": "https://www.donga.com/news/Society/article/all/20261215/135200225/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘조희대 탄핵심판’ 본격화…29일 첫 변론준비기일",
+     "url": "https://news.jtbc.co.kr/article/NB12332993",
+     "source": "JTBC"
+    },
+    {
+     "title": "대법원장 탄핵심판 “신속 진행”…조희대, 대리인에 전 헌재소장",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738420",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "인플루엔자",
+   "traffic": "200+",
+   "pubDate": "Mon, 14 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "호흡기세포융합바이러스 감염증 증가세…영유아·고령자 주의해야",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117452",
+     "source": "충청매일"
+    },
+    {
+     "title": "‘헉’ 소리나는 RSV 예방주사…왜 비쌀까?",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8735801",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "대구시, 인플루엔자 의사환자 49주차 55.3명...10월말 대비 약 2.6배 증가",
+     "url": "https://www.etoday.co.kr/news/view/2660901",
+     "source": "이투데이"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "변호사",
+   "traffic": "2000+",
+   "pubDate": "Mon, 14 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "진보성향 교수들까지 성명…변호사 895명도 ‘시국선언’",
+     "url": "https://news.jtbc.co.kr/article/NB12332934",
+     "source": "JTBC"
+    },
+    {
+     "title": "오늘 제주지법 판사회의서 대법원장 탄핵소추 관련 논의",
+     "url": "https://www.yna.co.kr/view/AKR20261215038200056",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "민주당, 불붙는 대학 ‘시국선언’에 당혹…“설명 부족했다” 여론전 착수",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8738422",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "트레킹",
+   "traffic": "200+",
+   "pubDate": "Mon, 14 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "\"4시간이면 아홉 마을 잇는 9.4km 옛길 완주해요\"... 150년 동백 군락 품은 섬 트레킹 코스",
+     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22928",
+     "source": "아던트뉴스"
+    },
+    {
+     "title": "'생생정보' 한눈에 반했섬, 통영 두미도와 굴밭기미리조트 소개",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297454",
+     "source": "톱스타뉴스"
+    },
+    {
+     "title": "부산 금정구, 쉼과 치유의 웰니스 여행 「소울 트레일 in 금정산」 성료",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261214.99099004458",
+     "source": "국제신문"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "트레이드",
+   "traffic": "2000+",
+   "pubDate": "Mon, 14 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "'충격' 샌프란시스코 이정후, 결국 트레이드 후보로 떠올랐다... \"가능성 매우 높아보여, 다른 팀서 가치 더 클 것\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/15/2026121507135432395",
+     "source": "머니투데이"
+    },
+    {
+     "title": "이게 웬 날벼락? 이정후, 내년 SF외야 구상서 빠졌다? 美 매체 \"트레이드 합리적이고 가능성 커져…다른 팀에서 훨씬 더 가치 있을 것\"",
+     "url": "https://www.sportschosun.com/baseball/2026-12-15/202612150100086670006693",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "선구안 개선·초반 활약 필요…과제 안은 빅리거들",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207235205RbV",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "청담동",
+   "traffic": "500+",
+   "pubDate": "Mon, 14 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "\"걸어서 배달해\"...'갑질' 청담 아파트서 '감시 초소'까지 포착",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612150950250960",
+     "source": "YTN"
+    },
+    {
+     "title": "배달 오토바이 출입제한 논란 아파트, 정문에 '경비 초소' 만들어",
+     "url": "https://www.newsis.com/view/NISX20261215_0003908915",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[단독] 아파트 지상 출입 막고 \"손수레 써\"…택배기사들 ‘분통’",
+     "url": "https://news.jtbc.co.kr/article/NB12332955",
+     "source": "JTBC"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
+    "url": "https://www.yna.co.kr/view/AKR20261215066100005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 10:22:48 +0900"
+   },
+   {
+    "title": "'가능한 사랑', 뉴욕온라인비평가協서도 여우주연상 등 3관왕",
+    "url": "https://www.yna.co.kr/view/AKR20261215065600075",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 10:17:18 +0900"
+   },
+   {
+    "title": "뷰티 예능 '겟잇뷰티' 7년 만에 귀환…효리수 3MC",
+    "url": "https://www.yna.co.kr/view/AKR20261215062600005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 10:11:28 +0900"
+   },
+   {
+    "title": "메가박스, 고양스타필드에 신규 특별관 '컴포트 120' 개관",
+    "url": "https://www.yna.co.kr/view/AKR20261215062200005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 10:09:14 +0900"
+   },
+   {
+    "title": "과학기술 서바이벌 '더 플레이-놀이전쟁'…장동민·궤도 출연",
+    "url": "https://www.yna.co.kr/view/AKR20261215051100005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 09:52:02 +0900"
+   },
+   {
+    "title": "1967년 이래 60년 역사 담은 영월 단종문화제 특별 엠블럼 공개",
+    "url": "https://www.yna.co.kr/view/AKR20261215055100062",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 09:51:00 +0900"
+   },
+   {
+    "title": "CGV, 창립 30주년 이벤트…기념 굿즈·매점 할인 등 혜택",
+    "url": "https://www.yna.co.kr/view/AKR20261215049600005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 09:49:11 +0900"
+   },
+   {
+    "title": "음저협, 구글과 유튜브 음악저작물 이용허락계약 갱신",
+    "url": "https://www.yna.co.kr/view/AKR20261215048600005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 09:46:28 +0900"
+   },
+   {
+    "title": "'우리들의 발라드2' 우승은 김소연…시청률 5.0% 종영",
+    "url": "https://www.yna.co.kr/view/AKR20261215039000005",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 09:12:19 +0900"
+   },
+   {
+    "title": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
+    "url": "https://www.yna.co.kr/view/AKR20261215021000075",
+    "source": "연합뉴스",
+    "pubDate": "Tue, 15 Dec 2026 08:08:04 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "코스피, 장초반 1% 안팎 하락 5,100선 하회…코스닥 보합 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbWpOWU9fdzdkMllUNjJzaWFGblFnYS1vaUs5ajhJWUI1Q20xczUydGNIWFp5dkxGUnlCWjZrQ2VLbmxYOHdiWGt2dTlwYTc4YVFrX3ZXY094UGfSAWBBVV95cUxQYUhDLVV2LWtOaUx1clYxUTk4M0laTzMzeGw2VVo2Y3BPOGMyZEtYY1AzblJBQjZDRndUeU4ybkkwaFgzWWJZQzB4SXJwNERLWm5qMlhpYnhlaGZKcU9fX0k?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 15 Dec 2026 00:06:39 GMT"
+    },
+    {
+     "title": "코스피, 美 AI 투자 불안·외국인 매도에 약세…5100선 하회 - 녹색경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96QUVXa19BZjFxT0FVZ1gwR0gxaWpteE5JclpuVDJ1cklyLW1GMzZRaHZISFJNYUVzaWh2WU53N2ViV3Vsczh5UG5NQ3AzMEFHUkl0ZklxVFRtejNzSTNELUQxdGM0Wlph?oc=5",
+     "source": "녹색경제신문",
+     "pubDate": "Tue, 15 Dec 2026 00:56:36 GMT"
+    },
+    {
+     "title": "코스피, 장 초반 1%대 약세‥5,100선 하회 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lV2w0ZEczV3EzNnYxTkZrNU1wZ05HTDJqR1kzRVg1MTdzaFRCMmZ6Q2JwTVZqemZFSkNOMUJyZlVmN2lCYkw4RGR0WUFXVUFkR3ZlSU5YOEx3MElJS2p2Q2xWZ1RGOEd1eG1EQTMzazhzRTVtcUHSAXZBVV95cUxNRHpZb1R6c1E2QV83cmxMRkZ5NVF2ZWlrc0FYaHMyZmZQQnQxelJYS1cyYVczTW10Y1JvQ1FBYlB0Ul9xMnpzWmRUNWJzRjdyWFJBTENKU2l4QVdtY3p6WVJYVlNDcDYyV2FHb1pNQlowTnJXa1lR?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Tue, 15 Dec 2026 00:17:57 GMT"
+    },
+    {
+     "title": "[속보] ’2%대 하락’ 코스피, 장중 또 5,000선 밑돌아 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hWUtDWkx1ZEU1ckVETlc3SGFUQUlqd3FQS0stY2xhZ1dkT0hjNGJaREhTbm1WZXJiMkpBdHZpWXlvNnZUZFBubjg4NmdBNnFqTDc4TFdhNGF5a2xBSHdrQ2VDX2hRNG8?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Tue, 15 Dec 2026 01:19:00 GMT"
+    },
+    {
+     "title": "코스피, 장 초반 1% 안팎 하락하며 5100선 하향 이탈 - 전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04eGd3MTB1V0doUkowcHhLbFJQYy1uNERLZE53cldqWWVDOXY2dVNUWGYxM2Q4dy1IRW1FcDJYbFAwX0pmbzZ4ZmE5WnlUU1p5VGd4WDExbnpKYWdtcjlFMjFHbEh5NjJVbnB2UWtHRQ?oc=5",
+     "source": "전남일보|진일보",
+     "pubDate": "Tue, 15 Dec 2026 00:26:48 GMT"
+    },
+    {
+     "title": "\"내년 코스피 7500, 농부의 마음으로 팔지 말고 버텨라\" - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXp0bE9hNTR2eHdjbHVveURnaXJzcFVaQzFmeVNURzdHZXdTVjUtWG9yOHF6aXZaTXB4Z1FFcnRaai1oci1FeFozam1Gc194b3dkNHkxMExGMWgwSm1Pd0w2YWZrRDlDUmpqSzdzWjVCWF9EbDFqWWd0QjU3d2w0SA?oc=5",
+     "source": "조선일보",
+     "pubDate": "Mon, 14 Dec 2026 21:02:14 GMT"
+    },
+    {
+     "title": "코스피 폭락 버텼는데…'단 하루 남았다' 개미들 긴장한 까닭 [분석+] - 한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UHo1WlZkRkI3Nl9PWjRteHAxdEhNMF82RkNJMU1qcE9IUFdFZ2k2bDVGbnhjN3NGNUVDRjlhRGhpTEpMZXNRcHMtYXZjUk02S3gzN3loZDlCUQ?oc=5",
+     "source": "한국경제",
+     "pubDate": "Mon, 14 Dec 2026 13:00:02 GMT"
+    },
+    {
+     "title": "코스피, 3%대 급락에 5000선 붕괴…12거래일만 - 마켓인",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TeE1aMnplWjdLeWEtY0x4dkc0Nk05V2ZrVFFhTmpjS01zUXVaZDA5Q0Jyajk4alpZeW53MjIxWTc2OVVPSWhOZ2RnUUR5TFBrZ1JxN1pWMUxMREs2RzY1My1rTTI4LWE1dlNGNUlJMFNaMW8?oc=5",
+     "source": "마켓인",
+     "pubDate": "Tue, 15 Dec 2026 01:17:57 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "[글로벌증시] 기술주 부진에 뉴욕증시 하락…나스닥 1.2%↓ - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CVXJOS045Y0NqT05QUzVkRkpOczktV2k5ajJPOXdaU1VIUXpNZUUtRXJYaEdRdWRwYUJ0QTN1VFdGLXpCT2c0amkzVkc4MFdTOVMwZFVpVHFyRzFCYmxQZjdEckM4dzQ?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Mon, 14 Dec 2026 21:50:00 GMT"
+    },
+    {
+     "title": "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NY29FczZ5Q3VtMTd5OXpScUVqd01fMDdPem5WbS16d3RvR1VORkhrN1lSc05DdDlLY0hGUXdoN3E5SXVPMHl6dTNQYXdIbk5XelVSTThmR08zcmEyM1h6SmhiR1J4Y0lKVlVoRWhGYkg?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Mon, 14 Dec 2026 21:23:23 GMT"
+    },
+    {
+     "title": "오늘의 증시 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNlVyb05neEp2dlp2c1BtMzdnaGdVRWZBZWRISHBlQzBOdkRhWTMtZVRYR0ZIclo1V2xtMVpGbUNpQzNPTDYyemI4TU1sWFRkeGQ4OFlhWE5sbE1aVFoxcHlJUlBpbmhabnY3Y2lqQlRTOUFMMnlmVtIBeEFVX3lxTE9YbGo2V2RsVU9JUUswVnJVLXl6dXdiajVVOHJjMWdxVHNWNFpzdTBseWJrSU85RzMycTZOWURYcHhUbjQzdzhiS19JR19nQTh3eUNCSzRHdDNOVlg0bUM0ajNQVU5UbFVaU3FURW1pMnZXOU1LMWY2OA?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Tue, 15 Dec 2026 00:41:56 GMT"
+    },
+    {
+     "title": "日 증시, 美 기술주 부진 연동하며 하락 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmN2t4MjdVc0dWX1REX0cyN1hFVXBnVVgxZmNsbVJmeXpKVVZDX3ZlOS1SX1BENDBFaldPSmVjZGxESUU5TDVvVzNyRVZPelBaRUU5NGJNYjhuVFZfYnBjTnFFTzJXaHRBbTJWRHlSVmdSUQ?oc=5",
+     "source": "KB Think",
+     "pubDate": "Tue, 15 Dec 2026 00:22:03 GMT"
+    },
+    {
+     "title": "오라클 실적 발표가 투심 살릴까...오늘 증시는? - YTN",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZLWdMYnI3YTM1b2ZJbFIzVGJBbE5mRER3RkxNc2ZsWUM4M0VrNkVTdm5UMEs5WElhVGdqenFVOGRTRW53Qk5YYnJ3Z29Qb3JLbWRrWEdMNUVFdkVBZTAtZXR6LUg4RG5VT3Nmb1dfeGhEOXk4dmc?oc=5",
+     "source": "YTN",
+     "pubDate": "Tue, 15 Dec 2026 00:13:00 GMT"
+    },
+    {
+     "title": "[게시판] 대신증권, 18일 '2027년 증시전망' 온라인 세미나 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcGozOVlEbmpGaUoyS2ZPd1ZPYy1ydTJpUHdzeXRYRmNSV2dKWHMyeW1NNF9lME5lbWZiVFFiT1RfNnMzRktzTjJVd3Y1dGczWlJaWmJkNDNrMjTSAWBBVV95cUxNY3o3dEROUFN6dU56cWxzVTY4R1FFTmJrWUM4dFdIZHpzNU1nX19peHRBWi1XWDlGX21WaHp0UDFnR25oMVQwTFd1eEZYelRiT2M5MHFiZHNPXzFiZ3YwcHY?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 15 Dec 2026 00:53:55 GMT"
+    },
+    {
+     "title": "[증시 포인트] 제한적 흐름 전망...수급 변동성 확대 가능성도 - 오피니언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mNzFRTGwtWG5tZXdybGVjMXMwcXZscS14d0JIWnFLeHdHWXZKaTFFNlRocjBWcEtVVnVYVjd0a0t2Qkd3RENnTFNEVGJsZG9sT3FrRm9OUno1NlRQNHdIcjlMS0dMWDVJSkQ1LTI1UHNLdw?oc=5",
+     "source": "오피니언뉴스",
+     "pubDate": "Mon, 14 Dec 2026 23:33:18 GMT"
+    },
+    {
+     "title": "“내년 코스피 어디까지 오를까”…대신증권, 2027년 증시전망 세미나 개최 - 디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSV21Kd3h3ZERoUG1uRmNMNFBLYVNRYWZtUGc5Q05wc2h6Zlg0UkVTdEpDd3RtMFcyUWVzOE90aHJGQlIxOGhlV0piZ3JiaWI4N1VRcGl2WUh5ckxhaG1NR09tQmM?oc=5",
+     "source": "디지털데일리",
+     "pubDate": "Tue, 15 Dec 2026 00:34:26 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-15T10:35+09:00",
  "naverNews": [
   {
    "query": "영화",
@@ -27,6 +435,16 @@
      "pubDate": "Mon, 14 Dec 2026 15:46:00 +0900"
     },
     {
+     "title": "god, 완전체 콘서트, 영화로 만난다",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/528120",
+     "pubDate": "Tue, 15 Dec 2026 07:28:00 +0900"
+    },
+    {
+     "title": "god, 완전체 콘서트 영화 개봉",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612150023",
+     "pubDate": "Tue, 15 Dec 2026 07:48:00 +0900"
+    },
+    {
      "title": "“평생 뜨겁게”…하정우·차정원, 영화 같은 웨딩 화보 공개",
      "url": "https://www.mk.co.kr/article/12232918",
      "pubDate": "Sun, 13 Dec 2026 16:19:00 +0900"
@@ -45,16 +463,6 @@
      "title": "'가능한 사랑', 미국 보스턴영화비평가협회 최우수 외국어영화상",
      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891070&plink=ORI&cooper=NAVER",
      "pubDate": "Mon, 14 Dec 2026 07:57:00 +0900"
-    },
-    {
-     "title": "‘우생순’ 임오경, 장애인도 영화관 주인공으로…‘문화의 벽’ 허문다",
-     "url": "https://www.segye.com/newsView/20261214513415?OutUrl=naver",
-     "pubDate": "Mon, 14 Dec 2026 16:00:00 +0900"
-    },
-    {
-     "title": "'가능한 사랑' 보스턴비평가협회 최우수 외국어영화상",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01738406645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "pubDate": "Mon, 14 Dec 2026 09:50:00 +0900"
     }
    ]
   },
@@ -62,9 +470,24 @@
    "query": "드라마",
    "items": [
     {
-     "title": "‘의보사’ 김선호, 정치 9단 귀신 김윤석 아바타 됐다",
-     "url": "https://www.mk.co.kr/article/12233806",
-     "pubDate": "Mon, 14 Dec 2026 17:05:00 +0900"
+     "title": "멜라니아 옆자리는 또 김혜경 여사…K팝·K드라마도 화제",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60753",
+     "pubDate": "Tue, 15 Dec 2026 10:25:00 +0900"
+    },
+    {
+     "title": "‘사랑의 불시착’ K드라마로 이야기꽃…金여사, 멜라니아 주최 오찬 참...",
+     "url": "https://www.mk.co.kr/article/12234312",
+     "pubDate": "Tue, 15 Dec 2026 08:38:00 +0900"
+    },
+    {
+     "title": "김혜경 여사도 ‘배우자 외교’…멜라니아 옆자리서 K-드라마로 친교",
+     "url": "https://biz.heraldcorp.com/article/10969401?ref=naver",
+     "pubDate": "Tue, 15 Dec 2026 08:30:00 +0900"
+    },
+    {
+     "title": "이준혁 새 드라마 '각성' 첫 스틸 공개⋯내년 1월 첫선",
+     "url": "https://www.etoday.co.kr/news/view/2660891",
+     "pubDate": "Tue, 15 Dec 2026 09:22:00 +0900"
     },
     {
      "title": "스푼랩스 '비글루', AI 숏드라마 전용 연재관 신설",
@@ -82,34 +505,19 @@
      "pubDate": "Mon, 14 Dec 2026 14:19:00 +0900"
     },
     {
+     "title": "金여사, 멜라니아 주최 배우자 오찬 참석…석 달 만에 다시 만나",
+     "url": "https://www.yna.co.kr/view/AKR20261215021600001?input=1195m",
+     "pubDate": "Tue, 15 Dec 2026 08:19:00 +0900"
+    },
+    {
      "title": "슈퍼센트, AI 숏드라마 플랫폼 '하입릴스' 출시",
      "url": "https://www.hankyung.com/article/202612114580O",
      "pubDate": "Mon, 14 Dec 2026 09:01:00 +0900"
     },
     {
-     "title": "中 지난달 박스오피스 매출 80% 급감…\"AI 숏폼드라마가 잠식\"",
-     "url": "https://www.yna.co.kr/view/AKR20261214120700089?input=1195m",
-     "pubDate": "Mon, 14 Dec 2026 15:08:00 +0900"
-    },
-    {
      "title": "KBS 드라마 실록, 관전 포인트 공개",
      "url": "https://www.bntnews.co.kr/article/view/bnt202612140091",
      "pubDate": "Mon, 14 Dec 2026 08:28:00 +0900"
-    },
-    {
-     "title": "비글루, AI 숏드라마 창작 생태계 넓힌다… 외부 크리에이터 연재 지원",
-     "url": "https://isplus.com/article/view/isp202612140042",
-     "pubDate": "Mon, 14 Dec 2026 10:56:00 +0900"
-    },
-    {
-     "title": "종영까지 단 2회…16·17일 연속 방송하는 한국 드라마",
-     "url": "https://www.wikitree.co.kr/articles/1183167",
-     "pubDate": "Mon, 14 Dec 2026 19:14:00 +0900"
-    },
-    {
-     "title": "이태빈, 숏폼 드라마 ‘왕따, 모두의 최애가 되다’ 주인공",
-     "url": "https://enter.etoday.co.kr/news/view/306675",
-     "pubDate": "Mon, 14 Dec 2026 16:02:00 +0900"
     }
    ]
   },
@@ -117,9 +525,24 @@
    "query": "연예",
    "items": [
     {
+     "title": "'나는 솔로' 35기, 연예인급 비주얼 총출동⋯\"옥순 특집 같다\"",
+     "url": "https://www.etoday.co.kr/news/view/2660952",
+     "pubDate": "Tue, 15 Dec 2026 10:04:00 +0900"
+    },
+    {
+     "title": "KBS 연예대상, 방청 신청 방법은?",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612150054",
+     "pubDate": "Tue, 15 Dec 2026 08:02:00 +0900"
+    },
+    {
      "title": "신동엽·성시경·나연 'KBS 연예대상' 40주년 축제 이끈다",
      "url": "https://www.news1.kr/entertain/broadcast-tv/6385768",
      "pubDate": "Mon, 14 Dec 2026 11:19:00 +0900"
+    },
+    {
+     "title": "'연예계 최고령 산모' 한다감, 출산 후 7kg 다이어트 비결 공개(슈돌)",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/528123",
+     "pubDate": "Tue, 15 Dec 2026 08:05:00 +0900"
     },
     {
      "title": "[공식] 신동엽·성시경·나연, 40주년 KBS 연예대상 MC 확정",
@@ -132,6 +555,16 @@
      "pubDate": "Mon, 14 Dec 2026 12:07:00 +0900"
     },
     {
+     "title": "'나솔' 35기, 교회 오빠→김사랑 닮은 꼴까지 \"연예인인 줄 알았다\" [T-데...",
+     "url": "http://www.tvdaily.co.kr/read.php3?aid=17972949661813477002",
+     "pubDate": "Tue, 15 Dec 2026 09:52:00 +0900"
+    },
+    {
+     "title": "한다감, 출산 3주만 7kg 감량 성공…연예계 최고령 산모의 美친 관리 (슈...",
+     "url": "https://www.newsen.com/news_view.php?uid=202612150815492410",
+     "pubDate": "Tue, 15 Dec 2026 08:23:00 +0900"
+    },
+    {
      "title": "신동엽·성시경·나연, ‘2026 KBS 연예대상’ 40주년 파티 호스트",
      "url": "https://sports.khan.co.kr/article/202612141009003?pt=nv",
      "pubDate": "Mon, 14 Dec 2026 10:10:00 +0900"
@@ -140,37 +573,17 @@
      "title": "'절친' 신동엽·성시경, 또 뭉쳤다…40주년 맞은 'KBS 연예대상' MC 출격",
      "url": "https://www.tenasia.co.kr/article/2026121477734",
      "pubDate": "Mon, 14 Dec 2026 18:00:00 +0900"
-    },
-    {
-     "title": "스윙스, 연예인 수입 어마어마하네..120억 빚 4년 만에 거의 다 갚았다",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-14/202612140100081170006240",
-     "pubDate": "Mon, 14 Dec 2026 10:52:00 +0900"
-    },
-    {
-     "title": "'연예인 수입 이 정도였나' 스윙스, 120억 빚 청산 눈앞",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612140195",
-     "pubDate": "Mon, 14 Dec 2026 11:16:00 +0900"
-    },
-    {
-     "title": "어마어마한 연예인 수입…스윙스 “120억 빚 4년만에 다 갚아”",
-     "url": "https://biz.heraldcorp.com/article/10968523?ref=naver",
-     "pubDate": "Mon, 14 Dec 2026 10:55:00 +0900"
-    },
-    {
-     "title": "[공식] 신동엽·성시경·나연, 'KBS 연예대상' 40주년 3MC..리센느 축하...",
-     "url": "https://www.starnewskorea.com/star/2026/12/14/2026121411424227856",
-     "pubDate": "Mon, 14 Dec 2026 11:49:00 +0900"
-    },
-    {
-     "title": "주우재 결국 사고쳤다…'청룡 수상→연예대상 MC' 발탁 이어 40세에 가수...",
-     "url": "https://www.tvreport.co.kr/entertainment/article/1098615/",
-     "pubDate": "Mon, 14 Dec 2026 19:31:00 +0900"
     }
    ]
   },
   {
    "query": "경제",
    "items": [
+    {
+     "title": "李 “기술 혁신, 세계 경제 구조적 저성장 반전시킬 열쇠”",
+     "url": "https://biz.chosun.com/policy/politics/president_office/2026/12/15/PMPFWZXPTFFSRBTTQFJN4PTTOU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "pubDate": "Tue, 15 Dec 2026 08:58:00 +0900"
+    },
     {
      "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\"",
      "url": "https://www.yna.co.kr/view/AKR20261214136400009?input=1195m",
@@ -182,47 +595,298 @@
      "pubDate": "Mon, 14 Dec 2026 17:15:00 +0900"
     },
     {
+     "title": "이 대통령 “세계경제 구조적 저성장 위기…미래에 대한 투자·혁신 돌...",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738717&ref=A",
+     "pubDate": "Tue, 15 Dec 2026 06:04:00 +0900"
+    },
+    {
+     "title": "미국 간 이 대통령, 트럼프 경제 성과 언급하며 “G20을 다시 위대하게...",
+     "url": "https://www.khan.co.kr/article/202612150216001",
+     "pubDate": "Tue, 15 Dec 2026 02:16:00 +0900"
+    },
+    {
      "title": "[속보]경제6단체 \"정년연장 입법 중단해야\"",
      "url": "https://magazine.hankyung.com/business/article/202612149070b",
      "pubDate": "Mon, 14 Dec 2026 16:43:00 +0900"
     },
     {
-     "title": "'세계 5대 도시' 올라선 서울…경제 경쟁력은 20위로 하락",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03276726645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "pubDate": "Mon, 14 Dec 2026 16:27:00 +0900"
+     "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 ...",
+     "url": "https://www.hani.co.kr/arti/international/america/1292013.html",
+     "pubDate": "Tue, 15 Dec 2026 06:34:00 +0900"
     },
     {
-     "title": "경제6단체 \"정년만 늘리면 청년 채용문 닫힌다\"",
-     "url": "https://www.sidae.com/article/2026121415151571202",
-     "pubDate": "Mon, 14 Dec 2026 15:39:00 +0900"
+     "title": "시진핑 면전에서 '쓴소리'한 다카이치... 中 군사·경제 정책 비판",
+     "url": "https://www.hankookilbo.com/news/article/A2026121506490000621?did=NA",
+     "pubDate": "Tue, 15 Dec 2026 07:04:00 +0900"
     },
     {
-     "title": "경제6단체 \"65세 정년연장, 12%만 혜택…퇴직 후 재고용이 대안\"",
-     "url": "https://www.mt.co.kr/politics/2026/12/14/2026121415003086909",
-     "pubDate": "Mon, 14 Dec 2026 15:03:00 +0900"
+     "title": "[경제스냅] 하나은행, 하나원큐 영상 콘텐츠 서비스 '원큐씬' 오픈",
+     "url": "https://www.yna.co.kr/view/AKR20261215039500002?input=1195m",
+     "pubDate": "Tue, 15 Dec 2026 09:11:00 +0900"
     },
     {
-     "title": "'65세 정년'에 경제계 반발…\"청년 취업 절벽 불러올 것\"",
-     "url": "https://news.tf.co.kr/read/economy/2400747.htm",
-     "pubDate": "Mon, 14 Dec 2026 14:40:00 +0900"
-    },
-    {
-     "title": "경제6단체, 국회서 공동성명…\"정년연장 입법 중단해야\"",
-     "url": "https://view.asiae.co.kr/article/2026121415082345584",
-     "pubDate": "Mon, 14 Dec 2026 15:08:00 +0900"
-    },
-    {
-     "title": "“정년연장 강행 안 된다”…배수진 친 경제계, 대국민 호소",
-     "url": "https://biz.heraldcorp.com/article/10968205?ref=naver",
-     "pubDate": "Mon, 14 Dec 2026 09:15:00 +0900"
-    },
-    {
-     "title": "\"AI 거품 터지면 세계 GDP 2500조 증발\"…한국경제가 유독 위험한 이유",
-     "url": "https://www.etnews.com/20261214000515",
-     "pubDate": "Mon, 14 Dec 2026 19:33:00 +0900"
+     "title": "[경제스냅] 빗썸나눔, 사랑의열매와 연말 기부 행사",
+     "url": "https://www.yna.co.kr/view/AKR20261215047300002?input=1195m",
+     "pubDate": "Tue, 15 Dec 2026 09:38:00 +0900"
     }
    ]
   }
  ],
- "naverBlogs": []
+ "naverBlogs": [
+  {
+   "query": "패딩",
+   "items": [
+    {
+     "title": "패딩 세탁 주기와 겨울철 냄새 제거 관리법",
+     "url": "https://blog.naver.com/bbangbboy/224513416662",
+     "blogger": "No.1 더할나위",
+     "bloggerUrl": "https://blog.naver.com/bbangbboy",
+     "postdate": "20261212",
+     "summary": "겨울 패딩 냄새, 빨아야 할지 고민될 때 겨울철 외출을 마치고 옷장에 패딩을 걸어둘 때 퀴퀴한 냄새가 올라오면 당장 세탁기에 돌려야 할지 망설여집니다. 패딩은 충전재 내부에 머금은 공기층으로 체온을..."
+    },
+    {
+     "title": "파타고니아 패딩 수선 0원 캐나다구스는 유상이에요",
+     "url": "https://blog.naver.com/sua__0/224512171887",
+     "blogger": "수아 | Beauty · Fashion",
+     "bloggerUrl": "https://blog.naver.com/sua__0",
+     "postdate": "20261211",
+     "summary": "오늘은 패딩 수선을 맡기기 전에 궁금한 브랜드별 비용부터 보증 범위... 겨울 내내 입다 보면 패딩이 이렇게 돼요. 어디 걸린 줄도 모르는데 어느 날 보면 한 줄이 터져 있더라고요. 찢어진 패딩은 어디에 맡겨야..."
+    },
+    {
+     "title": "패딩 세탁법 총정리, 세탁기에 그냥 돌리면 솜 뭉치는 이유 있었네....",
+     "url": "https://blog.naver.com/dmoon88/224510302912",
+     "blogger": "dmoon88님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/dmoon88",
+     "postdate": "20261210",
+     "summary": "패딩, 그냥 세탁기에 돌리면 솜털이 뭉친다 날이 추워지면서 옷장에서 패딩을 꺼내는 분들이 많아졌습니다. 그런데 막상 세탁하려고 보면... 패딩은 겉감과 충전재 구성이 제품마다 다르기 때문에 같은..."
+    },
+    {
+     "title": "구스다운 패딩 세탁법 집에서 세탁기 돌리는 순서, 중성세제·건조....",
+     "url": "https://blog.naver.com/hbomul/224510705488",
+     "blogger": "Hanny의 보물창고",
+     "bloggerUrl": "https://blog.naver.com/hbomul",
+     "postdate": "20261210",
+     "summary": "겨울 내내 입는 롱패딩과 경량 패딩을 세탁소에 맡기면 한 벌당 1만~2만 원이 훌쩍 넘어갑니다. 그렇다고... 사실 거위털이나 오리털 패딩은 집에서 중성세제로 물세탁하는 편이 좋습니다. 드라이클리닝보다..."
+    },
+    {
+     "title": "고소영이 입은 158만 원짜리 페트레이 패딩, 이탈리아에서는 얼마길....",
+     "url": "https://blog.naver.com/keepcalm2022/224511590546",
+     "blogger": "Worth.IT",
+     "bloggerUrl": "https://blog.naver.com/keepcalm2022",
+     "postdate": "20261210",
+     "summary": "매년 겨울이면 와이프에게 패딩을 선물하는 것이 우리 집의 작은 전통입니다. 그러다 보니 여성 패딩 브랜드에도 자연스럽게 관심을... 한국에서 158만 원인 토고 패딩이 이탈리아에서는 정상가 450유로..."
+    },
+    {
+     "title": "캐나다구스 패딩 세탁 아크테릭스랑 정반대였어요",
+     "url": "https://blog.naver.com/sua__0/224511290259",
+     "blogger": "수아 | Beauty · Fashion",
+     "bloggerUrl": "https://blog.naver.com/sua__0",
+     "postdate": "20261210",
+     "summary": "오늘은 패딩 세탁을 하기 전에 궁금한 세탁기 사용 여부부터 드라이클리닝, 건조기, 세제까지 브랜드... 패딩은 집에서 세탁기로 빨아도 될까요 패딩마다 답이 달라요. 같은 다운 패딩이라도 세탁기에 넣어도..."
+    },
+    {
+     "title": "패딩 기름 얼룩 주방세제와 베이킹소다로 자국 없이 지우는 법",
+     "url": "https://blog.naver.com/3040def/224505454630",
+     "blogger": "옆집의 생활 꿀팁",
+     "bloggerUrl": "https://blog.naver.com/3040def",
+     "postdate": "20261209",
+     "summary": "겨울철 두툼한 패딩을 입고 맛있는 음식을 먹다 보면 어느새 소매나 앞섬에 짙은 기름 얼룩이 톡 튀어... 왜 주방세제와 베이킹소다 조합이 패딩 기름때에 효과적일까요? 패딩 겉감은 대부분 폴리에스터나..."
+    },
+    {
+     "title": "집에서 패딩 세탁법 세탁소 안 가도 될까? 솜 뭉침 없이 빵빵하게 빠....",
+     "url": "https://blog.naver.com/seojinyuju/224510750860",
+     "blogger": "떠노남매와 함께하는 집",
+     "bloggerUrl": "https://blog.naver.com/seojinyuju",
+     "postdate": "20261210",
+     "summary": "집에서 패딩 세탁법 세탁소 안가도 될까? 솜 뭉침 없이 빵빵하게 빠는 꿀팁 집에서 패딩 세탁법 알고 계시나요? 겨울철 매일 입는 외투는... 목차 패딩 세탁 전 확인사항 필요한 준비물 세탁기 사용 방법..."
+    },
+    {
+     "title": "마시모두띠 패딩 사이즈 XS부터 L까지, 여성·남성 핏별 선택 기준",
+     "url": "https://blog.naver.com/ulbihun/224513484100",
+     "blogger": "화재의 패션 동향 산들바람",
+     "bloggerUrl": "https://blog.naver.com/ulbihun",
+     "postdate": "20261212",
+     "summary": "마시모두띠 패딩 사이즈는 유럽 기준 표기를 따릅니다. 그래서... 30만 원대 다운 재킷, 여성 핏별 선택 기준 마시모두띠패딩여성... 솔직히 30만 원대 중후반 가격이면 저가 패딩은 아니잖아요. 화보처럼..."
+    },
+    {
+     "title": "일본 몽벨 패딩 가격 엔화 비교, 경량패딩 6종 현지 기준",
+     "url": "https://blog.naver.com/ulbihun/224513656283",
+     "blogger": "화재의 패션 동향 산들바람",
+     "bloggerUrl": "https://blog.naver.com/ulbihun",
+     "postdate": "20261212",
+     "summary": "일본 몽벨 패딩 가격은 모델과 성별에 따라 1만 4천 엔대부터 2만 7천... 명품 패딩 대신 가볍고 관리가 편한 실용 아우터를 찾는 3050 세대 사이에서도 입소문이 빠르게 퍼지고 있습니다. 일본몽벨경량패딩 현지."
+    }
+   ]
+  },
+  {
+   "query": "올랜도 대 필라데피아",
+   "items": [
+    {
+     "title": "디트로이트 대 필라데피아, 11월 5일 아침 검색 2위 오른 이유 (르브....",
+     "url": "https://blog.naver.com/joonmeis/224465967865",
+     "blogger": "joonmeis님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/joonmeis",
+     "postdate": "20261105",
+     "summary": "필라델피아는 7번 시드로 보스턴 셀틱스와 2승 2패로 접전을 벌였고, 디트로이트는 1번 시드로 올랜도 매직 또는 샬럿 호네츠를 상대로 3승 무패를 기록했습니다. Q. 디트로이트 대 필라데피아는 지역을..."
+    },
+    {
+     "title": "디트로이트 대 필라델피아, 2026 NBA 플레이오프 상황 정리해봤습니다....",
+     "url": "https://blog.naver.com/brainette2026/224465653534",
+     "blogger": "라루투월드",
+     "bloggerUrl": "https://blog.naver.com/brainette2026",
+     "postdate": "20261105",
+     "summary": "그런데 막상 찾아보니 '디트로이트 대 필라데피아'라는 말로 검색하는 분들이 저만은 아니더라고요.... 식서스는 보스턴 셀틱스, 피스톤스는 올랜도 매직과 샬럿 호네츠 쪽 팀을 상대하는 구도라서, 두 팀의..."
+    },
+    {
+     "title": "[NBA] 25-26시즌 플레이-인 토너먼트 프리뷰",
+     "url": "https://blog.naver.com/jackiesportrack/224251974615",
+     "blogger": "JACKIE의 SPORTRACK",
+     "bloggerUrl": "https://blog.naver.com/jackiesportrack",
+     "postdate": "20260414",
+     "summary": "8올랜도 매직 (45승 37패) vs 7필라데피아 식서스 (45승 37패) 4월 16일(목) 8시 30분 엑스피니티 모바일 아레나 맞대결 전적 - 필라데피아 2승 1패 우위 45승 동률을 이룬 두 팀간의 경기입니다 "
+    },
+    {
+     "title": "11월13일 NBA 느바 NHL 하키 분석",
+     "url": "https://blog.naver.com/pas4623/223658195030",
+     "blogger": "가넷의 스포츠분석",
+     "bloggerUrl": "https://blog.naver.com/pas4623",
+     "postdate": "20241113",
+     "summary": "분석 올랜도 vs 샬럿 11월13일 NBA 느바 분석 필라델피아 vs 뉴욕닉스 11월13일 NBA 느바 분석... 5 플핸승 필라데피아 3 플핸승 밀워키승 / 226 오버 피닉스승 골든스테이트승 / 234.5 오버 "
+    },
+    {
+     "title": "벤 시몬스, 필라델피아의 심장",
+     "url": "https://blog.naver.com/all_d2020/222205358141",
+     "blogger": "올디의 모든 것~",
+     "bloggerUrl": "https://blog.naver.com/all_d2020",
+     "postdate": "20210112",
+     "summary": "안녕하세요? NBA를 좋아하는 올디에요^^ 필라델피아의 프랜차이즈 스타 벤 시몬스에 대해 알아보았습니다. 벤 시몬스(Benjamin Simmons) 생년월일 : 1996년 7월 20일 국적 : 오스트레일리아, 미국 "
+    },
+    {
+     "title": "[NBA] 2026 플레이오프 프리뷰",
+     "url": "https://blog.naver.com/jackiesportrack/224255982746",
+     "blogger": "JACKIE의 SPORTRACK",
+     "bloggerUrl": "https://blog.naver.com/jackiesportrack",
+     "postdate": "20260417",
+     "summary": "©CBS 동부 컨퍼런스 7필라데피아 식서스 vs 2보스턴 셀틱스 맞대결 전적 - 2승 2패 동률 1차전 4월 20일... 8올랜도 매직/9샬롯 호네츠 vs 1디트로이트 피스톤스 맞대결 전적 - 2승 2패 동률/3승 "
+    },
+    {
+     "title": "재외동포 단체 및 한인회 정보 (2015)",
+     "url": "https://blog.naver.com/edaerogo/221505288837",
+     "blogger": "미국부동산 전문가",
+     "bloggerUrl": "https://blog.naver.com/edaerogo",
+     "postdate": "20190404",
+     "summary": "국가명 단체명(국문) 대표전화 주소(국외) 가나 (Ghana) 재가나한인회 +827071213177 P.O. BOX 1869 TEMA GHANA 과테말라 (Guatemala) 재과테말라한인회 5022433-9733 "
+    },
+    {
+     "title": "NBA 포지션별 저니맨 TOP2를 정리해보았다.(동부가드편)",
+     "url": "https://blog.naver.com/chi1a/221501883500",
+     "blogger": "Interior Film & Interest",
+     "bloggerUrl": "https://blog.naver.com/chi1a",
+     "postdate": "20190331",
+     "summary": "15-16시즌 필라데피아에서의 활약을 기반으로 디트로이트에서 3년째 활약중인데 레지 잭슨의 기복을 메꿔주는 역할을 하고 있다. No.2 제레미 린(토론토) 호세 칼데론(디트로이트) DJ 어거스틴(올랜도) 빈스..."
+    },
+    {
+     "title": "[22-23 NBA] 오늘의 NBA 일정과 프리뷰_0116 ( 브루클린 네츠 vs 오클라호....",
+     "url": "https://blog.naver.com/hoooooy/222985331879",
+     "blogger": "NBA읽어주는봄이아빠",
+     "bloggerUrl": "https://blog.naver.com/hoooooy",
+     "postdate": "20230115",
+     "summary": "스퍼스 올랜도 매직 vs 덴버 너게츠 댈러스 매버릭스 vs 포틀랜드 트레일 블레이저스 필라델피아 세븐티식서스 vs LA레이커스 ▲이미지 클릭 시 SPOTV NOW 홈페이지로 이동됩니다. 필라데피아 세븐티식서스..."
+    },
+    {
+     "title": "4월 13일 기준 NBA 파워랭킹.1~5위   (날짜 미국기준)",
+     "url": "https://blog.naver.com/mudo1045/222310474455",
+     "blogger": "mudo1045님의블로그",
+     "bloggerUrl": "https://blog.naver.com/mudo1045",
+     "postdate": "20210415",
+     "summary": "그러면서 넷츠는 오는 수요일에 있을 필라데피아와의 동부 1위 자리-시리즈 결정전에서 제임스 하든이 없이 부족한 상태로 경기를 치뤄야만 한다. 케빈듀란트의 부상 출전시간 제한과 제임스..."
+    }
+   ]
+  },
+  {
+   "query": "지상파",
+   "items": [
+    {
+     "title": "2026 지상파 드라마 편성표 12월 총정리, KBS·MBC·SBS 시청률 순위",
+     "url": "https://blog.naver.com/shy_kwon/224509991652",
+     "blogger": "머니앤라이프",
+     "bloggerUrl": "https://blog.naver.com/shy_kwon",
+     "postdate": "20261209",
+     "summary": "12월 9일 수요일 밤, 지상파 3사에서 드라마가 시작하는 시간은... 2026년 12월 9일 기준, 지상파 3사에서 방영 중인 드라마를 요일... 12월 9일 기준 지상파 드라마는 다섯 시간대 먼저 짚을 게 있습니"
+    },
+    {
+     "title": "2026년 12월 지상파 연말 시상식 일정·MC·대상 후보 총정리 (KBS·MBC·SB....",
+     "url": "https://blog.naver.com/enyoung94/224512371177",
+     "blogger": "오늘도 다양하게",
+     "bloggerUrl": "https://blog.naver.com/enyoung94",
+     "postdate": "20261212",
+     "summary": "2026년 12월 지상파 연말 시상식 일정·MC·대상 후보 총정리 (KBS... 12월 중순 기준 확정된 2026 지상파 연말 시상식 및 가요 축제 일정... 남궁민은 지상파 3사 연기대상 석권, 대하사극 <문무>로"
+    },
+    {
+     "title": "\"월드컵 중계권 경쟁…지상파와 OTT의 차이는 무엇일까?\" 보편적 시....",
+     "url": "https://blog.naver.com/sanything/224513393627",
+     "blogger": "흰수염고래 블로그",
+     "bloggerUrl": "https://blog.naver.com/sanything",
+     "postdate": "20261212",
+     "summary": "하지만 이제는 지상파 방송사조차 천문학적인 중계권료를... \" 실제로 2026 북중미 월드컵에서는 국내 지상파 방송사 중 MBC와 SBS가... 확보하면서 '지상파 vs OTT'의 중계권 패권 경쟁이 전 세계적인 화"
+    },
+    {
+     "title": "샤오미 스마트 디스플레이 A 프로 2027 국내 출시, 65·75·85인치 가격....",
+     "url": "https://blog.naver.com/hojae__/224516498013",
+     "blogger": "호죠",
+     "bloggerUrl": "https://blog.naver.com/hojae__",
+     "postdate": "20261215",
+     "summary": "안테나로 지상파를 바로 받는 국내용 튜너는 들어 있지 않아요. 가격과 크기별 차이, 화질·게임·소리, 구글 TV 기능, 지상파... 8kg 보증 패널·본체 3년 정상 사용 중 하자 지상파 안테나 직접..."
+    },
+    {
+     "title": "2026 연말 시상식 일정 지상파 가요대전부터 연기대상까지",
+     "url": "https://blog.naver.com/new_life55/224511005245",
+     "blogger": "오늘의 소식",
+     "bloggerUrl": "https://blog.naver.com/new_life55",
+     "postdate": "20261210",
+     "summary": "12월 18일 KBS 가요대축제를 시작으로 31일까지 지상파 3사의 큰 무대가 줄줄이 이어집니다. 날짜가... 전현무와 장도연이 중심을 잡고 리센느의 미나미가 처음으로 지상파 연예대상 MC를 맡아요. 12월 31일."
+    },
+    {
+     "title": "지상파 KBS 첫 여성 보도국장 시대, KBS 송현정 임명동의 통과…MBC 이....",
+     "url": "https://blog.naver.com/lkj513/224515973566",
+     "blogger": "리포터J｜알짜배기 정보통",
+     "bloggerUrl": "https://blog.naver.com/lkj513",
+     "postdate": "20261214",
+     "summary": "오늘은 국내 방송 역사에 새로운 기록을 남긴 지상파 방송사 인사 소식을 전해드리겠습니다. KBS와 MBC, SBS 등 국내 지상파 방송 3사가... ■ 지상파 여성 국장 시대 개막 2026년 12월 14일 KBS 송"
+    },
+    {
+     "title": "2026 연말 지상파 방송연예대상 방송시간과 MC부터 라인업까지 한방....",
+     "url": "https://blog.naver.com/jyungsun/224513745442",
+     "blogger": "존슨따거의 맛있는 다이어리",
+     "bloggerUrl": "https://blog.naver.com/jyungsun",
+     "postdate": "20261212",
+     "summary": "연말 예능 시상식이 몰려오기 때문이죠 ㅋㅋㅋ 2026년 지상파 시상식 시리즈 그 두번째 바로 방송연예대상입니다 올해는 12월 26일 KBS를 시작으로 29일 MBC, 30일 SBS까지 사흘 밤에 나눠 열립니다...."
+    },
+    {
+     "title": "2026 연말 지상파 3사 가요축제 일정, 라인업, MC, 생방송 시청 방법 한....",
+     "url": "https://blog.naver.com/moneyfreewoo/224508225625",
+     "blogger": "흥카이브",
+     "bloggerUrl": "https://blog.naver.com/moneyfreewoo",
+     "postdate": "20261208",
+     "summary": "연말 K-POP 팬들의 최대 관심사인 지상파 3사 연말 가요축제의... 2026 연말 지상파 3사 가요축제 방송 일정 및 장소 한눈에 보기... 올해 지상파 가요축제는 단순한 히트곡 나열을 넘어 각 방송사만의..."
+    },
+    {
+     "title": "2026 지상파 3사 연말 시상식 일정·방송시간·MC·강력 대상 후보 총정....",
+     "url": "https://blog.naver.com/enyoung94/224507518319",
+     "blogger": "오늘도 다양하게",
+     "bloggerUrl": "https://blog.naver.com/enyoung94",
+     "postdate": "20261207",
+     "summary": "2026 지상파 3사 연말 시상식 일정·방송시간·MC·강력 대상 후보 총정리 2026년 한 해를 마무리하는 지상파 3사(KBS·MBC·SBS)의... 2026 지상파 3사 연말 시상식 일정·시간·MC·유력 후보 한눈"
+    },
+    {
+     "title": "지상파가 퇴짜 놓은 대본인데.. 12.5% 찍고 백상 3관왕, 10년 만에 돌아....",
+     "url": "https://blog.naver.com/by__seon/224513603679",
+     "blogger": "바리",
+     "bloggerUrl": "https://blog.naver.com/by__seon",
+     "postdate": "20261212",
+     "summary": "지상파에서 거절당해 편성이 엎어졌던 대본이 하나 있어요. 협찬도... 지상파가 거절한 대본이 대박 나기까지 사실 <시그널>은 원래... 5%까지 치솟았고, 전 회차에서 10~50대 비지상파 동시간대 1위를..."
+    }
+   ]
+  }
+ ]
 }
