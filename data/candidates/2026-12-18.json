@@ -460,7 +460,7 @@
    ]
   }
  ],
- "naverCollectedAt": "2026-12-18T10:35+09:00",
+ "naverCollectedAt": "2026-12-18T15:52+09:00",
  "naverNews": [
   {
    "query": "영화",
@@ -469,6 +469,16 @@
      "title": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상",
      "url": "https://www.yna.co.kr/view/AKR20261217027000075?input=1195m",
      "pubDate": "Thu, 17 Dec 2026 08:19:00 +0900"
+    },
+    {
+     "title": "\"밤티가 뭐야?\"부터 \"여기 추천해줘\"까지…AI가 바꾼 포털 검색 풍경",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914687",
+     "pubDate": "Fri, 18 Dec 2026 10:44:00 +0900"
+    },
+    {
+     "title": "'올해의 영화배우' 1위는 '왕사남' '암살자(들)' 유해진",
+     "url": "https://www.nocutnews.co.kr/news/6623895?utm_source=naver&utm_medium=article&utm_campaign=20261218102400",
+     "pubDate": "Fri, 18 Dec 2026 10:24:00 +0900"
     },
     {
      "title": "‘왕사남’ 유해진 ‘올해의 영화배우’ 첫 1위…박지훈 2위",
@@ -486,34 +496,24 @@
      "pubDate": "Thu, 17 Dec 2026 13:59:00 +0900"
     },
     {
-     "title": "‘가능한 사랑’ 오스카 국제장편영화상 예비후보",
-     "url": "https://www.segye.com/newsView/20261216516491?OutUrl=naver",
-     "pubDate": "Wed, 16 Dec 2026 21:02:00 +0900"
+     "title": "KBL, 영화관에서 농구영신 뷰잉파티…마줄스 감독도 참석",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899171&plink=ORI&cooper=NAVER",
+     "pubDate": "Fri, 18 Dec 2026 10:36:00 +0900"
     },
     {
-     "title": "현대건설, 입주민과 단편영화 제작…독립영화제 출품 추진",
-     "url": "https://www.news1.kr/realestate/general/6390278",
-     "pubDate": "Thu, 17 Dec 2026 14:22:00 +0900"
+     "title": "경성 뱀파이어, 7080 연예계…시대극에 뭉칫돈 쏟는 K콘텐츠",
+     "url": "https://www.hankyung.com/article/202612188543i",
+     "pubDate": "Fri, 18 Dec 2026 15:01:00 +0900"
     },
     {
-     "title": "KBL, 31일 영화관에서 농구영신 뷰잉파티…마줄스 농구감독 참석",
-     "url": "https://www.yna.co.kr/view/AKR20261218052700007?input=1195m",
-     "pubDate": "Fri, 18 Dec 2026 10:02:00 +0900"
+     "title": "최수영, '오케이 마담2'로 영화상 2관왕",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612180165",
+     "pubDate": "Fri, 18 Dec 2026 09:20:00 +0900"
     },
     {
-     "title": "전도연, 美 팜스프링스국제영화제 공로상 수상",
-     "url": "https://www.kmib.co.kr/article/20261217501895",
-     "pubDate": "Thu, 17 Dec 2026 18:21:00 +0900"
-    },
-    {
-     "title": "KT 스튜디오지니, 구글 AI 기술로 영화·드라마 제작",
-     "url": "https://www.yna.co.kr/view/AKR20261217074000017?input=1195m",
-     "pubDate": "Thu, 17 Dec 2026 10:56:00 +0900"
-    },
-    {
-     "title": "[포토] 정호연 축하받는 최수영",
-     "url": "https://www.mk.co.kr/article/12237123",
-     "pubDate": "Thu, 17 Dec 2026 20:33:00 +0900"
+     "title": "김신록, 서울국제영화대상 쾌거…백상 연극 이어 영화도 섭렵",
+     "url": "https://news.jtbc.co.kr/article/NB12333646?influxDiv=NAVER",
+     "pubDate": "Fri, 18 Dec 2026 11:15:00 +0900"
     }
    ]
   },
@@ -521,9 +521,24 @@
    "query": "드라마",
    "items": [
     {
+     "title": "드라마로 돌아온 '해리 포터' 크리스마스 첫 공개",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914786",
+     "pubDate": "Fri, 18 Dec 2026 11:34:00 +0900"
+    },
+    {
+     "title": "M83, 드라마 VFX 공급계약 68억7000만원으로 증액",
+     "url": "https://zdnet.co.kr/view/?no=20261218135336",
+     "pubDate": "Fri, 18 Dec 2026 14:10:00 +0900"
+    },
+    {
      "title": "KT 스튜디오지니, 구글 AI 기술로 영화·드라마 제작",
      "url": "https://www.yna.co.kr/view/AKR20261217074000017?input=1195m",
      "pubDate": "Thu, 17 Dec 2026 10:56:00 +0900"
+    },
+    {
+     "title": "드라마로 돌아온 '해리 포터'⋯25일 쿠팡플레이 독점 공개",
+     "url": "https://www.etoday.co.kr/news/view/2662802",
+     "pubDate": "Fri, 18 Dec 2026 15:44:00 +0900"
     },
     {
      "title": "이청아, 교통사고로 드라마 하차…“걷는 것조차 힘들었다”",
@@ -531,19 +546,14 @@
      "pubDate": "Fri, 18 Dec 2026 07:56:00 +0900"
     },
     {
-     "title": "김우빈 드라마 터지자 '27배' 껑충…카카오 웹툰도 '홈런'",
-     "url": "https://www.hankyung.com/article/202612163714H",
-     "pubDate": "Wed, 16 Dec 2026 14:10:00 +0900"
+     "title": "드라마 '해리 포터' 25일 쿠팡플레이 OTT 공개",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612180215",
+     "pubDate": "Fri, 18 Dec 2026 10:38:00 +0900"
     },
     {
-     "title": "교육부, 교육공동체협력과 신설…교권 보호 강화",
-     "url": "https://www.newsis.com/view/NISX20261217_0003913951",
-     "pubDate": "Thu, 17 Dec 2026 18:13:00 +0900"
-    },
-    {
-     "title": "드라마 '참교육' 현실화?…경기교육청 '교권보호국' 신설",
-     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236755",
-     "pubDate": "Wed, 16 Dec 2026 17:37:00 +0900"
+     "title": "드라마로 탄생한 '해리 포터', 25일 쿠팡플레이 국내 독점 공개",
+     "url": "https://www.starnewskorea.com/movie/2026/12/18/2026121813464482587",
+     "pubDate": "Fri, 18 Dec 2026 14:09:00 +0900"
     },
     {
      "title": "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황",
@@ -556,25 +566,20 @@
      "pubDate": "Fri, 18 Dec 2026 08:40:00 +0900"
     },
     {
-     "title": "KT스튜디오지니, 구글 AI로 영화·드라마 제작 고도화",
-     "url": "https://zdnet.co.kr/view/?no=20261217172447",
-     "pubDate": "Thu, 17 Dec 2026 18:10:00 +0900"
-    },
-    {
-     "title": "KT 스튜디오지니, 구글 AI툴로 드라마·영화 만든다",
-     "url": "https://biz.heraldcorp.com/article/10972392?ref=naver",
-     "pubDate": "Thu, 17 Dec 2026 10:48:00 +0900"
-    },
-    {
-     "title": "KT 스튜디오지니, 드라마 제작에 구글 차세대 AI 도구 도입",
-     "url": "https://www.etoday.co.kr/news/view/2662067",
-     "pubDate": "Thu, 17 Dec 2026 12:42:00 +0900"
+     "title": "'해리 포터' 드라마, 25일 OTT 쿠팡플레이 공개",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303873",
+     "pubDate": "Fri, 18 Dec 2026 11:16:00 +0900"
     }
    ]
   },
   {
    "query": "연예",
    "items": [
+    {
+     "title": "[티조챗] '통합 대한항공' 첫날 \"바퀴벌레 역겹다\"…연예계 등용문 역사...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890137.html",
+     "pubDate": "Fri, 18 Dec 2026 10:51:00 +0900"
+    },
     {
      "title": "김영희·박서진·성시경…KBS 2026 연예대상 후보 7인 공개",
      "url": "https://www.newsis.com/view/NISX20261218_0003914439",
@@ -586,44 +591,39 @@
      "pubDate": "Fri, 18 Dec 2026 08:28:00 +0900"
     },
     {
+     "title": "김숙→박서진…'2026 KBS 연예대상' 대상 후보 7인 공개",
+     "url": "https://news.tf.co.kr/read/entertain/2402781.htm",
+     "pubDate": "Fri, 18 Dec 2026 10:52:00 +0900"
+    },
+    {
      "title": "KBS 연예대상 7파전…신동엽·전현무·박서진 격돌",
      "url": "https://sports.donga.com/ent/article/all/20261218/135223396/1",
      "pubDate": "Fri, 18 Dec 2026 08:14:00 +0900"
     },
     {
-     "title": "MC몽, 내년 1월 비연예인 연인과 결혼 “예쁘게 살겠다”",
-     "url": "https://www.mk.co.kr/article/12236024",
-     "pubDate": "Wed, 16 Dec 2026 20:12:00 +0900"
+     "title": "[공식] '대상 불발' 유재석, 그럼에도 'KBS 연예대상' 자리 지킨다",
+     "url": "https://www.starnewskorea.com/star/2026/12/18/2026121811503536733",
+     "pubDate": "Fri, 18 Dec 2026 12:06:00 +0900"
     },
     {
-     "title": "김숙부터 전현무까지…'2026 KBS 연예대상' 대상 후보 7인 공개",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02053286645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "pubDate": "Fri, 18 Dec 2026 08:43:00 +0900"
+     "title": "아역 배우 출신 인기 스타, 성폭행 혐의…연예계 '발칵' [글로벌 pick]",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180043&t=NN",
+     "pubDate": "Fri, 18 Dec 2026 10:45:00 +0900"
     },
     {
-     "title": "박서진→성시경 등 ‘2026 KBS 연예대상’ 대상 후보",
-     "url": "https://enter.etoday.co.kr/news/view/306852",
-     "pubDate": "Fri, 18 Dec 2026 09:48:00 +0900"
+     "title": "유재석이 빠졌다…‘KBS 연예대상’ 후보 7인 공개",
+     "url": "https://biz.heraldcorp.com/article/10974014?ref=naver",
+     "pubDate": "Fri, 18 Dec 2026 13:36:00 +0900"
     },
     {
-     "title": "MC몽, 내년 초 결혼…비연예인 연인과 비공개 예식",
-     "url": "https://www.joongang.co.kr/article/25488202",
-     "pubDate": "Wed, 16 Dec 2026 18:52:00 +0900"
+     "title": "전현무, 2년 연속 'KBS 연예대상' 대상 도전…유재석은 제외됐다",
+     "url": "http://www.celuvmedia.com/article.php?aid=1797569976532850006",
+     "pubDate": "Fri, 18 Dec 2026 14:30:00 +0900"
     },
     {
-     "title": "'무비에슈' 전현무·'도인리' 장도연…'MBC 방송연예대상', '재혼황후' 패...",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6391035",
-     "pubDate": "Fri, 18 Dec 2026 08:34:00 +0900"
-    },
-    {
-     "title": "'무비에슈' 전현무·'도인리' 장도연..'MBC 방송연예대상', '재혼황후' 패...",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-18/202612180100106820008193",
-     "pubDate": "Fri, 18 Dec 2026 08:52:00 +0900"
-    },
-    {
-     "title": "'2026 KBS 연예대상' 대상 후보 7인 확정",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303637",
-     "pubDate": "Fri, 18 Dec 2026 08:28:00 +0900"
+     "title": "경성 뱀파이어, 7080 연예계…시대극에 뭉칫돈 쏟는 K콘텐츠",
+     "url": "https://www.hankyung.com/article/202612188543i",
+     "pubDate": "Fri, 18 Dec 2026 15:01:00 +0900"
     }
    ]
   },
@@ -631,54 +631,54 @@
    "query": "경제",
    "items": [
     {
+     "title": "'기사 띄우고 주식매매' 12억 챙긴 경제지 기자…1심 징역 2년",
+     "url": "https://www.yna.co.kr/view/AKR20261218066500004?input=1195m",
+     "pubDate": "Fri, 18 Dec 2026 10:52:00 +0900"
+    },
+    {
+     "title": "버블 경제 이후 37년 만에 ‘연 3회 인상’… 日기준금리 1.5%로",
+     "url": "https://www.segye.com/newsView/20261218508459?OutUrl=naver",
+     "pubDate": "Fri, 18 Dec 2026 13:24:00 +0900"
+    },
+    {
+     "title": "한은 직원들 \"지방 이전 땐 국가경제에 큰 피해\" 한목소리...반발 확산",
+     "url": "https://www.mt.co.kr/economy/2026/12/18/2026121814414094070",
+     "pubDate": "Fri, 18 Dec 2026 14:55:00 +0900"
+    },
+    {
+     "title": "특징주 선행매매로 6억 챙긴 前경제지 기자, 1심 징역 2년",
+     "url": "https://www.nocutnews.co.kr/news/6624085?utm_source=naver&utm_medium=article&utm_campaign=20261218144202",
+     "pubDate": "Fri, 18 Dec 2026 14:43:00 +0900"
+    },
+    {
+     "title": "러트닉 감싼 트럼프, 불쾌한 베선트…美경제투톱 균열",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02784726645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Fri, 18 Dec 2026 11:46:00 +0900"
+    },
+    {
+     "title": "한은 팀·부장들도 반발…\"지방 이전, 한국 경제 심장 떼어내는 결정\"",
+     "url": "https://www.fnnews.com/news/202612181142242095",
+     "pubDate": "Fri, 18 Dec 2026 11:46:00 +0900"
+    },
+    {
+     "title": "“이러다 북한이 경제 강국 될라”…올해만 13조원 털린 가상화폐",
+     "url": "https://www.mk.co.kr/article/12237491",
+     "pubDate": "Fri, 18 Dec 2026 09:24:00 +0900"
+    },
+    {
      "title": "李 “페루와 경제협력 한층 발전시키기로”…후지모리 “양국 모두에 도...",
      "url": "https://www.kmib.co.kr/article/20261218500021",
      "pubDate": "Fri, 18 Dec 2026 05:37:00 +0900"
     },
     {
-     "title": "EU·인도 FTA 서명… 전 세계 GDP 25% 경제권 탄생",
-     "url": "https://www.segye.com/newsView/20261217516504?OutUrl=naver",
-     "pubDate": "Thu, 17 Dec 2026 19:35:00 +0900"
+     "title": "'대미투자 1호'에 76억 달러 추가 송금…누적 총사업비 45%",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20261218115113Ufk",
+     "pubDate": "Fri, 18 Dec 2026 11:52:00 +0900"
     },
     {
-     "title": "\"경제 심장 분리 못해\"‥한은 '이전 반대' 사상 첫 총파업 갈까",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001402_37004.html",
-     "pubDate": "Thu, 17 Dec 2026 20:22:00 +0900"
-    },
-    {
-     "title": "경제 성장판 열릴까?…201조 규모 미래대응기금 공식 출범",
-     "url": "https://www.nocutnews.co.kr/news/6623299?utm_source=naver&utm_medium=article&utm_campaign=20261217120036",
-     "pubDate": "Thu, 17 Dec 2026 12:01:00 +0900"
-    },
-    {
-     "title": "中, 대만과 경제협정 맺은 日에 \"선 넘지 말라\" 경고",
-     "url": "https://www.news1.kr/world/northeast-asia/6390828",
-     "pubDate": "Thu, 17 Dec 2026 18:38:00 +0900"
-    },
-    {
-     "title": "경제인협회, 국제회계기준위원장 초청 주요그룹 CFO 간담회",
-     "url": "https://www.yna.co.kr/view/AKR20261217143800003?input=1195m",
-     "pubDate": "Fri, 18 Dec 2026 07:30:00 +0900"
-    },
-    {
-     "title": "韓·페루, 무역촉진 양해각서 체결…李 “FTA 성과 바탕 경제협력 발전...",
-     "url": "https://biz.chosun.com/policy/politics/president_office/2026/12/18/FABWVFVQKJEXPLATBIIINGVDD4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "pubDate": "Fri, 18 Dec 2026 07:39:00 +0900"
-    },
-    {
-     "title": "“중국에도 AI칩 팔자”…누그러진 미국 ‘매파’",
-     "url": "https://www.mk.co.kr/article/12236634",
-     "pubDate": "Thu, 17 Dec 2026 14:17:00 +0900"
-    },
-    {
-     "title": "페루 육해공 누비는 K방산… 광물·철도 등 경제협력 확대",
-     "url": "https://www.fnnews.com/news/202612171828395744",
-     "pubDate": "Fri, 18 Dec 2026 05:00:00 +0900"
-    },
-    {
-     "title": "한-페루 '경제협력 2.0' 가동⋯조선·광물·디지털 협력 확대",
-     "url": "https://www.etoday.co.kr/news/view/2662514",
-     "pubDate": "Fri, 18 Dec 2026 09:04:00 +0900"
+     "title": "전남광주시, '연안 경제 활성화' 추진…해수부와 맞손",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914967",
+     "pubDate": "Fri, 18 Dec 2026 13:22:00 +0900"
     }
    ]
   }
@@ -687,6 +687,22 @@
   {
    "query": "감사",
    "items": [
+    {
+     "title": "[회계기준] 외부감사 대상이 되면 달라지는 것 (2026년 현행 기준과 ....",
+     "url": "https://blog.naver.com/ilsinbc/224519293920",
+     "blogger": "경영지도사 김진영의 105세 경영",
+     "bloggerUrl": "https://blog.naver.com/ilsinbc",
+     "postdate": "20261217",
+     "summary": "[회계기준] 외부감사 대상이 되면 달라지는 것 (2026년 현행... 6가지 - 감사인 선임 기한 ■ 1. 계산 예시 (직전 사업연도 말 기준, 외부감사법 시행령 제5조) 항목 기준 A사 B사 자산총액 120억원 이"
+    },
+    {
+     "title": "처음 받는 외부감사, 법인결산 전에 준비할 것은?",
+     "url": "https://blog.naver.com/soolife17/224514301238",
+     "blogger": "세무회계 안",
+     "bloggerUrl": "https://blog.naver.com/soolife17",
+     "postdate": "20261213",
+     "summary": "12월이 되면 올해 처음 외부감사를 받는 회사의 대표님과 재무 담당자분들은 법인결산과 감사 일정을 함께 준비하게 됩니다. 그동안 세무신고를 중심으로 장부를 관리해 온 회사라면 감사인이 무엇을..."
+    },
     {
      "title": "감사기도 방법",
      "url": "https://blog.naver.com/vs-music/224519922391",
@@ -712,12 +728,12 @@
      "summary": "2027년 외부감사인 선임 마감일과 금감원 유의사항은 무엇일까요? 결론부터 말씀드리면, 12월 결산 법인의 2027사업연도 외부감사인 선임 마감일은 회사 유형에 따라 세 가지로 나뉩니다. 감사위원회..."
     },
     {
-     "title": "처음 받는 외부감사, 법인결산 전에 준비할 것은?",
-     "url": "https://blog.naver.com/soolife17/224514301238",
-     "blogger": "세무회계 안",
-     "bloggerUrl": "https://blog.naver.com/soolife17",
-     "postdate": "20261213",
-     "summary": "12월이 되면 올해 처음 외부감사를 받는 회사의 대표님과 재무 담당자분들은 법인결산과 감사 일정을 함께 준비하게 됩니다. 그동안 세무신고를 중심으로 장부를 관리해 온 회사라면 감사인이 무엇을..."
+     "title": "유승민 딸 교수 임용 취소될까? 감사원 발표 및 인천대 공식 입장 정....",
+     "url": "https://blog.naver.com/trppdw/224516643418",
+     "blogger": "SnowStorm 님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/trppdw",
+     "postdate": "20261215",
+     "summary": "2026년 12월 14일, 감사원이 '인천대학교 교수 임용 특혜 의혹'에 대한 감사 결과를 공식 발표했다. 유승민... 국회 교육위원회의 요구로 진행된 이번 감사는 지난해 5~6월 치러진 인천대 전임교원 채용 전반을"
     },
     {
      "title": "회계감사 준비 자료 리스트 — 감사인이 요청하는 자료 15가지와 12....",
@@ -726,6 +742,14 @@
      "bloggerUrl": "https://blog.naver.com/izumimu",
      "postdate": "20261207",
      "summary": "메일함에 '기말감사 자료요청 리스트'라는 제목의 엑셀 파일이 도착합니다. 항목이 수십 개라 처음 받으면 막막하지만, 감사인이... 어떤 자료를 왜 요구하는지 알면 준비 순서가 보이고, 감사도 빨리 끝납니다...."
+    },
+    {
+     "title": "잠정실적과 감사보고서, 숫자가 왜 다를까? 영업이익 100억이 60억이 ....",
+     "url": "https://blog.naver.com/ybackh/224518600514",
+     "blogger": "CPA TOOL — 공인회계사의 기업 회계 노트",
+     "bloggerUrl": "https://blog.naver.com/ybackh",
+     "postdate": "20261216",
+     "summary": "\"1월에 영업이익 100억이라고 공시했던 회사가, 감사보고서에는... 실적 시즌에 먼저 나오는 잠정실적과 나중에 나오는 감사보고서... 그다음 외부감사인이 그 재무제표를 감사하고 감사보고서를..."
     },
     {
      "title": "세계내부감사인협회(IIA) 역사와 역할 | GIAS 시리즈 ①",
@@ -742,30 +766,6 @@
      "bloggerUrl": "https://blog.naver.com/izumimu",
      "postdate": "20261210",
      "summary": "12월 결산이 다가오면 검색창에 \"외감법인 기준\", \"감사인 선임 기한\", \"직권지정 예정 기업\"이 같이 올라옵니다. 이 블로그에 들어오는 검색어도 그렇습니다. 외부감사는 대상인지 판단하는 단계, 감사인을..."
-    },
-    {
-     "title": "<처음 받는 외부회계감사> 03. 마음가짐 편: 감사인은 적이 아닙니다",
-     "url": "https://blog.naver.com/shulator/224512325182",
-     "blogger": "태성회계법인 공인회계사 이경원",
-     "bloggerUrl": "https://blog.naver.com/shulator",
-     "postdate": "20261211",
-     "summary": "처음 감사를 받는 회사 담당자분들과 이야기해 보면, 일보다 마음이 먼저... 감사 기간이 다가올수록 잠도 잘 안 온다는 분들도 계십니다. 이번 편에서는 감사를 대하는 마음가짐에 대해 이야기해 보겠습니다. 1...."
-    },
-    {
-     "title": "중간감사란? 기말감사 전에 미리 보는 회계감사",
-     "url": "https://blog.naver.com/cpaview/224511000003",
-     "blogger": "UPSIDE 업사이드",
-     "bloggerUrl": "https://blog.naver.com/cpaview",
-     "postdate": "20261211",
-     "summary": "회계감사 중간감사란, 기말감사와 차이 [회계법인 마일스톤 Team UPSIDE] 안녕하세요. 회계법인 마일스톤 Team UPSIDE입니다 처음 외부감사를 받는 회사는 감사가 결산이 끝난 뒤에만 오는 줄 알았다가, 연"
-    },
-    {
-     "title": "공공기관 감사, 결산 회계감사는 어떻게 진행될까? 회계사가 하는 ....",
-     "url": "https://blog.naver.com/low_tax_nara/224508087397",
-     "blogger": "절세나라",
-     "bloggerUrl": "https://blog.naver.com/low_tax_nara",
-     "postdate": "20261208",
-     "summary": "공기업이나 출연기관의 감사실, 재무팀에 계신 분이라면 결산철마다 같은 질문을 듣게 됩니다. 회계감사인은 언제까지 뽑아야 하는지, 감사원에는 무엇을 언제 내야 하는지입니다. 공공기관 감사는 일반..."
     }
    ]
   },
@@ -789,20 +789,20 @@
      "summary": "분천 산타마을에서 3시간 놀기 2026년 9월부터 구간과 요일이 바뀐 동해산타열차, 예매 전 꼭 확인할 핵심만 모았습니다. 겨울 기차여행 중 실패 없는 코스를 찾으신다면 동해산타열차가 정답입니다...."
     },
     {
+     "title": "산타랠리 뜻과 기원, 연말에는 정말 주식이 오를까?",
+     "url": "https://blog.naver.com/wlswnx/224519035506",
+     "blogger": "성수직장인김팀장의일상",
+     "bloggerUrl": "https://blog.naver.com/wlswnx",
+     "postdate": "20261218",
+     "summary": "경제 관련 뉴스를 보다가 ‘산타랠리’라는 단어가... 산타랠리의 기원과 관련 통계는 미국의 주식 투자자 연감인 Stock... 오늘은 산타랠리가 무엇인지, 왜 발생하는지, 실제로 연말에는 주식시장이..."
+    },
+    {
      "title": "2026 봉화 분천 산타마을 축제 기간과 입장료, 산타열차 기차 예매 방....",
      "url": "https://blog.naver.com/thedamsostory/224514042686",
      "blogger": "영암 월출산 더담소",
      "bloggerUrl": "https://blog.naver.com/thedamsostory",
      "postdate": "20261213",
      "summary": "분천 산타마을이 겨울 축제를 앞두고 있어요. 산타클로스와 루돌프 조형물, 크리스마스트리로 꾸며진... 2026~2027 한겨울 분천 산타마을 축제는 2026년 12월 19일부터 2027년 2월 14일까지 58일간 진"
-    },
-    {
-     "title": "임실치즈테마파크  임실산타축제 2026 입장료 셔틀버스 총정리",
-     "url": "https://blog.naver.com/eun_zoey2/224512685538",
-     "blogger": "zoey.log",
-     "bloggerUrl": "https://blog.naver.com/eun_zoey2",
-     "postdate": "20261211",
-     "summary": "ⓒ 글, 사진 하이잰니 임실 산타축제  프로그램·입장료·셔틀버스... 목차 1 임실 산타축제 2026 행사정보 2 즐길거리와 프로그램 소개 3 주차장, 셔틀버스 안내 4 자주 묻는 질문 5 마치며 임실 산타축제 20"
     },
     {
      "title": "산타랠리 뜻과 2026년 기간, 12월 24일부터 7거래일 총정리",
@@ -813,20 +813,20 @@
      "summary": "연말만 되면 \"올해도 산타랠리 올까?\"라는 말이 자주... 그럼 올해 산타랠리 기간은 정확히 언제이고, 정말 해마다 오를까요? 오늘은 산타랠리 뜻, 과거에 실제로 오른 횟수, 올해 연말..."
     },
     {
-     "title": "분천 산타마을 12월 19일 개장 주차,협곡열차,봉화 코스 정리",
-     "url": "https://blog.naver.com/ddalkiiloveyou0204/224513224726",
-     "blogger": "구석구석, 뚜디 여행기록",
-     "bloggerUrl": "https://blog.naver.com/ddalkiiloveyou0204",
-     "postdate": "20261212",
-     "summary": "오늘은 12월 19일 토요일 겨울 개장을 앞둔 경북 봉화 분천 산타마을 핵심 방문 정보를 정리해 봤습니다 축제 기본 정보 행사명 2026 한겨울 분천산타마을 경북 봉화 겨울 산타마을축제 개장 202.12.19(토)."
-    },
-    {
      "title": "산타할아버지 편지 내용 예시, 어린이집 유치원 크리스마스 답장 문....",
      "url": "https://blog.naver.com/alltimes1004/224516819291",
      "blogger": "놀면서 배우는 아기",
      "bloggerUrl": "https://blog.naver.com/alltimes1004",
      "postdate": "20261215",
      "summary": "유치원에서 산타할아버지가 아이에게 전할 편지를 준비해 달라는 안내를 받는 가정이 많아지는데요. 산타할아버지 편지에는 아이가 지난... 산타할아버지 편지 쓰는 방법 어린이집 산타할아버지 편지 문구..."
+    },
+    {
+     "title": "임실치즈테마파크  임실산타축제 2026 입장료 셔틀버스 총정리",
+     "url": "https://blog.naver.com/eun_zoey2/224512685538",
+     "blogger": "zoey.log",
+     "bloggerUrl": "https://blog.naver.com/eun_zoey2",
+     "postdate": "20261211",
+     "summary": "ⓒ 글, 사진 하이잰니 임실 산타축제  프로그램·입장료·셔틀버스... 목차 1 임실 산타축제 2026 행사정보 2 즐길거리와 프로그램 소개 3 주차장, 셔틀버스 안내 4 자주 묻는 질문 5 마치며 임실 산타축제 20"
     },
     {
      "title": "한국에도 산타마을이 있다? 2026 분천 산타마을 겨울축제",
@@ -837,12 +837,12 @@
      "summary": "크리스마스가 되면 누구나 한 번쯤 산타클로스가 살고 있는 동화 속 마을을 상상하게 됩니다.... 바로 경상북도 봉화군의 분천 산타마을입니다. 산타클로스와의 기념촬영부터 크리스마스 특별공연, 사계절..."
     },
     {
-     "title": "에스파 카리나 산타걸, 이런 산타는 처음.....왜 역대급? 0",
-     "url": "https://blog.naver.com/pilates_elly/224498566339",
-     "blogger": "오늘의 썸앤이슈",
-     "bloggerUrl": "https://blog.naver.com/pilates_elly",
-     "postdate": "20261130",
-     "summary": "카리나 산타걸 팬미팅 뒤에 온라인을 뒤집은 이유가 있다고 해서 영상을... 같은 산타 의상에 흰색 퍼가 추가되고 헤어스타일까지 달라졌다는데요 카리나 산타걸 어디서 입었나 했더니 출처:spinel cam..."
+     "title": "분천 산타마을 12월 19일 개장 주차,협곡열차,봉화 코스 정리",
+     "url": "https://blog.naver.com/ddalkiiloveyou0204/224513224726",
+     "blogger": "구석구석, 뚜디 여행기록",
+     "bloggerUrl": "https://blog.naver.com/ddalkiiloveyou0204",
+     "postdate": "20261212",
+     "summary": "오늘은 12월 19일 토요일 겨울 개장을 앞둔 경북 봉화 분천 산타마을 핵심 방문 정보를 정리해 봤습니다 축제 기본 정보 행사명 2026 한겨울 분천산타마을 경북 봉화 겨울 산타마을축제 개장 202.12.19(토)."
     },
     {
      "title": "2026 담양 산타축제 일정·주차·공연 등 총정리 | SNS 홍보메이트 이벤....",
@@ -864,6 +864,22 @@
      "bloggerUrl": "https://blog.naver.com/eolife_wood",
      "postdate": "20261215",
      "summary": "2027학년도 한국항공대학교 정시 일반학생전형은 가·나·다군에... 한국항공대 정시 입결 백분위 모집요강 대조와 최근 3개년(2024... 2027학년도 한국항공대 정시 3대 변화와 선발 구조 올해 입시..."
+    },
+    {
+     "title": "2027 한국항공대 정시 어느 과가 제일 높을까? 항공운항학과·공대 입....",
+     "url": "https://blog.naver.com/somienglish/224521251554",
+     "blogger": "소미영어",
+     "bloggerUrl": "https://blog.naver.com/somienglish",
+     "postdate": "20261218",
+     "summary": "오늘은 경기도 고양시에 위치한 한국항공대학교에 대해서 알아보려고 합니다. 한국항공대는... “한국항공대 항공운항학과에 가려면 수능을 얼마나 잘 봐야 할까?” “항공운항학과를 제외하면 어디가..."
+    },
+    {
+     "title": "한국항공대 입결, 예전엔 정말 서울 의대와 비교됐을까?",
+     "url": "https://blog.naver.com/edu_story_0531/224513633115",
+     "blogger": "에듀스토리",
+     "bloggerUrl": "https://blog.naver.com/edu_story_0531",
+     "postdate": "20261215",
+     "summary": "이 글에는 1977학년도 예비고사 평균과 2026학년도 한국항공대 수시... 한국항공대도 항공 분야 특성화 대학 정도로만 알고 있었고요.... 한국항공대 항공기계과였어요' 먼저 1977학년도 합격자의 예비고사..."
     },
     {
      "title": "2027 한국항공대 정시 지원전략｜2024·2025·2026 정시 입결, 경쟁률, 충....",
@@ -890,36 +906,20 @@
      "summary": "2027학년도 항공대는 정시모집에서 <일반전형> 등으로 '가','나','다... 2027 항공대 정시모집 주요일정 구분 일시 원서접수 1. 4.(월) 09:00... 18.(목) 22:00까지 2027 항공대 '군'"
     },
     {
-     "title": "한국항공대 입결, 예전엔 정말 서울 의대와 비교됐을까?",
-     "url": "https://blog.naver.com/edu_story_0531/224513633115",
-     "blogger": "에듀스토리",
-     "bloggerUrl": "https://blog.naver.com/edu_story_0531",
-     "postdate": "20261215",
-     "summary": "이 글에는 1977학년도 예비고사 평균과 2026학년도 한국항공대 수시... 한국항공대도 항공 분야 특성화 대학 정도로만 알고 있었고요.... 한국항공대 항공기계과였어요' 먼저 1977학년도 합격자의 예비고사..."
-    },
-    {
-     "title": "한국항공대 정시 환산점수 계산법 · 2027 반영비율 · 2026 입결 | 학과....",
-     "url": "https://blog.naver.com/mathfreedom/224512087707",
-     "blogger": "도곡동 막샘의 수학창고",
-     "bloggerUrl": "https://blog.naver.com/mathfreedom",
-     "postdate": "20261211",
-     "summary": "결론부터 말씀드리면, 2026학년도 한국항공대 정시 입결... 먼저 2027학년도 모집요강 기준으로 한국항공대 환산점수 계산하는... ① 한국항공대 2027 정시 환산점수 계산하는 법 ① 영역별 성적을..."
-    },
-    {
-     "title": "2027 한국항공대 수시 합격자 발표, 추가합격 일정 및 지난해 예비번....",
-     "url": "https://blog.naver.com/demianxyz/224521256454",
-     "blogger": "엄마가 쓰는 교육일기",
-     "bloggerUrl": "https://blog.naver.com/demianxyz",
-     "postdate": "20261218",
-     "summary": "2027학년도 한국항공대학교 수시모집 최초합격자 발표일은 12월... 2027 한국항공대 수시 합격자 발표 구분 내용 발표일 2026년 12월... 한국항공대학교 입학처 홈페이지 입학처 전화번호 02-300-0228"
-    },
-    {
      "title": "한국항공대 편입, 학점은행제 65학점으로 3학년 지원하는 법",
      "url": "https://blog.naver.com/haesj0710/224503270423",
      "blogger": "정헤이",
      "bloggerUrl": "https://blog.naver.com/haesj0710",
      "postdate": "20261214",
      "summary": "한국항공대 편입은 3학년으로 들어가고 학점은행제 학사과정... 한국항공대 편입은 면접 없이 필기 점수 하나로 합격이 갈립니다.... ▼ 한국항공대 편입 무료 상담 ▼ https://blog.naver.com/haes"
+    },
+    {
+     "title": "항공대 편입 고졸도 가능할까? 지원조건부터 준비방법까지",
+     "url": "https://blog.naver.com/consultant_seri/224489745167",
+     "blogger": "학습멘토 세리쌤",
+     "bloggerUrl": "https://blog.naver.com/consultant_seri",
+     "postdate": "20261124",
+     "summary": "항공 분야 진학을 생각하면서 한국항공대학교를 목표로 두지만... 학력에서 항공대 편입 지원조건을 만든 뒤 필기시험 준비까지 이어간... 한국항공대학교 진학을 목표로 잡게 됐는데요 수능을 다시..."
     },
     {
      "title": "항공대 편입, 2027 일반편입·학사편입 지원자격과 준비방법 총정리",
