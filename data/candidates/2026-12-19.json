@@ -1,12 +1,104 @@
 {
  "date": "2026-12-19",
- "collectedAt": "2026-12-19T10:03+09:00",
+ "collectedAt": "2026-12-19T10:36+09:00",
  "errors": [],
  "googleTrends": [
   {
    "rank": 1,
-   "keyword": "전북특별자치도교육청",
+   "keyword": "오타니 쇼헤이",
    "traffic": "100+",
+   "pubDate": "Fri, 18 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "“슈퍼스타에게 말 거는 사람 없었다”…116타석 침묵한 오타니에게 다가간 베츠",
+     "url": "https://www.sportsseoul.com/news/read/1657563",
+     "source": "스포츠서울"
+    },
+    {
+     "title": "\"오타니에게 말 거는 사람 거의 없어\"…베츠가 전한 슈퍼스타의 외로움, \"나는 여기 있다\"",
+     "url": "https://m.news.nate.com/view/20261218n24419",
+     "source": "네이트"
+    },
+    {
+     "title": "30홈런에 8승, 평균자책점 1.79인데 과대평가 1위…오타니 이도류에 무감각해진 ML",
+     "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/30%ED%99%88%EB%9F%B0%EC%97%90-8%EC%8A%B9-%ED%8F%89%EA%B7%A0%EC%9E%90%EC%B1%85%EC%A0%90-1-79%EC%9D%B8%EB%8D%B0-%EA%B3%BC%EB%8C%80%ED%8F%89%EA%B0%80-1%EC%9C%84-%EC%98%A4%ED%83%80%EB%8B%88-%EC%9D%B4%EB%8F%84%EB%A5%98%EC%97%90-%EB%AC%B4%EA%B0%90%EA%B0%81%ED%95%B4%EC%A7%84-ml/ar-AA2jJCYA",
+     "source": "MSN"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "조갑제",
+   "traffic": "1000+",
+   "pubDate": "Fri, 18 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
+     "url": "https://www.munhwa.com/article/11639868",
+     "source": "문화일보"
+    },
+    {
+     "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+     "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "설인아",
+   "traffic": "200+",
+   "pubDate": "Fri, 18 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "‘심박수 195’에도 전력 질주…‘무쇠소녀단3’ 한지현, 국대도 인정한 ‘新 에이스’",
+     "url": "https://www.viva100.com/article/20261218500315",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "'무쇠소녀단3' 설인아→연우, 독한 훈련에 첫 쇼트트랙 계주 완주…시청률 자체 최저 2.3% [종합]",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121808417243411",
+     "source": "머니투데이"
+    },
+    {
+     "title": "설인아, 코너링 난관에 눈물…곽윤기에 \"방법 알려줘!\"",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6390814",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "새마을금고",
+   "traffic": "100+",
+   "pubDate": "Fri, 18 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "새마을금고 합병 3년⋯부실 털어냈지만 정상화는 ‘숙제’",
+     "url": "https://www.etoday.co.kr/news/view/2661789",
+     "source": "이투데이"
+    },
+    {
+     "title": "'경영개선 조치' 새마을금고 103곳, '연체 부실'로 위기 격화",
+     "url": "https://www.newstomato.com/ReadNews.aspx?no=1324721",
+     "source": "뉴스토마토"
+    },
+    {
+     "title": "[뉴스락 단독] 새마을금고, 연체채권 공시마저 '성역'",
+     "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142859",
+     "source": "뉴스락"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "전북특별자치도교육청",
+   "traffic": "200+",
    "pubDate": "Fri, 18 Dec 2026 16:00:00 -0800",
    "news": [
     {
@@ -27,9 +119,9 @@
    ]
   },
   {
-   "rank": 2,
+   "rank": 6,
    "keyword": "박기량",
-   "traffic": "100+",
+   "traffic": "200+",
    "pubDate": "Fri, 18 Dec 2026 15:50:00 -0800",
    "news": [
     {
@@ -50,9 +142,9 @@
    ]
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "함양울산고속도로",
-   "traffic": "200+",
+   "traffic": "500+",
    "pubDate": "Fri, 18 Dec 2026 15:20:00 -0800",
    "news": [
     {
@@ -73,137 +165,50 @@
    ]
   },
   {
-   "rank": 4,
+   "rank": 8,
    "keyword": "대구광역시",
    "traffic": "200+",
    "pubDate": "Fri, 18 Dec 2026 15:20:00 -0800",
    "news": []
   },
   {
-   "rank": 5,
+   "rank": 9,
    "keyword": "버스",
    "traffic": "500+",
    "pubDate": "Fri, 18 Dec 2026 15:20:00 -0800",
    "news": [
     {
-     "title": "영등포서 사흘 만에 또 시내버스 사고…인명피해 없어",
-     "url": "https://www.yna.co.kr/view/AKR20261218160900004",
-     "source": "연합뉴스"
+     "title": "성주군, 대중교통 요금인하와 전기저상버스 도입으로 이용객 급증",
+     "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850172.html",
+     "source": "뉴데일리 대구경북"
     },
     {
-     "title": "[단독] 영등포 초등학교 앞서 또 버스 돌진…어린이보호구역 가드레일 파손",
-     "url": "https://news.jtbc.co.kr/article/NB12333754",
-     "source": "JTBC"
+     "title": "성주 농어촌버스 하루 이용객 32% 증가…내년 실시간 위치정보 제공",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04086886645679832&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "급발진·브레이크 이상 주장…하지만 버스 페달 영상엔 [현장영상]",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742723",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "keyword": "kt",
-   "traffic": "100+",
-   "pubDate": "Fri, 18 Dec 2026 15:00:00 -0800",
-   "news": [
-    {
-     "title": "베테랑 내야수 김상수, KT 잔류 확정... 최대 18억원",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199267",
-     "source": "금강일보"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "keyword": "2025 kbs 연예대상",
-   "traffic": "1000+",
-   "pubDate": "Fri, 18 Dec 2026 14:50:00 -0800",
-   "news": [
-    {
-     "title": "김숙·김종민·신동엽·전현무 맞붙는다…‘KBS 연예대상’ 대상 후보 7인 확정",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12237447",
-     "source": "매일경제"
-    },
-    {
-     "title": "유재석 없는데 박서진 있다..영예의 'KBS 연예대상' 후보 7인",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MZQTINLBGBSDSZJVGU2DANTEMY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "KBS 연예대상 40주년, 대상 트로피 향방은… 김영희, 첫 대상 도전",
-     "url": "https://www.hankookilbo.com/news/article/A2026121810120005411",
-     "source": "한국일보"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "keyword": "이현중",
-   "traffic": "500+",
-   "pubDate": "Fri, 18 Dec 2026 14:50:00 -0800",
-   "news": [
-    {
-     "title": "‘3점슛 45.6%’ 이현중, NBA 윈터 쇼케이스 출격…하승진 이후 22년 만의 도전",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853119",
-     "source": "제민일보"
-    },
-    {
-     "title": "이현중의 진심 \"병역 혜택 없어도 금메달 따고 싶었다\"... 오직 대한민국 위해 뛰었다, 마줄스 감독을 위해서도",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/2026121908353738443",
-     "source": "머니투데이"
-    },
-    {
-     "title": "\"이현중, NBA 뛸 능력 충분하다\"…마줄스 감독의 '강렬한 전망'",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898693",
-     "source": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "keyword": "한국배구연맹",
-   "traffic": "200+",
-   "pubDate": "Fri, 18 Dec 2026 14:50:00 -0800",
-   "news": [
-    {
-     "title": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
-     "url": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss",
-     "source": "Naver Blog"
-    },
-    {
-     "title": "김연경 우려가 현실로?…새 기준 따르면 한 번뿐인 FA 기회 47.4% 사라진다 [발리볼 비키니]",
-     "url": "https://www.donga.com/news/Sports/article/all/20261218/135222998/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "여자배구 보수 총액은 줄이고, 프로아마 슈퍼리그 신설 추진",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8742044",
-     "source": "KBS 뉴스"
+     "title": "성주군, 전기저상버스 도입 확대…내년 실시간 버스정보 제공",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436938",
+     "source": "데일리한국"
     }
    ]
   },
   {
    "rank": 10,
-   "keyword": "한미약품",
-   "traffic": "100+",
-   "pubDate": "Fri, 18 Dec 2026 14:50:00 -0800",
+   "keyword": "매일경제",
+   "traffic": "1000+",
+   "pubDate": "Fri, 18 Dec 2026 15:10:00 -0800",
    "news": [
     {
-     "title": "한미약품, 경영권 분쟁 속 본업으로 정면돌파…‘정통 R&D’ 최인영 대표 체제 출범",
-     "url": "https://www.donga.com/news/Economy/article/all/20261218/135226161/1",
-     "source": "동아일보"
+     "title": "Korean cybersecurity firms make inroads into Middle East markets",
+     "url": "https://pulse.mk.co.kr/news/english/12237590",
+     "source": "매일경제"
     },
     {
-     "title": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
-     "url": "https://www.newsis.com/view/NISX20261217_0003913891",
-     "source": "뉴시스"
-    },
-    {
-     "title": "한미약품 황상연 전 대표, 자진 사임 대신 이사회에 해임 요청",
-     "url": "https://www.sedaily.com/article/20128225",
-     "source": "서울경제"
+     "title": "South Korean Cybersecurity Firms Win Major Deals Across the Middle East",
+     "url": "https://www.mk.co.kr/en/world/12236903",
+     "source": "매일경제"
     }
    ]
   }
@@ -211,6 +216,12 @@
  "yonhapEnt": {
   "via": "연합뉴스 RSS",
   "items": [
+   {
+    "title": "K콘텐츠 화려한 성과 뒤엔…제작·유통 생태계 '외화내빈'",
+    "url": "https://www.yna.co.kr/view/AKR20261217124500017",
+    "source": "연합뉴스",
+    "pubDate": "Sat, 19 Dec 2026 10:01:01 +0900"
+   },
    {
     "title": "코드 쿤스트 \"BTS 정국, 센스·노력 놀라워…함께 최선 다하게 돼\"",
     "url": "https://www.yna.co.kr/view/AKR20261218128200005",
@@ -264,12 +275,6 @@
     "url": "https://www.yna.co.kr/view/AKR20261218128000005",
     "source": "연합뉴스",
     "pubDate": "Fri, 18 Dec 2026 15:48:50 +0900"
-   },
-   {
-    "title": "[방송소식] SBS 송년특집 '성시경 위드 프렌즈 자, 오늘은 2026'",
-    "url": "https://www.yna.co.kr/view/AKR20261218125200005",
-    "source": "연합뉴스",
-    "pubDate": "Fri, 18 Dec 2026 15:44:45 +0900"
    }
   ]
  },
@@ -284,16 +289,16 @@
      "pubDate": "Fri, 18 Dec 2026 12:14:00 GMT"
     },
     {
-     "title": "코스피 소폭 하락해 5,150선 마감…코스닥 0.5% 상승 - KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZDN1TUJkYXFLVThwUE9JMGJwcFVkeS0wcEg5ckRBaUR2N1dNWEdXcVZuZ3JfdC02eU0ycGVVOVBxakpyOU9ianA3aU15cnpnWlpXbkxNQ1k4MUk?oc=5",
-     "source": "KBS 뉴스",
-     "pubDate": "Fri, 18 Dec 2026 07:02:00 GMT"
-    },
-    {
      "title": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승 - 연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saUxNckRXX3g2T3VjX1dqcG1XT0UxaG40VkExWDBGYmVLQkNCc0Z3SzZ2Ynlqdi1Jb044Tzg0VkJEbExsb3ZSNGU3NmVEX1Z2dlVMYWZnam41Uk3SAWBBVV95cUxOdGh3WlQ3aTJmYnlVOXFsZ0lnSXl3SGtab2YtZGdlTWtxNGNWUGt0XzYxZUVpRGozRFJFV19DUG1RS001Z3BfWWRMVjNHQ2FSUms1Sy1nUDRsaXo0clBNc1A?oc=5",
      "source": "연합뉴스",
      "pubDate": "Fri, 18 Dec 2026 06:37:08 GMT"
+    },
+    {
+     "title": "코스피 소폭 하락해 5,150선 마감…코스닥 0.5% 상승 - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZDN1TUJkYXFLVThwUE9JMGJwcFVkeS0wcEg5ckRBaUR2N1dNWEdXcVZuZ3JfdC02eU0ycGVVOVBxakpyOU9ianA3aU15cnpnWlpXbkxNQ1k4MUk?oc=5",
+     "source": "KBS 뉴스",
+     "pubDate": "Fri, 18 Dec 2026 07:02:00 GMT"
     },
     {
      "title": "코스피 빠질 때 혼자 527% 폭등…안랩에 무슨 일이 - 중앙일보",
@@ -349,16 +354,16 @@
      "pubDate": "Fri, 18 Dec 2026 23:05:34 GMT"
     },
     {
-     "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' - 매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0cXRtYmR6dDdKU1FNRGJRaG80SnR5Nm0yU0QwWDBrUnJFUU1HdHNCc0dhUmFDLTkybDNoZXlMM0NiQ3BUNDRzWFU0bGtHRGRfb3c?oc=5",
-     "source": "매일경제 마켓",
-     "pubDate": "Fri, 18 Dec 2026 23:00:03 GMT"
-    },
-    {
      "title": "뉴욕증시, AI 불안 완화에 3대 지수 사흘째 상승 - KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIb3gyMUItaHBXd1lOdy10S1hCWWw5VFJIWFFrZzVXVUViMkFwQmFLQzFJbVFDUFBteG9nZFZibmRyVUN2VUd6d1pwa20wU3FFTks1V1IwTUJfLVk?oc=5",
      "source": "KBS 뉴스",
      "pubDate": "Fri, 18 Dec 2026 22:48:00 GMT"
+    },
+    {
+     "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아' - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0cXRtYmR6dDdKU1FNRGJRaG80SnR5Nm0yU0QwWDBrUnJFUU1HdHNCc0dhUmFDLTkybDNoZXlMM0NiQ3BUNDRzWFU0bGtHRGRfb3c?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Fri, 18 Dec 2026 23:00:03 GMT"
     },
     {
      "title": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑] - 한국경제",
@@ -402,12 +407,6 @@
      "pubDate": "Fri, 18 Dec 2026 07:14:00 GMT"
     },
     {
-     "title": "하나銀 \"내년 말 유로-원 1,300원대로…원화 펀더멘털 견조\" - KB Think",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OU0dmc2dGeXZTR3RLMER3dnVLUjZ5Ymh3eGV1NEpBREcyd2oyWmFPZExnVVFhSHJ4VmFZM0ZoZjdvVlVoZHp6WHNlZUFLbFVlTVRwVU56YmZJYUlNdXFkZkRzd19Wb1FVaVhpYW9vVDRFQQ?oc=5",
-     "source": "KB Think",
-     "pubDate": "Fri, 18 Dec 2026 23:05:01 GMT"
-    },
-    {
      "title": "BOJ 총재 \"금리 인상 기조 유지…환율, 과거보다 물가에 더 큰 영향\"(상보) - 연합인포맥스",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1aklFc3A1Mmt1Z3ZBMzd6dDZVbkVfY2FpVEpDRVpXWmpjM2FjdkhxTVdPN1cwekRKMHp4MTRCZ2RvR0JjMGxYV0pBS0VEaEUtRnhuT0NGbFFnd2xFS2FUTGZHOFljcmlPRE14YWM4X2U?oc=5",
      "source": "연합인포맥스",
@@ -426,10 +425,496 @@
      "pubDate": "Fri, 18 Dec 2026 08:17:13 GMT"
     },
     {
+     "title": "사상 최대 경상흑자에도 달러 순공급은 37%뿐…이유는 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PNEFrV3JRcGh3WG5ra3J6ODZlR2RkXzY2RlZpVVNCTG5RZlVQV1RLVk95SmwtNnlJSVk2NGVSTHlTSWFSUDZvWXVnYnZmWlp5OHVYNGNyV1I1ZFFLVTFVYUlpTW9vVTJaQzc0cm5HVUtJQQ?oc=5",
+     "source": "KB Think",
+     "pubDate": "Fri, 18 Dec 2026 22:57:00 GMT"
+    },
+    {
      "title": "관세 과세환율 예측 (12월 20일 ~ 12월 26일 신고 예정분) - 한국관세신문",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxdXJJRnNNRGNEc1ZSZk5xdVgwcjV1VFU4dW44anA5TWUxcDZ5WG8wWUZTYi1KSFdKSy02VWlOOF8xZElxWW0yV3FxWVJWVWRxSmxRMVFnR0daTElEVzdSdEF5MlYxNjDSAWtBVV95cUxNRllWV3AzcEUxN0ZfSVJhV2ZMa2luc2V0b25QX3d0OWJuOXVIZmpuUEhSbktvZEt2ek9YeXNxel9tRmpRSjJ3YlIzNkJSQjJmNUdyUHBUM1dJbksxQk1ZdWlIdUxXVXdPbkptYw?oc=5",
      "source": "한국관세신문",
      "pubDate": "Fri, 18 Dec 2026 07:53:56 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-19T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "‘가능한 사랑’ 설경구, 톰 크루즈 제치고 미 플로리다영화비평가협회...",
+     "url": "https://www.khan.co.kr/article/202612190950001",
+     "pubDate": "Sat, 19 Dec 2026 09:50:00 +0900"
+    },
+    {
+     "title": "\"밤티가 뭐야?\"부터 \"여기 추천해줘\"까지…AI가 바꾼 포털 검색 풍경",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914687",
+     "pubDate": "Fri, 18 Dec 2026 10:44:00 +0900"
+    },
+    {
+     "title": "'올해의 영화배우' 1위는 '왕사남' '암살자(들)' 유해진",
+     "url": "https://www.nocutnews.co.kr/news/6623895?utm_source=naver&utm_medium=article&utm_campaign=20261218102400",
+     "pubDate": "Fri, 18 Dec 2026 10:24:00 +0900"
+    },
+    {
+     "title": "2026년 빛낸 영화배우 유해진",
+     "url": "https://news.jtbc.co.kr/article/NB12333710?influxDiv=NAVER",
+     "pubDate": "Fri, 18 Dec 2026 16:11:00 +0900"
+    },
+    {
+     "title": "영화와는 또 다르다…HBO판 ‘해리 포터’ 크리스마스 출격",
+     "url": "https://www.mk.co.kr/article/12237788",
+     "pubDate": "Fri, 18 Dec 2026 15:34:00 +0900"
+    },
+    {
+     "title": "KBL, 영화관에서 농구영신 뷰잉파티…마줄스 감독도 참석",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899171&plink=ORI&cooper=NAVER",
+     "pubDate": "Fri, 18 Dec 2026 10:36:00 +0900"
+    },
+    {
+     "title": "경성 뱀파이어, 7080 연예계…시대극에 뭉칫돈 쏟는 K콘텐츠",
+     "url": "https://www.hankyung.com/article/202612188543i",
+     "pubDate": "Fri, 18 Dec 2026 15:01:00 +0900"
+    },
+    {
+     "title": "올해 네이버 검색어 휩쓴 영화·드라마…11개월 중 7개월 1위",
+     "url": "https://www.news1.kr/it-science/internet-platform/6391827",
+     "pubDate": "Fri, 18 Dec 2026 16:09:00 +0900"
+    },
+    {
+     "title": "영화 '대통령 김대중' 간담회",
+     "url": "https://www.yna.co.kr/view/PYH20261218145300013?input=1196m",
+     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0900"
+    },
+    {
+     "title": "영화 '대통령 김대중' 간담회",
+     "url": "https://www.yna.co.kr/view/PYH20261218145400013?input=1196m",
+     "pubDate": "Fri, 18 Dec 2026 16:00:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "K콘텐츠 화려한 성과 뒤엔…제작·유통 생태계 '외화내빈'",
+     "url": "https://www.yna.co.kr/view/AKR20261217124500017?input=1195m",
+     "pubDate": "Sat, 19 Dec 2026 10:01:00 +0900"
+    },
+    {
+     "title": "드라마로 돌아온 '해리 포터' 크리스마스 첫 공개",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914786",
+     "pubDate": "Fri, 18 Dec 2026 11:34:00 +0900"
+    },
+    {
+     "title": "M83, 드라마 VFX 공급계약 68억7000만원으로 증액",
+     "url": "https://zdnet.co.kr/view/?no=20261218135336",
+     "pubDate": "Fri, 18 Dec 2026 14:10:00 +0900"
+    },
+    {
+     "title": "[콘슐랭] '해리 포터와 마법사의 돌', 8부작 드라마로 돌아온다",
+     "url": "http://www.inews24.com/view/2039095",
+     "pubDate": "Sat, 19 Dec 2026 06:01:00 +0900"
+    },
+    {
+     "title": "올해 네이버 검색어 휩쓴 영화·드라마…11개월 중 7개월 1위",
+     "url": "https://www.news1.kr/it-science/internet-platform/6391827",
+     "pubDate": "Fri, 18 Dec 2026 16:09:00 +0900"
+    },
+    {
+     "title": "드라마로 돌아온 '해리 포터'⋯25일 쿠팡플레이 독점 공개",
+     "url": "https://www.etoday.co.kr/news/view/2662802",
+     "pubDate": "Fri, 18 Dec 2026 15:44:00 +0900"
+    },
+    {
+     "title": "이청아, 교통사고로 드라마 하차…“걷는 것조차 힘들었다”",
+     "url": "https://sports.donga.com/ent/article/all/20261218/135223332/1",
+     "pubDate": "Fri, 18 Dec 2026 07:56:00 +0900"
+    },
+    {
+     "title": "드라마 '해리 포터' 25일 쿠팡플레이 OTT 공개",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612180215",
+     "pubDate": "Fri, 18 Dec 2026 10:38:00 +0900"
+    },
+    {
+     "title": "드라마로 탄생한 '해리 포터', 25일 쿠팡플레이 국내 독점 공개",
+     "url": "https://www.starnewskorea.com/movie/2026/12/18/2026121813464482587",
+     "pubDate": "Fri, 18 Dec 2026 14:09:00 +0900"
+    },
+    {
+     "title": "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121809260318235",
+     "pubDate": "Fri, 18 Dec 2026 10:10:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "[티조챗] '통합 대한항공' 첫날 \"바퀴벌레 역겹다\"…연예계 등용문 역사...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890137.html",
+     "pubDate": "Fri, 18 Dec 2026 10:51:00 +0900"
+    },
+    {
+     "title": "김영희·박서진·성시경…KBS 2026 연예대상 후보 7인 공개",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914439",
+     "pubDate": "Fri, 18 Dec 2026 10:12:00 +0900"
+    },
+    {
+     "title": "[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연...",
+     "url": "http://www.osen.co.kr/article/G1112925050",
+     "pubDate": "Sat, 19 Dec 2026 07:23:00 +0900"
+    },
+    {
+     "title": "아역 배우 출신 인기 스타, 성폭행 혐의…연예계 '발칵' [글로벌 pick]",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180043&t=NN",
+     "pubDate": "Fri, 18 Dec 2026 10:45:00 +0900"
+    },
+    {
+     "title": "KBS 연예대상, 박서진 첫 대상 도전",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612180107",
+     "pubDate": "Fri, 18 Dec 2026 08:28:00 +0900"
+    },
+    {
+     "title": "김숙→박서진…'2026 KBS 연예대상' 대상 후보 7인 공개",
+     "url": "https://news.tf.co.kr/read/entertain/2402781.htm",
+     "pubDate": "Fri, 18 Dec 2026 10:52:00 +0900"
+    },
+    {
+     "title": "KBS 연예대상 7파전…신동엽·전현무·박서진 격돌",
+     "url": "https://sports.donga.com/ent/article/all/20261218/135223396/1",
+     "pubDate": "Fri, 18 Dec 2026 08:14:00 +0900"
+    },
+    {
+     "title": "[공식] '대상 불발' 유재석, 그럼에도 'KBS 연예대상' 자리 지킨다",
+     "url": "https://www.starnewskorea.com/star/2026/12/18/2026121811503536733",
+     "pubDate": "Fri, 18 Dec 2026 12:06:00 +0900"
+    },
+    {
+     "title": "유재석이 빠졌다…‘KBS 연예대상’ 후보 7인 공개",
+     "url": "https://biz.heraldcorp.com/article/10974014?ref=naver",
+     "pubDate": "Fri, 18 Dec 2026 13:36:00 +0900"
+    },
+    {
+     "title": "전현무, 2년 연속 'KBS 연예대상' 대상 도전…유재석은 제외됐다",
+     "url": "http://www.celuvmedia.com/article.php?aid=1797569976532850006",
+     "pubDate": "Fri, 18 Dec 2026 14:30:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "李대통령 \"美협조에 韓 경제·안보 안정…트럼프 위대한 리더십\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219012200001?input=1195m",
+     "pubDate": "Sat, 19 Dec 2026 06:37:00 +0900"
+    },
+    {
+     "title": "이 대통령 \"美 협조 덕에 韓 안보·경제 상황 매우 안정…협력 논의할 ...",
+     "url": "https://www.newsis.com/view/NISX20261219_0003915813",
+     "pubDate": "Sat, 19 Dec 2026 06:40:00 +0900"
+    },
+    {
+     "title": "트럼프 “美 무역적자 논의할 것”…李 “경제-안보 협력”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261219/135229322/1",
+     "pubDate": "Sat, 19 Dec 2026 06:32:00 +0900"
+    },
+    {
+     "title": "트럼프 \"무역적자 문제 해결해야\" 李 \"美경제 살아나, 경제안보 논의\"",
+     "url": "https://www.news1.kr/politics/president/6392233",
+     "pubDate": "Sat, 19 Dec 2026 06:49:00 +0900"
+    },
+    {
+     "title": "[속보] 李대통령 “美협조로 韓안보·경제안정”",
+     "url": "https://www.munhwa.com/article/11639859?ref=naver",
+     "pubDate": "Sat, 19 Dec 2026 06:49:00 +0900"
+    },
+    {
+     "title": "이 대통령 \"경제·안보 분야 협력 논의\"... 트럼프 \"무역적자 제거 기대...",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295668&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "pubDate": "Sat, 19 Dec 2026 07:31:00 +0900"
+    },
+    {
+     "title": "[속보] 李 “트럼프 위대한 리더십…美협조에 韓 경제·안보 안정”",
+     "url": "https://www.kmib.co.kr/article/20261219500026",
+     "pubDate": "Sat, 19 Dec 2026 06:42:00 +0900"
+    },
+    {
+     "title": "[속보] 李대통령 “경제·안보분야 우리가 할 수있는 역할 논의”",
+     "url": "https://www.sedaily.com/article/20128697?ref=naver",
+     "pubDate": "Sat, 19 Dec 2026 06:32:00 +0900"
+    },
+    {
+     "title": "李대통령 \"미국 협조에 韓경제·안보 안정…트럼프 위대한 리더십\"",
+     "url": "https://www.fnnews.com/news/202612190643061670",
+     "pubDate": "Sat, 19 Dec 2026 06:48:00 +0900"
+    },
+    {
+     "title": "오늘 한미정상회담‥안보·경제 현안 논의",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001728_37012.html",
+     "pubDate": "Sat, 19 Dec 2026 07:08:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "오타니 쇼헤이",
+   "items": [
+    {
+     "title": "\"오타니 쇼헤이 NPB 홈런더비 유니폼\" 2억에 낙찰된 의미는?",
+     "url": "https://blog.naver.com/paradise1/224521768511",
+     "blogger": "미라클",
+     "bloggerUrl": "https://blog.naver.com/paradise1",
+     "postdate": "20261218",
+     "summary": "오타니의 지속적인 인기와 영향력 오타니 쇼헤이는 일본프로야구 닛폰햄 파이터스에서 활약한 뒤 MLB에 진출한 선수로, 투수와 타자를 겸하는 이도류로 잘 알려져 있어요. 현재 LA 다저스 소속인 그는 일본을..."
+    },
+    {
+     "title": "다저스 오타니 쇼헤이, 타자 전업 권고에 포수까지 꺼낸 이유",
+     "url": "https://blog.naver.com/thenextgear/224494049793",
+     "blogger": "기어업 GEAR UP",
+     "bloggerUrl": "https://blog.naver.com/thenextgear",
+     "postdate": "20261127",
+     "summary": "▌같이 보면 좋은 글 #오타니 #오타니쇼헤이 #오타니투타겸업 #오타니인터뷰 #오타니부상 #LA다저스 #다저스 #투타겸업 #이도류 #메이저리그 #MLB #해외야구 #노사협약 #프로야구 #야구"
+    },
+    {
+     "title": "오타니 쇼헤이, 나이 아내 소속팀, 투수와 타자를 포기하지 않은 선....",
+     "url": "https://blog.naver.com/sulsol033/224453439683",
+     "blogger": "스타 이야기",
+     "bloggerUrl": "https://blog.naver.com/sulsol033",
+     "postdate": "20261026",
+     "summary": "오타니 쇼헤이가 미국으로 갈 때 가져간 것은 가능성만이 아니라 일본 무대에서 실제로 확인한 이도류의 결과 였습니다... ❝ 오타니의 이도류는 특별대우로 지켜낸 꿈이 아니라, 경기 결과로 다음 기회를..."
+    },
+    {
+     "title": "'1조 연봉' 오타니 쇼헤이 부부의 반전 일상, 아내 생일선물로 '16만....",
+     "url": "https://blog.naver.com/asosei999/224522188892",
+     "blogger": "블루록 : 스포츠이야기",
+     "bloggerUrl": "https://blog.naver.com/asosei999",
+     "postdate": "20261218",
+     "summary": "메이저리그 최고의 스타 오타니 쇼헤이의 검소한 일상이 화제를 모으고 있습니다. 천문학적인 연봉을... 체결한 오타니는 스포츠계의 살아있는 신화입니다. 하지만 그의 일상적인 패션 아이템들은 대중적인..."
+    },
+    {
+     "title": "메이저리그 오타니 쇼헤이가 연봉 외에 부업으로 올리는 천문학적....",
+     "url": "https://blog.naver.com/yuchance/224507459673",
+     "blogger": "여우색",
+     "bloggerUrl": "https://blog.naver.com/yuchance",
+     "postdate": "20261207",
+     "summary": "심지어 2034년부터는 미뤄둔 연봉도 매년 약 952억 원씩 지급받게 되는데요 앞으로 오타니쇼헤이 연봉과 광고 수익이 만들어낼 자산 규모는 상상하기도 어렵네요. 과연 야구 역사에서 오타니만큼의 상업적..."
+    },
+    {
+     "title": "오타니 쇼헤이 프로필｜타자 30홈런에 투수 8승까지,  ‘투타겸업’ ....",
+     "url": "https://blog.naver.com/sulsol033/224521367392",
+     "blogger": "스타 이야기",
+     "bloggerUrl": "https://blog.naver.com/sulsol033",
+     "postdate": "20261218",
+     "summary": "이제 오타니라는 이름 자체가 하나의 기준이 됐어요 오타니 쇼헤이를 설명할 때 베이브 루스의 이름이 자주 등장했던 이유도 현대 야구에서 투타를 모두 정상급으로 수행하는 선수가 거의 없었기 때문이에요..."
+    },
+    {
+     "title": "오타니 쇼헤이 연봉 와이프 만다라트 총정리 7억 달러 계약의 비밀",
+     "url": "https://blog.naver.com/jodongjin4128/224487812457",
+     "blogger": "데일리로그",
+     "bloggerUrl": "https://blog.naver.com/jodongjin4128",
+     "postdate": "20261123",
+     "summary": "오타니 쇼헤이 가족, 아이도 둘이 됐다 오타니는 2025년 첫 딸의 탄생 소식을 알리며 아빠가 됐습니다. 야구장에서 보여주던 모습과는 또 다른 가족의 일상이 알려지면서 팬들의 축하가 이어졌습니다. 2026년..."
+    },
+    {
+     "title": "1조 원의 남자 오타니 쇼헤이, 그가 선택한 시계는?",
+     "url": "https://blog.naver.com/seohyun3062/224453198209",
+     "blogger": "Wisdom of Life",
+     "bloggerUrl": "https://blog.naver.com/seohyun3062",
+     "postdate": "20261025",
+     "summary": "오타니 쇼헤이(출처 - 포토뉴스) 2. 광고는 비시즌에 몰아서 찍는다 오타니는 시즌 중에는 야구에만 집중합니다. 그래서 광고 촬영은 대부분 시즌이 끝난 12~1월 한겨울에 몰려 있습니다. 촬영 방식에도..."
+    },
+    {
+     "title": "세이코 오타니 쇼헤이 헌정판, 바늘이 아예 없는 1,000만 원대 시계가....",
+     "url": "https://blog.naver.com/okgoodnews/224519944152",
+     "blogger": "푸콘의 개발노트",
+     "bloggerUrl": "https://blog.naver.com/okgoodnews",
+     "postdate": "20261217",
+     "summary": "1,000만 원대 가격을 납득시키는 '오타니 헌정' 디테일은 무엇일까? 다이얼 컬러와 케이스 백, 디스크 폰트에 오타니 쇼헤이의 등번호 '17'과 팀 상징색, 전설적인 기록을 정교한 각인과 특수 소재로 녹여냈다..."
+    },
+    {
+     "title": "오타니 쇼헤이 프로필 총정리｜나이·연봉·등번호·LA다저스·이도....",
+     "url": "https://blog.naver.com/sportsheim/224432750148",
+     "blogger": "스포츠 하임",
+     "bloggerUrl": "https://blog.naver.com/sportsheim",
+     "postdate": "20261006",
+     "summary": "함께 보면 좋은 글 \" \" 메이저리그에서 투수와 타자를 동시에 맡는 대표적인 이도류 선수가 오타니 쇼헤이 선수입니다. 2026년에는 다시 마운드에서도 정상급 성적을 내면서 오타니 선수의 이도류..."
+    }
+   ]
+  },
+  {
+   "query": "조갑제",
+   "items": [
+    {
+     "title": "‘하늘이 내린 사람’에서 ‘국민저항권의 대상’으로… 조갑제마....",
+     "url": "https://blog.naver.com/ph0713/224522175869",
+     "blogger": "Kairos, In His Time...",
+     "bloggerUrl": "https://blog.naver.com/ph0713",
+     "postdate": "20261218",
+     "summary": "논객 조갑제 대표였습니다. 그래서인지 지난 10월 12일, 조갑제 대표는 중앙일보에 기고한 칼럼을 통해... 조갑제 대표의 주장에 모두 동의할 필요는 없으며, 재판 재개 여부 역시 헌법적·법률적 판단의..."
+    },
+    {
+     "title": "보수 논객 조갑제 닷컴 TV 대표 프로필 고향 학교 이력 국민의 힘 비....",
+     "url": "https://blog.naver.com/pyourang/224469074649",
+     "blogger": "디지털 뉴스 기자",
+     "bloggerUrl": "https://blog.naver.com/pyourang",
+     "postdate": "20261108",
+     "summary": "보수 논객 조갑제닷컴 대표 프로필, 고향 청송과 부산고 학력, 기자... 꼽히는 조갑제닷컴 대표가 다시 정치권 한가운데에 섰습니다. 11월... 매체 조갑제닷컴을 운영하고 있습니다. 주요 저서로는 박정희 전..."
+    },
+    {
+     "title": "조갑제 대표의 ‘좌파숙주론'",
+     "url": "https://blog.naver.com/dugsum/224478948612",
+     "blogger": "BlueSky의블로그",
+     "bloggerUrl": "https://blog.naver.com/dugsum",
+     "postdate": "20261116",
+     "summary": "조갑제 대표가 갖추어야 할 덕목은 반공을 향한 강렬한 열정과 더불어 상식적이고 경우있는 언행이다. 조갑제 대표(이하 조갑제)는 보수와 중도라는 가면을 쓰고 보수우파를 향한 파당적, 분파적 행동을..."
+    },
+    {
+     "title": "조갑제 장동혁 국민의힘 지도부 직격 보수 진영에 던진 경고",
+     "url": "https://blog.naver.com/rentdoctor/224469074075",
+     "blogger": "벌써1년렌트",
+     "bloggerUrl": "https://blog.naver.com/rentdoctor",
+     "postdate": "20261108",
+     "summary": "보수 논객 조갑제는 왜 국민의힘 지도부를 향해 이대로는 민주당을 이길 수 없다고 비판했을까요? 대표적인 보수 논객인 조갑제 조갑제닷컴 대표가 국민의힘 지도부를 공개적으로 비판하면서 정치권의 관심이..."
+    },
+    {
+     "title": "조갑제가 국민의힘 2028년 총선 패배를 경고한 이유",
+     "url": "https://blog.naver.com/sportspot/224486933149",
+     "blogger": "정치를 말하다",
+     "bloggerUrl": "https://blog.naver.com/sportspot",
+     "postdate": "20261122",
+     "summary": "보수 논객 조갑제 조갑제닷컴 대표의 비판은 진보 진영보다 오히려 보수 진영 내부를 향할 때 더... 21일 조갑제 대표는 자신의 페이스북을 통해 두 정당이 부정선거 음모론을 주장하는 세력에 휘둘리고 있다고..."
+    },
+    {
+     "title": "1872. 조갑제의 갈지자 횡보는 그의 말에 신뢰성이 떨어지는 계기가 ....",
+     "url": "https://blog.naver.com/seskman/224460201176",
+     "blogger": "사주, 풍수 & 시사, 정치평론",
+     "bloggerUrl": "https://blog.naver.com/seskman",
+     "postdate": "20261031",
+     "summary": "조갑제는 1945년 10월 24일 일본 사이타마 현에서 출생하였으며... 조갑제는 이후 필력을 인정받아 조선일보로 이직하였으며 월간조선... 그리고 현재는 \"조갑제 닷컴\" 대표로 있다. \"조갑제 닷컴\" 의 조갑제 대"
+    },
+    {
+     "title": "한동훈 복당 반대 vs 조갑제 \"한동훈 필요\", 장동혁 \"입 다물라\" 논란 ....",
+     "url": "https://blog.naver.com/polimoney/224472506687",
+     "blogger": "정치판 돈판",
+     "bloggerUrl": "https://blog.naver.com/polimoney",
+     "postdate": "20261111",
+     "summary": "한동훈 복당 반대 vs 조갑제 \"한동훈 필요\", 장동혁 \"입 다물라\" 논란 정리 국민의힘 안팎에서 한동훈... 조갑제 조갑제닷컴 대표는 한국 보수를 재건하려면 한동훈은 필요하고 장동혁은 빼야 한다고..."
+    },
+    {
+     "title": "《독(毒)짓는 늙은이, 조갑제》",
+     "url": "https://blog.naver.com/lexfontes/224494604293",
+     "blogger": "이호선",
+     "bloggerUrl": "https://blog.naver.com/lexfontes",
+     "postdate": "20261127",
+     "summary": "첨부파일 [전격시사] _국민 속인 장동혁 자진사퇴 해야…가족이 쓴 글로 한동훈 책임 묻는 건 연좌제_-조갑제 조갑제닷컴 대표 _ KBS 2601125 방송 - YouTube.pdf 《독(毒)짓는 늙은이, 조갑제》 2"
+    },
+    {
+     "title": "조갑제 \"장동혁 호위하라고 뽑았나\" 서초구민 직격한 진짜 이유",
+     "url": "https://blog.naver.com/kks881230/224477639039",
+     "blogger": "제이케이의 이슈 프리즘",
+     "bloggerUrl": "https://blog.naver.com/kks881230",
+     "postdate": "20261115",
+     "summary": "조갑제 조갑제닷컴 대표가 지난 13일과 14일 잇따라 페이스북에 올린 글이 발단이었습니다. 한동훈... 조갑제 대표는 이 지점에서 민주당 지지자들의 반응을 거론했습니다. 민주당 지지자들이 보수나..."
+    },
+    {
+     "title": "조갑제 “한동훈 복당해 당권 잡으면 길 열린다”…민주당도 장동....",
+     "url": "https://blog.naver.com/gywls2ekd/224509566112",
+     "blogger": "세상쏙쏙",
+     "bloggerUrl": "https://blog.naver.com/gywls2ekd",
+     "postdate": "20261209",
+     "summary": "보수 논객 조갑제 조갑제닷컴 대표가 더불어민주당의 조희대 대법원장 탄핵 추진을 비판하는 동시에... 조갑제 “민주당의 조희대 탄핵 추진은 문제” 조갑제 대표는 12월 9일 새벽 자신의 SNS를 통해 민주당..."
+    }
+   ]
+  },
+  {
+   "query": "설인아",
+   "items": [
+    {
+     "title": "설인아 프로필 나이 본명 숏컷 임시완 근황 무쇠소녀단3",
+     "url": "https://blog.naver.com/alllck/224510251650",
+     "blogger": "오늘예능",
+     "bloggerUrl": "https://blog.naver.com/alllck",
+     "postdate": "20261210",
+     "summary": "배우 설인아가 tvN 예능 무쇠소녀단3에서 쇼트트랙에 도전하며 다시... 개인적으로 설인아는 사내맞선에서 보여준 밝은 이미지가 강하게... 이번에는 설인아 프로필, 나이, 본명, 숏컷, 임시완과의 드라마..."
+    },
+    {
+     "title": "설인아의 과감한 드레스, 내가 다시 본 건 인사하는 순간이었다",
+     "url": "https://blog.naver.com/jara75win/224517803705",
+     "blogger": "쟈니의 블로그",
+     "bloggerUrl": "https://blog.naver.com/jara75win",
+     "postdate": "20261215",
+     "summary": "설인아의 과감한 드레스, 내가 다시 본 건 인사하는 순간이었다 설인아의 레드카펫에서 처음 눈에 들어온 건 과감한 드레스였어요. 그런데... ■ 핑크 드레스를 입고 레드카펫을 진행했던 설인아 설인아의..."
+    },
+    {
+     "title": "설인아 나무위키, 숏컷 형사에서 빙판 주장으로",
+     "url": "https://blog.naver.com/hboy1153/224511455236",
+     "blogger": "총파파",
+     "bloggerUrl": "https://blog.naver.com/hboy1153",
+     "postdate": "20261210",
+     "summary": "설인아 나무위키를 찾다가 최근 짧아진 머리에 먼저 눈길이 갔다면, 새... 설인아 나무위키, 숏컷 형사에서 빙판 주장으로 2026년 11월 26일 시작한 tvN ‘무쇠소녀단3’의 종목은 쇼트트랙입니다. 설인아는 금새"
+    },
+    {
+     "title": "임시완♥설인아 무슨 사이? 실제 열애설부터 KTX 비하인드까지!",
+     "url": "https://blog.naver.com/kingofinformation/224471922772",
+     "blogger": "최신정보연구소",
+     "bloggerUrl": "https://blog.naver.com/kingofinformation",
+     "postdate": "20261112",
+     "summary": "임시완 설인아 무슨 사이일까? 실제 열애설부터 드라마 속 찰떡 케미, 부산행 KTX 비하인드까지 요즘 임시완과 설인아를 함께 검색하는... 그렇다면 임시완과 설인아는 실제로 어떤 관계일까요?  결론부터 말하면..."
+    },
+    {
+     "title": "\"숏컷 형사에 무쇠소녀단 주장까지\" 설인아, 왜 이렇게 강해졌을까?",
+     "url": "https://blog.naver.com/yolohwan/224518450172",
+     "blogger": "PREFER",
+     "bloggerUrl": "https://blog.naver.com/yolohwan",
+     "postdate": "20261216",
+     "summary": "숏컷 형사로 돌아온 설인아 긴 머리 이미지가 강했던 설인아가 숏컷으로 돌아왔습니다, tvN 드라마... 보는 설인아 프로필 설인아의 본명은 방예린입니다, 1996년 1월 3일생으로 만 30세이고 경기도 수원..."
+    },
+    {
+     "title": "설인아 프로필 나이 학력 가족 결혼 열애 남자친구 사생활 최신 근....",
+     "url": "https://blog.naver.com/dl630/224508819741",
+     "blogger": "민지셀럽스쿱",
+     "bloggerUrl": "https://blog.naver.com/dl630",
+     "postdate": "20261208",
+     "summary": "요즘 설인아를 보면 예전의 청순한 이미지보다 훨씬 단단하고... 내려두고 설인아 나이와 학력부터 가족 결혼과 열애 그리고 최근 근황까지 정리해봤어요 설인아 나이 본명 학력 알고 보면 아이돌 연습생..."
+    },
+    {
+     "title": "“297명 중 42위로 결승 진출” 사내맞선 재벌집 딸 설인아, 무쇠소녀....",
+     "url": "https://blog.naver.com/celebpick368/224513976401",
+     "blogger": "Celebpick",
+     "bloggerUrl": "https://blog.naver.com/celebpick368",
+     "postdate": "20261213",
+     "summary": "바로 설인아입니다. 철인 3종에 복싱까지 도전했던 설인아가 이번에는 스키점프대를 거꾸로... 그런데 그렇게 씩씩하게 달리던 설인아가 경기를 마친 뒤 결국 눈물을 보였습니다.  한눈에 정리  무쇠소녀단3..."
+    },
+    {
+     "title": "설인아 이렇게 잘생쁨이었나? 나의 유죄인간 남장 연기부터 무쇠소....",
+     "url": "https://blog.naver.com/doahana0328/224471881083",
+     "blogger": "아름다운 최애정거장",
+     "bloggerUrl": "https://blog.naver.com/doahana0328",
+     "postdate": "20261110",
+     "summary": "설인아가 맡은 강재희는 남장을 한 채 재벌 3세 윤이준(임시완)의 수행비서로 잠입한 형사다. 숏컷에 정장 차림이 공개되자마자 \"설인아가... 하나는 남자를 흉내 내지 않겠다는 설인아의 선택이고, 다른 하나는..."
+    },
+    {
+     "title": "배우 설인아, 요즘 더 궁금해지는 이유",
+     "url": "https://blog.naver.com/silrontee11/224478813736",
+     "blogger": "[등대지기의 세상이야기]",
+     "bloggerUrl": "https://blog.naver.com/silrontee11",
+     "postdate": "20261116",
+     "summary": "바로 배우 설인아인데요. 최근 ‘나의 유죄인간’을 보면서 예전과는 꽤... 그래서 오늘은 설인아의 현재 모습과 앞으로의 발걸음까지 살펴보겠습니다. ▌ 배우 설인아 기본 프로필 한눈에 보기 설인아는 밝고..."
+    },
+    {
+     "title": "“나의 유죄인간\" 설인아, 긴 머리 자르고 남장 형사로?” 프로필·....",
+     "url": "https://blog.naver.com/maumk502/224450541170",
+     "blogger": "셀럽한컷",
+     "bloggerUrl": "https://blog.naver.com/maumk502",
+     "postdate": "20261022",
+     "summary": "바로 설인아인데요. 《사내맞선》에서 밝고 당당한 진영서로 사랑받았던 설인아가 이번에는 전혀 다른 캐릭터로 돌아왔습니다. 2026년... 오늘은 설인아 프로필부터 나이, 본명, MBTI, 고향, 학력, 가족관계..."
     }
    ]
   }
