@@ -439,7 +439,7 @@
    ]
   }
  ],
- "naverCollectedAt": "2026-12-19T10:36+09:00",
+ "naverCollectedAt": "2026-12-19T15:37+09:00",
  "naverNews": [
   {
    "query": "영화",
@@ -450,9 +450,29 @@
      "pubDate": "Sat, 19 Dec 2026 09:50:00 +0900"
     },
     {
+     "title": "中서 '듄3' 시사회 돌연 취소…달라이 라마 관련 언급 때문 추정",
+     "url": "https://www.yna.co.kr/view/AKR20261219039800083?input=1195m",
+     "pubDate": "Sat, 19 Dec 2026 13:22:00 +0900"
+    },
+    {
+     "title": "'가능한 사랑' 설경구, 美 플로리다영화비평가협회 남우주연상 '쾌거'",
+     "url": "https://www.news1.kr/entertain/movie/6392350",
+     "pubDate": "Sat, 19 Dec 2026 12:07:00 +0900"
+    },
+    {
      "title": "\"밤티가 뭐야?\"부터 \"여기 추천해줘\"까지…AI가 바꾼 포털 검색 풍경",
      "url": "https://www.newsis.com/view/NISX20261218_0003914687",
      "pubDate": "Fri, 18 Dec 2026 10:44:00 +0900"
+    },
+    {
+     "title": "천만영화 5번 찍고 극우 표적…유해진 ‘올해의 영화배우’ 1위",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1292478.html",
+     "pubDate": "Thu, 17 Dec 2026 16:50:00 +0900"
+    },
+    {
+     "title": "김재중, 20년 만에 '가요대축제' 출격…판타지 영화 같은 무대 선사",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/528631",
+     "pubDate": "Sat, 19 Dec 2026 14:21:00 +0900"
     },
     {
      "title": "'올해의 영화배우' 1위는 '왕사남' '암살자(들)' 유해진",
@@ -465,33 +485,13 @@
      "pubDate": "Fri, 18 Dec 2026 16:11:00 +0900"
     },
     {
-     "title": "영화와는 또 다르다…HBO판 ‘해리 포터’ 크리스마스 출격",
-     "url": "https://www.mk.co.kr/article/12237788",
-     "pubDate": "Fri, 18 Dec 2026 15:34:00 +0900"
-    },
-    {
-     "title": "KBL, 영화관에서 농구영신 뷰잉파티…마줄스 감독도 참석",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899171&plink=ORI&cooper=NAVER",
-     "pubDate": "Fri, 18 Dec 2026 10:36:00 +0900"
-    },
-    {
-     "title": "경성 뱀파이어, 7080 연예계…시대극에 뭉칫돈 쏟는 K콘텐츠",
-     "url": "https://www.hankyung.com/article/202612188543i",
-     "pubDate": "Fri, 18 Dec 2026 15:01:00 +0900"
-    },
-    {
-     "title": "올해 네이버 검색어 휩쓴 영화·드라마…11개월 중 7개월 1위",
-     "url": "https://www.news1.kr/it-science/internet-platform/6391827",
-     "pubDate": "Fri, 18 Dec 2026 16:09:00 +0900"
-    },
-    {
      "title": "영화 '대통령 김대중' 간담회",
-     "url": "https://www.yna.co.kr/view/PYH20261218145300013?input=1196m",
+     "url": "https://www.yna.co.kr/view/PYH20261218145400013?input=1196m",
      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0900"
     },
     {
      "title": "영화 '대통령 김대중' 간담회",
-     "url": "https://www.yna.co.kr/view/PYH20261218145400013?input=1196m",
+     "url": "https://www.yna.co.kr/view/PYH20261218145300013?input=1196m",
      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0900"
     }
    ]
@@ -565,11 +565,6 @@
      "pubDate": "Fri, 18 Dec 2026 10:12:00 +0900"
     },
     {
-     "title": "[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연...",
-     "url": "http://www.osen.co.kr/article/G1112925050",
-     "pubDate": "Sat, 19 Dec 2026 07:23:00 +0900"
-    },
-    {
      "title": "아역 배우 출신 인기 스타, 성폭행 혐의…연예계 '발칵' [글로벌 pick]",
      "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180043&t=NN",
      "pubDate": "Fri, 18 Dec 2026 10:45:00 +0900"
@@ -600,6 +595,11 @@
      "pubDate": "Fri, 18 Dec 2026 13:36:00 +0900"
     },
     {
+     "title": "[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연...",
+     "url": "http://www.osen.co.kr/article/G1112925050",
+     "pubDate": "Sat, 19 Dec 2026 07:23:00 +0900"
+    },
+    {
      "title": "전현무, 2년 연속 'KBS 연예대상' 대상 도전…유재석은 제외됐다",
      "url": "http://www.celuvmedia.com/article.php?aid=1797569976532850006",
      "pubDate": "Fri, 18 Dec 2026 14:30:00 +0900"
@@ -615,11 +615,6 @@
      "pubDate": "Sat, 19 Dec 2026 06:37:00 +0900"
     },
     {
-     "title": "이 대통령 \"美 협조 덕에 韓 안보·경제 상황 매우 안정…협력 논의할 ...",
-     "url": "https://www.newsis.com/view/NISX20261219_0003915813",
-     "pubDate": "Sat, 19 Dec 2026 06:40:00 +0900"
-    },
-    {
      "title": "트럼프 “美 무역적자 논의할 것”…李 “경제-안보 협력”",
      "url": "https://www.donga.com/news/Politics/article/all/20261219/135229322/1",
      "pubDate": "Sat, 19 Dec 2026 06:32:00 +0900"
@@ -630,9 +625,9 @@
      "pubDate": "Sat, 19 Dec 2026 06:49:00 +0900"
     },
     {
-     "title": "[속보] 李대통령 “美협조로 韓안보·경제안정”",
-     "url": "https://www.munhwa.com/article/11639859?ref=naver",
-     "pubDate": "Sat, 19 Dec 2026 06:49:00 +0900"
+     "title": "[속보] 李 “트럼프 위대한 리더십…美협조에 韓 경제·안보 안정”",
+     "url": "https://www.kmib.co.kr/article/20261219500026",
+     "pubDate": "Sat, 19 Dec 2026 06:42:00 +0900"
     },
     {
      "title": "이 대통령 \"경제·안보 분야 협력 논의\"... 트럼프 \"무역적자 제거 기대...",
@@ -640,14 +635,9 @@
      "pubDate": "Sat, 19 Dec 2026 07:31:00 +0900"
     },
     {
-     "title": "[속보] 李 “트럼프 위대한 리더십…美협조에 韓 경제·안보 안정”",
-     "url": "https://www.kmib.co.kr/article/20261219500026",
-     "pubDate": "Sat, 19 Dec 2026 06:42:00 +0900"
-    },
-    {
-     "title": "[속보] 李대통령 “경제·안보분야 우리가 할 수있는 역할 논의”",
-     "url": "https://www.sedaily.com/article/20128697?ref=naver",
-     "pubDate": "Sat, 19 Dec 2026 06:32:00 +0900"
+     "title": "이 대통령 \"美 협조 덕에 韓 안보·경제 상황 매우 안정…협력 논의할 ...",
+     "url": "https://www.newsis.com/view/NISX20261219_0003915813",
+     "pubDate": "Sat, 19 Dec 2026 06:40:00 +0900"
     },
     {
      "title": "李대통령 \"미국 협조에 韓경제·안보 안정…트럼프 위대한 리더십\"",
@@ -655,9 +645,19 @@
      "pubDate": "Sat, 19 Dec 2026 06:48:00 +0900"
     },
     {
+     "title": "[속보] 李대통령 “美협조로 韓안보·경제안정”",
+     "url": "https://www.munhwa.com/article/11639859?ref=naver",
+     "pubDate": "Sat, 19 Dec 2026 06:49:00 +0900"
+    },
+    {
      "title": "오늘 한미정상회담‥안보·경제 현안 논의",
      "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001728_37012.html",
      "pubDate": "Sat, 19 Dec 2026 07:08:00 +0900"
+    },
+    {
+     "title": "이 대통령 “트럼프 위대한 리더십…미국 협조에 경제 안보 안정”",
+     "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565251",
+     "pubDate": "Sat, 19 Dec 2026 06:21:00 +0900"
     }
    ]
   }
@@ -723,14 +723,6 @@
      "summary": "오타니 쇼헤이 가족, 아이도 둘이 됐다 오타니는 2025년 첫 딸의 탄생 소식을 알리며 아빠가 됐습니다. 야구장에서 보여주던 모습과는 또 다른 가족의 일상이 알려지면서 팬들의 축하가 이어졌습니다. 2026년..."
     },
     {
-     "title": "1조 원의 남자 오타니 쇼헤이, 그가 선택한 시계는?",
-     "url": "https://blog.naver.com/seohyun3062/224453198209",
-     "blogger": "Wisdom of Life",
-     "bloggerUrl": "https://blog.naver.com/seohyun3062",
-     "postdate": "20261025",
-     "summary": "오타니 쇼헤이(출처 - 포토뉴스) 2. 광고는 비시즌에 몰아서 찍는다 오타니는 시즌 중에는 야구에만 집중합니다. 그래서 광고 촬영은 대부분 시즌이 끝난 12~1월 한겨울에 몰려 있습니다. 촬영 방식에도..."
-    },
-    {
      "title": "세이코 오타니 쇼헤이 헌정판, 바늘이 아예 없는 1,000만 원대 시계가....",
      "url": "https://blog.naver.com/okgoodnews/224519944152",
      "blogger": "푸콘의 개발노트",
@@ -739,12 +731,20 @@
      "summary": "1,000만 원대 가격을 납득시키는 '오타니 헌정' 디테일은 무엇일까? 다이얼 컬러와 케이스 백, 디스크 폰트에 오타니 쇼헤이의 등번호 '17'과 팀 상징색, 전설적인 기록을 정교한 각인과 특수 소재로 녹여냈다..."
     },
     {
-     "title": "오타니 쇼헤이 프로필 총정리｜나이·연봉·등번호·LA다저스·이도....",
-     "url": "https://blog.naver.com/sportsheim/224432750148",
-     "blogger": "스포츠 하임",
-     "bloggerUrl": "https://blog.naver.com/sportsheim",
-     "postdate": "20261006",
-     "summary": "함께 보면 좋은 글 \" \" 메이저리그에서 투수와 타자를 동시에 맡는 대표적인 이도류 선수가 오타니 쇼헤이 선수입니다. 2026년에는 다시 마운드에서도 정상급 성적을 내면서 오타니 선수의 이도류..."
+     "title": "1조 원의 남자 오타니 쇼헤이, 그가 선택한 시계는?",
+     "url": "https://blog.naver.com/seohyun3062/224453198209",
+     "blogger": "Wisdom of Life",
+     "bloggerUrl": "https://blog.naver.com/seohyun3062",
+     "postdate": "20261025",
+     "summary": "오타니 쇼헤이(출처 - 포토뉴스) 2. 광고는 비시즌에 몰아서 찍는다 오타니는 시즌 중에는 야구에만 집중합니다. 그래서 광고 촬영은 대부분 시즌이 끝난 12~1월 한겨울에 몰려 있습니다. 촬영 방식에도..."
+    },
+    {
+     "title": "오타니 쇼헤이는 어떻게 관리할까?｜세계 최고 선수의 5가지 자기관....",
+     "url": "https://blog.naver.com/diet_happy/224512346134",
+     "blogger": "건강을 과학으로 읽다.",
+     "bloggerUrl": "https://blog.naver.com/diet_happy",
+     "postdate": "20261211",
+     "summary": "세계적인 야구선수 오타니 쇼헤이. 그는 뛰어난 타격 실력과 투구 능력뿐만 아니라 평소 생활습관과 자기관리로도 많은 사람의 주목을 받고 있습니다. 그런데 한 가지 흥미로운 사실이 있습니다. 오타니는..."
     }
    ]
   },
@@ -752,12 +752,12 @@
    "query": "조갑제",
    "items": [
     {
-     "title": "‘하늘이 내린 사람’에서 ‘국민저항권의 대상’으로… 조갑제마....",
-     "url": "https://blog.naver.com/ph0713/224522175869",
-     "blogger": "Kairos, In His Time...",
-     "bloggerUrl": "https://blog.naver.com/ph0713",
-     "postdate": "20261218",
-     "summary": "논객 조갑제 대표였습니다. 그래서인지 지난 10월 12일, 조갑제 대표는 중앙일보에 기고한 칼럼을 통해... 조갑제 대표의 주장에 모두 동의할 필요는 없으며, 재판 재개 여부 역시 헌법적·법률적 판단의..."
+     "title": "조희대 탄핵 규탄 집회, 조갑제 '윤석열 동조자 빼라' 발언 정리",
+     "url": "https://blog.naver.com/realisthz/224522581860",
+     "blogger": "현실주의자의 경제가 보이는 채널",
+     "bloggerUrl": "https://blog.naver.com/realisthz",
+     "postdate": "20261219",
+     "summary": "조희대 대법원장 탄핵소추 국면에서 조갑제 조갑제닷컴 대표가 12월 18일 페이스북에 규탄 집회에서 배제해야 할 사람들을 직접 적었습니다. 조 대표의 발언은 본인의 주장과 평가이며 법적 판단이 아닙니다...."
     },
     {
      "title": "보수 논객 조갑제 닷컴 TV 대표 프로필 고향 학교 이력 국민의 힘 비....",
@@ -784,6 +784,14 @@
      "summary": "보수 논객 조갑제는 왜 국민의힘 지도부를 향해 이대로는 민주당을 이길 수 없다고 비판했을까요? 대표적인 보수 논객인 조갑제 조갑제닷컴 대표가 국민의힘 지도부를 공개적으로 비판하면서 정치권의 관심이..."
     },
     {
+     "title": "‘하늘이 내린 사람’에서 ‘국민저항권의 대상’으로… 조갑제마....",
+     "url": "https://blog.naver.com/ph0713/224522175869",
+     "blogger": "Kairos, In His Time...",
+     "bloggerUrl": "https://blog.naver.com/ph0713",
+     "postdate": "20261218",
+     "summary": "논객 조갑제 대표였습니다. 그래서인지 지난 10월 12일, 조갑제 대표는 중앙일보에 기고한 칼럼을 통해... 조갑제 대표의 주장에 모두 동의할 필요는 없으며, 재판 재개 여부 역시 헌법적·법률적 판단의..."
+    },
+    {
      "title": "조갑제가 국민의힘 2028년 총선 패배를 경고한 이유",
      "url": "https://blog.naver.com/sportspot/224486933149",
      "blogger": "정치를 말하다",
@@ -792,20 +800,20 @@
      "summary": "보수 논객 조갑제 조갑제닷컴 대표의 비판은 진보 진영보다 오히려 보수 진영 내부를 향할 때 더... 21일 조갑제 대표는 자신의 페이스북을 통해 두 정당이 부정선거 음모론을 주장하는 세력에 휘둘리고 있다고..."
     },
     {
-     "title": "1872. 조갑제의 갈지자 횡보는 그의 말에 신뢰성이 떨어지는 계기가 ....",
-     "url": "https://blog.naver.com/seskman/224460201176",
-     "blogger": "사주, 풍수 & 시사, 정치평론",
-     "bloggerUrl": "https://blog.naver.com/seskman",
-     "postdate": "20261031",
-     "summary": "조갑제는 1945년 10월 24일 일본 사이타마 현에서 출생하였으며... 조갑제는 이후 필력을 인정받아 조선일보로 이직하였으며 월간조선... 그리고 현재는 \"조갑제 닷컴\" 대표로 있다. \"조갑제 닷컴\" 의 조갑제 대"
-    },
-    {
      "title": "한동훈 복당 반대 vs 조갑제 \"한동훈 필요\", 장동혁 \"입 다물라\" 논란 ....",
      "url": "https://blog.naver.com/polimoney/224472506687",
      "blogger": "정치판 돈판",
      "bloggerUrl": "https://blog.naver.com/polimoney",
      "postdate": "20261111",
      "summary": "한동훈 복당 반대 vs 조갑제 \"한동훈 필요\", 장동혁 \"입 다물라\" 논란 정리 국민의힘 안팎에서 한동훈... 조갑제 조갑제닷컴 대표는 한국 보수를 재건하려면 한동훈은 필요하고 장동혁은 빼야 한다고..."
+    },
+    {
+     "title": "1872. 조갑제의 갈지자 횡보는 그의 말에 신뢰성이 떨어지는 계기가 ....",
+     "url": "https://blog.naver.com/seskman/224460201176",
+     "blogger": "사주, 풍수 & 시사, 정치평론",
+     "bloggerUrl": "https://blog.naver.com/seskman",
+     "postdate": "20261031",
+     "summary": "조갑제는 1945년 10월 24일 일본 사이타마 현에서 출생하였으며... 조갑제는 이후 필력을 인정받아 조선일보로 이직하였으며 월간조선... 그리고 현재는 \"조갑제 닷컴\" 대표로 있다. \"조갑제 닷컴\" 의 조갑제 대"
     },
     {
      "title": "《독(毒)짓는 늙은이, 조갑제》",
@@ -822,14 +830,6 @@
      "bloggerUrl": "https://blog.naver.com/kks881230",
      "postdate": "20261115",
      "summary": "조갑제 조갑제닷컴 대표가 지난 13일과 14일 잇따라 페이스북에 올린 글이 발단이었습니다. 한동훈... 조갑제 대표는 이 지점에서 민주당 지지자들의 반응을 거론했습니다. 민주당 지지자들이 보수나..."
-    },
-    {
-     "title": "조갑제 “한동훈 복당해 당권 잡으면 길 열린다”…민주당도 장동....",
-     "url": "https://blog.naver.com/gywls2ekd/224509566112",
-     "blogger": "세상쏙쏙",
-     "bloggerUrl": "https://blog.naver.com/gywls2ekd",
-     "postdate": "20261209",
-     "summary": "보수 논객 조갑제 조갑제닷컴 대표가 더불어민주당의 조희대 대법원장 탄핵 추진을 비판하는 동시에... 조갑제 “민주당의 조희대 탄핵 추진은 문제” 조갑제 대표는 12월 9일 새벽 자신의 SNS를 통해 민주당..."
     }
    ]
   },
@@ -901,20 +901,20 @@
      "summary": "설인아가 맡은 강재희는 남장을 한 채 재벌 3세 윤이준(임시완)의 수행비서로 잠입한 형사다. 숏컷에 정장 차림이 공개되자마자 \"설인아가... 하나는 남자를 흉내 내지 않겠다는 설인아의 선택이고, 다른 하나는..."
     },
     {
+     "title": "가수 소개하러 갔다가 실검 1위, 설인아의 반전 드레스",
+     "url": "https://blog.naver.com/rhdqngo9963/224520621811",
+     "blogger": "댕보",
+     "bloggerUrl": "https://blog.naver.com/rhdqngo9963",
+     "postdate": "20261217",
+     "summary": "지금은 드라마 사내맞선과 철인왕후 등으로 친숙한 배우 설인아의... 당시 만 21세였던 설인아는 수상 후보도, 축하 공연을 펼치는 가수도... 본 시상식은 오후 7시에 시작될 예정이었지만 설인아는 MC딩동과..."
+    },
+    {
      "title": "배우 설인아, 요즘 더 궁금해지는 이유",
      "url": "https://blog.naver.com/silrontee11/224478813736",
      "blogger": "[등대지기의 세상이야기]",
      "bloggerUrl": "https://blog.naver.com/silrontee11",
      "postdate": "20261116",
      "summary": "바로 배우 설인아인데요. 최근 ‘나의 유죄인간’을 보면서 예전과는 꽤... 그래서 오늘은 설인아의 현재 모습과 앞으로의 발걸음까지 살펴보겠습니다. ▌ 배우 설인아 기본 프로필 한눈에 보기 설인아는 밝고..."
-    },
-    {
-     "title": "“나의 유죄인간\" 설인아, 긴 머리 자르고 남장 형사로?” 프로필·....",
-     "url": "https://blog.naver.com/maumk502/224450541170",
-     "blogger": "셀럽한컷",
-     "bloggerUrl": "https://blog.naver.com/maumk502",
-     "postdate": "20261022",
-     "summary": "바로 설인아인데요. 《사내맞선》에서 밝고 당당한 진영서로 사랑받았던 설인아가 이번에는 전혀 다른 캐릭터로 돌아왔습니다. 2026년... 오늘은 설인아 프로필부터 나이, 본명, MBTI, 고향, 학력, 가족관계..."
     }
    ]
   }
