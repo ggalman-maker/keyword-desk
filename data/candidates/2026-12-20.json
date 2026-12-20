@@ -1,219 +1,235 @@
 {
  "date": "2026-12-20",
- "collectedAt": "2026-12-20T09:32+09:00",
+ "collectedAt": "2026-12-20T10:36+09:00",
  "errors": [],
  "googleTrends": [
   {
    "rank": 1,
-   "keyword": "대구신문",
-   "traffic": "500+",
-   "pubDate": "Sat, 19 Dec 2026 15:10:00 -0800",
-   "news": []
+   "keyword": "김예건",
+   "traffic": "1000+",
+   "pubDate": "Sat, 19 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
+     "url": "https://www.newspim.com/news/view/20261218000183",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
+     "url": "https://www.xportsnews.com/article/2230425",
+     "source": "엑스포츠뉴스"
+    },
+    {
+     "title": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968",
+     "source": "인터풋볼"
+    }
+   ]
   },
   {
    "rank": 2,
-   "keyword": "숙박",
+   "keyword": "윤석화",
    "traffic": "200+",
-   "pubDate": "Sat, 19 Dec 2026 15:10:00 -0800",
+   "pubDate": "Sat, 19 Dec 2026 16:10:00 -0800",
    "news": [
     {
-     "title": "연말 여행 대목 앞두고… 숙박·라운지 혜택 카드 잇따라",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003745",
-     "source": "IT조선"
+     "title": "윤석화, 오늘 1주기…\"일주일을 살더라도 나답게\"",
+     "url": "https://www.newsis.com/view/NISX20261219_0003915811",
+     "source": "뉴시스"
     },
     {
-     "title": "\"여행도 집콕도 다 좋아\"…카드업계가 준비한 '연말 선물'",
-     "url": "https://view.asiae.co.kr/article/2026121816103265648",
-     "source": "아시아경제"
+     "title": "'1세대 연극 배우' 윤석화, 뇌종양으로 사망한지 벌써 1년…그리운 이름",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6392255",
+     "source": "뉴스1"
     },
     {
-     "title": "현대카드, 여행·여가 특화 ‘NOL 현대카드’ 2종 공개",
-     "url": "https://www.lawissue.co.kr/view.php?ud=2026121723521032749817d053b9_12",
-     "source": "로이슈"
+     "title": "“한 시대의 공연계를 이끈 예술가”…故 윤석화, 오늘 1주기",
+     "url": "https://www.mk.co.kr/news/hot-issues/12238249",
+     "source": "매일경제"
     }
    ]
   },
   {
    "rank": 3,
-   "keyword": "조선민주주의인민공화국",
-   "traffic": "100+",
-   "pubDate": "Sat, 19 Dec 2026 15:00:00 -0800",
+   "keyword": "아틀레티코 마드리드",
+   "traffic": "500+",
+   "pubDate": "Sat, 19 Dec 2026 16:00:00 -0800",
    "news": [
     {
-     "title": "북한, 벨라루스와 우호 조약 비준…김정은, 직접 서명",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743218",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "北 벨라루스 우호조약 비준…친러 연대·군사교류 확대 수순",
-     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/19/6HJ52UGRVRBTXLZFYHHVV5BEHI/",
+     "title": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
      "source": "조선일보"
     },
     {
-     "title": "벨라루스 대통령 \"北 군사 경험 관심…방위기술 공유 희망\"",
-     "url": "https://www.yna.co.kr/view/AKR20261216001100108",
-     "source": "연합뉴스"
+     "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
+     "url": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
+     "url": "https://sports.khan.co.kr/article/202612200606003",
+     "source": "스포츠경향"
     }
    ]
   },
   {
    "rank": 4,
-   "keyword": "fc barcelona vs real sociedad standings",
-   "traffic": "500+",
-   "pubDate": "Sat, 19 Dec 2026 14:50:00 -0800",
+   "keyword": "키움 히어로즈",
+   "traffic": "5000+",
+   "pubDate": "Sat, 19 Dec 2026 15:50:00 -0800",
    "news": [
     {
-     "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-     "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
-     "source": "BBC"
+     "title": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억원에 계약",
+     "url": "https://www.yna.co.kr/view/AKR20261220019300007",
+     "source": "연합뉴스"
     },
     {
-     "title": "Barcelona 3-0 Real Sociedad (Dec 19, 2026) Game Analysis",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401882762",
-     "source": "ESPN"
+     "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/",
+     "source": "조선일보"
     },
     {
-     "title": "Barcelona vs. Real Sociedad Predictions: Why Raphinha Goal Is Not Guaranteed",
-     "url": "https://www.si.com/soccer/barcelona-vs-real-sociedad-predictions-la-liga-12-19-26",
-     "source": "Sports Illustrated"
+     "title": "KIA 구애 속 김호령의 추운 겨울…소속팀 언제 찾을까",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261219183452wZA",
+     "source": "연합뉴스TV"
     }
    ]
   },
   {
    "rank": 5,
-   "keyword": "용인시",
-   "traffic": "200+",
-   "pubDate": "Sat, 19 Dec 2026 14:40:00 -0800",
+   "keyword": "lg에너지솔루션",
+   "traffic": "100+",
+   "pubDate": "Sat, 19 Dec 2026 15:50:00 -0800",
    "news": [
     {
-     "title": "[김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근성 확보 요청",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726184",
-     "source": "뉴스타운"
+     "title": "LG에너지솔루션, 폴란드 ESS 1GWh 돌파…공정률 80% 시운전 돌입",
+     "url": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1",
+     "source": "글로벌이코노믹"
     },
     {
-     "title": "이상일 용인시장, '경강선 연장' 국가철도망 신규사업 반영 재차 촉구",
-     "url": "https://www.etnews.com/20261218000467",
-     "source": "전자신문"
+     "title": "LG에너지솔루션, 日 이스즈 배터리 공급액 3806억원 공개",
+     "url": "http://www.inews24.com/view/2039107",
+     "source": "아이뉴스24"
     },
     {
-     "title": "용인시, 경강선 연장 ‘신규사업 반영’ 총력.. JTX와 연계 추진",
-     "url": "https://sports.donga.com/region/article/all/20261219/135229593/1",
-     "source": "스포츠동아"
+     "title": "김동명 LG에너지솔루션 사장, 이스즈 배터리 계약 3806억 공개",
+     "url": "https://www.ceojhn.com/news/articleView.html?idxno=11649",
+     "source": "CEO저널"
     }
    ]
   },
   {
    "rank": 6,
-   "keyword": "오현규",
-   "traffic": "500+",
-   "pubDate": "Sat, 19 Dec 2026 14:30:00 -0800",
+   "keyword": "김길리",
+   "traffic": "100+",
+   "pubDate": "Sat, 19 Dec 2026 15:40:00 -0800",
    "news": [
     {
-     "title": "“맨체스터 유나이티드·토트넘 영입 기회 제안받아”…韓 국가대표 공격수 오현규 희소식, ‘경쟁자’ 블라호비치 이적설 제기",
-     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%86%E1%85%A2%E1%86%AB%E1%84%8E%E1%85%A6%E1%84%89%E1%85%B3%E1%84%90%E1%85%A5-%E1%84%8B%E1%85%B2%E1%84%82%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%90%E1%85%B5%E1%84%83%E1%85%B3-%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC-%E1%84%8C%E1%85%A6%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A1%E1%86%AE%E1%84%8B%E1%85%A1--%E9%9F%93-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%80%E1%85%A1%E1%84%83%E1%85%A2%E1%84%91%E1%85%AD-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%80%E1%85%A7%E1%86%A8%E1%84%89%E1%85%AE-%E1%84%8B%E1%85%A9%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B2-%E1%84%92%E1%85%B4%E1%84%89%E1%85%A9%E1%84%89%E1%85%B5%E1%86%A8--%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC%E1%84%8C%E1%85%A1-%E1%84%87%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A1%E1%84%92%E1%85%A9%E1%84%87%E1%85%B5%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%89%E1%85%A5%E1%86%AF-%E1%84%8C%E1%85%A6%E1%84%80%E1%85%B5/bltc7b4e77f7b3fab45",
-     "source": "Goal.com"
+     "title": "최민정·김길리 나선 성남시청, 회장배 쇼트트랙 여자 계주 2위",
+     "url": "https://www.yna.co.kr/view/AKR20261219057800007",
+     "source": "연합뉴스"
     },
     {
-     "title": "16호 프리미어리거 꿈 흔들린 오현규…맨유·토트넘, 블라호비치로 시선 돌리나",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853446",
+     "title": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853398",
      "source": "제민일보"
     },
     {
-     "title": "\"손흥민이 추천\" '국대 공격수' 오현규, 韓 역대 16호 프리미어리거 등극 무산되나...'경쟁자' 블라호비치 EPL 이적설 등장, \"맨유-토트넘 관심\"",
-     "url": "https://www.sportschosun.com/football/2026-12-20/202612200100113780008747",
-     "source": "스포츠조선"
+     "title": "'올림픽 2관왕이 국내 대회서 꼴찌라니' 김길리, 1000m 준결승 충격 탈락...월드투어 金 싹쓸이한 최민정도 우승 실패",
+     "url": "https://www.mt.co.kr/sports/2026/12/19/202612191828776054O",
+     "source": "머니투데이"
     }
    ]
   },
   {
    "rank": 7,
-   "keyword": "신진서",
+   "keyword": "경마",
    "traffic": "200+",
-   "pubDate": "Sat, 19 Dec 2026 14:30:00 -0800",
+   "pubDate": "Sat, 19 Dec 2026 15:30:00 -0800",
    "news": [
     {
-     "title": "신진서 등 한국 8명 생존…최정, 반집의 벽에 막혀",
-     "url": "https://www.cyberoro.com/news/N_news_view.oro?num=533045&agree=2",
-     "source": "사이버오로"
+     "title": "한국마사회, 경마공원 이전 논의 가속…경기도와 협력 방안 모색",
+     "url": "https://www.newspim.com/news/view/20261219000095",
+     "source": "뉴스핌"
     },
     {
-     "title": "신진서, 세계기선전 첫판 승리…16강서 안성준과 격돌",
-     "url": "https://www.yna.co.kr/view/AKR20261219056500007",
-     "source": "연합뉴스"
+     "title": "제주도 마사회 유치 총력, 레저세 감면·복지 지원 제안",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852844",
+     "source": "제민일보"
     },
     {
-     "title": "신진서 16강행 “신한은행 블루캠퍼스 밥이 정말 맛있어서 만족. 덕분에 컨디션도 좋다”",
-     "url": "https://www.mk.co.kr/news/sports/12238360",
-     "source": "매일경제"
+     "title": "위성곤·제주 국회의원 \"마사회 본사 제주로…4년간 레저세 50% 감면\"",
+     "url": "https://www.news1.kr/local/jeju/6391998",
+     "source": "뉴스1"
     }
    ]
   },
   {
    "rank": 8,
-   "keyword": "롯데백화점",
-   "traffic": "100+",
-   "pubDate": "Sat, 19 Dec 2026 14:30:00 -0800",
+   "keyword": "도경완",
+   "traffic": "200+",
+   "pubDate": "Sat, 19 Dec 2026 15:30:00 -0800",
    "news": [
     {
-     "title": "롯데백화점, 고령 보훈가정에 구강건강용품 지원",
-     "url": "https://www.yna.co.kr/view/AKR20261218046500030",
-     "source": "연합뉴스"
+     "title": "도경완, 318만 원 시계 구매 후 쏟아진 반응에… \"형편 맞게 구매\"",
+     "url": "https://www.hankookilbo.com/news/article/A2026121915410004683",
+     "source": "한국일보"
     },
     {
-     "title": "서울보훈청-롯데百·스마일재단, 저소득·고령 유공자에 구강용품 지원",
-     "url": "https://www.news1.kr/press/press-release/6392087",
-     "source": "뉴스1"
+     "title": "'가난 코스프레 뭇매' 도경완, 얼굴 바뀌었다 \"징그러워 가까이 못 가\"...\"형편에 맞게\" 해명",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GMZGGNLBHAYGKNZVMFSTOMBXME/",
+     "source": "조선일보"
     },
     {
-     "title": "[나눔] 롯데百, 서울지방보훈청과 구강건강 키트 지원 外",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=790953",
-     "source": "싱글리스트"
+     "title": "“귀가 너무 얇았나”…도경완, 성형외과 친구 한마디에 이게 무슨 일? 결말은 얼굴 대공사",
+     "url": "https://www.sportsseoul.com/news/read/1657623",
+     "source": "스포츠서울"
     }
    ]
   },
   {
    "rank": 9,
-   "keyword": "나는 solo, 그 후 사랑은 계속된다",
-   "traffic": "1000+",
-   "pubDate": "Sat, 19 Dec 2026 14:20:00 -0800",
+   "keyword": "편의점",
+   "traffic": "200+",
+   "pubDate": "Sat, 19 Dec 2026 15:30:00 -0800",
    "news": [
     {
-     "title": "‘나솔 20기’ 정숙, ‘뽀뽀남’ 영호 출연에 “몇 년째 사골 끓여 먹어” 제작진 저격",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12238480",
+     "title": "편의점 라면 먹고 다이소 쇼핑하고…외국인 관광객 18조원 긁었다",
+     "url": "https://www.mk.co.kr/news/business/12237906",
      "source": "매일경제"
     },
     {
-     "title": "20기 영호, 결혼 준비하다 결별…이번 원픽은 장미 (나솔사계)",
-     "url": "https://sports.donga.com/ent/article/all/20261219/135229513/1",
-     "source": "스포츠동아"
+     "title": "“한국 오면 꼭 들른다” 외국인들 캐리어 꽉 채워 가더니…매출 폭증한 CU",
+     "url": "https://www.sedaily.com/article/20128477",
+     "source": "서울경제"
     },
     {
-     "title": "'나솔사계' 국화, 인생 영화 공개에 20기 영호·18기 영식 폭소 '반전 매력 터져'",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025865",
-     "source": "SPOTV NEWS"
+     "title": "국내 소비 둔화와 CU 외국인 매출 역대 최대까지 이시각 주요뉴스",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450100",
+     "source": "연합인포맥스"
     }
    ]
   },
   {
    "rank": 10,
-   "keyword": "크리스티아누 호날두",
+   "keyword": "nfl",
    "traffic": "100+",
-   "pubDate": "Sat, 19 Dec 2026 14:10:00 -0800",
+   "pubDate": "Sat, 19 Dec 2026 15:30:00 -0800",
    "news": [
     {
-     "title": "앞에선 웃으며 하이파이브 해놓고...호날두 입에서 나온 '두 단어' [자막뉴스]",
-     "url": "https://www.ytn.co.kr/_ln/0134_202612181540330612",
-     "source": "YTN"
+     "title": "Seahawks Recall Smith-Njigba and Love's Breakout Against Eagles",
+     "url": "https://cwibc.co.id/en/seahawks-eagles-breakout-stars",
+     "source": "cwibc.co.id"
     },
     {
-     "title": "'도대체 왜' 호날두 이해 못할 인성 논란, 갑자기 \"작고 뚱뚱해\" 직원 비하 딱 걸렸다... \"공개 사과하라\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/2026121908291769589",
-     "source": "머니투데이"
+     "title": "Polymarket Promo Code FOX Unlocks $25 Bonus for the NFL Doubleheader, Eagles vs. Seahawks, Bills vs. Bears",
+     "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox-unlocks-25-bonus-nfl-doubleheader-eagles-vs-seahawks-bills-vs-bears",
+     "source": "FOX Sports"
     },
     {
-     "title": "호날두, 경기장 안내요원과 악수 후 외모 조롱 논란…“작고 뚱뚱해”",
-     "url": "https://www.segye.com/newsView/20261218505525",
-     "source": "세계일보"
+     "title": "Instant reaction: Seahawks outlast the Eagles to move to 9-5",
+     "url": "https://seahawksdraftblog.com/instant-reaction-seahawks-outlast-the-eagles-to-move-to-9-5",
+     "source": "Seahawks Draft Blog"
     }
    ]
   }
@@ -221,6 +237,12 @@
  "yonhapEnt": {
   "via": "연합뉴스 RSS",
   "items": [
+   {
+    "title": "클릭비 \"11년 만에 재결합, 초라해지긴 싫었죠…관리도 열심\"",
+    "url": "https://www.yna.co.kr/view/AKR20261219036200005",
+    "source": "연합뉴스",
+    "pubDate": "Sun, 20 Dec 2026 10:00:08 +0900"
+   },
    {
     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
     "url": "https://www.yna.co.kr/view/AKR20261219055800005",
@@ -274,12 +296,6 @@
     "url": "https://www.yna.co.kr/view/AKR20261219032000075",
     "source": "연합뉴스",
     "pubDate": "Sat, 19 Dec 2026 10:55:13 +0900"
-   },
-   {
-    "title": "K콘텐츠 화려한 성과 뒤엔…제작·유통 생태계 '외화내빈'",
-    "url": "https://www.yna.co.kr/view/AKR20261217124500017",
-    "source": "연합뉴스",
-    "pubDate": "Sat, 19 Dec 2026 10:01:01 +0900"
    }
   ]
  },
@@ -288,10 +304,10 @@
    "query": "코스피",
    "items": [
     {
-     "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZDFod1ZHMHA3MnRvXzJvOVZwRm5PZUU2M1RGclA3WUx5aXFNMkZzcDdvRmE0UW9ScWloOFVrS3JDZ1pjazQwTGNHR1ZNNU1wR1IxWHhESFcybTY3Zm1YQdIBYEFVX3lxTE5vZDFod1ZHMHA3MnRvXzJvOVZwRm5PZUU2M1RGclA3WUx5aXFNMkZzcDdvRmE0UW9ScWloOFVrS3JDZ1pjazQwTGNHR1ZNNU1wR1IxWHhESFcybTY3Zm1YQQ?oc=5",
+     "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qcW5WU2pza2V0YmtuakFsYVdPWHV6T0JrMkRKMGt5Z1BZRGY2NXdYT3NFOE16R3dMVk1EWjVfYkVDTW9YbEpPaUxaN2tpMVBydGVmRG5ITzhLRDDSAWBBVV95cUxNSzlocmZBMUNRUVRCUHlGTndFRUFHNkVKdW10MG1MOWJFSVFtSzY1Q2RQQ0xIZ2ZHekpNMmNZa1lhQTB0RDJJX29HYW1xb3p3OTZEeWZrV0x3OXl4MTZSNzA?oc=5",
      "source": "연합뉴스",
-     "pubDate": "Sat, 19 Dec 2026 21:40:00 GMT"
+     "pubDate": "Sat, 19 Dec 2026 21:00:02 GMT"
     },
     {
      "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망] - 한국경제",
@@ -300,16 +316,22 @@
      "pubDate": "Sat, 19 Dec 2026 22:26:07 GMT"
     },
     {
-     "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 - 매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYT2xjeVJmMzZ5Y0ticzAwOG1DM0dWZVpWV05pQmc1cTZOQkVxTUxKcHRnb1VBUU03VHd3dmVoLXdGYXozb2pVR2RHMTAzUjVlSkE?oc=5",
-     "source": "매일경제 마켓",
-     "pubDate": "Sat, 19 Dec 2026 21:00:02 GMT"
+     "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더] - 디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aalNETTJqSmIyX2N4OVp5bzlGSDFwdFNtVlo5Y0RjWjFTOGloTWdSVm9OWUI5bUloeVlURVh1eUZqTFF6S0ctdDYtMVhmUGlsd0RrcWkyaWNONXp1MlR3Y3Y3X1M?oc=5",
+     "source": "디지털데일리",
+     "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT"
     },
     {
-     "title": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각 - 뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dE5icWp2NmxyWUw1RXlTUUlkVkZCTGpNM3NOVmU2SVl6V3FMR2gwS1lRNld1c3RHM1k3VGhOQWdzb09BZEw5X0VsOWNpZ3dialVMS2xOS0MtVUk?oc=5",
-     "source": "뉴스1",
-     "pubDate": "Sat, 19 Dec 2026 21:00:00 GMT"
+     "title": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다 - 이코노미스트",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DZU8yQUhReTN1TVQxWkUxMEJTVDlCSjdGZWcxbjZyaUZUd3I4Q1A2djVBN0xwY2ItVXRIQUJjRXA0NklBUUIta0xYWFRhTFluWmtkbDMzRFR4dTFYMHRleWhB?oc=5",
+     "source": "이코노미스트",
+     "pubDate": "Sun, 20 Dec 2026 00:39:00 GMT"
+    },
+    {
+     "title": "외국인 12조원 매도…코스피 산타랠리 분수령 - 경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yRW1sU0lIbkZ4SVg3Zkp0cmk0TWQ4WUdZSUZjOU9BUGJwOURoZTN1dHZDZXk3eFR0bThsN1BSTk5kMXZtTkxLYWx1Sk9kRkFTM1dUMFFHTURmdw?oc=5",
+     "source": "경북매일",
+     "pubDate": "Sat, 19 Dec 2026 21:17:00 GMT"
     },
     {
      "title": "[주간증시전망]굵직한 이벤트 넘긴 코스피…뒤늦은 '산타랠리' 펼쳐질까 - 뉴시스",
@@ -318,22 +340,16 @@
      "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT"
     },
     {
+     "title": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각 - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dE5icWp2NmxyWUw1RXlTUUlkVkZCTGpNM3NOVmU2SVl6V3FMR2gwS1lRNld1c3RHM1k3VGhOQWdzb09BZEw5X0VsOWNpZ3dialVMS2xOS0MtVUk?oc=5",
+     "source": "뉴스1",
+     "pubDate": "Sat, 19 Dec 2026 21:00:00 GMT"
+    },
+    {
      "title": "코스피 5000선 위협, ‘마이크론 쇼크’보다 먼저 왔다… 진짜 방아쇠는 통화정책 - 글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0hEMnJlel9BUkpuZUFVZTV5T3o2MXBYa1VhT3dLNkNiSzJ2cEZEbC1raktIWFVYUFBFUF9Xcm1IWjZTQXVtaS1NUmQyZUc4TzJnMDJqemRzTU5wcVp2Q09FVERXMmsxYi1rcS1yWVJMRmhJME5mcDJvdDRiRld5aFVn?oc=5",
      "source": "글로벌이코노믹",
      "pubDate": "Sat, 19 Dec 2026 22:41:05 GMT"
-    },
-    {
-     "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더] - 디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aalNETTJqSmIyX2N4OVp5bzlGSDFwdFNtVlo5Y0RjWjFTOGloTWdSVm9OWUI5bUloeVlURVh1eUZqTFF6S0ctdDYtMVhmUGlsd0RrcWkyaWNONXp1MlR3Y3Y3X1M?oc=5",
-     "source": "디지털데일리",
-     "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT"
-    },
-    {
-     "title": "코스피, 외국인 1.5조 ‘팔자’에 하락 전환…6,600선 거래 - KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFWVloejlGY3N5cnF0ZmVfaFpNUnJoVXVrWVZrYmtocFBBZlMtdmxCRmNScnNVS2FKX1picUVXZmZhTnZSaHVtTy1kcHU2b1BKNEFhemVQcElNTTNWQldKOFZWU0E?oc=5",
-     "source": "KBS 뉴스",
-     "pubDate": "Sat, 19 Dec 2026 08:24:25 GMT"
     }
    ]
   },
@@ -347,10 +363,10 @@
      "pubDate": "Sat, 19 Dec 2026 21:35:01 GMT"
     },
     {
-     "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 - 매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYT2xjeVJmMzZ5Y0ticzAwOG1DM0dWZVpWV05pQmc1cTZOQkVxTUxKcHRnb1VBUU03VHd3dmVoLXdGYXozb2pVR2RHMTAzUjVlSkE?oc=5",
-     "source": "매일경제 마켓",
-     "pubDate": "Sat, 19 Dec 2026 21:00:02 GMT"
+     "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더] - 디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aalNETTJqSmIyX2N4OVp5bzlGSDFwdFNtVlo5Y0RjWjFTOGloTWdSVm9OWUI5bUloeVlURVh1eUZqTFF6S0ctdDYtMVhmUGlsd0RrcWkyaWNONXp1MlR3Y3Y3X1M?oc=5",
+     "source": "디지털데일리",
+     "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT"
     },
     {
      "title": "일주일새 100% 뛴 주식이…반도체주도 웃었다 [김근희의 증시 랩업] - 머니투데이",
@@ -359,15 +375,21 @@
      "pubDate": "Sat, 19 Dec 2026 23:26:56 GMT"
     },
     {
+     "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYT2xjeVJmMzZ5Y0ticzAwOG1DM0dWZVpWV05pQmc1cTZOQkVxTUxKcHRnb1VBUU03VHd3dmVoLXdGYXozb2pVR2RHMTAzUjVlSkE?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Sat, 19 Dec 2026 21:00:02 GMT"
+    },
+    {
      "title": "(주간증시전망)'산타랠리' 올까…관건은 반도체 반등 - 뉴스토마토",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LT0tjOUhWM1pZUTUtdm92dEc3X00wOGtPaUF0OEQ3dVQ0YVVyVU42NWFQSUpIQTUwYlhiY09lUnhOOHZoYlZxQkJaSFB5Vi1RQ1NSZ2dKVm9BT3VtZG5MVw?oc=5",
      "source": "뉴스토마토",
      "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT"
     },
     {
-     "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더] - 디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aalNETTJqSmIyX2N4OVp5bzlGSDFwdFNtVlo5Y0RjWjFTOGloTWdSVm9OWUI5bUloeVlURVh1eUZqTFF6S0ctdDYtMVhmUGlsd0RrcWkyaWNONXp1MlR3Y3Y3X1M?oc=5",
-     "source": "디지털데일리",
+     "title": "[이번주 증시] 연말 앞두고 수급 민감도 높아질 듯 - 오피니언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tZ2NnTnhRdnBodlplSjJqVDZma19IcGJlMXkwdkZ5Qi1POXlIUEpYQ3RmYWtTVDFSa2tSZlVvREQtOEF5cTNSTE5EaG1tRi1wdk9xODdrS0tKdE9QSzRiVmRPMFdOamZDaHF3czk3THl3UQ?oc=5",
+     "source": "오피니언뉴스",
      "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT"
     },
     {
@@ -381,12 +403,6 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iRFVfVU4zcE03andIcGxJbDIwdWlpbEU0UWdkbDJXUWdYd0ptUU1lSEhfdlJiV2NqY2otUzdpTWoxMWRQMlhPbl9NQlVxd3Vaalp1WDVwaHc5dFdCVTVzaGVYMDkxalpMZlNsRXp0YkNTblk?oc=5",
      "source": "디지털투데이",
      "pubDate": "Sat, 19 Dec 2026 23:52:07 GMT"
-    },
-    {
-     "title": "[이번주 증시] 연말 앞두고 수급 민감도 높아질 듯 - 오피니언뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tZ2NnTnhRdnBodlplSjJqVDZma19IcGJlMXkwdkZ5Qi1POXlIUEpYQ3RmYWtTVDFSa2tSZlVvREQtOEF5cTNSTE5EaG1tRi1wdk9xODdrS0tKdE9QSzRiVmRPMFdOamZDaHF3czk3THl3UQ?oc=5",
-     "source": "오피니언뉴스",
-     "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT"
     }
    ]
   },
@@ -412,16 +428,16 @@
      "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT"
     },
     {
+     "title": "환율하락에 가격 경쟁력 되찾은 면세점…내국인 '수요 회복' - 뉴스토마토",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04M0hDVFB6RWhFb2kxcnQ1b2FHeFpiMURoT191N0RESm9BcVRaYmowMzlSdllxc0NiNWFNVnlJWl96ZjBnZG82ZWFULTFrWEFibmtObk5PTG9saWJNeXVObQ?oc=5",
+     "source": "뉴스토마토",
+     "pubDate": "Sun, 20 Dec 2026 00:38:16 GMT"
+    },
+    {
      "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식' - 연합인포맥스",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84X0Vicl9HUHBuZ21rZFFpRkR3djBwMHFCYUtxc3pzWjlzQWFJNThpZnBLR0xIeEVfME9OVGcwdjQ0NTZkZFIxV2pJLVc2eTVXU29HN2htMjdRa1BQaXNON3paVVpoZy1MUFVDV0xZR0U?oc=5",
      "source": "연합인포맥스",
      "pubDate": "Sat, 19 Dec 2026 17:26:23 GMT"
-    },
-    {
-     "title": "1300원대 중반으로 오른 환율…美 물가·엔화 향방 주목[주간외환전망] - 이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ09yOE5xVkxadGNBZlZXSnRlcWJhXzVld3RaZ3hRcWZjTF9sYTRyTVVLZ05GemlhWDB0bUh1V3hUckx1N0dQS1dVZU9VVnZsS0FRWXlYMDMwbE9LQUdZVjdQLVBlekdKSll2Y3JQOEZ5QlJBTnJKblBVWmZLSk5fUw?oc=5",
-     "source": "이데일리",
-     "pubDate": "Sat, 19 Dec 2026 20:00:03 GMT"
     },
     {
      "title": "[청년 가격표] 직구 가격 정하는 세 숫자...환율·운송비·면세 한도 - 청년일보",
@@ -430,16 +446,496 @@
      "pubDate": "Sat, 19 Dec 2026 23:00:01 GMT"
     },
     {
-     "title": "고금리 부르는 고환율…반도체 웃을 때 내수는 '이중고' - 뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WRHNYZlhZbjVKbnRaTjBWb3RaQ1RYbzhsR0lCSDhBN3E5YjVHRjBsM25LY3hNSlZjbjhtZlp3VWdPaWNySEVxdVhkVWJQLTJKeHhFWg?oc=5",
-     "source": "뉴스1",
-     "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT"
+     "title": "1300원대 중반으로 오른 환율…美 물가·엔화 향방 주목[주간외환전망] - 이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ09yOE5xVkxadGNBZlZXSnRlcWJhXzVld3RaZ3hRcWZjTF9sYTRyTVVLZ05GemlhWDB0bUh1V3hUckx1N0dQS1dVZU9VVnZsS0FRWXlYMDMwbE9LQUdZVjdQLVBlekdKSll2Y3JQOEZ5QlJBTnJKblBVWmZLSk5fUw?oc=5",
+     "source": "이데일리",
+     "pubDate": "Sat, 19 Dec 2026 20:00:03 GMT"
     },
     {
-     "title": "수출기업 '고환율 수혜' 옛말…\"원가부담이 매출증가 상회\" - KB Think",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15RFVqaFZtbXdfUXpadGxlMHRtb1R2RTVMR1Y1LVo3djZ0NmVpTGV2U3Z3LTZ5UnhFYjNRcnc5dFNvYmFBSllMejV4dGREQmFQSkoyc2xCMXc4aG5GZGdvSlkzVFBVUmFvMGx4SEQ4b0l6QQ?oc=5",
-     "source": "KB Think",
-     "pubDate": "Sat, 19 Dec 2026 23:02:01 GMT"
+     "title": "오늘(12월 20일) 미국 달러 환율: 미국 달러는 8주 연속 상승세를 기록했습니다. - Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0VIZThZTnMtOVRyYkQzU0VycXNBUmVPa0pnUW1Ub0ZmUnBPOE1JS0dSVUdRbmIxdVVQZ0huRUJlNEpQN1U1WEtDa3pXWElMZkQ5Tk53eXBYQTE1d25Ld2NxWXlteFAzcE5NV3JHMG4tSWx6N1EwWVZ6N2I0OEVBSFJHRGF0MEJkeERnT1lSb1lPd0NBLXNGWjNOT3NGcEtfYUE?oc=5",
+     "source": "Vietnam.vn",
+     "pubDate": "Sun, 20 Dec 2026 01:00:46 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-20T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "“중국의 티베트 통치 반대한다” 외쳤던 남자 언급했다고?…영화 시사...",
+     "url": "https://www.mk.co.kr/article/12238415",
+     "pubDate": "Sat, 19 Dec 2026 18:36:00 +0900"
+    },
+    {
+     "title": "‘가능한 사랑’ 설경구, 톰 크루즈 제치고 미 플로리다영화비평가협회...",
+     "url": "https://www.khan.co.kr/article/202612190950001",
+     "pubDate": "Sat, 19 Dec 2026 09:50:00 +0900"
+    },
+    {
+     "title": "김민석, 광주 전통시장 돌고 김대중 전 대통령 영화 시사회 관람[뉴시스...",
+     "url": "https://www.newsis.com/view/NISX20261219_0003916047",
+     "pubDate": "Sat, 19 Dec 2026 17:50:00 +0900"
+    },
+    {
+     "title": "中서 '듄3' 시사회 돌연 취소…달라이 라마 관련 언급 때문 추정",
+     "url": "https://www.yna.co.kr/view/AKR20261219039800083?input=1195m",
+     "pubDate": "Sat, 19 Dec 2026 13:22:00 +0900"
+    },
+    {
+     "title": "끝내, 모든 일은 바른길로 돌아간다 '파더랜드'[영화한끼]",
+     "url": "https://www.nocutnews.co.kr/news/6624421?utm_source=naver&utm_medium=article&utm_campaign=20261220080823",
+     "pubDate": "Sun, 20 Dec 2026 08:01:00 +0900"
+    },
+    {
+     "title": "중국, '달라이 라마 의상 논란'에 영화 '듄3' 시사회 줄줄이 취소",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01259526645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Sun, 20 Dec 2026 09:37:00 +0900"
+    },
+    {
+     "title": "'가능한 사랑' 설경구, 美 플로리다영화비평가협회 남우주연상 '쾌거'",
+     "url": "https://www.news1.kr/entertain/movie/6392350",
+     "pubDate": "Sat, 19 Dec 2026 12:07:00 +0900"
+    },
+    {
+     "title": "'손안 영화관부터 360도 드론까지'…올해 주목받은 영상기기는?",
+     "url": "https://zdnet.co.kr/view/?no=20261219170440",
+     "pubDate": "Sun, 20 Dec 2026 10:01:00 +0900"
+    },
+    {
+     "title": "김재중, 20년 만의 ‘KBS 가요대축제’ 무대···한 편의 판타지 영화같...",
+     "url": "https://sports.khan.co.kr/article/202612201029003?pt=nv",
+     "pubDate": "Sun, 20 Dec 2026 10:30:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 土 하루 72만 동원…220만 돌파 눈앞[영화랭킹]",
+     "url": "http://www.celuvmedia.com/article.php?aid=1797724766532906011",
+     "pubDate": "Sun, 20 Dec 2026 09:26:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "차트 1위 곡에 전투 장면까지…문화계 덮친 AI 파도",
+     "url": "https://www.yna.co.kr/view/AKR20261215043500005?input=1195m",
+     "pubDate": "Sun, 20 Dec 2026 08:16:00 +0900"
+    },
+    {
+     "title": "시청률 17.9%까지 치솟았다… 경쟁작 다 누르고 ‘동시간대 1위’ 휩쓴 ...",
+     "url": "https://www.wikitree.co.kr/articles/1184748",
+     "pubDate": "Sun, 20 Dec 2026 10:12:00 +0900"
+    },
+    {
+     "title": "김우빈 드라마 잘나가더니…매출 27배 '잭팟' 터진 곳이 [김예랑의 K컬처...",
+     "url": "https://www.hankyung.com/article/202612188162H",
+     "pubDate": "Sat, 19 Dec 2026 20:59:00 +0900"
+    },
+    {
+     "title": "드라마로 돌아온 '해리 포터' 크리스마스 첫 공개",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914786",
+     "pubDate": "Fri, 18 Dec 2026 11:34:00 +0900"
+    },
+    {
+     "title": "M83, 드라마 VFX 공급계약 68억7000만원으로 증액",
+     "url": "https://zdnet.co.kr/view/?no=20261218135336",
+     "pubDate": "Fri, 18 Dec 2026 14:10:00 +0900"
+    },
+    {
+     "title": "HBO ‘해리 포터’ 드라마, 25일 쿠팡플레이 국내 독점 공개",
+     "url": "https://sports.donga.com/ent/article/all/20261220/135230770/1",
+     "pubDate": "Sun, 20 Dec 2026 08:52:00 +0900"
+    },
+    {
+     "title": "[콘슐랭] '해리 포터와 마법사의 돌', 8부작 드라마로 돌아온다",
+     "url": "http://www.inews24.com/view/2039095",
+     "pubDate": "Sat, 19 Dec 2026 06:01:00 +0900"
+    },
+    {
+     "title": "장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "pubDate": "Sat, 19 Dec 2026 14:57:00 +0900"
+    },
+    {
+     "title": "음원 차트 1위·드라마 액션…AI가 바꾼 2026년 문화계",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095271",
+     "pubDate": "Sun, 20 Dec 2026 09:23:00 +0900"
+    },
+    {
+     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
+     "url": "https://www.yna.co.kr/view/AKR20261219055800005?input=1195m",
+     "pubDate": "Sun, 20 Dec 2026 08:30:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "[단독]이무진 연예활동 걸림돌? '21억 소송' 빅플래닛, 끝내 '이의 신청...",
+     "url": "https://www.starnewskorea.com/music/2026/12/20/2026121421130855930",
+     "pubDate": "Sun, 20 Dec 2026 06:18:00 +0900"
+    },
+    {
+     "title": "‘IQ 156 멘사’ 지일주, 오늘 비연예인 동갑내기와 결혼",
+     "url": "https://www.mk.co.kr/article/12238496",
+     "pubDate": "Sun, 20 Dec 2026 09:51:00 +0900"
+    },
+    {
+     "title": "지일주, 오늘(20일) 미모의 비연예인 신부와 웨딩마치",
+     "url": "https://news.jtbc.co.kr/article/NB12333873?influxDiv=NAVER",
+     "pubDate": "Sun, 20 Dec 2026 10:16:00 +0900"
+    },
+    {
+     "title": "연예계 품절남 또 탄생했다…'IQ 156 뇌섹남' 지일주, 40대 연인과 결혼",
+     "url": "https://www.tenasia.co.kr/article/2026122006924",
+     "pubDate": "Sun, 20 Dec 2026 09:30:00 +0900"
+    },
+    {
+     "title": "배우 지일주 오늘(20일) 결혼…신부는 동갑내기 비연예인",
+     "url": "https://www.nocutnews.co.kr/news/6624438?utm_source=naver&utm_medium=article&utm_campaign=20261220102624",
+     "pubDate": "Sun, 20 Dec 2026 10:27:00 +0900"
+    },
+    {
+     "title": "[티조챗] '통합 대한항공' 첫날 \"바퀴벌레 역겹다\"…연예계 등용문 역사...",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890137.html",
+     "pubDate": "Fri, 18 Dec 2026 10:51:00 +0900"
+    },
+    {
+     "title": "“레드라인 넘었다”…‘듄: 파트3’, 中 개봉 앞두고 시사회 돌연 취소...",
+     "url": "https://isplus.com/article/view/isp202612190045",
+     "pubDate": "Sat, 19 Dec 2026 16:35:00 +0900"
+    },
+    {
+     "title": "연예인과 결혼 안 한다던 솔비 “공황장애 겪다 ♥이규한 만나 안정적”...",
+     "url": "https://www.newsen.com/news_view.php?uid=202612200200536110",
+     "pubDate": "Sun, 20 Dec 2026 06:31:00 +0900"
+    },
+    {
+     "title": "아역 배우 출신 인기 스타, 성폭행 혐의…연예계 '발칵' [글로벌 pick]",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180043&t=NN",
+     "pubDate": "Fri, 18 Dec 2026 10:45:00 +0900"
+    },
+    {
+     "title": "김숙→박서진…'2026 KBS 연예대상' 대상 후보 7인 공개",
+     "url": "https://news.tf.co.kr/read/entertain/2402781.htm",
+     "pubDate": "Fri, 18 Dec 2026 10:52:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+     "url": "https://www.yna.co.kr/view/AKR20261219052600002?input=1195m",
+     "pubDate": "Sun, 20 Dec 2026 05:43:00 +0900"
+    },
+    {
+     "title": "[단독] ‘오바마 경제멘토’ 모리스 옵스펠드 “한은 이전하면 글로벌 ...",
+     "url": "https://www.sedaily.com/article/20128801?ref=naver",
+     "pubDate": "Sun, 20 Dec 2026 10:09:00 +0900"
+    },
+    {
+     "title": "‘전 직원’이 지방이전 반대 목소리···한국은행은 반드시 서울에 남...",
+     "url": "https://www.khan.co.kr/article/202612200800021",
+     "pubDate": "Sun, 20 Dec 2026 08:00:00 +0900"
+    },
+    {
+     "title": "금으로 버티는 이란 경제… 美 제재에도 65톤 수입",
+     "url": "https://biz.chosun.com/international/international_general/2026/12/20/BLNKR4PB3JD4ZJM3SZZ5DULSAY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "pubDate": "Sun, 20 Dec 2026 06:01:00 +0900"
+    },
+    {
+     "title": "[속보] 李대통령 “美협조로 韓안보·경제안정”",
+     "url": "https://www.munhwa.com/article/11639859?ref=naver",
+     "pubDate": "Sat, 19 Dec 2026 06:49:00 +0900"
+    },
+    {
+     "title": "트럼프 “美 무역적자 논의할 것”…李 “경제-안보 협력”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261219/135229322/1",
+     "pubDate": "Sat, 19 Dec 2026 06:32:00 +0900"
+    },
+    {
+     "title": "트럼프 \"무역적자 문제 해결해야\" 李 \"美경제 살아나, 경제안보 논의\"",
+     "url": "https://www.news1.kr/politics/president/6392233",
+     "pubDate": "Sat, 19 Dec 2026 06:49:00 +0900"
+    },
+    {
+     "title": "[속보] 李 “트럼프 위대한 리더십…美협조에 韓 경제·안보 안정”",
+     "url": "https://www.kmib.co.kr/article/20261219500026",
+     "pubDate": "Sat, 19 Dec 2026 06:42:00 +0900"
+    },
+    {
+     "title": "이 대통령 \"美 협조 덕에 韓 안보·경제 상황 매우 안정…협력 논의할 ...",
+     "url": "https://www.newsis.com/view/NISX20261219_0003915813",
+     "pubDate": "Sat, 19 Dec 2026 06:40:00 +0900"
+    },
+    {
+     "title": "李대통령 \"미국 협조에 韓경제·안보 안정…트럼프 위대한 리더십\"",
+     "url": "https://www.fnnews.com/news/202612190643061670",
+     "pubDate": "Sat, 19 Dec 2026 06:48:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "김예건",
+   "items": [
+    {
+     "title": "김예건 프로필, 18세 즈베즈다 신성은 어떤 선수일까?",
+     "url": "https://blog.naver.com/kickkickoff/224510788265",
+     "blogger": "JS스포츠뉴스",
+     "bloggerUrl": "https://blog.naver.com/kickkickoff",
+     "postdate": "20261210",
+     "summary": "세르비아 명문 츠르베나 즈베즈다의 막내, 김예건이 유럽 무대 첫 골을 신고했는데요. 김예건 프로필 카드 2008년생 미드필더 김예건의 기본 정보 김예건 나이와 키, 프로필 정리 김예건 프로필부터 보면..."
+    },
+    {
+     "title": "반년 만에 퇴출 위기.. 18세 김예건 즈베즈다 이적설, 방출이 아닌 임....",
+     "url": "https://blog.naver.com/greencamperpeterpan/224523602267",
+     "blogger": "달리는캠퍼:매너있게 즐기자!",
+     "bloggerUrl": "https://blog.naver.com/greencamperpeterpan",
+     "postdate": "20261220",
+     "summary": "18세 김예건 즈베즈다 이적설, 방출이 아닌 임대라는 반전 유럽 무대에 발을 디딘 지 반년도 되지 않은 만 18세 김예건이 겨울 이적시장을... 김예건이 지금 정말 방출 위기에 몰린 걸까? 방출이 아니라 임대라는.."
+    },
+    {
+     "title": "전반 0-1 부진 딛고 후반 뒤집은 즈베즈다, 김예건 투입 전후 공격 전....",
+     "url": "https://blog.naver.com/little_trip/224522529095",
+     "blogger": "해니지니 더그아웃",
+     "bloggerUrl": "https://blog.naver.com/little_trip",
+     "postdate": "20261219",
+     "summary": "해니지니입니다 :) 츠르베나 즈베즈다의 18세 유망주 김예건이... 기록 김예건은 팀이 0-1로 뒤지던 후반 10분 오스만 부카리를 대신해... 김예건이 투입된 직후부터 공격 전개 속도가 확실히 살아났습니다...."
+    },
+    {
+     "title": "18세 김예건, 이적 3개월 만에 빅리그? 즈베즈다 이적설 보도와 가능....",
+     "url": "https://blog.naver.com/tiger_energy0316/224470934766",
+     "blogger": "오늘도 궁금한 핫 피플 :)",
+     "bloggerUrl": "https://blog.naver.com/tiger_energy0316",
+     "postdate": "20261110",
+     "summary": "한국 축구의 대형 유망주 김예건 선수가 세르비아 명문 츠르베나... 미트윌란이 김예건 선수의 성장세를 매우 깊이 있게 관찰하고 있다고... EPL 연령별 팀 제안 대신 즈베즈다를 선택했던 이유 사실 김예건..."
+    },
+    {
+     "title": "김예건 프로필·최근 출전｜양민혁·윤도영 현재 소속까지",
+     "url": "https://blog.naver.com/hanspoon_spoon/224474497964",
+     "blogger": "축구 한 스푼 | 뉴스·기록·관전 포인트",
+     "bloggerUrl": "https://blog.naver.com/hanspoon_spoon",
+     "postdate": "20261112",
+     "summary": "12 기준 | 나이는 이날 기준 만 나이 오늘의 선수 카드 ① 김예건... 김예건은 지금 어느 팀에서 뛰고 있을까요? 최근 유럽 무대에서 출전 기회를 얻고 있는 김예건의 기본 정보와 눈여겨볼 장면부터..."
+    },
+    {
+     "title": "“19분 만에 교체 굴욕” 한국 축구의 미래 김예건, 결국 해냈다",
+     "url": "https://blog.naver.com/joopjoop22/224460920596",
+     "blogger": "줍줍",
+     "bloggerUrl": "https://blog.naver.com/joopjoop22",
+     "postdate": "20261101",
+     "summary": "한국 축구 유망주 김예건이 세르비아 무대에서 기분 좋은 소식을... 이유는 김예건이 겪었던 쉽지 않은 적응 과정에 있습니다. ※ 사진 출처: FK 츠르베나 즈베즈다 (자료 사진) 2-2로 팽팽하던 경기, 김예건이.."
+    },
+    {
+     "title": "\"0-1로 지고 있는데 18세 선수를 투입했다고?\" 김예건이 함께한 즈베....",
+     "url": "https://blog.naver.com/sports_bite/224521488554",
+     "blogger": "스포츠 과몰입",
+     "bloggerUrl": "https://blog.naver.com/sports_bite",
+     "postdate": "20261218",
+     "summary": "ㄷㄷ 김예건이 그라운드를 밟은 이후 즈베즈다는 두 골을 터뜨리며... 든 김예건 카드 12월 18일, UEFA 콘퍼런스리그 리그 페이즈 최종전.... 승점이 필요한 상황에서 후반 10분, 감독의 선택은 김예건이었습니"
+    },
+    {
+     "title": "김예건 즈베즈다 데뷔골, 수비 2명 제치고 공식전 10경기 만에 첫 골",
+     "url": "https://blog.naver.com/yulri_sport/224503948310",
+     "blogger": "yulrisport",
+     "bloggerUrl": "https://blog.naver.com/yulri_sport",
+     "postdate": "20261204",
+     "summary": "김예건은 누구? 18살 즈베즈다 유망주의 프로필 김예건 선수 프로필 / 출처 : 김예건 SNS 김예건 선수의 유럽 무대 첫 골이 세르비아 명문 츠르베나 즈베즈다 유니폼을 입고 나왔고, 수비수 둘을 연달아..."
+    },
+    {
+     "title": "0-1에서 투입 김예건, 즈베즈다 2-1 역전승",
+     "url": "https://blog.naver.com/celebstar1004/224521497383",
+     "blogger": "스포츠 뒷페이지",
+     "bloggerUrl": "https://blog.naver.com/celebstar1004",
+     "postdate": "20261218",
+     "summary": "즈베즈다 김예건 (출처: 즈베즈다 SNS) 교체 투입 7분 만에 페널티박스 중앙으로 공을 띄워 넣었죠. 18세 김예건의 한 번의 연결이... 김예건은 0-1로 뒤진 후반 10분 투입돼 약 35분을 뛰었죠. 2026-"
+    },
+    {
+     "title": "김예건, 즈베즈다 입단 3개월 만에 분데스리가 관심…호펜하임·아....",
+     "url": "https://blog.naver.com/schinmagazine/224472118610",
+     "blogger": "스덕이 | 스포츠에 진심인 덕후 오리",
+     "bloggerUrl": "https://blog.naver.com/schinmagazine",
+     "postdate": "20261110",
+     "summary": "김예건, 즈베즈다 입단 3개월 만에 분데스리가 관심…호펜하임·아우크스부르크 주시 한국 축구의 2008년생 유망주 김예건이 세르비아... 구단이 김예건의 성장 과정을 지켜보고 있는 것으로 전해졌습니다...."
+    }
+   ]
+  },
+  {
+   "query": "윤석화",
+   "items": [
+    {
+     "title": "윤석화 별세 1주기, 신의 아그네스부터 정미소까지 남긴 연극 인생",
+     "url": "https://blog.naver.com/pieces-of-today/224523469101",
+     "blogger": "오늘의 조각들",
+     "bloggerUrl": "https://blog.naver.com/pieces-of-today",
+     "postdate": "20261220",
+     "summary": "한국 연극계의 1세대 스타 배우 윤석화가 세상을 떠난 지 2026년 12월 19일로 1년입니다. 1975년 연극... 윤석화 1주기와 마지막 무대. 배우 윤석화는 악성 뇌종양으로 투병하던 중 2025년 12월 19일"
+    },
+    {
+     "title": "“일주일 살아도 나답게” 故 윤석화 1주기, 오보 혼선·항암 거부 ....",
+     "url": "https://blog.naver.com/select-do/224522407651",
+     "blogger": "도현의 셀렉트",
+     "bloggerUrl": "https://blog.naver.com/select-do",
+     "postdate": "20261219",
+     "summary": "故 윤석화(향년 69세)의 별세 1주기입니다. 아침부터 주요 언론과... 故 윤석화, 2023년 10월 투병 인터뷰 중 “누구나 나답게 살고 나답게... 그러려면 병에 갇히지 말아야 한다.” — 故 윤석화, 2023"
+    },
+    {
+     "title": "'오보입니다' 정정까지 했는데… 1주기 맞은 배우 윤석화, 몇 시간 ....",
+     "url": "https://blog.naver.com/choga_/224522634589",
+     "blogger": "choga_님의블로그",
+     "bloggerUrl": "https://blog.naver.com/choga_",
+     "postdate": "20261219",
+     "summary": "연극배우 윤석화 이야기입니다. 오늘, 그녀가 떠난 지 꼭 1년 2025년 12월 19일 새벽, 한국연극배우협회는 윤석화씨의 별세 소식을... 그런데 그 정정이 무색하게, 같은 날 오전 9시 53분 윤석화씨는 실제로 "
+    },
+    {
+     "title": "故 윤석화 1주기 추모: 뇌종양 투병 끝 별세, 신의 아그네스부터 마....",
+     "url": "https://blog.naver.com/2026_hot_issue/224523151907",
+     "blogger": "주간 핫 이슈",
+     "bloggerUrl": "https://blog.naver.com/2026_hot_issue",
+     "postdate": "20261219",
+     "summary": "[기획/추모] \"무대 위에서 가장 빛났던 별\"…연극계 대모 故 윤석화... 故 윤석화가 우리 곁을 떠난 지 오늘(19일)로 꼭 1년이 됐다. 지난해... 인간 윤석화의 마지막을 되짚어본다. ■ 반세기 연극 외길…'신"
+    },
+    {
+     "title": "'별세 아니라더니' 몇 시간 만에 진짜 비보…윤석화, 그렇게 떠난 지....",
+     "url": "https://blog.naver.com/yeonz0205/224522480784",
+     "blogger": "북 팔레트, 무비무비!",
+     "bloggerUrl": "https://blog.naver.com/yeonz0205",
+     "postdate": "20261219",
+     "summary": "2025년 12월 19일 새벽, 한국연극배우협회는 배우 윤석화의 별세... 하지만 그 정정 발표가 무색하게, 바로 그날 오전 9시 50분경 윤석화는... 윤석화, 대체 누구길래 배우 윤석화는 1975년 연극 '꿀맛'"
+    },
+    {
+     "title": "사망 1주기, 배우 윤석화는 누구였나 (프로필)",
+     "url": "https://blog.naver.com/rozz0697/224522423054",
+     "blogger": "뉴투데이",
+     "bloggerUrl": "https://blog.naver.com/rozz0697",
+     "postdate": "20261219",
+     "summary": "한국 연극계를 대표했던 배우 윤석화가 세상을 떠난 지 1년이 됐습니다. 1975년 연극 '꿀맛'으로 데뷔해... ### 배우 윤석화, 세상을 떠난 지 1년 배우 윤석화가 우리 곁을 떠난 지 어느덧 1년이 흘렀습니다."
+    },
+    {
+     "title": "윤석화 별세 1주기, 그가 남긴 '일주일을 살더라도 나답게'",
+     "url": "https://blog.naver.com/bhkyk/224522544831",
+     "blogger": "잔잔한 파동, 맑은 윤슬",
+     "bloggerUrl": "https://blog.naver.com/bhkyk",
+     "postdate": "20261219",
+     "summary": "오늘은 12월 19일, 배우 윤석화가 세상을 떠난 지 꼭 1년이 되는... 그런데 윤석화가 그 말을 인생의 겨울 한복판에서 꺼냈지요. 오늘은... 1956년 서울에서 태어난 윤석화는 1975년 연극 〈꿀맛〉으로 무대"
+    },
+    {
+     "title": "\"연극계 대모\" 故 윤석화 1주기…뇌종양 투병 끝, 마지막 무대는 5분",
+     "url": "https://blog.naver.com/hj2573681/224522584051",
+     "blogger": "사오정의 불나방 연예뉴스",
+     "bloggerUrl": "https://blog.naver.com/hj2573681",
+     "postdate": "20261219",
+     "summary": "\"연극계 대모\" 故 윤석화 1주기…뇌종양 투병 끝, 마지막 무대는 5분 오늘(19일)은 '연극계 대모'로 불린 배우 고(故) 윤석화의 1주기입니다. 그는 지난해 12월 19일 오전 서울 신촌세브란스병원에서 뇌종양.."
+    },
+    {
+     "title": "연극 배우 윤석화 프로필 작품활동 필모그래피 사망 원인 뇌종양 투....",
+     "url": "https://blog.naver.com/pyourang/224522441019",
+     "blogger": "디지털 뉴스 기자",
+     "bloggerUrl": "https://blog.naver.com/pyourang",
+     "postdate": "20261219",
+     "summary": "1세대 연극 스타 윤석화 1주기, 프로필과 작품활동 필모그래피... 배우 윤석화가 세상을 떠난 지 꼭 1년이 됐습니다. 고인은 2025년 12월... 윤석화 프로필 윤석화는 1956년 서울에서 태어났습니다. 1975"
+    },
+    {
+     "title": "그토록 세련되고 멋있었던 배우 윤석화 별세 1주기, 그녀가 남긴 50....",
+     "url": "https://blog.naver.com/onlygod_10/224522578379",
+     "blogger": "높이 올라가자!",
+     "bloggerUrl": "https://blog.naver.com/onlygod_10",
+     "postdate": "20261219",
+     "summary": "내가 기억하는 윤석화 님은 갸름한 얼굴형에 굉장히 세련된 외모를 가진 분이었다. 그분이 입고... 배우 윤석화 프로필 이름 : 윤석화 출생 : 1956년 서울 별세 : 2025년 12월 19일 향년 : 69세 직업 "
+    }
+   ]
+  },
+  {
+   "query": "아틀레티코 마드리드",
+   "items": [
+    {
+     "title": "아틀레티코 마드리드 경기일정과 순위, 지금 상황 한눈에 정리",
+     "url": "https://blog.naver.com/kangyoso/224518354502",
+     "blogger": "놓치면 새는돈",
+     "bloggerUrl": "https://blog.naver.com/kangyoso",
+     "postdate": "20261216",
+     "summary": "아틀레티코 마드리드 하면 아직도 '레알 마드리드, 바르셀로나에 밀리는 만년 3인자'라고 생각하는... 되는데, 아틀레티코는 단순히 '잘하는 팀' 수준을 넘어 구단 비즈니스 자체가 체급이 달라진 케이스라..."
+    },
+    {
+     "title": "아틀레티코 마드리드 코파 델 레이 32강에서 4부 리그 아로사와 격돌....",
+     "url": "https://blog.naver.com/kindangry91/224518494579",
+     "blogger": "카앵의 풋볼 드림(football dream)",
+     "bloggerUrl": "https://blog.naver.com/kindangry91",
+     "postdate": "20261216",
+     "summary": "이강인의 아틀레티코 마드리드가 코파 델 레이(국왕컵) 32강전을 치릅니다. 상대는 스페인 4부 리그 아로사 SC이며 전력상 우위에 있는 경기인데요. 하지만 토너먼트의 특성, 그리고 최근 아틀레티코의..."
+    },
+    {
+     "title": "21세기 아틀레티코 마드리드 최악의 선수 워스트 11 라인업",
+     "url": "https://blog.naver.com/rbqja50/224474498132",
+     "blogger": "해축이야기 ⚽️",
+     "bloggerUrl": "https://blog.naver.com/rbqja50",
+     "postdate": "20261112",
+     "summary": "레알 마드리드로 떠났다. 설상가상으로 시간이 지나 AC 밀란 소속으로는 아틀레티코 마드리드 엠블럼을 밟고 지나가는 행동을 해 논란이 되었던 적도 있으며, 아틀레티코 입장에서는 정말 원수나..."
+    },
+    {
+     "title": "아틀레티코 마드리드 경기 일정 2026｜코파 델 레이 12월 17일 새벽 5....",
+     "url": "https://blog.naver.com/jaksim10/224518380903",
+     "blogger": "언제나와?",
+     "bloggerUrl": "https://blog.naver.com/jaksim10",
+     "postdate": "20261216",
+     "summary": "아틀레티코 마드리드 경기 일정 2026 코파 델 레이 12월 17일 새벽 5시·셀타전·챔스 1월 이강인 경기를 챙겨 보다가 \"아틀레티코 다음... 마드리드'로 소개돼 있었어요. 2주가 지난 지금도 3위지만..."
+    },
+    {
+     "title": "AI가 선정한 아틀레티코 마드리드 역대 최고 선수 TOP 5",
+     "url": "https://blog.naver.com/sus5473/224468476881",
+     "blogger": "축구선수 류승우",
+     "bloggerUrl": "https://blog.naver.com/sus5473",
+     "postdate": "20261107",
+     "summary": "그리즈만이 AT마드리드에서 보여준 활약도를 보면 1위에 올라도 의심의 여지가 없다. 2위 페르난도 토레스 2위는 아틀레티코 마드리드의 상징적인 선수 페르난도 토레스다. 토레스는 아틀레티코 유소년팀..."
+    },
+    {
+     "title": "이강인 아틀레티코 마드리드 PSV 경기 결과, 챔피언스리그 순위·16강....",
+     "url": "https://blog.naver.com/oninsight365/224510737548",
+     "blogger": "oninsight365님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/oninsight365",
+     "postdate": "20261210",
+     "summary": "승점 3점을 노렸던 아틀레티코 입장에서는 아쉬운 결과입니다.  “아틀레티코 마드리드 선수단” 시메오네 감독이 이끄는 아틀레티코 마드리드는 풍부한 선수층을 갖췄습니다. 공격진의..."
+    },
+    {
+     "title": "이강인 연봉·나이·프로필 총정리: 아틀레티코 마드리드 3호골·평....",
+     "url": "https://blog.naver.com/greenc77/224517418360",
+     "blogger": "이슈드림님의블로그",
+     "bloggerUrl": "https://blog.naver.com/greenc77",
+     "postdate": "20261215",
+     "summary": "행렬 아틀레티코 마드리드는 이강인을 앙투안 그리즈만의 뒤를 잇는 핵심 자원으로 낙점하며 구단 상징 번호 중 하나인 등번호 7번을 부여했다. AT 마드리드 7번 유니폼 공개 유니폼 판매 열기도..."
+    },
+    {
+     "title": "FC온라인 아틀레티코 마드리드 선수 등번호 총정리 | 등번호 시리즈 ....",
+     "url": "https://blog.naver.com/crushfarm/224450165661",
+     "blogger": "크러쉬팜",
+     "bloggerUrl": "https://blog.naver.com/crushfarm",
+     "postdate": "20261022",
+     "summary": "이번 주인공은 스페인 라리가의 명문 구단, 아틀레티코 마드리드입니다. 레알 마드리드와 바르셀로나 사이에서 존재감을 뽐내는 팀이죠. 아틀레티코 하면 역시 시메오네 감독 특유의 끈끈한 축구가..."
+    },
+    {
+     "title": "아틀레티코 마드리드 5골 넣고도 패배, 시메오네 수비는 왜 무너졌....",
+     "url": "https://blog.naver.com/gurizz12/224508196999",
+     "blogger": "방구석퍼거슨",
+     "bloggerUrl": "https://blog.naver.com/gurizz12",
+     "postdate": "20261208",
+     "summary": "#아틀레티코마드리드 #시메오네 #레알베티스 #라리가 #아틀레티코베티스 #수비조직력 #전환수비 #이강인 #알렉스바에나 #조너선데이비드 함께보면 좋은 포스팅"
+    },
+    {
+     "title": "이강인 프로필 총정리｜키·나이·학력·아틀레티코 마드리드 이적·....",
+     "url": "https://blog.naver.com/gs92401037/224522017002",
+     "blogger": "행복을 찾아서",
+     "bloggerUrl": "https://blog.naver.com/gs92401037",
+     "postdate": "20261218",
+     "summary": "■ 이강인, 아틀레티코 이적 후 첫 멀티 도움…국왕컵 16강 진출... 32강전에서 아틀레티코 마드리드가 4부 리그 아로사SC를 5-0으로... 큰누나 이정은은 마드리드 자치대학교에서 경영학을 전공했고 SBS..."
     }
    ]
   }
