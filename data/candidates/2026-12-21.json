@@ -1,12 +1,143 @@
 {
  "date": "2026-12-21",
- "collectedAt": "2026-12-21T09:57+09:00",
- "errors": [],
+ "collectedAt": "2026-12-21T10:35+09:00",
+ "errors": [
+  "뉴스 수집 실패(코스피): <HTTPError 429: 'Too Many Requests'>"
+ ],
  "googleTrends": [
   {
    "rank": 1,
-   "keyword": "중국",
+   "keyword": "이진우",
+   "traffic": "10000+",
+   "pubDate": "Sun, 20 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "리트냥이, 저서도 AI로 딸칵?…교수 “사용 확률 96%, 매우 높아”",
+     "url": "https://www.mk.co.kr/news/society/12238858",
+     "source": "매일경제"
+    },
+    {
+     "title": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60920",
+     "source": "주간조선"
+    },
+    {
+     "title": "그것이 알고싶다 1516회 다시보기 : 비상한 천재의 추락 - 리트 만점자 AI 부정행위 의혹",
+     "url": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641411",
+     "source": "programs.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "총학생회",
+   "traffic": "2000+",
+   "pubDate": "Sun, 20 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "대학 총학 연합 \"23일 탄핵규탄 총궐기 행진\"",
+     "url": "https://www.chosun.com/national/national_general/2026/12/21/RZXIERHDLZGTTGKHIQZKJRAOVE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[점선면] 📋'복붙'이라는 오독",
+     "url": "https://www.khan.co.kr/newsletter/cube/article/202612210700121",
+     "source": "경향신문"
+    },
+    {
+     "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743676",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "한국산업인력공단",
+   "traffic": "200+",
+   "pubDate": "Sun, 20 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+     "url": "https://www.yna.co.kr/view/AKR20261220054800530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+     "url": "https://www.hani.co.kr/arti/society/labor/1292866.html",
+     "source": "한겨레"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "인벤",
+   "traffic": "200+",
+   "pubDate": "Sun, 20 Dec 2026 16:10:00 -0800",
+   "news": []
+  },
+  {
+   "rank": 5,
+   "keyword": "인터엑스",
+   "traffic": "200+",
+   "pubDate": "Sun, 20 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
+     "url": "https://www.yna.co.kr/view/AKR20261221033100008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"AI보다 샐러드가 낫다고?\"…공모주에 5.8조 몰린 뜻밖의 회사",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01328406645680816",
+     "source": "마켓인"
+    },
+    {
+     "title": "[특징주] 인터엑스, 코스닥 상장 첫날 공모가 대비 182% 급등",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/SA27G4O23RCWNBJWD7UHDTDQ3Q/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "안랩",
    "traffic": "100+",
+   "pubDate": "Sun, 20 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
+     "url": "https://stock.mk.co.kr/news/view/1220864",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 ‘불기둥’ [줍줍리포트]",
+     "url": "https://www.sedaily.com/article/20129033",
+     "source": "서울경제"
+    },
+    {
+     "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
+     "url": "https://www.hankyung.com/article/2026122119586",
+     "source": "한국경제"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "민생지원금",
+   "traffic": "500+",
+   "pubDate": "Sun, 20 Dec 2026 15:50:00 -0800",
+   "news": []
+  },
+  {
+   "rank": 8,
+   "keyword": "중국",
+   "traffic": "200+",
    "pubDate": "Sun, 20 Dec 2026 15:50:00 -0800",
    "news": [
     {
@@ -27,43 +158,43 @@
    ]
   },
   {
-   "rank": 2,
+   "rank": 9,
    "keyword": "저축",
-   "traffic": "500+",
+   "traffic": "1000+",
    "pubDate": "Sun, 20 Dec 2026 15:40:00 -0800",
    "news": [
     {
-     "title": "\"연말 확인 필수\" 은퇴자가 챙겨야 할 절세 혜택 4",
-     "url": "https://bravo.etoday.co.kr/view/atc_view/20777",
-     "source": "이투데이"
+     "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+     "url": "https://www.yna.co.kr/view/AKR20261221047900008",
+     "source": "연합뉴스"
     },
     {
-     "title": "한양증권, '최대 99만원 세액공제' 연금저축펀드 활용법…한양증권 LAB 공개",
-     "url": "https://www.etnews.com/20261221000041",
+     "title": "한국투자증권, '개인연금 MP랩' 출시…포트폴리오·매매 ·리밸런싱까지",
+     "url": "https://www.etnews.com/20261221000036",
      "source": "전자신문"
     },
     {
-     "title": "12월 31일 전에 챙길 것부터 2027년 달라지는 것까지, 사장님 연말·연초 체크리스트",
-     "url": "https://story.pay.naver.com/content/4209",
-     "source": "네이버페이 머니스토리"
+     "title": "한국투자증권, 연금저축 투자일임 서비스 '한국투자 개인연금 MP랩' 출시",
+     "url": "https://www.newspim.com/news/view/20261221000270",
+     "source": "뉴스핌"
     }
    ]
   },
   {
-   "rank": 3,
+   "rank": 10,
    "keyword": "우회전",
    "traffic": "1000+",
    "pubDate": "Sun, 20 Dec 2026 15:40:00 -0800",
    "news": [
     {
-     "title": "경찰, 어린이 사망사고 잇따르자 우회전 일시정지 집중단속",
-     "url": "https://www.yna.co.kr/view/AKR20261220058100004",
-     "source": "연합뉴스"
-    },
-    {
      "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
      "url": "https://www.kyeonggi.com/article/20261221580002",
      "source": "경기일보"
+    },
+    {
+     "title": "경찰, 어린이 사망사고 잇따르자 우회전 일시정지 집중단속",
+     "url": "https://www.yna.co.kr/view/AKR20261220058100004",
+     "source": "연합뉴스"
     },
     {
      "title": "초록불 횡단보도 초1 어린이 허망한 죽음…‘일단멈춤’ 무시 우회전 차량 집중 단속 [세상&]",
@@ -71,140 +202,35 @@
      "source": "헤럴드경제"
     }
    ]
-  },
-  {
-   "rank": 4,
-   "keyword": "광주시",
-   "traffic": "200+",
-   "pubDate": "Sun, 20 Dec 2026 15:30:00 -0800",
-   "news": [
-    {
-     "title": "전남광주, 민선 9기 첫 해 3조7천936억원 투자협약",
-     "url": "https://www.yna.co.kr/view/AKR20261221027300054",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[인터뷰] 손훈모 순천시장, “미래산업 ·교통·생태로 순천 도약”...국고확보 총력전",
-     "url": "https://www.etoday.co.kr/news/view/2663229",
-     "source": "이투데이"
-    },
-    {
-     "title": "전남광주시, 행정통합후 3.8조 투자유치 성과",
-     "url": "https://www.newsis.com/view/NISX20261221_0003916936",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "rank": 5,
-   "keyword": "rattle",
-   "traffic": "100+",
-   "pubDate": "Sun, 20 Dec 2026 15:30:00 -0800",
-   "news": [
-    {
-     "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
-     "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
-     "source": "The New Stack"
-    },
-    {
-     "title": "Anthropic's Rattle passes 10,000 stars as a developer finds parser gaps",
-     "url": "https://mlq.ai/news/anthropic-open-sources-rattle-a-rust-like-language-for-verified-code/",
-     "source": "MLQ.ai"
-    },
-    {
-     "title": "Anthropic launches Rattle programming language for safer AI coding",
-     "url": "https://www.newsbytesapp.com/news/science/anthropic-launches-rattle-programming-language-for-safer-ai-coding/tldr",
-     "source": "NewsBytes"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "keyword": "청원경찰",
-   "traffic": "200+",
-   "pubDate": "Sun, 20 Dec 2026 15:20:00 -0800",
-   "news": [
-    {
-     "title": "세아이 엄마, 정부대전청사 첫 여성 청원경찰 대장 됐다",
-     "url": "https://www.donga.com/news/People/article/all/20261220/135235038/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "세 아이 키우는 35세 워킹맘, 정부청사 최초 여성 청원경찰 대장 됐다",
-     "url": "https://www.mt.co.kr/policy/2026/12/20/2026122009580714402",
-     "source": "머니투데이"
-    },
-    {
-     "title": "세 아이 엄마, 정부청사 첫 여성 청원경찰 대장 됐다",
-     "url": "https://www.etoday.co.kr/news/view/2663022",
-     "source": "이투데이"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "keyword": "매일경제신문",
-   "traffic": "500+",
-   "pubDate": "Sun, 20 Dec 2026 15:20:00 -0800",
-   "news": [
-    {
-     "title": "[MK 골든크로스 돌파종목 : 풍원정밀(371950) & 씨젠(096530)]",
-     "url": "https://www.mk.co.kr/news/stock/12239003",
-     "source": "매일경제"
-    },
-    {
-     "title": "풍원정밀, 200억원 규모 사모 CB",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03811366645679832",
-     "source": "마켓인"
-    },
-    {
-     "title": "풍원정밀 주가 급등, 13.8% 상승하며 4위",
-     "url": "https://wine-story.tistory.com/entry/%ED%92%8D%EC%9B%90%EC%A0%95%EB%B0%80-%EC%A3%BC%EA%B0%80-%EA%B8%89%EB%93%B1-138-%EC%83%81%EC%8A%B9%ED%95%98%EB%A9%B0-4%EC%9C%84",
-     "source": "티스토리"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "keyword": "klasemen deportivo vs real madrid",
-   "traffic": "100+",
-   "pubDate": "Sun, 20 Dec 2026 15:10:00 -0800",
-   "news": []
-  },
-  {
-   "rank": 9,
-   "keyword": "영주시장",
-   "traffic": "100+",
-   "pubDate": "Sun, 20 Dec 2026 15:00:00 -0800",
-   "news": []
-  },
-  {
-   "rank": 10,
-   "keyword": "적금",
-   "traffic": "1000+",
-   "pubDate": "Sun, 20 Dec 2026 14:50:00 -0800",
-   "news": [
-    {
-     "title": "정기적금 이자가 ‘최고 연 7%’?…‘최고금리’에 혹하지 마세요",
-     "url": "https://www.khan.co.kr/article/202612210600081",
-     "source": "경향신문"
-    },
-    {
-     "title": "'연 7%' 금리 주는 적금?…금리만 보고 부었다간 낭패",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901834",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "12개월 최고 연 7.00%…경남은행 '오면우대! 하면우대! 정기적금' [이주의 은행 적금금리-12월 3주]",
-     "url": "https://www.fntimes.com/html/view.php?ud=2026121809575557955e6e69892f_18",
-     "source": "한국금융신문"
-    }
-   ]
   }
  ],
  "yonhapEnt": {
   "via": "연합뉴스 RSS",
   "items": [
+   {
+    "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+    "url": "https://www.yna.co.kr/view/AKR20261221049000005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 21 Dec 2026 10:12:48 +0900"
+   },
+   {
+    "title": "[방송소식] '무한상사-하와수 네버다이'에 황광희·고창석 출연",
+    "url": "https://www.yna.co.kr/view/AKR20261221044700005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 21 Dec 2026 10:02:54 +0900"
+   },
+   {
+    "title": "신라면세점 신규 홍보 모델에 배우 김남길",
+    "url": "https://www.yna.co.kr/view/AKR20261221018900030",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 21 Dec 2026 09:58:57 +0900"
+   },
+   {
+    "title": "SBS, 새해 '8뉴스' 앵커 교체…평일 김용태·주시은 진행",
+    "url": "https://www.yna.co.kr/view/AKR20261221041600005",
+    "source": "연합뉴스",
+    "pubDate": "Mon, 21 Dec 2026 09:54:29 +0900"
+   },
    {
     "title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
     "url": "https://www.yna.co.kr/view/AKR20261221039900005",
@@ -240,101 +266,24 @@
     "url": "https://www.yna.co.kr/view/AKR20261219036200005",
     "source": "연합뉴스",
     "pubDate": "Sun, 20 Dec 2026 10:00:08 +0900"
-   },
-   {
-    "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
-    "url": "https://www.yna.co.kr/view/AKR20261219055800005",
-    "source": "연합뉴스",
-    "pubDate": "Sun, 20 Dec 2026 08:30:00 +0900"
-   },
-   {
-    "title": "차트 1위 곡에 전투 장면까지…문화계 덮친 AI 파도",
-    "url": "https://www.yna.co.kr/view/AKR20261215043500005",
-    "source": "연합뉴스",
-    "pubDate": "Sun, 20 Dec 2026 08:16:27 +0900"
-   },
-   {
-    "title": "'지우러 가는 길' 유재인 감독 \"어른과 아이의 사랑은 달라야죠\"",
-    "url": "https://www.yna.co.kr/view/AKR20261219060900005",
-    "source": "연합뉴스",
-    "pubDate": "Sun, 20 Dec 2026 07:21:00 +0900"
-   },
-   {
-    "title": "BTS, 재키량 추모 \"누구의 생명도 무분별한 폭력으로 희생 안돼\"",
-    "url": "https://www.yna.co.kr/view/AKR20261219048400005",
-    "source": "연합뉴스",
-    "pubDate": "Sat, 19 Dec 2026 15:40:07 +0900"
    }
   ]
  },
  "news": [
   {
-   "query": "코스피",
-   "items": [
-    {
-     "title": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSms4cmx4X25CWGJiaTE5bS1fU0cyX0VkczdUVEw1N0tOeTRIbDhSVlVybHJCTlJGcFY1UGQtRlFsdmpEU3VIYVNKdmJ1WE1mUkY1R1J6Q3lGYzjSAWBBVV95cUxQMnhMcFVybEVuWUJHWkZ1M2lqTG5wVjdwZ1NHWk90N0Z4dDFUdTh3TWhTMkZlOGgzWFY5SEY5bUdMN1R3U3FHR2loaWlpRUk0M3JtMUE3Zk5DTW1qdnpkRDk?oc=5",
-     "source": "연합뉴스",
-     "pubDate": "Sun, 20 Dec 2026 23:16:17 GMT"
-    },
-    {
-     "title": "코스피, 1%대 상승 출발‥'산타 랠리' 이어갈까 - MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Wa2dXUkY3bEhBZGdtVjlOVTkwR1NiUFJiaGZQOUd4cUItX1Y5QVlCUE9XV3V0RENkTTZpM21mcGwwRG5RU2locUxpTHdFVGh0d29QU0gyaWw5NUstMFJMamhTYVRYQjlWcEtyTklxbWVKVjVDR1HSAXZBVV95cUxOdkRWenh4QUtpYUFwRTRSTVJwUmJkX2p4aXlvUm54YkU3V2d4clVjUmRHbWFEbjZ0cmY4VVhVM1ZiWmtnTVpQTldKQXRzOWM1NXpmQzRCajZ3bnBFZkNKRXJYVHFva2VxSVdGcVJPa1dhUG05TGxR?oc=5",
-     "source": "MBC 뉴스",
-     "pubDate": "Mon, 21 Dec 2026 00:22:06 GMT"
-    },
-    {
-     "title": "주말 뉴욕증시 일제히 상승...코스피 반등 기대감 - YTN",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBObjFBZGEtUzBDNEVMdnpsTV9QX3k4ekFlVmFTZnQ2NTh6dEU0RF82YXBzdGdvNjFIOWFHR1pJam5VLTU0UXlkZFBtLWxMSzZpTjZYbkg1b19qQ1dlMlVJYi1PeTRKU250dXkzdlBPUQ?oc=5",
-     "source": "YTN",
-     "pubDate": "Mon, 21 Dec 2026 00:04:00 GMT"
-    },
-    {
-     "title": "코스피 5,200선 회복 출발…외인은 '팔자' - 연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzS3hJYWF1S2hQMEk0QlNna2dibmlBTlJsX3RaUHFmcDBGY2VnVnJLOGF5YkVFaWJkX0xYS1BINGJhZVVRS3dLcGtCeXZzSFQ5NDFmN2FGbzJzRUs1RE4zUlhob0ppb2NkRzhDMjBTcXI?oc=5",
-     "source": "연합인포맥스",
-     "pubDate": "Mon, 21 Dec 2026 00:18:07 GMT"
-    },
-    {
-     "title": "코스피, 1% 넘게 올라 5200선…코스닥도 장 초반 2%대 상승 - 매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MERsenRsOEZCY0NWZDFERHMyM1FwOVpJNEJFeTNMMkNxbHQxQjdKb3JBcklsTGJPZWluTzNMZ3RUazFPbThZcWxsbG81clRrd0E?oc=5",
-     "source": "매일경제 마켓",
-     "pubDate": "Mon, 21 Dec 2026 00:44:56 GMT"
-    },
-    {
-     "title": "[속보] 코스피, 1.21% 오른 5,212.94 개장 - 연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XVjZEQ2JfY0pDVjdNcFczdWx6SXBhTlF6RUFCV1lhVEsxTElaNFdMX1pXSldzUHd2Z0w4Xzl1M0Z3b2NDc0x4TmRJVU5jZVNPdWJleHoyX0UxMGdBa3ZsdDE0WmszT1U?oc=5",
-     "source": "연합뉴스TV",
-     "pubDate": "Mon, 21 Dec 2026 00:14:00 GMT"
-    },
-    {
-     "title": "코스피, 1%대 상승해 5200선 회복…코스닥도 오름세 - 한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQb2ZaZktLbHN5UTV2a2w1TVV3TkFVU011Q2FLa1ZxcFNPZFA2QkdRVnM4Sk9COWhFTTFtNzE5eFlkc3VxeFdBQkJhZF9jVzhzUGt5VU1PempNdw?oc=5",
-     "source": "한국경제",
-     "pubDate": "Mon, 21 Dec 2026 00:11:42 GMT"
-    },
-    {
-     "title": "산타랠리 오나…코스피, 1%대 오르며 5200선 회복 - Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRl9xUDA1aU42bl9TRnpyNmxFRTl2WWdZQmt4N2JwZ0dfdnFIOVdOQWNEZnB3U3NYaENId2VOa0w1eENJS1BzRGh4bEsyczNjOVUyMkEyODhlSXFfanVlMENVMF9IcFRqUm9uRGhVWm13VkhIODRWbU9wV0lOcnVJaU1UdzU5Q2h30gGcAUFVX3lxTE1ocnlBSV9UMS00Zk5WcXBkMldhS3V0LXJRWlRLQ0ZQR3N0QVNDWk5YYkRsd0Njb2lMdGxvOENGQm1JeF81UGI2bWgzRGgwZGh3WHFacHNWc21yQXpsQ21vRzBnZzRXQ1FpLWhGa1J4YnMtSDZZRHkzbjF6ajNnZEtFOUx4eG5CeS1wTlJyTXpUSlR0aFYwbWJhT1hpOA?oc=5",
-     "source": "Chosunbiz",
-     "pubDate": "Mon, 21 Dec 2026 00:22:00 GMT"
-    }
-   ]
-  },
-  {
    "query": "증시",
    "items": [
     {
+     "title": "오늘의 증시 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fTW1yamV3NlQxRDRJQmVRNVJ6Qkw2Y1puSGQ5ajY3M2xNREJBWjNQQ3BETWpEUmZ4WS10TVd2TTZ4em5yUGJrQlhyNkNBX1ljRElXNGZKYkk0ODVBMUZrWWZtb0YtRzhpMkYyV1FZdWh6UkZmRlg5atIBeEFVX3lxTE45NjZTX1Zna1lxclJYYU5mRElJX3lTeGVZZFJFS0xpOFVSUDlBWTFuMEdTSF9Ic1lmOGlTZXJPa0xkTTdsbzBhUXQyQzJjaFZhYmhaWmJ6T25od29VR1NtNnhGbFFxRGR0SlJ1TWRBaTlfMkpwV2tldg?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Mon, 21 Dec 2026 00:44:26 GMT"
+    },
+    {
      "title": "주말 뉴욕증시 일제히 상승...코스피 반등 기대감 - YTN",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBObjFBZGEtUzBDNEVMdnpsTV9QX3k4ekFlVmFTZnQ2NTh6dEU0RF82YXBzdGdvNjFIOWFHR1pJam5VLTU0UXlkZFBtLWxMSzZpTjZYbkg1b19qQ1dlMlVJYi1PeTRKU250dXkzdlBPUQ?oc=5",
      "source": "YTN",
      "pubDate": "Mon, 21 Dec 2026 00:04:00 GMT"
-    },
-    {
-     "title": "日 증시, 美 강세장에 1%대 상승…닛케이 61,000선 탈환 - KB Think",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KZ2Iwd29jd3daVWdCdlNrTmdKU0dNVjZUTzFCbUthNTZZbENLRE9iaWVUUlpzTTVMZ2VMLUxkN19vUy1PdENfc2lkaDllREpHc2p2UlNmb1h5cTlMZWo5YzZBQXpIXzZBeEFqZXJzVmdKUQ?oc=5",
-     "source": "KB Think",
-     "pubDate": "Mon, 21 Dec 2026 00:26:22 GMT"
     },
     {
      "title": "중국 증시 23% 추락…월가 3대 투자은행의 장밋빛 전망 무너졌다 - 제민일보",
@@ -343,28 +292,28 @@
      "pubDate": "Sun, 20 Dec 2026 22:54:42 GMT"
     },
     {
-     "title": "[미리보는 증시재료] 산타랠리 불씨 살릴까…韓 수출·美 물가 관건 - 뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RbzYzSWNMcnBPbFJOci1YZTlVVVNRQl9LaFk3SG5OMXRzdjJQSmNpcG9zMkNjdkpob1EzeVhBOExKR3V5SFZCM3Nibl9lTHFOek9RUkk3N2IxM2l5?oc=5",
-     "source": "뉴스핌",
-     "pubDate": "Sun, 20 Dec 2026 21:00:00 GMT"
-    },
-    {
-     "title": "AI 투자 낙관론, 긴축 부담 키워…증시 ‘딜레마’ - 서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rUGRESGZQZUVITTJaQkEwTkZZUW5OeDhqb0xjbVlHVXpzckdfVlg3ZnRacldGcktwWUxjVHhrNVZwdTdQUVlPUVcyQ2IwMGpGNHlycmZ4S3h6QTV2VFNkVHZ4Um0?oc=5",
+     "title": "코스피 5200선 회복…美 증시 강세에 1%대 상승 출발 - 서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40aGNRaEtzU2J5WjV2TFdkWWEyNVlYQlZzbllLY20tVGlJZVQxY3diOTc3dmlGdTBmTF9JSlNoTjc0cWc1cTJvSkswVVB2cG9DQWROMFpQSGpiRkpscUxuMkxRNHo?oc=5",
      "source": "서울경제TV",
-     "pubDate": "Mon, 21 Dec 2026 00:21:12 GMT"
+     "pubDate": "Mon, 21 Dec 2026 00:49:16 GMT"
     },
     {
-     "title": "[1221개장체크] 美 증시, AI 관련주 및 대형 기술주 저가 매수세 유입 By 인포스탁데일리 - Investing.com 한국어",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55eFNuSy1tWmg2SjJZMHcxU2ZCcUo0eVlfMTgwZU5PZ01Ibkp0Q1dPbWlKU21ybmJLVkpacWYzQ21wemRZUUlBS3RTYjV2emI1dTQ5NGdmaWlTNEF4WlJ1YkdIamhLT1ZDX3NoSll2ZHI?oc=5",
-     "source": "Investing.com 한국어",
-     "pubDate": "Sun, 20 Dec 2026 23:46:00 GMT"
+     "title": "코스피, 미국 증시 훈풍에 5200선 회복 - 뉴스토마토",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM09QcVRRWjRRU1JKREMtZ0UzQVItV2NldElwbWRaMld6V2hDSTYzOUxFWkFONmdRdGR5SXp4aGRZSjV2RWJRM3FMQjczdGI3OUJJb3JfR09ZZzR5enF1MA?oc=5",
+     "source": "뉴스토마토",
+     "pubDate": "Mon, 21 Dec 2026 00:44:36 GMT"
     },
     {
-     "title": "`산타` 기다리는 코스피…외국인 귀환에 달린 연말 증시 - 매일신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hV21TZlhmeDFhbklabkk3a3BCRzdJa0I4RTNlaGk4R0tMcnZMNnhnNG04REdFZWlweGJCY09XMFNTN0o0NWp3VDlvbzFzQ2RSeWJVLWx4cE1DTUpzSFpTdDBB?oc=5",
-     "source": "매일신문",
-     "pubDate": "Mon, 21 Dec 2026 00:27:54 GMT"
+     "title": "日 증시, 美 강세장에 1%대 상승…닛케이 61,000선 탈환 - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KZ2Iwd29jd3daVWdCdlNrTmdKU0dNVjZUTzFCbUthNTZZbENLRE9iaWVUUlpzTTVMZ2VMLUxkN19vUy1PdENfc2lkaDllREpHc2p2UlNmb1h5cTlMZWo5YzZBQXpIXzZBeEFqZXJzVmdKUQ?oc=5",
+     "source": "KB Think",
+     "pubDate": "Mon, 21 Dec 2026 00:26:22 GMT"
+    },
+    {
+     "title": "[증시 포인트] 한산한 거래 속 상승 출발 전망 - 오피니언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKQ0VVeWJsNzBaZEFXc2ZYeGpwMmlVWUVZX1puZkRSQ1NMMDR1YXRvd2dfbjRUN1l5RGUxZ2JnWVZWcVhEQ25lVEtEV2pfSHVWMXpieVBHM1Rvcy1PZWlqbzIzNi00WEdIZnBVUWpKcFpzZw?oc=5",
+     "source": "오피니언뉴스",
+     "pubDate": "Sun, 20 Dec 2026 23:39:55 GMT"
     },
     {
      "title": "월가 전략가의 경고…\"AI 투자 둔화에 내년 美증시 30% 폭락\" - 연합인포맥스",
@@ -396,16 +345,16 @@
      "pubDate": "Mon, 21 Dec 2026 00:18:05 GMT"
     },
     {
-     "title": "[주간환율전망] 환율 1330원대로…연말 달러 매도 몰린다 - 자본시장뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JQ211X0ZTQll0cXVhZUpGR3VDSEo2aDZDRk9SVW85SXdYNEFabzJFZmlCSG92WFlwbHJuVG0tTThkazhkdFFkazQ0NjAyMmVxYVlMc3VVa1hlQTBveDFPZlZGUUtVbm53?oc=5",
-     "source": "자본시장뉴스",
-     "pubDate": "Sun, 20 Dec 2026 22:25:00 GMT"
-    },
-    {
      "title": "환율, 1340원대 초반서 등락…유럽·日 금리 인상에도 강달러 지속 - 뉴스투데이",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGRTdvaHhnRWNpQVRtQ2xRMXQ3YnZNcHFaNlNmSEMwRHVSaGtDSzR0UVk5UVMtOFN0U1d0NzFCWGxRVmRiTm9EMlZMZ0xHZkoyMFhhcDUtVmtLeG5OdFE?oc=5",
      "source": "뉴스투데이",
      "pubDate": "Mon, 21 Dec 2026 00:33:00 GMT"
+    },
+    {
+     "title": "[주간환율전망] 환율 1330원대로…연말 달러 매도 몰린다 - 자본시장뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JQ211X0ZTQll0cXVhZUpGR3VDSEo2aDZDRk9SVW85SXdYNEFabzJFZmlCSG92WFlwbHJuVG0tTThkazhkdFFkazQ0NjAyMmVxYVlMc3VVa1hlQTBveDFPZlZGUUtVbm53?oc=5",
+     "source": "자본시장뉴스",
+     "pubDate": "Sun, 20 Dec 2026 22:25:00 GMT"
     },
     {
      "title": "'매파' 연준에 달러 6주째 강세…환율 1350원대 타진하나[외환브리핑] - 이데일리",
@@ -414,16 +363,496 @@
      "pubDate": "Sun, 20 Dec 2026 23:19:16 GMT"
     },
     {
-     "title": "환율 1,500원 뚫고 기름값 고공행진…고비용에 출렁인 여행산업 - 여행신문",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kY3h3WjRrd2NpQ1pCaTl5TERnTlNTV0hKbk8yM2ExZ0FSMFgwSnBMRlBFWGkzU0JTWVdZOEJXNGxpLVRqcF9XejFpenRQc1c5ajZ5S0F0b18zcUk4TG1odE9aQUlrMl9INk4zWVRUdXVCdw?oc=5",
-     "source": "여행신문",
-     "pubDate": "Sun, 20 Dec 2026 15:15:00 GMT"
-    },
-    {
      "title": "환율, 1340원대 상승…美 증시 반등에도 달러 강세 - 아주경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCSzVjRWZ5Wm05QmxsZ3QxS0tQN1Z1UmVSNzhVNTE0TURhZHpXeFA1enFTLWdwOGxfZ3IyZUdHZXJjZlQwSUVwRGQwY1VTenBSWE84NEZERWUwZ9IBWEFVX3lxTE8yMVdZN3hiWWYzY2NnTG1zcjRpUWh3d1BsblBHMjFJQTdtTU1EWVE0NTUtVkFGTUFZMG00YTROcWJzeVpLRmhVNjZyS1NXemxGM1NjNnVuUGU?oc=5",
      "source": "아주경제",
      "pubDate": "Mon, 21 Dec 2026 00:18:20 GMT"
+    },
+    {
+     "title": "환율 1,500원 뚫고 기름값 고공행진…고비용에 출렁인 여행산업 - 여행신문",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kY3h3WjRrd2NpQ1pCaTl5TERnTlNTV0hKbk8yM2ExZ0FSMFgwSnBMRlBFWGkzU0JTWVdZOEJXNGxpLVRqcF9XejFpenRQc1c5ajZ5S0F0b18zcUk4TG1odE9aQUlrMl9INk4zWVRUdXVCdw?oc=5",
+     "source": "여행신문",
+     "pubDate": "Sun, 20 Dec 2026 15:15:00 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-21T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "中, 영화 '듄3' 시사회 돌연 취소…또 문화 검열 논란",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090113.html",
+     "pubDate": "Sun, 20 Dec 2026 19:31:00 +0900"
+    },
+    {
+     "title": "200만 돌파한 '어벤져스: 둠스데이'",
+     "url": "https://www.yna.co.kr/view/PYH20261220055300013?input=1196m",
+     "pubDate": "Sun, 20 Dec 2026 14:12:00 +0900"
+    },
+    {
+     "title": "“달라이 라마에 의상 영감” 한마디에 영화 ‘듄3’ 중국서 날벼락",
+     "url": "https://www.seoul.co.kr/news/international/2026/12/20/20261220500075?wlog_tag3=naver",
+     "pubDate": "Sun, 20 Dec 2026 16:26:00 +0900"
+    },
+    {
+     "title": "태광그룹 씨네큐브, 자체 브랜드로 영화 배급 나선다",
+     "url": "https://www.news1.kr/industry/general-industry/6393107",
+     "pubDate": "Mon, 21 Dec 2026 08:43:00 +0900"
+    },
+    {
+     "title": "개봉 4일차에 200만 관객 돌파한 영화 어벤져스 : 둠스데이",
+     "url": "https://www.newsis.com/view/NISI20261220_0021574456",
+     "pubDate": "Sun, 20 Dec 2026 15:37:00 +0900"
+    },
+    {
+     "title": "적수없는 '어벤져스: 둠스데이' 200만 돌파",
+     "url": "https://www.yna.co.kr/view/PYH20261220055200013?input=1196m",
+     "pubDate": "Sun, 20 Dec 2026 14:11:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파",
+     "url": "https://www.yna.co.kr/view/PYH20261220055700013?input=1196m",
+     "pubDate": "Sun, 20 Dec 2026 14:12:00 +0900"
+    },
+    {
+     "title": "적수없는 '어벤져스: 둠스데이' 200만 돌파",
+     "url": "https://www.yna.co.kr/view/PYH20261220055500013?input=1196m",
+     "pubDate": "Sun, 20 Dec 2026 14:12:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 200만 돌파…흥행질주",
+     "url": "https://www.yna.co.kr/view/PYH20261220055100013?input=1196m",
+     "pubDate": "Sun, 20 Dec 2026 14:11:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 200만 돌파…흥행질주",
+     "url": "https://www.yna.co.kr/view/PYH20261220054600013?input=1196m",
+     "pubDate": "Sun, 20 Dec 2026 14:11:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "차트 1위 곡에 전투 장면까지…문화계 덮친 AI 파도",
+     "url": "https://www.yna.co.kr/view/AKR20261215043500005?input=1195m",
+     "pubDate": "Sun, 20 Dec 2026 08:16:00 +0900"
+    },
+    {
+     "title": "송혜교, OTT 드라마에 유튜브 예능까지 '광폭 행보'",
+     "url": "https://news.jtbc.co.kr/article/NB12333924?influxDiv=NAVER",
+     "pubDate": "Sun, 20 Dec 2026 17:54:00 +0900"
+    },
+    {
+     "title": "“수위 높다더니, 당황”…청불드라마서 송혜교 ‘파격 베드신’ 화제",
+     "url": "https://www.mk.co.kr/article/12238869",
+     "pubDate": "Mon, 21 Dec 2026 07:34:00 +0900"
+    },
+    {
+     "title": "김우빈 드라마 '기프트' 시청률 1위 기록…자체 최고 시청률",
+     "url": "https://www.maxmovie.com/news/articleView.html?idxno=503554",
+     "pubDate": "Mon, 21 Dec 2026 09:04:00 +0900"
+    },
+    {
+     "title": "박진영, 드라마 종영 후 브랜드평판 1위",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305633",
+     "pubDate": "Mon, 21 Dec 2026 08:16:00 +0900"
+    },
+    {
+     "title": "판타지 넘어 휴먼 드라마로…김우빈, '기프트' 6회서 진정성 있는 열연",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/528742",
+     "pubDate": "Mon, 21 Dec 2026 07:48:00 +0900"
+    },
+    {
+     "title": "BL 드라마가 뭐길래…김윤식 첫 팬미팅, 팬들끼리 난투극→소속사 사과...",
+     "url": "https://www.mydaily.co.kr/page/view/2026122017094704354",
+     "pubDate": "Sun, 20 Dec 2026 17:10:00 +0900"
+    },
+    {
+     "title": "팬미팅서 괴성 지르고 난투극 발발‥김윤식 누구? BL 드라마로 빵 뜬 배...",
+     "url": "https://www.newsen.com/news_view.php?uid=202612201046536710",
+     "pubDate": "Sun, 20 Dec 2026 11:08:00 +0900"
+    },
+    {
+     "title": "이경원X박상하, 새 BL 드라마 ‘박한후의 매니저’ 메인 포스터·티저 공...",
+     "url": "https://sports.khan.co.kr/article/202612201556003?pt=nv",
+     "pubDate": "Sun, 20 Dec 2026 15:57:00 +0900"
+    },
+    {
+     "title": "김윤식, BL 드라마 초고속 인기 얻었는데 팬덤은 몸싸움…소속사 \"당시...",
+     "url": "https://www.xportsnews.com/article/2230572",
+     "pubDate": "Sun, 20 Dec 2026 16:42:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "배우 지일주 오늘(20일) 결혼…신부는 동갑내기 비연예인",
+     "url": "https://www.nocutnews.co.kr/news/6624438?utm_source=naver&utm_medium=article&utm_campaign=20261220102624",
+     "pubDate": "Sun, 20 Dec 2026 10:27:00 +0900"
+    },
+    {
+     "title": "이지혜 딸이 왜 리센느와 합동 무대?...연예인 세습 논란 재점화",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-21/202612210100119510009132",
+     "pubDate": "Mon, 21 Dec 2026 09:04:00 +0900"
+    },
+    {
+     "title": "아이돌 뽑듯 오디션, 100억 통장 자랑… ‘셀럽’ 된 입시 강사들, 연예...",
+     "url": "https://www.chosun.com/national/national_general/2026/12/21/2X5R5LTCEFEILCPFSAKNHBKTQI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "pubDate": "Mon, 21 Dec 2026 00:46:00 +0900"
+    },
+    {
+     "title": "이지혜 딸 ‘연예대상’ 무대…특혜 갑론을박[스경X이슈]",
+     "url": "https://sports.khan.co.kr/article/202612201705003?pt=nv",
+     "pubDate": "Sun, 20 Dec 2026 17:06:00 +0900"
+    },
+    {
+     "title": "지일주, 오늘(20일) 미모의 비연예인 신부와 웨딩마치",
+     "url": "https://news.jtbc.co.kr/article/NB12333873?influxDiv=NAVER",
+     "pubDate": "Sun, 20 Dec 2026 10:16:00 +0900"
+    },
+    {
+     "title": "이지혜 딸 또 '특혜 논란'...리센느와 연예대상 무대 선다",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122015582956464",
+     "pubDate": "Sun, 20 Dec 2026 16:29:00 +0900"
+    },
+    {
+     "title": "뒷돈에 성접대까지, 그 시절 어둠 차곡차곡 숨김 없이… 70년대 연예계 ...",
+     "url": "https://www.khan.co.kr/article/202612210600101",
+     "pubDate": "Mon, 21 Dec 2026 06:00:00 +0900"
+    },
+    {
+     "title": "[잇슈 컬처] 연예인 팬미팅서 팬들끼리 몸싸움…소속사 사과",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743698&ref=A",
+     "pubDate": "Mon, 21 Dec 2026 06:48:00 +0900"
+    },
+    {
+     "title": "9세 연하 남편과 '혼전 임신'… 유산 아픔까지 전부 고백한 연예인",
+     "url": "https://www.wikitree.co.kr/articles/1184908",
+     "pubDate": "Mon, 21 Dec 2026 08:32:00 +0900"
+    },
+    {
+     "title": "‘IQ 156 멘사’ 지일주, 오늘 비연예인 동갑내기와 결혼",
+     "url": "https://www.mk.co.kr/article/12238496",
+     "pubDate": "Sun, 20 Dec 2026 09:51:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+     "url": "https://www.yna.co.kr/view/AKR20261219052600002?input=1195m",
+     "pubDate": "Sun, 20 Dec 2026 05:43:00 +0900"
+    },
+    {
+     "title": "[속보] 당정 “정년연장 대응 상생고용추진단 구성…경제부총리 단장”",
+     "url": "https://www.mk.co.kr/article/12238821",
+     "pubDate": "Sun, 20 Dec 2026 19:26:00 +0900"
+    },
+    {
+     "title": "기업들 \"핵심기술 해외유출 심각…경제안보 차원 법체계 신설 필요\"",
+     "url": "https://www.nocutnews.co.kr/news/6624512?utm_source=naver&utm_medium=article&utm_campaign=20261220161127",
+     "pubDate": "Sun, 20 Dec 2026 16:12:00 +0900"
+    },
+    {
+     "title": "이 대통령 지지율, 29.3%로 떨어져...\"민생 경제 불안\" [리얼미터]",
+     "url": "https://economist.co.kr/article/view/ecn202612210003",
+     "pubDate": "Mon, 21 Dec 2026 09:30:00 +0900"
+    },
+    {
+     "title": "부모 세대 정년 늘리면 자녀 일자리는?…당정청, 경제부총리 앞세워 대...",
+     "url": "https://www.imaeil.com/page/view/2026122019074697443",
+     "pubDate": "Sun, 20 Dec 2026 19:08:00 +0900"
+    },
+    {
+     "title": "당정, 정년 연장에 '상생고용추진단' 가동…경제부총리가 단장",
+     "url": "https://www.mt.co.kr/politics/2026/12/21/2026122019224029116",
+     "pubDate": "Sun, 20 Dec 2026 19:32:00 +0900"
+    },
+    {
+     "title": "이형일 부총리, 현안간담회…초광역특구 추진 논의",
+     "url": "https://view.asiae.co.kr/article/2026122020272592885",
+     "pubDate": "Sun, 20 Dec 2026 20:27:00 +0900"
+    },
+    {
+     "title": "한성숙 \"내년 경제정책 기준은 '국민 살림'\"",
+     "url": "http://www.inews24.com/view/9990111",
+     "pubDate": "Sun, 20 Dec 2026 18:20:00 +0900"
+    },
+    {
+     "title": "청년 민심 살피는 당정청 \"상생고용추진단 통해 지원책\"… 경제부총리 ...",
+     "url": "https://www.hankookilbo.com/news/article/A2026122018560005662?did=NA",
+     "pubDate": "Sun, 20 Dec 2026 20:09:00 +0900"
+    },
+    {
+     "title": "당정, 정년연장에 청년 고용 대책 마련…경제부총리 직속 추진단 신설",
+     "url": "https://biz.heraldcorp.com/article/10975243?ref=naver",
+     "pubDate": "Sun, 20 Dec 2026 19:51:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "이진우",
+   "items": [
+    {
+     "title": "리트냥이 이진우 학력 총정리, 고려대에서 서울대 치대까지",
+     "url": "https://blog.naver.com/capital_inflow/224482984267",
+     "blogger": "capital_inflow님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/capital_inflow",
+     "postdate": "20261119",
+     "summary": "된 이진우 씨의 이야기입니다. 그런데 최근 그의 학력과 과거 수험 이력을 둘러싸고 새로운 의문이 제기되고 있습니다. 과연 이진우 씨는 어떤 학력과 시험 이력을 가지고 있을까요? 1. 리트냥이 이진우..."
+    },
+    {
+     "title": "이진우 리트냥이 프로필 나이 뜻 대학 유서 (그것이 알고 싶다 1516회....",
+     "url": "https://blog.naver.com/diacpqpqp/224523276056",
+     "blogger": "K 에디트",
+     "bloggerUrl": "https://blog.naver.com/diacpqpqp",
+     "postdate": "20261219",
+     "summary": "그알 1516회 리트냥이 이진우 사건 요즘 누구나 한 번쯤 공정하다고... 서른셋 이진우 씨의 이야기가 있답니다. '천재'로 불리며 수많은... 이진우 씨가 '리트냥이'고 불리게 된 이유도 바로 세무사 시험..."
+    },
+    {
+     "title": "리트 만점자 이진우 행방묘연? AI 부정행위 의혹부터 최신 근황까지",
+     "url": "https://blog.naver.com/ghost166/224481775366",
+     "blogger": "자유가 가득한 은퇴이야기",
+     "bloggerUrl": "https://blog.naver.com/ghost166",
+     "postdate": "20261118",
+     "summary": "리트 만점자 이진우 행방묘연? AI 부정행위 의혹부터 최신 근황까지... 바로 리트 만점자 이진우 씨입니다. 그런데 최근 그를 둘러싼... 하지만 11월 17일 밤, 이진우 씨는 MBC 취재진 앞에 직접 모습을..."
+    },
+    {
+     "title": "리트 만점자 이진우 사망, 부모님 가족도 학력 의문? 전과 4범까지 ....",
+     "url": "https://blog.naver.com/ilovekangstar/224485704124",
+     "blogger": "뉴스스타⭐️",
+     "bloggerUrl": "https://blog.naver.com/ilovekangstar",
+     "postdate": "20261121",
+     "summary": "리트 만점자 이진우 사망, 부모님 가족도 학력 의문? 전과 4범까지 드러난 충격 징역 실형 이진우 사망 후 드러난 과거, 부모님 가족의 학력 의혹부터 징역 6개월 실형까지 리트 만점자로 알려진 이진우 씨가..."
+    },
+    {
+     "title": "이진우 학력 어디까지? 고려대 입학부터 서울대 치대 진학까지 정리",
+     "url": "https://blog.naver.com/yusuru3/224480409847",
+     "blogger": "글로소득을 꿈꾸는 자",
+     "bloggerUrl": "https://blog.naver.com/yusuru3",
+     "postdate": "20261117",
+     "summary": "만점자 이진우를 둘러싼 관심이 뜨겁습니다. AI 부정행위 의혹과 개명 논란 등으로 연일 이름이 언급되고 있는데요. 그런데 이진우를... 오늘은 이진우의 학력과 수능 성적 변화, 고려대 입학부터 서울대 치대..."
+    },
+    {
+     "title": "리트 만점자 이진우, 심정지 발견....부정행위 의혹부터 전과까지 총....",
+     "url": "https://blog.naver.com/rabongtory0628/224483501152",
+     "blogger": "오늘의 이슈노트",
+     "bloggerUrl": "https://blog.naver.com/rabongtory0628",
+     "postdate": "20261119",
+     "summary": "모았던 이진우 씨(32)가 오늘(19일) 오후 1시 12분경 서울 광진구 소재... 42분 이진우 신변 안전 우려 신고 경찰 접수 오전 대치동 IDA 입시연구소에서 수능 국어 실시간 공개 검증 예정 오전 이진우 현장"
+    },
+    {
+     "title": "리트 만점 이진우 공갈 실형·구치소 수감 전말, 공연음란죄부터 공....",
+     "url": "https://blog.naver.com/zeroeee/224483266853",
+     "blogger": "스타나우",
+     "bloggerUrl": "https://blog.naver.com/zeroeee",
+     "postdate": "20261119",
+     "summary": "리트 만점 이진우 공갈 실형·구치소 수감 전말, 공연음란죄부터... 떠올랐던 이진우 씨(일명 리트냥이)가 연일 역대급 논란의 중심에... 오늘은 언론 보도와 판결문, 증언을 바탕으로 리트 만점자 이진우 씨를..."
+    },
+    {
+     "title": "리트 만점자 이진우 프로필 나이 학력 서울대 치대 고려대 수능 성....",
+     "url": "https://blog.naver.com/everyday_choice/224479318963",
+     "blogger": "오늘 스타 뭐해?",
+     "bloggerUrl": "https://blog.naver.com/everyday_choice",
+     "postdate": "20261116",
+     "summary": "리트 만점자 이진우 프로필부터 1994년생 나이, 고려대... 리트 만점자 이진우가 2027학년도 법학적성시험(LEET)에서 언어이해와... 이진우의 나이와 학력, 수능 성적 변화, 공부법, 저서 《브레인 악셀》, "
+    },
+    {
+     "title": "리트냥이 이진우 사주, 생년월일·사주풀이 논란과 사망 이후 확인....",
+     "url": "https://blog.naver.com/cookingdanpot/224485141419",
+     "blogger": "지금한눈",
+     "bloggerUrl": "https://blog.naver.com/cookingdanpot",
+     "postdate": "20261120",
+     "summary": "법학적성시험(LEET) 만점자로 알려진 이진우 씨의 사망 소식이 전해진 가운데, 온라인에서는 '리트냥이 이진우 사주'라는 검색어도 관심을 받고 있어요. 일부 커뮤니티와 운세 콘텐츠에서는 이진우 씨의 사주를..."
+    },
+    {
+     "title": "리트 만점자, 이진우는 누구인가 (프로필)",
+     "url": "https://blog.naver.com/rozz0697/224478712272",
+     "blogger": "뉴투데이",
+     "bloggerUrl": "https://blog.naver.com/rozz0697",
+     "postdate": "20261116",
+     "summary": "법학적성시험(리트) 역사상 최초로 전 영역 만점을 기록한 이진우... 이진우, 갑자기 논란의 중심에 선 이유 최근 온라인에서 주목받는 인물이 있습니다. 바로 법학적성시험(LEET·리트) 최초 만점자인 이진우..."
+    }
+   ]
+  },
+  {
+   "query": "총학생회",
+   "items": [
+    {
+     "title": "역대 고려대 총학생회장 명단, 1960년 초대부터 현재까지 주요 인물....",
+     "url": "https://blog.naver.com/edubriefing/224521978251",
+     "blogger": "에듀브리핑",
+     "bloggerUrl": "https://blog.naver.com/edubriefing",
+     "postdate": "20261218",
+     "summary": "고려대학교 총학생회는 대한민국 대학 학생자치와 민주화운동의 역사에서 중요한 역할을 해왔습니다. 1960년 출범 이후 수많은 학생회장을 배출했으며, 이들 가운데 상당수가 정계와 학계, 경제계..."
+    },
+    {
+     "title": "인서울 대학 총학생회 비리 논란 총정리 (2026 최신)",
+     "url": "https://blog.naver.com/doublepapa/224422963277",
+     "blogger": "쌍둥이 남매 육아 분투기",
+     "bloggerUrl": "https://blog.naver.com/doublepapa",
+     "postdate": "20260926",
+     "summary": "하나는 후보 부재로 인한 선거 무산과 공석 사태이고, 다른 하나는 오랫동안 유지돼오던 총여학생회... 학생사회에 미친 영향 단과대 단위든 총학생회 단위든 학생 대표 조직이 없으면 신입생 오리엔테이션..."
+    },
+    {
+     "title": "고려대 총학생회 선거 논란, 해마다 반복되는 이유 따로 있었다",
+     "url": "https://blog.naver.com/logoveding/224521994257",
+     "blogger": "정책 한스푼 | 정부지원금·복지·생활혜택",
+     "bloggerUrl": "https://blog.naver.com/logoveding",
+     "postdate": "20261218",
+     "summary": "학생들은 총학생회가 실제로 체감되는 변화를 만들어내는지 의문을 갖고, 후보들은 그런 낮은 관심 속에서 선거운동을 이어가야 합니다. 이 악순환이 반복되다 보니 선거 때마다 비슷한 논쟁이 다시 고개를 드는..."
+    },
+    {
+     "title": "전국대학 총학생회 총궐기 23일 신촌 집회와 국회 행진 일정 정리",
+     "url": "https://blog.naver.com/viewitso/224524422364",
+     "blogger": "드라마 한 스푼, 트렌드 한 꼬집",
+     "bloggerUrl": "https://blog.naver.com/viewitso",
+     "postdate": "20261221",
+     "summary": "회의는 저녁 7시쯤 시작해 약 3시간 이어졌고, 끝난 뒤에는 고려대 학생회관 앞에서 결과를 설명하는... #전국대학총학생회 #총궐기 #대학생집회 #신촌집회 #국회행진 #총학생회공동행동 #대학가소식 #12월23일..."
+    },
+    {
+     "title": "총학생회 총궐기 12월 23일 신촌에 모이는 이유, 조희대 탄핵 반대와 ....",
+     "url": "https://blog.naver.com/arirangarira/224524655435",
+     "blogger": "리뷰랩",
+     "bloggerUrl": "https://blog.naver.com/arirangarira",
+     "postdate": "20261221",
+     "summary": "총학생회 총궐기 뜻은 무엇인가요? 여러 대학의 학생회와 학생들이 공통된 사안에 대해 의견을 밝히기 위해 집단행동에 나서는 것을 의미합니다. Q2. 12월 23일 대학생 집회는 몇 시에 시작하나요? 오후 5시..."
+    },
+    {
+     "title": "전국대학 총학생회 총궐기, 대학생 94.78% 탄핵 반대는 사실일까?",
+     "url": "https://blog.naver.com/yigomi/224524583677",
+     "blogger": "\"고미의 일상\"",
+     "bloggerUrl": "https://blog.naver.com/yigomi",
+     "postdate": "20261221",
+     "summary": "하지만 대학 총학생회의 입장과 해당 대학에 다니는 모든 학생의 생각이 반드시 일치하는 것은 아닙니다. 학생회가 공식적인 의사결정 절차를 거쳤는지, 전체 학생이 얼마나 참여했는지, 반대 의견은..."
+    },
+    {
+     "title": "전국 30여 개 대학 총학생회가 움직인다｜23일 5천 명 총궐기 예고, ....",
+     "url": "https://blog.naver.com/jasper321/224524659355",
+     "blogger": "디르사 노트｜TIRZAH NOTE",
+     "bloggerUrl": "https://blog.naver.com/jasper321",
+     "postdate": "20261221",
+     "summary": "⑥ 총궐기 이후에도 이어지는 대학생 공동행동 전국 대학 총학생회 공동행동은 23일 집회에 그치지 않고 추가적인 대응 방안도 마련하고 있습니다. 현재 추진하거나 검토하고 있는 활동은 대학 총학생회가..."
+    },
+    {
+     "title": "'전국 대학 총학생회 조희대 탄핵반대',,, 23일 어디서 모이나?",
+     "url": "https://blog.naver.com/life_pic4949/224524426749",
+     "blogger": "뽀까 경제로그",
+     "bloggerUrl": "https://blog.naver.com/life_pic4949",
+     "postdate": "20261221",
+     "summary": "국회까지 걷는다는 대학생들, 23일에는 어디서 처음 모일까요? 출발은 서울 신촌입니다. ⠀ 전국 대학 총학생회 공동행동은 12월 23일 오후 5시 신촌에서 조희대 대법원장 탄핵소추에 반대하는 대회를 시작할..."
+    },
+    {
+     "title": "[이슈] 전국 대학 총학생회 총궐기, 12월 23일 신촌 집결…조희대 대....",
+     "url": "https://blog.naver.com/gorms1/224524594791",
+     "blogger": "일상적인행복",
+     "bloggerUrl": "https://blog.naver.com/gorms1",
+     "postdate": "20261221",
+     "summary": "https://naver.me/xD81nvO9 #총학생회총궐기 #대학생총궐기 #전국대학총학생회 #대학생집회 #조희대탄핵 #대법원장탄핵 #고려대학교 #서울대학교 #연세대학교 #대학가이슈 #12월23일집회 #국회행진 #"
+    },
+    {
+     "title": "조희대 대법원장 탄핵 논란, 전국 대학 총학생회 23일 국회 행진 예....",
+     "url": "https://blog.naver.com/metcajp/224524523391",
+     "blogger": "LIFE SCOPE",
+     "bloggerUrl": "https://blog.naver.com/metcajp",
+     "postdate": "20261221",
+     "summary": "#라이프스코프 #조희대 #대법원장 #탄핵소추 #대법원장탄핵 #대학생 #총학생회 #공동행동 #학생총회 #고려대학교 #서울대학교 #연세대학교 #중앙대학교 #국회 #신촌 #서강대교 #사법부독립 #삼권분립..."
+    }
+   ]
+  },
+  {
+   "query": "한국산업인력공단",
+   "items": [
+    {
+     "title": "한국산업인력공단 채용공고 분석 | 모집 인원 · 전형 · 필기 과목",
+     "url": "https://blog.naver.com/jigmgku/224521248211",
+     "blogger": "지금공기업 - 금융공기업 기출·필기자료 전문",
+     "bloggerUrl": "https://blog.naver.com/jigmgku",
+     "postdate": "20261218",
+     "summary": "한국사도 20문항이에요. NCS만 보고 시험장에 들어가면 80문항 가운데 40문항을 준비 없이 풀게... com/contact #한국산업인력공단 #산업인력공단 #산인공 #HRDK #한국산업인력공단채용 #산업인력공단채"
+    },
+    {
+     "title": "한국산업인력공단 합격 후기, 공기업 면접 컨설팅",
+     "url": "https://blog.naver.com/jobklass_/224521771041",
+     "blogger": "이동인 잡클라쓰 대표 퇴사 19번 공백기 3년",
+     "bloggerUrl": "https://blog.naver.com/jobklass_",
+     "postdate": "20261218",
+     "summary": "#취업컨설팅 #한국산업인력공단 #산업인력공단 #HRDK #공단면접 #공기업면접 #공기업필기합격 #NCS #큐넷 #K-Move #월드잡플러스 #국가기술자격 #무역취업 #국제무역사 #공기업준비 #면접준비 #취업컨설팅후기"
+    },
+    {
+     "title": "한국산업인력공단 개인정보 유출, NCS·직무능력은행 고객 8만839명 ....",
+     "url": "https://blog.naver.com/ksjung228/224524345311",
+     "blogger": "사건365",
+     "bloggerUrl": "https://blog.naver.com/ksjung228",
+     "postdate": "20261220",
+     "summary": "공단은 피해 고객들에게 개별 통지를 진행하고 추가 피해 여부를 조사하고 있습니다. 한국산업인력공단 개인정보 유출 사고 발생... 개인정보 침해와 관련한 상담은 한국인터넷진흥원 개인정보침해신고센터..."
+    },
+    {
+     "title": "한국산업인력공단 개인정보 유출, NCS·직무능력은행과 큐넷 대상 구....",
+     "url": "https://blog.naver.com/ironbreed/224524275868",
+     "blogger": "작심 삼백육십오일",
+     "bloggerUrl": "https://blog.naver.com/ironbreed",
+     "postdate": "20261220",
+     "summary": "한국산업인력공단이 12월 20일 공개한 개인정보 유출 안내에는... 의심된다면 한국인터넷진흥원 118로 상담한다. 이미 돈을 보냈거나 카드에서 결제가 확인됐다면 공단의 확인을 기다리는 것보다..."
+    },
+    {
+     "title": "한수원 개인정보 유출 1만6993명 이름 사번, 한국수력원자력 해킹 경....",
+     "url": "https://blog.naver.com/ykang8912/224524687788",
+     "blogger": "실시간 핫이슈",
+     "bloggerUrl": "https://blog.naver.com/ykang8912",
+     "postdate": "20261221",
+     "summary": "2) 산업인력공단 직무능력은행 8만839명 피해 3) 기관 사칭 문자는 클릭 말고 118에 문의 #한수원 #한국수력원자력 #한수원해킹 #개인정보유출 #개인정보유출조회 #한국산업인력공단 #직무능력은행..."
+    },
+    {
+     "title": "한국산업인력공단 개인정보 유출, 내 정보도 포함됐을까? 8만839명 ....",
+     "url": "https://blog.naver.com/co_toy/224524310921",
+     "blogger": "평범한 30대 남자의 하고 싶은거 하고 살기",
+     "bloggerUrl": "https://blog.naver.com/co_toy",
+     "postdate": "20261220",
+     "summary": "일요일 저녁인 12월 20일 밤 9시 13분, 한국산업인력공단이 운영하는 국가직무능력표준(NCS)과... 그래서 저는 공단이 누리집에 올린 안내문과 사과문, 연합뉴스 보도를 직접 열어 처음부터 끝까지 읽어 봤어요.."
+    },
+    {
+     "title": "한국산업인력공단 자격증 조회 방법 및 재발급 지원",
+     "url": "https://blog.naver.com/ikh42456/224512662972",
+     "blogger": "ikh42456님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/ikh42456",
+     "postdate": "20261216",
+     "summary": "한국산업인력공단 자격증 조회 방법 및 재발급 지원 처음엔... 검색창에 한국산업인력공단 자격증 조회 방법 및 재발급 지원이라고 쳐... 다시 한국산업인력공단 자격증 조회 방법 및 재발급 지원 내용을 꼼꼼히..."
+    },
+    {
+     "title": "한국산업인력공단 2027년 채용 완벽 가이드 — 일정·전형·필기·면....",
+     "url": "https://jackti.tistory.com/3743",
+     "blogger": "요즘 뭐하며 놀까요!",
+     "bloggerUrl": "https://jackti.tistory.com/",
+     "postdate": "20261221",
+     "summary": "2027년 한국산업인력공단(HRDK) 채용을 준비하는 취업 준비생... 기사·산업 기능사 숙련기능장 E-9 도입·관리 K-Move 기능사 훈련과정... 외국인력 고용허가제(EPS)는 공단의 간판 사업입니다. 특히 최"
+    },
+    {
+     "title": "한국산업인력공단 채용 2026 하반기 사업지원직 6명 모집 (접수 11/10 ....",
+     "url": "https://blog.naver.com/kimzabok/224454324940",
+     "blogger": "공채알리미",
+     "bloggerUrl": "https://blog.naver.com/kimzabok",
+     "postdate": "20261026",
+     "summary": "소식, 한국산업인력공단 2026년 하반기 사업지원직 채용 공고를... (단, 공단 인사규정 제48조에 따라 정년 만 60세 초과자는 지원 불가)... (전기산업기사, 전기기사, 전기공사산업기사, 전기공사기사 포함)."
+    },
+    {
+     "title": "2026 한국산업인력공단 정규직 채용 | 모집 일정, 연봉, 지원 자격, 합....",
+     "url": "https://blog.naver.com/one__only_/224462628698",
+     "blogger": "자연인의 정보화 시대",
+     "bloggerUrl": "https://blog.naver.com/one__only_",
+     "postdate": "20261102",
+     "summary": "전기산업기사·전기기사·전기공사산업기사 등 인정 ② 글로벌숙련기술진흥원... 및 공단 청년인턴 수료자 등은 관련 기준에 따라 가점을 받을 수 있습니다. 3. 급여 및 근무조건 이번 한국산업인력공단..."
     }
    ]
   }
