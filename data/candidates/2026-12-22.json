@@ -443,5 +443,485 @@
     }
    ]
   }
+ ],
+ "naverCollectedAt": "2026-12-22T16:41+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "[단독] 영화 실미도 제작사, 유족에 ‘사형수 출신’ 왜곡 묘사 사과",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1293136.html",
+     "pubDate": "Tue, 22 Dec 2026 15:00:00 +0900"
+    },
+    {
+     "title": "[포토] 수지 '영화 기획에 참여했어요!'",
+     "url": "https://www.segye.com/newsView/20261222514987?OutUrl=naver",
+     "pubDate": "Tue, 22 Dec 2026 16:12:00 +0900"
+    },
+    {
+     "title": "[포토]영화 '실조찬', 화이팅!",
+     "url": "https://isplus.com/article/view/isp202612220113",
+     "pubDate": "Tue, 22 Dec 2026 16:03:00 +0900"
+    },
+    {
+     "title": "'듄3' 디자이너 달라이라마 언급에…中매체 \"레드라인 밟은 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221062600009?input=1195m",
+     "pubDate": "Mon, 21 Dec 2026 11:09:00 +0900"
+    },
+    {
+     "title": "[포토] 영화 ‘실조찬’의 임선애 감독",
+     "url": "https://www.mk.co.kr/article/12240432",
+     "pubDate": "Tue, 22 Dec 2026 16:16:00 +0900"
+    },
+    {
+     "title": "[TD포토] 수지 '영화 기획자로 함께'",
+     "url": "http://www.tvdaily.co.kr/read.php3?aid=17979243571814346017",
+     "pubDate": "Tue, 22 Dec 2026 16:26:00 +0900"
+    },
+    {
+     "title": "중국서 시사회 줄취소…영화 '듄3' 개봉 앞두고 날벼락",
+     "url": "https://www.hankyung.com/article/202612213229H",
+     "pubDate": "Mon, 21 Dec 2026 16:05:00 +0900"
+    },
+    {
+     "title": "[포토] 영화 ‘실조찬’ 화이팅",
+     "url": "https://www.heraldmuse.com/article/10977558?ref=naver",
+     "pubDate": "Tue, 22 Dec 2026 16:24:00 +0900"
+    },
+    {
+     "title": "수지, 등장에 순간 영화 속 한 장면 [포토엔HD]",
+     "url": "https://www.newsen.com/news_view.php?uid=202612221635181510",
+     "pubDate": "Tue, 22 Dec 2026 16:36:00 +0900"
+    },
+    {
+     "title": "삼성전자, 반도체 협력사 임직원·가족 6만명 초청해 '동반 영화관람'",
+     "url": "https://www.newsis.com/view/NISX20261222_0003918854",
+     "pubDate": "Tue, 22 Dec 2026 09:55:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "안재현, 4년 만에 연기 복귀…드라마 '터치 미 낫' 출연",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6394989",
+     "pubDate": "Tue, 22 Dec 2026 11:31:00 +0900"
+    },
+    {
+     "title": "안재현, 구혜선과 이혼 후 로맨스 드라마 복귀…‘터치 미 낫’ 출연",
+     "url": "https://www.mk.co.kr/article/12240436",
+     "pubDate": "Tue, 22 Dec 2026 16:21:00 +0900"
+    },
+    {
+     "title": "'너의 그라운드' 공명, '기프트'와 경쟁에 “야구드라마 1위하고파”",
+     "url": "https://news.jtbc.co.kr/article/NB12334275?influxDiv=NAVER",
+     "pubDate": "Tue, 22 Dec 2026 15:31:00 +0900"
+    },
+    {
+     "title": "안재현, 연기력 논란 씻을까..4년 만 드라마 '터치 미 낫' 출연 [공식]",
+     "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/22/2026122210414116015",
+     "pubDate": "Tue, 22 Dec 2026 10:51:00 +0900"
+    },
+    {
+     "title": "[포토] 야구 드라마 열풍!⋯'기프트' 이어 2번 타자 '너의 그라운드'",
+     "url": "http://www.joynews24.com/view/9990913",
+     "pubDate": "Tue, 22 Dec 2026 14:50:00 +0900"
+    },
+    {
+     "title": "드라마 기프트, 차승우 본심 등장",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612220202",
+     "pubDate": "Tue, 22 Dec 2026 11:42:00 +0900"
+    },
+    {
+     "title": "한효주♥공명, 야구 드라마 흥행 경쟁 뛰어든다⋯\"1등 아니면 안 해\" [종...",
+     "url": "https://www.etoday.co.kr/news/view/2664022",
+     "pubDate": "Tue, 22 Dec 2026 15:42:00 +0900"
+    },
+    {
+     "title": "안재현, 4년 만에 본업인 연기로 복귀…판타지 로코 ‘터치 미 낫’ 출...",
+     "url": "https://www.mk.co.kr/article/12240435",
+     "pubDate": "Tue, 22 Dec 2026 16:20:00 +0900"
+    },
+    {
+     "title": "\"또 야구 드라마? '너의 그라운드'는 달라\"…공명의 자신감",
+     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/528958",
+     "pubDate": "Tue, 22 Dec 2026 14:38:00 +0900"
+    },
+    {
+     "title": "윤계상·최대훈, SBS 새 드라마 '피라밋' 출연…내년 방송",
+     "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569131",
+     "pubDate": "Tue, 22 Dec 2026 14:24:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "'아이돌 지망' 이지혜 딸, 특혜 논란...연예대상 무대 결국 '취소'",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220024&t=NN",
+     "pubDate": "Tue, 22 Dec 2026 08:45:00 +0900"
+    },
+    {
+     "title": "'연예인 자녀 특혜' 논란 이지혜 딸, 연예대상 무대 결국 취소",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2093053",
+     "pubDate": "Tue, 22 Dec 2026 09:29:00 +0900"
+    },
+    {
+     "title": "[단독] A2O 라이트, '2026 MBC 방송연예대상' 출격…축하 무대 꾸민다",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6394495",
+     "pubDate": "Tue, 22 Dec 2026 08:33:00 +0900"
+    },
+    {
+     "title": "[이슈] 부모의 유명세도 대물림…'연예계 세습'에 싸늘해진 시선",
+     "url": "https://news.jtbc.co.kr/article/NB12334208?influxDiv=NAVER",
+     "pubDate": "Tue, 22 Dec 2026 10:21:00 +0900"
+    },
+    {
+     "title": "허경환, 결혼·혼전임신 깜짝 발표…예비 신부는 비연예인",
+     "url": "https://www.fnnews.com/news/202612211514565595",
+     "pubDate": "Mon, 21 Dec 2026 15:24:00 +0900"
+    },
+    {
+     "title": "허경환 '결혼+2세' 깜짝 발표…\"예비신부는 비연예인\"",
+     "url": "https://www.nocutnews.co.kr/news/6624915?utm_source=naver&utm_medium=article&utm_campaign=20261221143639",
+     "pubDate": "Mon, 21 Dec 2026 14:37:00 +0900"
+    },
+    {
+     "title": "소유 “10년 전 하이닉스 1억 투자? 연예인 안 한다”…‘대박설’ 직접...",
+     "url": "https://www.seoul.co.kr/news/economy/2026/12/22/20261222500046?wlog_tag3=naver",
+     "pubDate": "Tue, 22 Dec 2026 10:02:00 +0900"
+    },
+    {
+     "title": "이지혜, 자녀 특혜 논란에 딸 연예대상 무대 취소…“마음 무거워”",
+     "url": "https://www.mk.co.kr/article/12239953",
+     "pubDate": "Tue, 22 Dec 2026 08:36:00 +0900"
+    },
+    {
+     "title": "이지혜, 딸과 'SBS 연예대상' 특별무대 취소…\"특혜 논란 인지\"",
+     "url": "https://news.tf.co.kr/read/entertain/2404032.htm",
+     "pubDate": "Tue, 22 Dec 2026 09:38:00 +0900"
+    },
+    {
+     "title": "회삿돈으로 뉴욕 600억 주택, 하와이 250억 저택…재벌·연예인 역외탈...",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60937",
+     "pubDate": "Mon, 21 Dec 2026 14:08:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "정부, 내년 3.9% 성장 전망…민생 회복에 50조원 투입",
+     "url": "https://www.yna.co.kr/view/AKR20261222039100002?input=1195m",
+     "pubDate": "Tue, 22 Dec 2026 10:28:00 +0900"
+    },
+    {
+     "title": "\"스포츠로 지역경제 활력\"…문체부, 23개 대회에 80억 지원",
+     "url": "https://www.hankyung.com/article/202612224886i",
+     "pubDate": "Tue, 22 Dec 2026 11:12:00 +0900"
+    },
+    {
+     "title": "공공임대 소득·자산기준 완화…85% 임대료로 공급 [2027경제정책]",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916547",
+     "pubDate": "Tue, 22 Dec 2026 10:37:00 +0900"
+    },
+    {
+     "title": "[2027 경제정책] 신용 하위 50%에 최대 200만원 급전 대출",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/22/TEAMMMWWN5EKTJ6GBHKMVKSA6U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "pubDate": "Tue, 22 Dec 2026 10:31:00 +0900"
+    },
+    {
+     "title": "반도체 온기를 민생 경제로",
+     "url": "https://www.news1.kr/photos/8276051",
+     "pubDate": "Tue, 22 Dec 2026 14:06:00 +0900"
+    },
+    {
+     "title": "[내년 경제정책방향 일문일답] “3·4·5 비전 달성 가시화…3대 민생 핵...",
+     "url": "https://www.seoul.co.kr/news/economy/2026/12/22/20261222500150?wlog_tag3=naver",
+     "pubDate": "Tue, 22 Dec 2026 14:45:00 +0900"
+    },
+    {
+     "title": "中 허리펑 \"日과 경제협력, 양호한 정치적 토대 필요\"",
+     "url": "https://www.nocutnews.co.kr/news/6625485?utm_source=naver&utm_medium=article&utm_campaign=20261222130550",
+     "pubDate": "Tue, 22 Dec 2026 13:06:00 +0900"
+    },
+    {
+     "title": "[단독] 수소경제위원회 내년 초 열린다...\"수소승용차에서 상용차로 정...",
+     "url": "https://view.asiae.co.kr/article/2026122122042878044",
+     "pubDate": "Tue, 22 Dec 2026 06:30:00 +0900"
+    },
+    {
+     "title": "충남도, 경제자유구역 3개 지구 토지거래허가구역 지정",
+     "url": "https://www.kmib.co.kr/article/20261222500855",
+     "pubDate": "Tue, 22 Dec 2026 14:45:00 +0900"
+    },
+    {
+     "title": "[2027 경제정책] 저신용·저소득층에 100만원 대출…연 4.5%로 10년 상환",
+     "url": "https://www.yna.co.kr/view/AKR20261221169800002?input=1195m",
+     "pubDate": "Tue, 22 Dec 2026 10:32:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "강원 fc",
+   "items": [
+    {
+     "title": "강원FC, 정경호 감독 3년차 코치진 7명 확정… 오범석·김경중 '친정' ....",
+     "url": "https://blog.naver.com/kind-information/224523845171",
+     "blogger": "스포츠노트",
+     "bloggerUrl": "https://blog.naver.com/kind-information",
+     "postdate": "20261220",
+     "summary": "기록실 리포트 | K리그 · 강원FC 결론부터 말할게요. 강원FC가 20일 2027시즌 코치진 7명을... 광주FC U-18 → 올해 고려대 코치 → 강원 복귀 새 시즌 시작 일정 날짜 내용 1월 3일~31일 튀르키"
+    },
+    {
+     "title": "잘 키우면 떠난다... 양민혁에 이어 이기혁까지 [강원FC 2026시즌 결산....",
+     "url": "https://blog.naver.com/okwon16/224524860796",
+     "blogger": "사커럽",
+     "bloggerUrl": "https://blog.naver.com/okwon16",
+     "postdate": "20261221",
+     "summary": "2023년 승강 플레이오프를 통해 가까스로 K리그1에 잔류했던 강원FC. 불과 3년이 지난 지금은 리그... 한국프로축구연맹이 공시한 2027년도 FA 자격 취득 예정 선수 가운데 강원 소속은 무려 18명이다. FC"
+    },
+    {
+     "title": "\"아시아 무대서 K리그 집안싸움 터졌다!\" ACL2 16강 FC서울 vs 강원FC 성....",
+     "url": "https://blog.naver.com/sportify_kr/224521368007",
+     "blogger": "스포츠_KR",
+     "bloggerUrl": "https://blog.naver.com/sportify_kr",
+     "postdate": "20261218",
+     "summary": "2026 K리그1 챔피언 김기동 감독의 서울과 조별리그 1위 정경호 감독의 강원이 2027년 2월 외나무다리에서 만납니다. 중원에서 몸싸움을 마다하지 않으며 볼 소유권을 놓고 경합하는 강원FC와 FC서울..."
+    },
+    {
+     "title": "2027 강원FC 경기, 춘천에서도 볼 수 있게 됐다는데…",
+     "url": "https://blog.naver.com/bizatlas/224524140939",
+     "blogger": "밥줄도감",
+     "bloggerUrl": "https://blog.naver.com/bizatlas",
+     "postdate": "20261220",
+     "summary": "춘천시장이 춘천 경기장에 갔다가 돌아온 날 지난해 5월 3일, 송암에서 수원FC와 경기하던 날입니다.... 21.), 연합뉴스·강원도민일보 보도 #강원FC #강원FC경기일정 #춘천송암스포츠타운 #춘천홈경기..."
+    },
+    {
+     "title": "[K리그 칼럼] ‘세금구단’ 논란에 강원FC가 내놓은 답, 등번호 47번 ....",
+     "url": "https://blog.naver.com/sipersound11/224519870099",
+     "blogger": "K리그 NO. 1 썰",
+     "bloggerUrl": "https://blog.naver.com/sipersound11",
+     "postdate": "20261217",
+     "summary": "강원FC에서 47번 유니폼을 입었던 두 선수가 유럽으로 떠났다. 양현준은 셀틱으로, 양민혁은 토트넘... 대구FC(9,834명)에도 못 미쳤다. 강원에는 매표소 말고도 돈을 벌어다 주는 곳이 있다. 어린 선수들이 땀"
+    },
+    {
+     "title": "FC서울 강원FC ACL2 16강, 2월 두 번 맞붙는 일정과 이긴 팀의 8강 상대",
+     "url": "https://blog.naver.com/csignbz/224521799043",
+     "blogger": "씨사인의 쓸모 노트",
+     "bloggerUrl": "https://blog.naver.com/csignbz",
+     "postdate": "20261218",
+     "summary": "FC서울 강원FC 조 / 순위 E조 2위 H조 1위 경기 6경기 6경기 승·무·패 2승 1무 3패 3승 1무 2패 득점... 많고, 강원은 승점이 더 높아요. 숫자는 이렇게 달라도 16강은 새로 시작하는 두 경기입니"
+    },
+    {
+     "title": "[강원 FC 2026 시즌 결산] K리그에서 가장 '축구를 재미있게 하는 팀'을....",
+     "url": "https://blog.naver.com/seongo_1572/224522057608",
+     "blogger": "축킹의 축구 전술 / 전략 분석",
+     "bloggerUrl": "https://blog.naver.com/seongo_1572",
+     "postdate": "20261218",
+     "summary": "강원 FC가 리그 내 가장 재미있는 축구를 할 수 있는 이유 : 강도 높은 전방 압박과 높은 에너지 레벨... 상대가 강원의 수비 라인을 마주하는 경우가 있었다. 여기서 수비 라인은 압박하는 것이 아닌 공격을..."
+    },
+    {
+     "title": "강원FC ACL2 16강, 3일 프놈펜 원정 이기면 진출이고 비기면 키치가 쿠....",
+     "url": "https://blog.naver.com/goalline_/224495063640",
+     "blogger": "골라인",
+     "bloggerUrl": "https://blog.naver.com/goalline_",
+     "postdate": "20261127",
+     "summary": "순위가 갈렸던 10월 중순 H조 상황은 이전 글에 정리해 두었어요(프로축구 강원FC ACL2 3위가 아니라 4위, 쿠칭과 승점·득실 같고 득점 1골 차예요). 12월 3일 강원은 프놈펜 원정에서 2-0으로 이겼고, "
+    },
+    {
+     "title": "[K리그 루머] 서울서 리그 3분 뛴 박장한결, 강원FC FA 영입설 중원부....",
+     "url": "https://blog.naver.com/sipersound11/224524664237",
+     "blogger": "K리그 NO. 1 썰",
+     "bloggerUrl": "https://blog.naver.com/sipersound11",
+     "postdate": "20261221",
+     "summary": "강원FC가 FC서울의 멀티플레이어 박장한결(22)을 자유계약선수(FA)로 영입한다는 소식이 전해졌다.... 20일 국내 축구 커뮤니티를 통해 박장한결의 강원 합류 소식이 알려졌다. 구단의 공식 발표는 아직..."
+    },
+    {
+     "title": "FC서울 vs 강원FC ACL2 16강 일정, 같은 K리그 팀이 왜 벌써 만날까?",
+     "url": "https://blog.naver.com/48975_/224521469466",
+     "blogger": "축구창고",
+     "bloggerUrl": "https://blog.naver.com/48975_",
+     "postdate": "20261218",
+     "summary": "FC서울·강원FC 16강 일정, 누가 먼저 홈에서 뛸까? 대회 규정대로라면 1차전은 서울 홈, 2차전은 강원 홈입니다. 조 2위가 먼저 안방에서 치르고 조 1위가 두 번째 경기를 홈에서 여는 게 원칙입니다. 구분.."
+    }
+   ]
+  },
+  {
+   "query": "대구신문",
+   "items": [
+    {
+     "title": "대구신문 대구 신문사 정체는? 창간일부터 구독·채용 정보까지 한....",
+     "url": "https://blog.naver.com/jangha72/224526062709",
+     "blogger": "jangha72님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/jangha72",
+     "postdate": "20261222",
+     "summary": "대구신문, 정확히 어떤 신문사일까 대구신문은 대구광역시에서 발행되는 종합 일간지예요. '대구경북의 정론지'를 모토로 내세우고 있고, 창간 이념도 '정론직필'이라고 하니 지역 소식을 바르게 전하겠다는..."
+    },
+    {
+     "title": "대구신문 독자 가이드: 최신 기사부터 활용 팁까지",
+     "url": "https://blog.naver.com/j_c_h___/224526338617",
+     "blogger": "j_c_h___님의블로그",
+     "bloggerUrl": "https://blog.naver.com/j_c_h___",
+     "postdate": "20261222",
+     "summary": "대구신문은1982년창간된지역일간지로,대구·경북지역1백만명이상이일일평균150,000부를구독한다.종이신문은매일아침6시30분에전라북도·경상북도전역에배포되며,온라인버전은홈페이지(dgnews.co.kr)..."
+    },
+    {
+     "title": "대구신문 종이신문 구독, 어디에 신청할까?",
+     "url": "https://blog.naver.com/sabolkka365/224523597363",
+     "blogger": "사볼까?",
+     "bloggerUrl": "https://blog.naver.com/sabolkka365",
+     "postdate": "20261220",
+     "summary": "지역신문 #지방신문 #대구경북 #신문정기구독 #신문배달신청 #인터넷구독 #전화구독 #대구신문판매국 #신문지국 #구독방법 #생활정보 #생활꿀팁 #지역정보 #유용한정보 #대구생활정보 #사볼까 #사볼까정보"
+    },
+    {
+     "title": "대구신문 공고 게재 전에 신문사에 물어볼 조건과 법원 안내 확인",
+     "url": "https://blog.naver.com/psr356/224523587952",
+     "blogger": "오늘의 이슈 노트",
+     "bloggerUrl": "https://blog.naver.com/psr356",
+     "postdate": "20261220",
+     "summary": "요즘 대구신문이라는 검색어가 많이 오르내리고 있어요. 이 말은 대구 지역 신문 자체를 찾는 경우도 있고, 구인구직 지면이나 공고 게재를 찾는 경우도 있어서 목적에 따라 찾아갈 곳이 달라져요. 2026년..."
+    },
+    {
+     "title": "[신문 역사] 대구·경북의 산증인, '매일신문'",
+     "url": "https://blog.naver.com/kdo6664/224422091447",
+     "blogger": "미누의 여행기",
+     "bloggerUrl": "https://blog.naver.com/kdo6664",
+     "postdate": "20260924",
+     "summary": "매일신문 대구와 경북 지역을 대표하는 일간지인 매일신문은 해방 직후인 1946년 3월 1일에 '대구공보'라는 이름으로 첫 발을 내디디며 격동의 한국 현대사와 함께 성장해 왔습니다. 초기에는 주 2회 발행되는..."
+    },
+    {
+     "title": "한정승인 신문공고 간편한 신청 절차와 빠른 게재까지 저렴하고 확....",
+     "url": "https://blog.naver.com/gonggotong/224512470794",
+     "blogger": "신문공고 접수중 공고인포",
+     "bloggerUrl": "https://blog.naver.com/gonggotong",
+     "postdate": "20261213",
+     "summary": "ㅣ경향신문한정승인ㅣ국민일보한정승인ㅣ국제신문한정승인ㅣ대구매일한정승인ㅣ대구신문한정승인ㅣ대전일보한정승인ㅣ동아일보한정승인ㅣ매일경제한정승인ㅣ머니투데이한정승인ㅣ무등일보한정승인ㅣ부..."
+    },
+    {
+     "title": "대구벼룩시장부동산 매물 조회 방법, 광고 전화번호 및 요금 안내",
+     "url": "https://lekordable.tistory.com/5300",
+     "blogger": "lekordable",
+     "bloggerUrl": "https://lekordable.tistory.com/",
+     "postdate": "20261220",
+     "summary": "kr)와 통합되어 온라인 매물을 무료로 조회할 수 있으며, 대구 신문 광고 접수는 053-742-5005(평일 09:00~18:00)로 문의합니다. ✔ 대구 지역은 온라인 종이신문 그대로보기(E-Paper)를 지원하"
+    },
+    {
+     "title": "보상계획열람공고 Q&A /신문공고 비용과 접수 절차",
+     "url": "https://blog.naver.com/gonggotong/224507184801",
+     "blogger": "신문공고 접수중 공고인포",
+     "bloggerUrl": "https://blog.naver.com/gonggotong",
+     "postdate": "20261211",
+     "summary": "ㅣ경향신문신문공고ㅣ국민일보신문공고ㅣ국제신문신문공고ㅣ대구매일분묘개장신문공고ㅣ대구신문신문공고ㅣ대전일보신문공고ㅣ동아일보신문공고ㅣ매일경제신문공고ㅣ머니투데이신문공고ㅣ무등일보신문..."
+    },
+    {
+     "title": "보상계획 신문공고 접수부터 게재까지 빠르고 저렴하게 진행",
+     "url": "https://blog.naver.com/gonggotong/224493542774",
+     "blogger": "신문공고 접수중 공고인포",
+     "bloggerUrl": "https://blog.naver.com/gonggotong",
+     "postdate": "20261126",
+     "summary": "보상계획 신문공고의 문안 정리와 신문 게재를 함께 맡아 진행하고 있습니다. 보상 금액을 두고 협의를... 그래서 불특정 다수가 내용을 확인할 수 있는 신문 지면에 게재 기록을 남겨 두는 방식이 실무에서 널리..."
+    },
+    {
+     "title": "대구 분양 예정 2027 아파트 10곳, 월별 청약 일정과 1순위 조건 총정....",
+     "url": "https://blog.naver.com/kitty5239/224505352551",
+     "blogger": "부동산 대부스",
+     "bloggerUrl": "https://blog.naver.com/kitty5239",
+     "postdate": "20261207",
+     "summary": "(매일신문 10.26 보도). 3. 2027년 예정 10곳 중 4곳은 해를 넘긴 단지 애드메이저는 2026년 초 대구에서 13개 단지 6,805가구가 분양할 것으로 내다봤습니다(대구신문 1.8 보도). 이 명단에서 "
+    }
+   ]
+  },
+  {
+   "query": "박군",
+   "items": [
+    {
+     "title": "남겨서 뭐하게 박군 한영 시험관 27번 끝에 중단한 이유는?두 사람 ....",
+     "url": "https://blog.naver.com/tjsdk5885/224526467882",
+     "blogger": "이슈만모아",
+     "bloggerUrl": "https://blog.naver.com/tjsdk5885",
+     "postdate": "20261222",
+     "summary": "가수 박군과 아내 한영이 아이를 갖기 위해 2년 넘게 시험관 시술에... 특히 이번에는 박군이 직접 아내 한영의 힘들었던 난임 치료 과정을... 남편 박군이 먼저 그만하자고 이야기한 이유가 더욱 뭉클했습니다...."
+    },
+    {
+     "title": "이혼설 견디며 2년 매달 시험관, 박군이 먼저 그만두자고 한 진짜 이....",
+     "url": "https://blog.naver.com/leehyeonjee1006/224525988842",
+     "blogger": "이구름☁️",
+     "bloggerUrl": "https://blog.naver.com/leehyeonjee1006",
+     "postdate": "20261222",
+     "summary": "저는 새벽에 기사 보다가 박군 님 이야기에 한참을 멈춰 서서... (출처: tvN STORY 남겨서 뭐하게 캡처 · 텐아시아) 박군 님은 1986년생... 이날 방송에는 진성 님, 박군 님, 안성훈 님이 출연했고, "
+    },
+    {
+     "title": "박군·한영 2년 넘게 매달 시험관 시도… '남겨서 뭐하게'서 털어놓....",
+     "url": "https://blog.naver.com/qbigman/224525941304",
+     "blogger": "자산모으는행복",
+     "bloggerUrl": "https://blog.naver.com/qbigman",
+     "postdate": "20261222",
+     "summary": "\"아내밖에 없는데\"… 박군, 한영 위해 27차례 시험관 시술 중단한 진짜 이유 총정리 바쁘신 분들을 위한 3줄 요약 가수 박군이 2026년 12월... 지켜보던 박군이 먼저 시술 중단을 제안했습니다. 가족이 없는.."
+    },
+    {
+     "title": "남겨서 뭐하게 72회 박군은 왜 한영에게 “당신만 있어도 충분하다....",
+     "url": "https://blog.naver.com/baleun0401/224525959740",
+     "blogger": "소소한 하루｜오늘 뭐 보지?",
+     "bloggerUrl": "https://blog.naver.com/baleun0401",
+     "postdate": "20261222",
+     "summary": "박군은 아내 한영이 2년 넘게 시험관 시술을 받으며 힘들어하는... 12월 21일 방송된 tvN STORY 〈남겨서 뭐하게〉 72회에서 박군은 부부가... 있는지, 박군이 그 이유까지 들려줬거든요. 두 이야기에 똑같"
+    },
+    {
+     "title": "박군, '남겨서 뭐하게'에서 시험관 시술 중단 이야기 전해져",
+     "url": "https://blog.naver.com/tpain0530/224525951387",
+     "blogger": "규짱의 연예탐구",
+     "bloggerUrl": "https://blog.naver.com/tpain0530",
+     "postdate": "20261222",
+     "summary": "식사 자리에서 이영자가 한영의 2세 준비 이야기를 꺼내자 박군은 잠시 말을 골랐어요. 2026년 12월... 매달 이어진 시술과 한영의 고충 박군의 신곡 콘셉트 사진 박군은 시험관 시술을 약 24번 혹은 27번 정도"
+    },
+    {
+     "title": "박군 한영 시험관 시술 중단, “난 당신만 있어도 충분해” 2년 난임....",
+     "url": "https://blog.naver.com/orson20/224526121500",
+     "blogger": "오늘도 엔터톡",
+     "bloggerUrl": "https://blog.naver.com/orson20",
+     "postdate": "20261222",
+     "summary": "박군 한영 시험관 중단 이유? 가수 박군이 아내 한영과 2년 넘게 이어온 시험관 시술을 현재 중단했다고... 2026년 12월 21일 방송된 tvN STORY '남겨서 뭐하게' 72회에서 박군은 그동안 외부에 쉽게 "
+    },
+    {
+     "title": "가수 박군 누구 40세 어린시절 어머니 특전사 15년 트로트 데뷔 한영 ....",
+     "url": "https://blog.naver.com/meltdown_issue/224525993666",
+     "blogger": "멘탈붕괴이슈",
+     "bloggerUrl": "https://blog.naver.com/meltdown_issue",
+     "postdate": "20261222",
+     "summary": "박군은 그때마다 하지 말자고 답한다. 어느 쪽도 자신을 위한 주장이 아니라는 점이 눈에 띈다. 군 시절 다친 허리와 어깨로 고생한 경험이 있는 그는 건강의 소중함을 누구보다 잘 안다. 새 노래 '땡잡았다..."
+    },
+    {
+     "title": "박군♥한영, 2년 넘게 시험관 27번 끝 중단 고백! \"난 아내밖에 없다\" ....",
+     "url": "https://blog.naver.com/bluehole59/224526334064",
+     "blogger": "견우의 연예이슈팩트",
+     "bloggerUrl": "https://blog.naver.com/bluehole59",
+     "postdate": "20261222",
+     "summary": "어린 시절 부모의 이혼 후 홀어머니 밑에서 자라 군 복무 중 어머니마저 떠나보낸 박군에게, 한영은 어떻게든 따뜻한 가족을 안겨주고 싶어 지금도 다시 시술을 해보자고 말할 정도라고 합니다. 하지만 박군은..."
+    },
+    {
+     "title": "이혼설까지 돌았던 박군♥한영, 8살 연상 아내의 생일에 무슨 일이?",
+     "url": "https://blog.naver.com/kimkons/224520110662",
+     "blogger": "kimkons님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/kimkons",
+     "postdate": "20261217",
+     "summary": "특전사 출신 트로트 가수 박군과 8살 연상의 방송인 한영 부부가... 남편 박군과 함께 성수동을 찾았습니다. 비가 내리는 날이었고... ■ 15년간 특전사로 복무했던 남자 박군의 인생은 일반적인 연예인과..."
+    },
+    {
+     "title": "아내는 더 해보자, 남편은 그만두자… 박군 한영이 멈춘 뒤 들인 4평....",
+     "url": "https://blog.naver.com/hnkjune/224526152267",
+     "blogger": "숲속댁의 일상",
+     "bloggerUrl": "https://blog.naver.com/hnkjune",
+     "postdate": "20261222",
+     "summary": "생일상은 박 셰프가, 돌아오는 길은 버스로 방송에서 함께 찍은 셀카. 사진=유튜브 「SBS」 캡처 지난주 한영 생일도 비슷한 분위기였어. 박군이 갈비찜과 잡채, 미역국을 차렸고 꽃다발 대신 꽃케이크를..."
+    }
+   ]
+  }
  ]
 }
