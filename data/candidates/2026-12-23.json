@@ -1,0 +1,892 @@
+{
+ "date": "2026-12-23",
+ "collectedAt": "2026-12-23T10:36+09:00",
+ "errors": [
+  "뉴스 수집 실패(환율): <HTTPError 429: 'Too Many Requests'>"
+ ],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "성리",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "아이돌에서 '무명전설' 정상까지…성리, 팡스타에 '새 둥지'",
+     "url": "https://www.etnews.com/20261222000401",
+     "source": "전자신문"
+    },
+    {
+     "title": "아이돌에서 트로트 왕좌까지…성리, 팡스타엔터와 손잡았다",
+     "url": "https://www.mk.co.kr/news/hot-issues/12240438",
+     "source": "매일경제"
+    },
+    {
+     "title": "성리, 팡스타엔터테인먼트와 전속계약 체결",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919777",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "히샬리송",
+   "traffic": "1000+",
+   "pubDate": "Tue, 22 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
+     "url": "https://www.yna.co.kr/view/AKR20261222026300007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "’손흥민 옛 동료’ 히샤를리송, 튀르키예 리그로 이적 합의…이적료 170억원",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222094101ZXM",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "‘1023억원→170억원’ 기적의 ‘폭락’…토트넘, 지난 시즌 EPL 11골 넣은 히샤를리송 ‘헐값’에 내보내나...",
+     "url": "https://sports.khan.co.kr/article/202612220834003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "앤 트로픽",
+   "traffic": "500+",
+   "pubDate": "Tue, 22 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+     "url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder",
+     "source": "GeekNews"
+    },
+    {
+     "title": "\"앤트로픽 안전 시스템, 에이전트의 이탈 탐지 불충분\"",
+     "url": "https://www.yna.co.kr/view/AKR20261223033700009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "AI 일탈 사고 친 오픈AI, 다음날 치명적 등급 AI ‘에이다’ 공개",
+     "url": "https://www.donga.com/news/It/article/all/20261222/135245200/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "엠디에스코리아",
+   "traffic": "100+",
+   "pubDate": "Tue, 22 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "[특징주] 엠디에스코리아, 코스닥 입성 첫날 공모가 두 배 웃돌아",
+     "url": "https://edata.ekn.kr/article/view/ekn202612230003",
+     "source": "기후에너지데이터뱅크"
+    },
+    {
+     "title": "[특징주] 엠디에스코리아, 상장 첫날 공모가 대비 107% 상승 출발",
+     "url": "https://www.etoday.co.kr/news/view/2664338",
+     "source": "이투데이"
+    },
+    {
+     "title": "제논, 코스닥 신규 상장…24일 거래 개시",
+     "url": "https://stock.mk.co.kr/news/view/1222137",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "추경호",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "[화성소식]'산재 예방' 지방정부 우수사례 대상 수상 등",
+     "url": "https://www.newsis.com/view/NISX20261222_0003918461",
+     "source": "뉴시스"
+    },
+    {
+     "title": "용인시, 산재예방 지방정부 우수사례 포상서 우수상 수상",
+     "url": "https://www.viva100.com/article/20261222500081",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "화성시, 고용노동부 산재예방 평가 '대상'",
+     "url": "https://www.news1.kr/local/gyeonggi/6395102",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "의용소방대",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "울산소방본부, 의용소방대 활동성과 공유… 지역 안전망 강화",
+     "url": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065574904830609",
+     "source": "울산종합일보"
+    },
+    {
+     "title": "충남 부여 의용소방대, 2026년 성과보고회 개최",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119376",
+     "source": "충청매일"
+    },
+    {
+     "title": "거제소방서, ‘2026년 의용소방인의 밤’ 행사",
+     "url": "https://www.fpn119.co.kr/261293",
+     "source": "소방방재신문"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "영화",
+   "traffic": "100+",
+   "pubDate": "Tue, 22 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "‘젤다의 전설’ 첫 실사 트레일러 공개, 가논돌프의 모습은?",
+     "url": "https://hypebeast.kr/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date",
+     "source": "Hypebeast.KR"
+    },
+    {
+     "title": "40년 만에 영화로 탄생한 게임 레전드…‘젤다의 전설’ 내년 4월 개봉",
+     "url": "https://sports.donga.com/ent/article/all/20261223/135251891/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "실사 영화 '젤다의 전설', 내년 4월 개봉…첫 예고편 공개",
+     "url": "https://www.newspim.com/news/view/20261223000174",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "공공기관 지방이전",
+   "traffic": "10000+",
+   "pubDate": "Tue, 22 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "공공기관 174곳 지방 간다…한은 세종行, 산은·수은·기은 서울 잔류",
+     "url": "https://www.chosun.com/economy/real_estate/2026/12/23/EVPD6K2NZNDOBGNFKYLJ7FGGW4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[속보] 한국은행 세종으로···174개 공공기관 지방으로 간다",
+     "url": "https://www.khan.co.kr/article/202612231002001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[속보] 정부, 공공기관 지방이전 계획 발표…농협중앙회 전북행",
+     "url": "https://www.nongmin.com/article/20261223500061",
+     "source": "농민신문"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "재건축",
+   "traffic": "500+",
+   "pubDate": "Tue, 22 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "노원구 상계한신1·2차 정비계획 재공람…최고 35층 1천140세대",
+     "url": "https://www.yna.co.kr/view/AKR20261223027100004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "노원 상계한신1·2차 재건축 속도…최고 35층·1140가구 추진",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02640406645681472&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "목동 이어서 상계·창동 재건축 시동…서울 동북권 정비사업 활기",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/2026121809564964083d402397f_1",
+     "source": "글로벌이코노믹"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "정미애",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "국악 소녀에서 ‘미스트롯’ 선(善)까지…시련 딛고 피어난 트롯 여왕 정미애",
+     "url": "http://www.gndomin.com/news/articleView.html?idxno=502232",
+     "source": "경남도민신문"
+    },
+    {
+     "title": "'가요무대' 1978회 문희옥·최유나·정미애·김국환 등 총출동",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788974",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "가요무대 1978회, 12월 신청곡 14곡 선보인다",
+     "url": "https://www.jejutwn.com/news/article.html?no=465810",
+     "source": "제주교통복지신문"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "스트레이 키즈 리노, 입대 앞두고 내달 첫 솔로 앨범",
+    "url": "https://www.yna.co.kr/view/AKR20261223057500005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 10:23:27 +0900"
+   },
+   {
+    "title": "캐럴로 물든 美 빌보드…머라이어 캐리 등 1∼29위 휩쓸어",
+    "url": "https://www.yna.co.kr/view/AKR20261223055600005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 10:21:37 +0900"
+   },
+   {
+    "title": "핑클, 22년 만 완전체 컴백 준비…KBS '핑클컴퍼니' 내달 첫선",
+    "url": "https://www.yna.co.kr/view/AKR20261223054100005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 10:06:21 +0900"
+   },
+   {
+    "title": "김무열, 액션물 '미스터 바코드' 주연…내년 방송",
+    "url": "https://www.yna.co.kr/view/AKR20261223049500005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 09:53:09 +0900"
+   },
+   {
+    "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
+    "url": "https://www.yna.co.kr/view/AKR20261223045800005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 09:50:20 +0900"
+   },
+   {
+    "title": "정지선 셰프, 사랑의열매에 3천만원 기부…'나눔리더' 골드 가입",
+    "url": "https://www.yna.co.kr/view/AKR20261223040100371",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 09:34:11 +0900"
+   },
+   {
+    "title": "[방송소식] 티빙 '환승연애5' 내달 27일 첫 공개",
+    "url": "https://www.yna.co.kr/view/AKR20261223038500005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 09:22:01 +0900"
+   },
+   {
+    "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
+    "url": "https://www.yna.co.kr/view/AKR20261223031900017",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 09:00:00 +0900"
+   },
+   {
+    "title": "'젤다의 전설' 실사 영화, 내년 4월28일 국내 개봉",
+    "url": "https://www.yna.co.kr/view/AKR20261223030000017",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 08:53:18 +0900"
+   },
+   {
+    "title": "10년간의 비리 소탕한 이민기…'크래시2' 4.0% 종영",
+    "url": "https://www.yna.co.kr/view/AKR20261223030300005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 23 Dec 2026 08:50:16 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "[마켓뷰] 반도체 수출통제에 美산타랠리 급제동…코스피 향방은 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OY2xsX3pkbVM4NndlTUpSTUs4RjBES1luWklCWnRZZGhkZVF1U3E5SGNMb3JQeDVUUlp1OHdFdkhJeVhhazgtRHd4bDlxc0JxczVjT0p3VU9NV1nSAWBBVV95cUxQQnlWTlg3SGJxVzJnSno0VHBybHVJaGtDQVBfVHZtam5fLU9aOFdreDY0cnp0YVRkU3hKTW01dGZ0aWR5djBmSGVRUnN1ZkE2UTgzVmRwZU5IelNSV3FZdEg?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 22 Dec 2026 23:00:09 GMT"
+    },
+    {
+     "title": "[e마켓오프닝] 악재 선반영···코스피 0.53% 오른 5200 출발 - 시사저널e",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpMjlmU3VHNW5WQkMwVUpnRjJBZGZ1YUQ1bTBlMkI4QWdaZ215ZHpTcGxUa1dCR3lSdGd0TlZQdDR5Ym9BN0VKU1VBc3pvVWJuSS1Fd0tLOThMOEJBMkVtdEhHYnd3cDdjNEVtd0hRdXJIQQ?oc=5",
+     "source": "시사저널e",
+     "pubDate": "Wed, 23 Dec 2026 00:23:31 GMT"
+    },
+    {
+     "title": "거래소, 자산 2조 이상 코스피社 영문공시 당일로 앞당긴다 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PQ1R3YktxSXA5U0cyTWZKeWRiZk45R2dKUVlOdlRGNlBkNUlxaWs0X3p6LVdXbFF1c1lqQnp0MjM3cWl0MmZGaEdMYkRSSGV3ZFFRdnpLUTBYYUhPZWNQWkREd01aWENKd1B4TzdyM24?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Tue, 22 Dec 2026 23:17:00 GMT"
+    },
+    {
+     "title": "코스피 2%대 급반등…외국인 순매수 전환에 5300선 회복 - 전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sOGMwSlRPTldTOWlZaS1mbW8wem9UMFRuRWFPdUlMS01tcnNmdDEtM04wOG1iYldxWm5ZZjlIUEJjMWR0NFhZaklyMlR2R0FWRktNWm5URHFJNTU0Rkw3anE2OUYtVU5UT0o5ZVBpNA?oc=5",
+     "source": "전남일보|진일보",
+     "pubDate": "Wed, 23 Dec 2026 00:59:13 GMT"
+    },
+    {
+     "title": "美증시 하락에도 코스피, 5200선 회복…외국인·기관 동반 매수 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14TjVjR2l3NDRQV3VzMnU3RXZUZm5FSXFVa3F6dW15WDBXM21Jc2RjVVZXOVkwRkljYVcxTWo0eDAwMmo1RTVTUWNBWml5SzdqWkE?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Wed, 23 Dec 2026 00:35:03 GMT"
+    },
+    {
+     "title": "내년 증시는...코스피 상단 7500~9000, 대부분 '8천피' 전망 - 티제이비",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JbmRCbkRtdFBHQ2w3dlRtcmZWVFNsYnRtRS1hZ2dZdEVLNDlfeE04Ty1wMWRzaW9mWUY0YmsxSkRxMUhfN0JYSnpqamlqX1RDTFg4VnVJSjNvWkZ4?oc=5",
+     "source": "티제이비",
+     "pubDate": "Tue, 22 Dec 2026 23:06:50 GMT"
+    },
+    {
+     "title": "코스피, 장 초반 외인·기관 동반 매수에 2%대 상승…코스닥은 약세 - 강원도민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tYWM4VGFEdGZzVTZzT2Z0d2xuSVBCVEFCWHRZemtoUndBSW9IY2hZVmIyUEd3YnhxTXVtdkt3NV9EVUt1TzQ3bWVDN3ZZaTMyTjdvWVlRVmRQSlFhSGkwUDBLZGZEUVk?oc=5",
+     "source": "강원도민일보",
+     "pubDate": "Wed, 23 Dec 2026 00:30:55 GMT"
+    },
+    {
+     "title": "[개장시황] 미 반도체주 급락에도 코스피 상승 출발…\"악재 전날 선반영\" - 한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92U3p0cFQ2WDF1ajlvR3JhaHM1ZXZibGhuUlhMZVh0d055eHlraXJGd0l5OENFaUlaQ1lXZWVLYTVoOENTUWI0MkNZcFBnMmVuRVUzMnJyYXFCZw?oc=5",
+     "source": "한국경제",
+     "pubDate": "Wed, 23 Dec 2026 00:20:33 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "[글로벌증시] 나흘 랠리 끝…기술주 약세에 뉴욕증시 하락 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tQ0F0Tmd0eGJtQUNOS2RHVzRmd2RMeVZXV0h2dEZZci1IbkJCMG9QSkxneUNVcy1vTnR0ZmkzVmRoazJ4al9mSlBVUm10enRiYXgwdUl6dkU2anpRbzNXWG1velRaNGs?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Tue, 22 Dec 2026 21:47:00 GMT"
+    },
+    {
+     "title": "[뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NX2RUcHk1T0lxODR4SENBbGRQdDB5aWR3SXAzMi12MTI1Sk9JdzdHbk9jWVkwLW1rSjVTYnN0WVFhaXhJZlRWQlhBTXMwakpPNTFzWkZURU1lMFRIellYckJJVnVfVlJ6TkRaOEx3d2U?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Tue, 22 Dec 2026 21:22:16 GMT"
+    },
+    {
+     "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Tue, 22 Dec 2026 21:00:05 GMT"
+    },
+    {
+     "title": "美증시 하락에도 코스피, 5200선 회복…외국인·기관 동반 매수 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14TjVjR2l3NDRQV3VzMnU3RXZUZm5FSXFVa3F6dW15WDBXM21Jc2RjVVZXOVkwRkljYVcxTWo0eDAwMmo1RTVTUWNBWml5SzdqWkE?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Wed, 23 Dec 2026 00:35:03 GMT"
+    },
+    {
+     "title": "덮친 악재에 뉴욕증시 '휘청'....승승장구하던 엔비디아의 추락 [자막뉴스] - YTN",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EU0ZnNkZZTTJTd2JvUkxBNU5EZ3FXbElhQTUwV2pJaExQTG1MeFgtLUNjLUZjM2VXblptRE15aWF5bFNiQUs0N0M5czI4X1hiRm1Qb3BCeDcteXRsajhrMmlvWlJjeFhQYTBVX0ZOMHRpX0cwVWc?oc=5",
+     "source": "YTN",
+     "pubDate": "Tue, 22 Dec 2026 22:58:00 GMT"
+    },
+    {
+     "title": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
+     "source": "MBC 뉴스",
+     "pubDate": "Tue, 22 Dec 2026 22:42:42 GMT"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시 美반도체 수출규제에 일제히 하락 - 연합뉴스 한민족센터",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05MXpFYXZsb0owX21zeW9kN09wbXViZWJmTlNHdE9uZDFvOGpNbmtuLV9PdXRkaG1tYjRjNXhLcnhZYXRkazRib1hXSl93YjM4ZVFvdFlYY0txa2FoQ1k0WDNzQzVvRVdhTjVtdFFGM1cyZE91?oc=5",
+     "source": "연합뉴스 한민족센터",
+     "pubDate": "Tue, 22 Dec 2026 22:55:30 GMT"
+    },
+    {
+     "title": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감 - 전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS1ZrSk5obU1fcEI5Znd4ZE53MzFNVFM4cDRiU1U0TWY0ejE4VWxjcS01TlVlSXdNUUE5QlQ2STN5N3YzVmFwZ0xQTURwenBVU0pieEw2THNHUjdQNzFaV2pJMlBrd2ZhbjZPdnhIbw?oc=5",
+     "source": "전남일보|진일보",
+     "pubDate": "Tue, 22 Dec 2026 23:08:23 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-23T10:36+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "'젤다의 전설' 실사 영화, 내년 4월28일 국내 개봉",
+     "url": "https://www.yna.co.kr/view/AKR20261223030000017?input=1195m",
+     "pubDate": "Wed, 23 Dec 2026 08:53:00 +0900"
+    },
+    {
+     "title": "영화 '가능한 사랑', 미국 뉴멕시코비평가협회 작품상 등 4관왕",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905934&plink=ORI&cooper=NAVER",
+     "pubDate": "Wed, 23 Dec 2026 09:13:00 +0900"
+    },
+    {
+     "title": "[포토] 수지 '영화 기획에 참여했어요!'",
+     "url": "https://www.segye.com/newsView/20261222514987?OutUrl=naver",
+     "pubDate": "Tue, 22 Dec 2026 16:12:00 +0900"
+    },
+    {
+     "title": "삼성전자, 협력사 가족 6만명에 영화 선물",
+     "url": "https://www.mk.co.kr/article/12240479",
+     "pubDate": "Tue, 22 Dec 2026 16:59:00 +0900"
+    },
+    {
+     "title": "[단독] 임창정·최다니엘, 영화 '픽미'로 11년 만의 재회",
+     "url": "https://www.hankookilbo.com/news/article/A2026122310020005040?did=NA",
+     "pubDate": "Wed, 23 Dec 2026 10:16:00 +0900"
+    },
+    {
+     "title": "삼성전자, 협력사 가족들과 영화관 나들이",
+     "url": "https://www.fnnews.com/news/202612221821117775",
+     "pubDate": "Tue, 22 Dec 2026 18:22:00 +0900"
+    },
+    {
+     "title": "'젤다의 전설' 영화로 나온다…게임에 주목하는 할리우드 [소셜픽]",
+     "url": "https://news.jtbc.co.kr/article/NB12334387?influxDiv=NAVER",
+     "pubDate": "Wed, 23 Dec 2026 08:32:00 +0900"
+    },
+    {
+     "title": "40년 만에 영화로 탄생한 게임 레전드…‘젤다의 전설’ 내년 4월 개봉",
+     "url": "https://sports.donga.com/ent/article/all/20261223/135251891/1",
+     "pubDate": "Wed, 23 Dec 2026 08:06:00 +0900"
+    },
+    {
+     "title": "웬만해선 이 부부 일당을 막을 수 없다 '크로스2'[영화한끼]",
+     "url": "https://www.nocutnews.co.kr/news/6625851?utm_source=naver&utm_medium=article&utm_campaign=20261223050558",
+     "pubDate": "Wed, 23 Dec 2026 05:06:00 +0900"
+    },
+    {
+     "title": "‘어벤져스: 둠스데이’, 누적 311만 돌파…‘듄3’ 65만 [영화랭킹]",
+     "url": "http://www.celuvmedia.com/article.php?aid=1797978678533040011",
+     "pubDate": "Wed, 23 Dec 2026 07:56:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "[단독]김선호, 도박판으로… 드라마 '도박사들' 주인공",
+     "url": "https://www.mydaily.co.kr/page/view/2026122308584089604",
+     "pubDate": "Wed, 23 Dec 2026 08:59:00 +0900"
+    },
+    {
+     "title": "2026년 K드라마 총결산…‘에이판 스타 어워즈’ 오늘(23일) 개최",
+     "url": "https://www.mk.co.kr/article/12241018",
+     "pubDate": "Wed, 23 Dec 2026 09:59:00 +0900"
+    },
+    {
+     "title": "한효주·공명의 로맨스 '너의 그라운드'…야구 드라마 대전 속 출사표",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919554",
+     "pubDate": "Tue, 22 Dec 2026 17:11:00 +0900"
+    },
+    {
+     "title": "안재현, 4년 만에 연기 복귀…드라마 '터치 미 낫' 출연",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6394989",
+     "pubDate": "Tue, 22 Dec 2026 11:31:00 +0900"
+    },
+    {
+     "title": "안재현, 구혜선과 이혼 후 로맨스 드라마 복귀…‘터치 미 낫’ 출연",
+     "url": "https://www.mk.co.kr/article/12240436",
+     "pubDate": "Tue, 22 Dec 2026 16:21:00 +0900"
+    },
+    {
+     "title": "[피플] 공명, 김우빈에 직구 승부…야구드라마로 주말극 맞대결",
+     "url": "https://news.jtbc.co.kr/article/NB12334324?influxDiv=NAVER",
+     "pubDate": "Tue, 22 Dec 2026 17:31:00 +0900"
+    },
+    {
+     "title": "[ET포토] MBC 새 야구 드라마 너의 그라운드",
+     "url": "https://www.etnews.com/20261222000503",
+     "pubDate": "Tue, 22 Dec 2026 19:35:00 +0900"
+    },
+    {
+     "title": "인기 日드라마 ‘고독한 미식가’ 성우 노다 게이이치 별세",
+     "url": "https://www.joongang.co.kr/article/25489850",
+     "pubDate": "Tue, 22 Dec 2026 15:28:00 +0900"
+    },
+    {
+     "title": "[사진]드라마 '너의 그라운드' 기대하세요",
+     "url": "http://www.osen.co.kr/article/G1112926117",
+     "pubDate": "Tue, 22 Dec 2026 14:47:00 +0900"
+    },
+    {
+     "title": "박유천 은퇴 번복 드라마 주연",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307181",
+     "pubDate": "Tue, 22 Dec 2026 20:52:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "'아이돌 지망' 이지혜 딸, 특혜 논란...연예대상 무대 결국 '취소'",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220024&t=NN",
+     "pubDate": "Tue, 22 Dec 2026 08:45:00 +0900"
+    },
+    {
+     "title": "'연예인 자녀 특혜' 논란 이지혜 딸, 연예대상 무대 결국 취소",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2093053",
+     "pubDate": "Tue, 22 Dec 2026 09:29:00 +0900"
+    },
+    {
+     "title": "이지혜, 딸 특혜 논란에 연예대상 무대 취소…“마음 너무 무겁다”",
+     "url": "https://www.joongang.co.kr/article/25489931",
+     "pubDate": "Tue, 22 Dec 2026 19:33:00 +0900"
+    },
+    {
+     "title": "판타지오 측 \"차은우 연예 활동 어렵다? 외부감사인 판단일 뿐\" 해명",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6395730",
+     "pubDate": "Tue, 22 Dec 2026 21:02:00 +0900"
+    },
+    {
+     "title": "차은우 연예 활동 불가능?…판타지오 “회계적 판단, 향후 활동과 별개...",
+     "url": "https://www.mk.co.kr/article/12240713",
+     "pubDate": "Tue, 22 Dec 2026 20:35:00 +0900"
+    },
+    {
+     "title": "허경환, 결혼·혼전임신 깜짝 발표…예비 신부는 비연예인",
+     "url": "https://www.fnnews.com/news/202612211514565595",
+     "pubDate": "Mon, 21 Dec 2026 15:24:00 +0900"
+    },
+    {
+     "title": "'탈세 논란' 차은우, 연예인 활동 끝?...\"지원 최선\" 소속사 해명, 왜",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/22/2026122221265159053",
+     "pubDate": "Tue, 22 Dec 2026 22:21:00 +0900"
+    },
+    {
+     "title": "소유 “10년 전 하이닉스 1억 투자? 연예인 안 한다”…‘대박설’ 직접...",
+     "url": "https://www.seoul.co.kr/news/economy/2026/12/22/20261222500046?wlog_tag3=naver",
+     "pubDate": "Tue, 22 Dec 2026 10:02:00 +0900"
+    },
+    {
+     "title": "“이지혜 딸이 왜 나와?”…리센느 합동무대 ‘연예인 특혜’ 논란에 결...",
+     "url": "https://biz.heraldcorp.com/article/10976620?ref=naver",
+     "pubDate": "Tue, 22 Dec 2026 07:49:00 +0900"
+    },
+    {
+     "title": "차은우, ‘연예계 활동 불가능’은 오해?…판타지오 해명 나왔다",
+     "url": "https://www.sportsseoul.com/news/read/1658224?ref=naver",
+     "pubDate": "Tue, 22 Dec 2026 21:39:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "정부, 내년 3.9% 성장 전망…민생 회복에 50조원 투입",
+     "url": "https://www.yna.co.kr/view/AKR20261222039100002?input=1195m",
+     "pubDate": "Tue, 22 Dec 2026 10:28:00 +0900"
+    },
+    {
+     "title": "월 소득 1299만원 중산층에도 공공임대 [2027 경제정책 방향]",
+     "url": "https://www.segye.com/newsView/20261222516292?OutUrl=naver",
+     "pubDate": "Tue, 22 Dec 2026 18:13:00 +0900"
+    },
+    {
+     "title": "[속보] 산은·수은·기은·금감원 서울 잔류···“경제수도 서울 육성...",
+     "url": "https://www.khan.co.kr/article/202612231007001",
+     "pubDate": "Wed, 23 Dec 2026 10:07:00 +0900"
+    },
+    {
+     "title": "\"스포츠로 지역경제 활력\"…문체부, 23개 대회에 80억 지원",
+     "url": "https://www.hankyung.com/article/202612224886i",
+     "pubDate": "Tue, 22 Dec 2026 11:12:00 +0900"
+    },
+    {
+     "title": "반도체가 끌어올린 韓 경제...내년 1인당 GDP 5만 달러 시대 열리나",
+     "url": "https://www.ikbc.co.kr/article/view/kbc202612230009",
+     "pubDate": "Wed, 23 Dec 2026 07:23:00 +0900"
+    },
+    {
+     "title": "‘농슬라’ 대동 회생절차에 진주 경제 ‘전전긍긍’",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026122216080220669",
+     "pubDate": "Tue, 22 Dec 2026 16:40:00 +0900"
+    },
+    {
+     "title": "솔비, ♥이규한 경제권 받았다 \"번 돈도 내가 관리\"",
+     "url": "https://www.newsis.com/view/NISX20261223_0003920333",
+     "pubDate": "Wed, 23 Dec 2026 08:36:00 +0900"
+    },
+    {
+     "title": "관세청, 재정경제부 주관 AI 경연 대상·최우수상 수상",
+     "url": "https://www.news1.kr/local/daejeon-chungnam/6396078",
+     "pubDate": "Wed, 23 Dec 2026 09:38:00 +0900"
+    },
+    {
+     "title": "KB국민은행, 경제적 자립 돕는 'KB 청년 새희망홀씨II' 출시",
+     "url": "https://www.yna.co.kr/view/AKR20261223050300002?input=1195m",
+     "pubDate": "Wed, 23 Dec 2026 10:01:00 +0900"
+    },
+    {
+     "title": "경제계 \"'2027년 경제정책' 긍정적…일자리 창출에도 도움\"",
+     "url": "https://news.tf.co.kr/read/economy/2404405.htm",
+     "pubDate": "Tue, 22 Dec 2026 16:28:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "성리",
+   "items": [
+    {
+     "title": "가수 성리 프로필｜본명 김성리·나이·고향·레인즈부터 무명전설 ....",
+     "url": "https://blog.naver.com/jungbo125/224458417572",
+     "blogger": "CATCH BEE",
+     "bloggerUrl": "https://blog.naver.com/jungbo125",
+     "postdate": "20261030",
+     "summary": "바로 성리입니다. 훈훈한 외모와 안정적인 가창력, 아이돌 출신다운 무대 매너까지 갖춘 성리는 MBN '무명전설'에서 최종 우승을 차지하며 새로운 전성기를 맞았습니다. 그런데 성리의 활동 이력을 살펴보면..."
+    },
+    {
+     "title": "가수 성리 프로필 나이 | 전국노래자랑 할머니 가족 이야기",
+     "url": "https://blog.naver.com/alllck/224475980081",
+     "blogger": "오늘예능",
+     "bloggerUrl": "https://blog.naver.com/alllck",
+     "postdate": "20261114",
+     "summary": "가수 성리가 이번에는 MBN '언포게터블 듀엣2'에 출연합니다. 최근 방송에서 유쾌하고 밝은 모습을 자주 보여줬던 성리인데요. 이번에는... 성리는 어린 시절 할머니 손에서 자랐다고 하는데요. 가족에 대한..."
+    },
+    {
+     "title": "성리 2026 콘서트 일정과 12월 25일 예매 방법",
+     "url": "https://blog.naver.com/nobakggu/224521173979",
+     "blogger": "오늘 뜬 이슈 3분 정리",
+     "bloggerUrl": "https://blog.naver.com/nobakggu",
+     "postdate": "20261218",
+     "summary": "성리 연말 콘서트는 12월 25일 수원과 31일 부산에서 열려요.... 17일 성리 2026년 12월 콘서트와 방송 핵심 일정 정리 무명전설... 성리는 3차에서 득표율 30.9% 1위로 김용빈, 이찬원, 장한별과 "
+    },
+    {
+     "title": "성리 소속사 어디일까, 공식 채널과 활동 일정 확인하는 곳",
+     "url": "https://blog.naver.com/serenebliss/224520822877",
+     "blogger": "세린블리스",
+     "bloggerUrl": "https://blog.naver.com/serenebliss",
+     "postdate": "20261218",
+     "summary": "구분 내용 가수 성리, 본명 김성리 과거 소속사 C2K엔터테인먼트, 2026년 11월 14일 계약 만료 현재... 팬카페 성리학자 성리 소속사는 2017년부터 함께한 C2K엔터테인먼트와 2026년 11월 14일..."
+    },
+    {
+     "title": "성리, 방송엔 없던 현장 포착",
+     "url": "https://blog.naver.com/pepero109/224524806163",
+     "blogger": "트로트로",
+     "bloggerUrl": "https://blog.naver.com/pepero109",
+     "postdate": "20261221",
+     "summary": "성리, 자기 무대도 아닌데 이렇게까지 즐길 수 있나요? 사진_유튜브 채널, '가요여행'_성리 성리, 전국노래자랑 마포구 편 앵콜 무대에 깜짝 등장 MBN '무명전설' 우승자 성리가 또다시 화제의 중심에 섰어요...."
+    },
+    {
+     "title": "무명전설 우승 성리 소속사 9년 계약 종료 전국투어 일정",
+     "url": "https://blog.naver.com/rich7guy/224481849977",
+     "blogger": "미스 미스터",
+     "bloggerUrl": "https://blog.naver.com/rich7guy",
+     "postdate": "20261118",
+     "summary": "무명전설 우승 성리 소속사 9년 계약 종료 전국투어 일정 한때 가수라는... 우승자 성리인데요. 저는 소속사를 떠났다는 사실보다, 그 이후에도 무대가 계속된다는 점에서 더 오래 멈췄어요. 성리는 왜 9년 만에..."
+    },
+    {
+     "title": "성리 아침마당 출격, 무명전설 우승 후 달라진 일상…무대 밖에서 ....",
+     "url": "https://blog.naver.com/jalanika1/224487965178",
+     "blogger": "하늘아이 매거진",
+     "bloggerUrl": "https://blog.naver.com/jalanika1",
+     "postdate": "20261123",
+     "summary": "‘무명전설’ 우승으로 인생의 새로운 전환점을 맞은 가수 성리가 이번에는... 없었던 성리의 일상과 활동 뒷이야기를 들려줄 예정입니다. 특히 오랜 시간 아이돌과 트로트 가수의 길을 걸어온 성리가 어떻게..."
+    },
+    {
+     "title": "가수 성리 프로필 총정리｜나이·본명·가족·학력·노래·수상·무명....",
+     "url": "https://blog.naver.com/much-info/224485392678",
+     "blogger": "소소한 일상",
+     "bloggerUrl": "https://blog.naver.com/much-info",
+     "postdate": "20261120",
+     "summary": "가수 성리 프로필 총정리｜나이·본명·가족·학력·노래·수상·무명전설 우승·오늘 이 밤 555만 조회수 가수 성리 김성리가 흰색 정장을 입고 MBN 무명전설 배경 앞에서 포즈를 취하고 있는 모습...."
+    },
+    {
+     "title": "트로트 가수 성리, 아이돌 데뷔부터 생계 위해 도배까지.. 인생 총정....",
+     "url": "https://blog.naver.com/monggle_x2/224498496730",
+     "blogger": "게으른 사람의 집.",
+     "bloggerUrl": "https://blog.naver.com/monggle_x2",
+     "postdate": "20261130",
+     "summary": "성리가 활동한 RAINZ · 2017.10.27 뮤직뱅크 출근길 자료 · 뉴스인스타 · 발췌·표지배치·문구추가 · 자료영상 · CC BY 3.0 성리는 2026년... 성리가 활동한 RAINZ · 2017.10.27"
+    },
+    {
+     "title": "가수 성리 프로필 고향 가족 노래 아내 이상형",
+     "url": "https://blog.naver.com/banktong/224496782833",
+     "blogger": "정방의예인",
+     "bloggerUrl": "https://blog.naver.com/banktong",
+     "postdate": "20261129",
+     "summary": "가수 성리 프로필 고향 가족 노래 아내 이상형 가수 성리는 2026년 11월 29일 낮 12시 10분에 방송되는 KBS... 이날 방영되는 제2193회 합천군 편에서 성리는 신성, 윤태화, 구수경, 나예원과 함께 초"
+    }
+   ]
+  },
+  {
+   "query": "히샬리송",
+   "items": [
+    {
+     "title": "손흥민이 위로했던 히샬리송, 이제 손흥민의 득점왕 경쟁자 살라와 ....",
+     "url": "https://blog.naver.com/okwon16/224526867286",
+     "blogger": "사커럽",
+     "bloggerUrl": "https://blog.naver.com/okwon16",
+     "postdate": "20261222",
+     "summary": "히샬리송이다. 경기력에 대한 아쉬움은 있었지만 손흥민을 진심으로 따랐던 선수라는 점에서 정이 많이 갔던 선수다. 그런 히샬리송도... 2023년 9월, 손흥민이 히샬리송의 등을 밀었던 이유 2022년 여름..."
+    },
+    {
+     "title": "6,000만 파운드에 데려왔던 히샬리송의 쓸쓸한 퇴장…토트넘, 트라브....",
+     "url": "https://blog.naver.com/chansnote/224526473387",
+     "blogger": "SPORTCHERS",
+     "bloggerUrl": "https://blog.naver.com/chansnote",
+     "postdate": "20261222",
+     "summary": "토트넘이 브라질 국가대표 공격수 히샬리송을 튀르키예... 지난 시즌 토트넘의 프리미어리그 최다 득점자였던 히샬리송은 불과... 에버턴에서 히샬리송을 영입하기 위해 약 6,000만 파운드를 투자했습니다...."
+    },
+    {
+     "title": "토트넘이 히샬리송한테 책정한 이적료 ㅎㄷㄷㄷ ft. 맨유??",
+     "url": "https://blog.naver.com/mylooklife/224500448833",
+     "blogger": "스포츠 이야기 Go!",
+     "bloggerUrl": "https://blog.naver.com/mylooklife",
+     "postdate": "20261202",
+     "summary": "출처 : afp연합뉴스 히샬리송이 맨유로 갈 수도 있다는 소식이... 에버턴에서 히샬리송을 데려왔다. 당시 알려진 이적료는 기본 5000만... 그래서인지 요즘 히샬리송의 이적 소식을 보면 처음 토트넘에 왔던..."
+    },
+    {
+     "title": "히샬리송 트라브존스포르 이적 임박, 맨유 대신 오현규와 같은 리그....",
+     "url": "https://blog.naver.com/jonnpk/224526201366",
+     "blogger": "하프타임 노트",
+     "bloggerUrl": "https://blog.naver.com/jonnpk",
+     "postdate": "20261222",
+     "summary": "히샬리송의 트라브존스포르 이적이 임박했다. 로마노 기자가 21일... 그런데 히샬리송이 향하는 곳은 오현규가 뛰는 튀르키예 리그다.... 5일 히샬리송 이적료 정리 4년 반 만에 6분의 1이 됐다 2022년 여름.."
+    },
+    {
+     "title": "\"천억 주고 데려왔는데\" 토트넘이 히샬리송을 170억에 보내려는 이유",
+     "url": "https://blog.naver.com/ello150/224526528080",
+     "blogger": "축구 인사이드 노트",
+     "bloggerUrl": "https://blog.naver.com/ello150",
+     "postdate": "20261222",
+     "summary": "득점 후 환호하는 히샬리송, 출처 : 토트넘 홋스퍼 손흥민과 함께 토트넘의 공격을 이끌었던 히샬리송이 팀을 떠날 것으로 보입니다... 나누는 히샬리송, 출처 : 토트넘 홋스퍼 지난 2022년 여름 토트넘은..."
+    },
+    {
+     "title": "[오피셜] 경악! 손흥민 백업으로 쓰려고 무려 1028억을 투자했는데...!....",
+     "url": "https://blog.naver.com/sports_complex/224527534060",
+     "blogger": "Miracle Sports Corporation",
+     "bloggerUrl": "https://blog.naver.com/sports_complex",
+     "postdate": "20261223",
+     "summary": "브라질 국가대표 출신 공격수 히샬리송이 4년 6개월 만에 토트넘 홋스퍼를 떠난다. 글로벌 매체 '디 애슬레틱(The Athletic)'은 히샬리송이... 토트넘은 향후 히샬리송의 재이적에 따른 이적료의 20%를 받는"
+    },
+    {
+     "title": "손흥민 전 동료 히샬리송, 둘째 임신 약혼녀 두고 바람?...해명을 들....",
+     "url": "https://blog.naver.com/godqhrgkwk-/224524479080",
+     "blogger": "風雲 story",
+     "bloggerUrl": "https://blog.naver.com/godqhrgkwk-",
+     "postdate": "20261221",
+     "summary": "손흥민의 전 동료이자 토트넘 홋스퍼 공격수 히샬리송을 둘러싼... 보도에 따르면 벨 킨젤은 히샬리송이 차단 이후에도 연락을 시도하려... 킨젤 측 주장대로 히샬리송의 친동생과 교제했던 이력이 거론되면서..."
+    },
+    {
+     "title": "토트넘 히샬리송 트라브존스포르 이적설 진실은 구단 합의 완료했....",
+     "url": "https://blog.naver.com/asosei999/224527351869",
+     "blogger": "블루록 : 스포츠이야기",
+     "bloggerUrl": "https://blog.naver.com/asosei999",
+     "postdate": "20261223",
+     "summary": "최근 축구계를 뜨겁게 달군 히샬리송의 이적설에 대해 정리해... 히샬리송이 튀르키예의 트라브존스포르로 이적하기로 구두 합의를... 히샬리송의 완강한 태도 이유 히샬리송은 이전에도 여러 차례 이적 제안을..."
+    },
+    {
+     "title": "히샬리송 맨유 이적 검토… 토트넘 2군으로 밀려났는데 몸값은 343억....",
+     "url": "https://blog.naver.com/spoedge/224512843962",
+     "blogger": "스포엣지",
+     "bloggerUrl": "https://blog.naver.com/spoedge",
+     "postdate": "20261211",
+     "summary": "공격수 히샬리송인데요. 최근 포체티노 감독이 이끄는 맨유가 내년 1월 히샬리송 영입을 검토하고 있다는 소식이 나왔습니다. 예상 이적료는 약 343억 원입니다. 토트넘 1군에서 사라진 히샬리송 히샬리송은..."
+    },
+    {
+     "title": "\"몸값 6분의 1 급락 끝 결별!\" 토트넘 히샬리송 트라브존스포르 매각 ....",
+     "url": "https://blog.naver.com/sportify_kr/224526058532",
+     "blogger": "스포츠_KR",
+     "bloggerUrl": "https://blog.naver.com/sportify_kr",
+     "postdate": "20261222",
+     "summary": "공격수 히샬리송이 결국 북런던과 씁쓸한 작별 수순에... 트라브존스포르와 히샬리송 매각에 합의했다고 일제히 보도했습니다.... 사진 출처 토트넘 홋스퍼 경기 현장 보도 2026년 12월 21일 토트넘 히샬리송..."
+    }
+   ]
+  },
+  {
+   "query": "앤 트로픽",
+   "items": [
+    {
+     "title": "앤 트로픽 2026 나스닥100 12월 21일 편입과 거래시간",
+     "url": "https://blog.naver.com/nobakggu/224520580180",
+     "blogger": "오늘 뜬 이슈 3분 정리",
+     "bloggerUrl": "https://blog.naver.com/nobakggu",
+     "postdate": "20261217",
+     "summary": "앤 트로픽은 2026년 12월 21일 나스닥100에 편입돼요. 상장 한 달 만에 지수 편입과 락업 일정이 겹쳐 헷갈리기 쉬워요. 편입일은 21일이지만 실제 펀드 매매는 18일 마감에 몰리는 점부터 확인하세요...."
+    },
+    {
+     "title": "앤 트로픽 주식, 2026년 상장 후 직접 살 수 있을까?",
+     "url": "https://blog.naver.com/lklk4545/224519226088",
+     "blogger": "경제쟁이의 실시간 경제소식",
+     "bloggerUrl": "https://blog.naver.com/lklk4545",
+     "postdate": "20261216",
+     "summary": "앤 트로픽 주식은 2026년 12월 16일 기준 나스닥에 상장돼 있어요. 미국 주식 거래가 가능한 계좌라면 앤트로픽의 클래스 A 보통주를 직접 주문할 수 있어요. 예전에 비상장이라는 설명을 봤다면 화면 앞에서..."
+    },
+    {
+     "title": "앤 트로픽 주식 직접 매수와 관련 기업 투자의 차이",
+     "url": "https://blog.naver.com/chltmdgmlgo/224495809991",
+     "blogger": "언제나 작가, 검은별 :: BLACK STAR ::",
+     "bloggerUrl": "https://blog.naver.com/chltmdgmlgo",
+     "postdate": "20261128",
+     "summary": "앤 트로픽 주식은 해외주식 거래가 가능한 증권 계좌에서 직접 매수할 수 있어요. 다만 이용하는 증권사가 해당 종목의 거래를 지원하는지 먼저 확인해야 해요. 예전 글에서 비상장이라는 설명을 봤다면..."
+    },
+    {
+     "title": "2019년 10월 COVID-19  이벤트 201 ...2022년 10월 카타스트로픽 콘테이전 (= ....",
+     "url": "https://blog.naver.com/humanlife0000/224436384910",
+     "blogger": "인간...... 개인 공부 공간",
+     "bloggerUrl": "https://blog.naver.com/humanlife0000",
+     "postdate": "20261009",
+     "summary": "카타스트로픽 콘테이전 (= 파멸적인 OR 대재앙의 전염병) 참가자... 2️⃣ 카타스트로픽 콘테이전 참가자 14인 전체 명단 1. 훈련 이름 '카타스트로픽 콘테이전'의 진짜 의미 훈련의 영문 명칭인..."
+    },
+    {
+     "title": "앤 트로픽 상장일 몸값 얼마? 상장 일정 일자와 국내에서 앤트로픽 ....",
+     "url": "https://blog.naver.com/info2016han/224466145789",
+     "blogger": "깜희가 들려주는 IT 작은 세상의 소리",
+     "bloggerUrl": "https://blog.naver.com/info2016han",
+     "postdate": "20261105",
+     "summary": "보통은 공모가가 정해진 날 저녁에 앤 트로픽 상장일도 함께 정해집니다. 거래는 그다음 날 시작하죠. 그러니 날짜를 미리 외우기보다 공모가 발표 소식을 기다리는 쪽이 정확합니다. 몸값은 얼마로..."
+    },
+    {
+     "title": "앤 트로픽 주가 “이제 주식 살 수 있나?” 종목 확인 5가지",
+     "url": "https://blog.naver.com/chltmdgmlgo/224489990358",
+     "blogger": "언제나 작가, 검은별 :: BLACK STAR ::",
+     "bloggerUrl": "https://blog.naver.com/chltmdgmlgo",
+     "postdate": "20261124",
+     "summary": "앤 트로픽 주가를 찾을 때는 회사 이름과 상장 여부부터 확인해야 해요. 앤트로픽은 나스닥에 상장돼 있지만, 실제 매수 가능 여부는 이용하는 증권사의 해외주식 거래 조건에 따라 확인해야 해요...."
+    },
+    {
+     "title": "클로드 만든 앤트로픽 상장, 83달러는 현재 주가일까요?",
+     "url": "https://blog.naver.com/lklk4545/224521667617",
+     "blogger": "경제쟁이의 실시간 경제소식",
+     "bloggerUrl": "https://blog.naver.com/lklk4545",
+     "postdate": "20261218",
+     "summary": "앤 트로픽 주가는 나스닥에 상장된 앤트로픽의 종목기호 ANT로 확인할 수 있어요. 2026년 12월 18일 기준 상장 주식이므로 해외주식 거래가 가능한 계좌에서 직접 매수할 수 있지만, 증권사별 거래 조건은..."
+    },
+    {
+     "title": "오늘의 만년필 × 오늘의 한글 한 문장 #5",
+     "url": "https://blog.naver.com/kminju611/224438436466",
+     "blogger": "Beautiful Berry",
+     "bloggerUrl": "https://blog.naver.com/kminju611",
+     "postdate": "20261012",
+     "summary": "사용한 만년필: 몽블랑 헤리티지 루즈앤느와 트로픽 브라운 F닙 사용한 잉크: 몽블랑 미스테리 블 매일 비슷한 일상을 반복하다 보면 아무것도 달라지지 않는 것처럼 느껴질 때가 있습니다. 하지만 돌아보면..."
+    },
+    {
+     "title": "성리 2026 콘서트 일정과 12월 25일 예매 방법",
+     "url": "https://blog.naver.com/nobakggu/224521173979",
+     "blogger": "오늘 뜬 이슈 3분 정리",
+     "bloggerUrl": "https://blog.naver.com/nobakggu",
+     "postdate": "20261218",
+     "summary": "kr/  이 글도 꼭 보세요  박진영 콘서트도 궁금하다면 이어서 보세요  베스티 일정과, 자세히 확인해 보세요  부산 가볼만한곳까지 같이 챙겨 보세요  앤 트로픽 나스닥100, 이 글에 한 번에..."
+    },
+    {
+     "title": "불확실성 속에 숨은 강자를 찾아서",
+     "url": "https://blog.naver.com/jinsoo7325/224480202676",
+     "blogger": "ValueSurfing",
+     "bloggerUrl": "https://blog.naver.com/jinsoo7325",
+     "postdate": "20261117",
+     "summary": "엔비디아 실적 FOMC 의사록 앤 트로픽 상장을 두고 여전히 시장은 관망 하고 불확실성을 회피하고 있어요 어제 미국시장에서 반도체 중심의 전반적인 하락으로 우리나라 시장도 약세를 보임 코스피는..."
+    }
+   ]
+  }
+ ]
+}
