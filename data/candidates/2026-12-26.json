@@ -411,5 +411,485 @@
     }
    ]
   }
+ ],
+ "naverCollectedAt": "2026-12-26T16:29+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "관객 4명 중 1명은 '이곳'…극장가 등장한 새 흥행 공식",
+     "url": "https://www.hankyung.com/article/2026122629907",
+     "pubDate": "Sat, 26 Dec 2026 10:56:00 +0900"
+    },
+    {
+     "title": "범죄영화 포스터로 야당 정치인 비방한 前경호본부장…\"해임 적법\"",
+     "url": "https://www.yna.co.kr/view/AKR20261225037800004?input=1195m",
+     "pubDate": "Fri, 25 Dec 2026 15:12:00 +0900"
+    },
+    {
+     "title": "\"과잠 벗어 단상에 '척', 영화 한 장면\"…'부산대 남부대공' 화제",
+     "url": "https://www.newsis.com/view/NISX20261225_0003924141",
+     "pubDate": "Fri, 25 Dec 2026 21:38:00 +0900"
+    },
+    {
+     "title": "올트먼 '악역'으로 그렸더니…\"아마존, 돌연 영화 배급 포기\"",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250073&t=NN",
+     "pubDate": "Fri, 25 Dec 2026 21:00:00 +0900"
+    },
+    {
+     "title": "“누가 돈 대는지 잊었나”…샘 올트먼 ‘악당’ 묘사한 영화, 배급 거...",
+     "url": "https://www.mk.co.kr/article/12243056",
+     "pubDate": "Fri, 25 Dec 2026 18:58:00 +0900"
+    },
+    {
+     "title": "WSJ \"아마존, 샘 올트먼 비판 영화 배급 포기\"…오픈AI와 협업 때문?",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238257",
+     "pubDate": "Fri, 25 Dec 2026 10:19:00 +0900"
+    },
+    {
+     "title": "샘 올트먼 악당으로 그렸더니…아마존, 4500만달러 영화 배급 포기",
+     "url": "https://www.segye.com/newsView/20261225503723?OutUrl=naver",
+     "pubDate": "Fri, 25 Dec 2026 14:10:00 +0900"
+    },
+    {
+     "title": "에이티즈 홍중, 영화 OST 공개",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612260020",
+     "pubDate": "Sat, 26 Dec 2026 07:12:00 +0900"
+    },
+    {
+     "title": "'둠스데이', 400만 관객 ↑…천만 영화보다 빠른 속도",
+     "url": "http://www.dispatch.co.kr/2352687",
+     "pubDate": "Sat, 26 Dec 2026 10:44:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 크리스마스 맞아 400만 돌파…개봉 10일만[영화랭...",
+     "url": "http://www.celuvmedia.com/article.php?aid=1798243279533226011",
+     "pubDate": "Sat, 26 Dec 2026 09:22:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "롤링, 드라마판 '해리포터' 호평…\"새 스네이프 좋아하게 될 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226032700075?input=1195m",
+     "pubDate": "Sat, 26 Dec 2026 13:09:00 +0900"
+    },
+    {
+     "title": "드라마판 '해리 포터' 첫 방송…롤링 \"새 스네이프 좋아하게 될 것\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00007&news_seq_no=5238360",
+     "pubDate": "Sat, 26 Dec 2026 14:13:00 +0900"
+    },
+    {
+     "title": "롤링, 드라마판 해리포터 호평…\"새 스네이프 좋아하게 될 것\"",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20261226131846vSh",
+     "pubDate": "Sat, 26 Dec 2026 13:19:00 +0900"
+    },
+    {
+     "title": "드라마 '해리포터', 로튼토마토 83% 호평…원작자 롤링도 만족감",
+     "url": "https://news.jtbc.co.kr/article/NB12334915?influxDiv=NAVER",
+     "pubDate": "Sat, 26 Dec 2026 14:47:00 +0900"
+    },
+    {
+     "title": "“새 스네이프 좋아하게 될 것”…JK 롤링, 드라마판 ‘해리포터’ 호평",
+     "url": "https://www.mk.co.kr/article/12243170",
+     "pubDate": "Sat, 26 Dec 2026 14:05:00 +0900"
+    },
+    {
+     "title": "블랙핑크 리사, '대장금'→'100일의 거짓말'까지…韓드라마 섭렵",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6398851",
+     "pubDate": "Fri, 25 Dec 2026 23:47:00 +0900"
+    },
+    {
+     "title": "해리포터 드라마 공개…외신 극찬",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612260026",
+     "pubDate": "Sat, 26 Dec 2026 07:26:00 +0900"
+    },
+    {
+     "title": "롤링 “새 스네이프 좋아하게 될 것”…드라마판 ‘해리포터’ 호평",
+     "url": "https://biz.heraldcorp.com/article/10980550?ref=naver",
+     "pubDate": "Sat, 26 Dec 2026 13:17:00 +0900"
+    },
+    {
+     "title": "한예슬, 7년째 드라마서 안 보이더니…♥10세 연하 남편과 “너무 행복...",
+     "url": "https://sports.donga.com/ent/article/all/20261226/135269067/1",
+     "pubDate": "Sat, 26 Dec 2026 14:21:00 +0900"
+    },
+    {
+     "title": "미 타임지 선정 ‘올해의 K드라마’는 ‘100일의 거짓말’",
+     "url": "https://www.khan.co.kr/article/202612241654001",
+     "pubDate": "Thu, 24 Dec 2026 16:54:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "'2026 KBS 연예대상' 오늘 40주년 축제…대상 주인공은",
+     "url": "https://www.newsis.com/view/NISX20261226_0003924291",
+     "pubDate": "Sat, 26 Dec 2026 12:33:00 +0900"
+    },
+    {
+     "title": "KBS 연예대상, 대상 후보 7인",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612260038",
+     "pubDate": "Sat, 26 Dec 2026 08:06:00 +0900"
+    },
+    {
+     "title": "'2026 KBS 연예대상' 오늘(26일) 개최⋯대상 후보는",
+     "url": "https://www.etoday.co.kr/news/view/2665395",
+     "pubDate": "Sat, 26 Dec 2026 14:32:00 +0900"
+    },
+    {
+     "title": "‘2026 KBS 연예대상’, 신동엽부터 박서진까지…대상 후보 7인 공개",
+     "url": "https://isplus.com/article/view/isp202612260029",
+     "pubDate": "Sat, 26 Dec 2026 13:08:00 +0900"
+    },
+    {
+     "title": "전현무·신동엽도 안심 못 한다…박서진·김영희 대상 도전(KBS 연예대상...",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-26/202612260100148870011212",
+     "pubDate": "Sat, 26 Dec 2026 08:18:00 +0900"
+    },
+    {
+     "title": "'2026 KBS 연예대상' 오늘 40주년 개막",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309637",
+     "pubDate": "Sat, 26 Dec 2026 08:08:00 +0900"
+    },
+    {
+     "title": "전현무·신동엽·김숙·김영희 대상 경쟁…‘2026 KBS 연예대상’ 오늘 ...",
+     "url": "https://www.mk.co.kr/article/12243120",
+     "pubDate": "Sat, 26 Dec 2026 09:32:00 +0900"
+    },
+    {
+     "title": "'대상 후보 제외' 유재석, KBS 연예대상 뜬다…올해도 신인상 시상",
+     "url": "https://www.mydaily.co.kr/page/view/2026122608193518286",
+     "pubDate": "Sat, 26 Dec 2026 08:32:00 +0900"
+    },
+    {
+     "title": "[오늘개최] 'KBS연예대상' MC 신동엽·성시경, 나란히 대상 도전",
+     "url": "http://www.joynews24.com/view/9992143",
+     "pubDate": "Sat, 26 Dec 2026 11:32:00 +0900"
+    },
+    {
+     "title": "또 연예계 결혼 소식이다…이번엔 한일 커플, 이문재 ♥10세 연하 일본인...",
+     "url": "https://www.tenasia.co.kr/article/2026122630254",
+     "pubDate": "Sat, 26 Dec 2026 13:30:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "'한국이 그 어려운 걸 해냈다'…외신도 깜짝 놀란 '출산율 기적'",
+     "url": "https://www.hankyung.com/article/2026122522097",
+     "pubDate": "Fri, 25 Dec 2026 16:10:00 +0900"
+    },
+    {
+     "title": "산타는 코스닥 시장에 선물을 두고 갔을까요[경제뭔데]",
+     "url": "https://www.khan.co.kr/article/202612260600061",
+     "pubDate": "Sat, 26 Dec 2026 06:00:00 +0900"
+    },
+    {
+     "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261226016600002?input=1195m",
+     "pubDate": "Sat, 26 Dec 2026 08:54:00 +0900"
+    },
+    {
+     "title": "반도체 호황에 가려진 경제 리스크…AI 수익성·글로벌 금리는 ‘복병’",
+     "url": "https://www.segye.com/newsView/20261225503178?OutUrl=naver",
+     "pubDate": "Sat, 26 Dec 2026 10:40:00 +0900"
+    },
+    {
+     "title": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유 [경...",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748774&ref=A",
+     "pubDate": "Sat, 26 Dec 2026 09:00:00 +0900"
+    },
+    {
+     "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/26/ZLIC67BDRBDEDHQC3R4IOMUQS4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "pubDate": "Sat, 26 Dec 2026 06:01:00 +0900"
+    },
+    {
+     "title": "트럼프가 '쿡' 찔렀더니…한국, 美에너지 더 살까[기후로운 경제생활]",
+     "url": "https://www.nocutnews.co.kr/news/6627311?utm_source=naver&utm_medium=article&utm_campaign=20261226050037",
+     "pubDate": "Sat, 26 Dec 2026 05:01:00 +0900"
+    },
+    {
+     "title": "도봉구, 민선 9기 첫 조직개편…경제엔진담당관·통합돌봄과 신설",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923322",
+     "pubDate": "Sat, 26 Dec 2026 15:15:00 +0900"
+    },
+    {
+     "title": "“꼼수 정부와 전면전, 경제독재에서 국민 지키겠다”…투사로 변신한...",
+     "url": "https://www.mk.co.kr/article/12243156",
+     "pubDate": "Sat, 26 Dec 2026 12:47:00 +0900"
+    },
+    {
+     "title": "집 대신 '이것'에 돈 쏟아붓더니…부동산 불황에도 웃는 美",
+     "url": "https://www.hankyung.com/article/202612251926i",
+     "pubDate": "Sat, 26 Dec 2026 14:01:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "대한민국 기후에너지환경부 장관",
+   "items": [
+    {
+     "title": "[기후에너지환경부 장관] ⑮ 김성환 기후에너지환경부 장관은 누구?....",
+     "url": "https://blog.naver.com/aikorea7979/224516682183",
+     "blogger": "사람, 아름다운 동행",
+     "bloggerUrl": "https://blog.naver.com/aikorea7979",
+     "postdate": "20261215",
+     "summary": "kr] 기후위기 대응과 안정적인 에너지 공급은 대한민국의 미래 산업 경쟁력뿐 아니라 국민 생활의 안정과도 직결되는 문제다. 김성환 장관과 두 차관이 이끄는 기후에너지환경부가 환경보전과 경제성장..."
+    },
+    {
+     "title": "김성환 기후에너지환경부 장관 프로필｜61세 나이·거문도 고향·학....",
+     "url": "https://blog.naver.com/leechanhyun_/224482356916",
+     "blogger": "한 사람의 생애, 그 시대의 기록.",
+     "bloggerUrl": "https://blog.naver.com/leechanhyun_",
+     "postdate": "20261118",
+     "summary": "이후 정부조직 개편에 따라 초대 기후에너지환경부 장관으로 대한민국의 에너지 전환을 이끌고... 2013년에는 노원에코센터 등을 활용한 환경교육과 주민참여 사업을 적극적으로 소개했습니다. 노원구..."
+    },
+    {
+     "title": "고려대 기후에너지환경부장관상 수상",
+     "url": "https://blog.naver.com/isunmac/224526624374",
+     "blogger": "유스라인U's Line(University's Line)",
+     "bloggerUrl": "https://blog.naver.com/isunmac",
+     "postdate": "20261222",
+     "summary": "시상식에서 ‘기후에너지환경부장관상’을 받았다. 대한민국ESG경영대상은 아름다운학교운동본부가 주최하고 기후에너지환경부와 서울특별시 등이 후원하는 상이다. ESG 가치를 실천해 지속가능한..."
+    },
+    {
+     "title": "2026 대한민국 건강주택대상, 기후에너지환경부 장관상 수상",
+     "url": "https://blog.naver.com/iaqcn2025/224489687287",
+     "blogger": "아이에이큐씨엔",
+     "bloggerUrl": "https://blog.naver.com/iaqcn2025",
+     "postdate": "20261124",
+     "summary": "친환경 도시·건강주택 포럼」 및 「제24회 2026 대한민국 건강주택대상」 시상식에서 저희 주식회사 아이에이큐씨엔이 기후에너지환경부 장관상을 받았습니다. 이번 수상은 실내공기질 개선과 라돈 저감을..."
+    },
+    {
+     "title": "‘학교를 아름답게, 미래를 지속가능하게’… 2026 아름다운학교대....",
+     "url": "https://blog.naver.com/cdiyeob/224520800319",
+     "blogger": "에드가님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/cdiyeob",
+     "postdate": "20261217",
+     "summary": "ESG(환경·사회·지배구조) 경영 실천에 앞장서는 학교와 기관을 발굴하고, 우수사례를 공유함으로써... ▲ 제5회 대한민국 ESG경영대상에서 기후에너지환경부장관상을 수상한 고려대학교 관계자가 상장과..."
+    },
+    {
+     "title": "대한민국 기후에너지환경부, 환경부 이름만 바꾼 게 아니라고요? 조....",
+     "url": "https://blog.naver.com/happysmile6_0/224476373905",
+     "blogger": "행복톡톡",
+     "bloggerUrl": "https://blog.naver.com/happysmile6_0",
+     "postdate": "20261116",
+     "summary": "환경 보호만 다루던 부처에서 에너지 정책까지 총괄하는 '콘트롤타워'로 역할이 커진 것인데, 이... 1 취임) 장관은 누구이고 무슨 일을 하나 현재 기후에너지환경부 장관은 김성환 장관으로, 부처 출범과..."
+    },
+    {
+     "title": "강원에너지산업, 산업통상부 장관상 수상! 제18회 2026 대한민국 환경....",
+     "url": "https://blog.naver.com/gangwon0824/224502825899",
+     "blogger": "강원에너지산업 | LPG 탱크·시공·안전관리",
+     "bloggerUrl": "https://blog.naver.com/gangwon0824",
+     "postdate": "20261203",
+     "summary": "2026년 12월 3일, 서울올림픽파크텔에서 개최된 제18회 2026 대한민국 환경·자원·에너지 대상에서... 시상 내역 수상 부문 수상 기업 및 기관 기후에너지환경부 장관상 종합대상 한국서부발전(주)..."
+    },
+    {
+     "title": "양평군, 제12회 그린시티 첫 선정…기후에너지환경부 장관상 수상",
+     "url": "https://blog.naver.com/newsnnewsn/224528167101",
+     "blogger": "뉴스앤뉴스TV / 뉴스앤뉴스",
+     "bloggerUrl": "https://blog.naver.com/newsnnewsn",
+     "postdate": "20261223",
+     "summary": "참석해 기후에너지환경부 장관 기관 표창을 받았다. 그린시티 선정은 지방자치단체의 환경 관리 역량을 높이고 친환경 지방행정을... 실천하는 환경정책을 확대해 대한민국을 대표하는 환경수도 양평을 만들어..."
+    },
+    {
+     "title": "경기도, 용인 반도체 방류수 수질기준 대폭 강화",
+     "url": "https://blog.naver.com/ansanpen/224524796094",
+     "blogger": "안산정론신문",
+     "bloggerUrl": "https://blog.naver.com/ansanpen",
+     "postdate": "20261221",
+     "summary": "김성환 기후에너지환경부 장관, 김보라 안성시장, 곽노정... 최첨단으로 환경을 지키고, 지속가능한 성장도 함께 했으면 좋겠다는... 대한민국 첨단산업을 지역사회가 수용해주시고 지역사회 발전으로..."
+    },
+    {
+     "title": "나의 다음 차는 '전기차'입니다!",
+     "url": "https://blog.naver.com/mceekorea/224464884915",
+     "blogger": "기후에너지환경부 공식 블로그",
+     "bloggerUrl": "https://blog.naver.com/mceekorea",
+     "postdate": "20261104",
+     "summary": "\" 기후에너지환경부 장관부터 직원까지 모두 한마음으로... 일상 속 이동은 대중교통으로 차를 빌리거나 새로 살 때는 친환경... 대한민국 기후행동 × 탄소중립포인트 통합 누리집  참여 혜택 ✔️ 서명 참여..."
+    }
+   ]
+  },
+  {
+   "query": "세종특별자치시",
+   "items": [
+    {
+     "title": "한국은행 지방이전 경쟁 대구 전북 그리고 행정수도 세종특별자치....",
+     "url": "https://blog.naver.com/bodykick/224526026797",
+     "blogger": "행간사주",
+     "bloggerUrl": "https://blog.naver.com/bodykick",
+     "postdate": "20261222",
+     "summary": "발의됐고, 세종시는 12월 18일 공식적으로 이전을 촉구했다. 대통령은 20일 대구와 세종에서도 한국은행이 독립적인 업무를 수행할 수... 필자는 한국은행의 지방이전을 지지하며, 그 목적지로 세종을 선호한다...."
+    },
+    {
+     "title": "세종특별자치시 새롬동 부동산 상세 분석 정리",
+     "url": "https://blog.naver.com/timulys/224515908323",
+     "blogger": "투자하는 행복",
+     "bloggerUrl": "https://blog.naver.com/timulys",
+     "postdate": "20261214",
+     "summary": ": https://t.me/happyinvestrichproject 투행의 주식/부동산 블로그 : https://blog.naver.com/timulys 투행의 주식/부동산 스터디 오픈채팅(참여코드 0103) : h"
+    },
+    {
+     "title": "세종특별자치시에 대한 간략 조사",
+     "url": "https://blog.naver.com/jumpingman777/224497221141",
+     "blogger": "점핑맨의 백과사전",
+     "bloggerUrl": "https://blog.naver.com/jumpingman777",
+     "postdate": "20261129",
+     "summary": "즉, 세종특별자치시는 광역지방자치단체이며, 행정중심복합도시는 세종시 내부에 조성되는 국가 주도의 계획도시입니다. ▣ 세종특별자치시의 건설 배경 ◉ 수도권 과밀화 해소 서울특별시, 경기도 및..."
+    },
+    {
+     "title": "특별시·통합특별시·광역시·특별자치시, 뭐가 다를까? 대한민국 16....",
+     "url": "https://blog.naver.com/inseoul7/224480082737",
+     "blogger": "조인형",
+     "bloggerUrl": "https://blog.naver.com/inseoul7",
+     "postdate": "20261117",
+     "summary": "전북전주한옥마을·비빔밥제주성산일출봉·감귤 #대한민국행정구역 #전국16개시도 #특별시 #통합특별시 #광역시 #특별자치시 #특별자치도 #전남광주통합특별시 #서울특별시 #인천광역시 #세종특별자치시"
+    },
+    {
+     "title": "서울은 특별시, 부산은 광역시인데 세종은 왜 특별자치시일까?",
+     "url": "https://blog.naver.com/momoparkdns/224487170681",
+     "blogger": "모모의 사소한 궁금증",
+     "bloggerUrl": "https://blog.naver.com/momoparkdns",
+     "postdate": "20261123",
+     "summary": "특별시 광역시 차이, 특별자치시 뜻, 대한민국 행정구역, 서울특별시 특징, 광역시 6개 지역, 세종특별자치시, 특별자치도 종류, 지방자치단체 구분, 행정구역 종류, 특별시 광역시 특별자치시 비교 함께 보면..."
+    },
+    {
+     "title": "세종특별자치시 은하수공원 화장장 이용요금 및 봉안당·자연장 비....",
+     "url": "https://blog.naver.com/daso-5/224506579896",
+     "blogger": "제3의 눈으로 본 세상",
+     "bloggerUrl": "https://blog.naver.com/daso-5",
+     "postdate": "20261207",
+     "summary": "세종특별자치시 은하수공원은 장례식장과 화장장, 봉안당, 봉안담, 잔디장, 수목장을 한곳에서 운영하는 대규모 종합장사시설입니다. 장례부터 화장, 봉안까지 다른 시설로 이동하지 않고 진행할 수 있어..."
+    },
+    {
+     "title": "세종특별자치시 임기제공무원 채용 공고: 응시 자격, 연봉, 접수 방....",
+     "url": "https://blog.naver.com/sasamind/224530724678",
+     "blogger": "사사로운 일상",
+     "bloggerUrl": "https://blog.naver.com/sasamind",
+     "postdate": "20261225",
+     "summary": "세종특별자치시가 대중교통과에서 일할 일반임기제 지방행정주사(6급) 1명을 채용합니다. 버스 재정지원 예산과 표준운송원가, 요금 정책을 다루는 자리입니다. 원서 접수는 2027년 1월 4일(월)부터 1월 6일..."
+    },
+    {
+     "title": "세종특별자치시 폐업철거｜나성동·어진동·보람동 상가 원상복구....",
+     "url": "https://blog.naver.com/1jihojia/224525092472",
+     "blogger": "공간을 담다님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/1jihojia",
+     "postdate": "20261225",
+     "summary": "세종특별자치시에서 매장이나 사업장을 정리할 계획이라면 가장 먼저 확인해야 할 부분이 바로 임대차계약서와 원상복구 범위입니다. 폐업을 결정했다고 해서 곧바로 철거를 시작하기보다는 임대인과 복구..."
+    },
+    {
+     "title": "(세종시 이야기) 행정수도특별법 통과되면 세종은    어떻게 달라질....",
+     "url": "https://blog.naver.com/sdhappiness/224476295435",
+     "blogger": "와이즈시티 부동산 블로그",
+     "bloggerUrl": "https://blog.naver.com/sdhappiness",
+     "postdate": "20261113",
+     "summary": "특별법은 세종특별자치시를 행정수도로 규정하고, 국회와 대통령 등 주요 헌법기관과 중앙행정기관의 세종 이전을 위한 법적 근거와 추진체계를 마련하는 것이 핵심입니다. 쉽게 말해, 정권이나 정책 방향에..."
+    },
+    {
+     "title": "「세종특별자치시 행정수도 현실화? 대통령 집무실·국회 이전과 부....",
+     "url": "https://blog.naver.com/skyrenoma/224447767959",
+     "blogger": "오늘의 이슈랩",
+     "bloggerUrl": "https://blog.naver.com/skyrenoma",
+     "postdate": "20261020",
+     "summary": "세종특별자치시, 진짜 행정수도 되나? 대통령 집무실·국회 이전과 부동산 전망 총정리 안녕하세요. 오늘의 이슈랩입니다. 최근 세종특별자치시가 다시 주목받고 있습니다. 대통령 세종집무실과 국회..."
+    }
+   ]
+  },
+  {
+   "query": "대전 날씨",
+   "items": [
+    {
+     "title": "대전 날씨 오늘 내일 주말까지, 영하 11도 한파 얼마나 가나",
+     "url": "https://blog.naver.com/become_something/224531293468",
+     "blogger": "something",
+     "bloggerUrl": "https://blog.naver.com/become_something",
+     "postdate": "20261226",
+     "summary": "대전 날씨를 확인할 때 다들 '오늘 최고기온'만 보고 끝내는데, 사실 체감온도랑 오전·오후 강수확률을 안 보면 낭패를 보기 쉽습니다. 오늘 대전은 오전에 구름 많다가 눈이 섞여 내릴 확률이 60%나..."
+    },
+    {
+     "title": "대전 날씨 오늘 체감 영하 11도, 주말 눈 소식과 다음주 예보까지 총....",
+     "url": "https://blog.naver.com/jangha72/224531468360",
+     "blogger": "jangha72님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/jangha72",
+     "postdate": "20261226",
+     "summary": "대전 날씨, 오늘부터 다음주까지 어떻게 흘러가는지 실제 예보 수치로 하나씩 짚어드릴게요. 오늘 대전 날씨, 체감은 영하 11도까지 떨어졌어요 대전 동구 원동 기준으로 보면 오늘 현재 기온은 영하 7...."
+    },
+    {
+     "title": "내일 대전 날씨 11월 17일, 오후부터 비 소식? 기온·강수시간 총정리",
+     "url": "https://blog.naver.com/ahm2021/224479654315",
+     "blogger": "생활한눈에",
+     "bloggerUrl": "https://blog.naver.com/ahm2021",
+     "postdate": "20261116",
+     "summary": "기상정보 출처 기상청 날씨누리 대전·세종·충남 단기예보 2026년 11월 16일 17시 발표 https://www.weather.go.kr/w/forecast/overall/short-term.do?stnId=133"
+    },
+    {
+     "title": "12월 16일 대전 날씨｜9시부터 비 예보, 출근도 퇴근도 우산 챙기세요",
+     "url": "https://blog.naver.com/rnrneks0343/224517699675",
+     "blogger": "Joy and Blessings for you!",
+     "bloggerUrl": "https://blog.naver.com/rnrneks0343",
+     "postdate": "20261215",
+     "summary": "시각과 예보 지점에 따라 수치가 달라질 수 있으니 출발 전 최신 안내를 우선해주세요. #대전날씨 #대전내일날씨 #12월16일날씨 #수요일날씨 #출근길날씨 #퇴근길날씨 #비오는날 #우산 #옷차림 #미세먼지 #JBDad"
+    },
+    {
+     "title": "내일 대전 날씨 27일 영하 11도에서 0도, 출근길 옷차림",
+     "url": "https://blog.naver.com/trotsnews/224531075511",
+     "blogger": "오늘의 돈거리",
+     "bloggerUrl": "https://blog.naver.com/trotsnews",
+     "postdate": "20261226",
+     "summary": "내일 대전 날씨는 27일 일요일 아침 영하 11도, 낮 0도다. 눈·비 예보는 없고 강수확률은 20% 안쪽이다. 12월 26일 02시 발표된 기상청 단기예보를 따랐다. 내일 날씨를 보는 이유는 하나, 아침 출근길과."
+    },
+    {
+     "title": "크리스마스 실내 가볼만한곳 부산·대전 날씨 걱정 없는 실내 명소 ....",
+     "url": "https://blog.naver.com/cehy486/224525436296",
+     "blogger": "하루의 틈",
+     "bloggerUrl": "https://blog.naver.com/cehy486",
+     "postdate": "20261222",
+     "summary": "대전 날씨 걱정 없는 실내 추천 명소 대전에서 가장 핫한 크리스마스 실내 가볼만한곳은 대전 신세계 Art & Science예요. 백화점과 쇼핑몰은 물론, 실내 전망대와 대전엑스포 아쿠아리움, 과학 체험 공간까지..."
+    },
+    {
+     "title": "대전 날씨 주말 외출 전 확인할 26일 27일 시간대별 기온과 강수",
+     "url": "https://blog.naver.com/joo7927/224531385732",
+     "blogger": "서휘야~ 사랑해",
+     "bloggerUrl": "https://blog.naver.com/joo7927",
+     "postdate": "20261226",
+     "summary": "이번 주말 대전 날씨를 살피고 있다면 26일 토요일은 종일 강추위에 대비하고 27일 일요일은 오후 우산을 챙기는 편이 안전해요. 기상청 대전 단기예보 기준으로 26일에는 최저 영하 11도까지 떨어지는 강추위가..."
+    },
+    {
+     "title": "11월 24일 대전 날씨 총정리｜출퇴근시간 기온·미세먼지·비 소식·....",
+     "url": "https://blog.naver.com/rnrneks0343/224488978776",
+     "blogger": "Joy and Blessings for you!",
+     "bloggerUrl": "https://blog.naver.com/rnrneks0343",
+     "postdate": "20261123",
+     "summary": "체온 유지  퇴근 : 따뜻한 겉옷과 목도리·장갑 아침 추위와 젖은 길에 대비하고, 퇴근길에는 따뜻하게 입으세요. #11월24일대전날씨 #대전날씨 #대전출근길날씨 #대전퇴근길날씨 #대전미세먼지 #대전옷차림"
+    },
+    {
+     "title": "내일 대전 날씨 11월 10일 화요일, 아침 0도까지 뚝! 비 소식과 옷차림....",
+     "url": "https://blog.naver.com/ahm2021/224470896061",
+     "blogger": "생활한눈에",
+     "bloggerUrl": "https://blog.naver.com/ahm2021",
+     "postdate": "20261109",
+     "summary": "weather.go.kr 연합뉴스, 2026년 11월 9일 발표 전국 날씨 전망 예보 확인일: 2026년 11월 9일 밤 #내일대전날씨 #대전내일날씨 #11월10일날씨 #대전날씨 #대전기온 #대전비소식 #내일옷차림 "
+    },
+    {
+     "title": "[아침 브리핑] 2026년 12월 26일(토) — 올겨울 최강 한파 -9℃ · 미·중 ....",
+     "url": "https://blog.naver.com/kingwindowsale/224531460816",
+     "blogger": "왕창사 공식 블로그 · 30초 창호견적",
+     "bloggerUrl": "https://blog.naver.com/kingwindowsale",
+     "postdate": "20261226",
+     "summary": "#아침브리핑 #모닝브리핑 #12월26일뉴스 #대전날씨 #한파주의보 #전기요금인상 #2027최저임금 #연말정산 #소상공인바우처 #유튜브트렌드 #AI검색최적화 #함께성장"
+    }
+   ]
+  }
  ]
 }
