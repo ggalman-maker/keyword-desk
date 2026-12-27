@@ -1,10 +1,79 @@
 {
  "date": "2026-12-27",
- "collectedAt": "2026-12-27T10:14+09:00",
+ "collectedAt": "2026-12-27T10:35+09:00",
  "errors": [],
  "googleTrends": [
   {
    "rank": 1,
+   "keyword": "서희원",
+   "traffic": "2000+",
+   "pubDate": "Sat, 26 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각",
+     "url": "https://www.newsis.com/view/NISX20261226_0003924500",
+     "source": "뉴시스"
+    },
+    {
+     "title": "구준엽·故서희원 신혼집, 138억에 팔렸다…매입가보다 8억 낮아",
+     "url": "https://www.mk.co.kr/news/world/12243456",
+     "source": "매일경제"
+    },
+    {
+     "title": "‘故서희원과 사별’ 구준엽, 강원래 만나 오열 후…8억 손해보고 신혼집 매각[Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/HBSTAOLFHBQWMNDFME3GGNJWME/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "박승규",
+   "traffic": "500+",
+   "pubDate": "Sat, 26 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "\"적응하면 테임즈급 활약 기대\" SSG가 구자욱에 308억 베팅한 이유, '美 107홈런' 거포에게 있었다",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/26/MJTDENZVMIYGEZDBMU3TKOJYG4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'2군 출발→데뷔 첫 KS 우승' 삼성 안방마님 꿈꾸는 26살 포수, \"내년은 너야\" 강민호 한마디에 \"내가 보여줘야\"",
+     "url": "https://m.news.nate.com/view/20261224n03252",
+     "source": "네이트"
+    },
+    {
+     "title": "308억 구자욱 떠난 자리, '계약금 3000만 원' 9라운더가 채울까… KS 타율 5할 박승규의 2027년",
+     "url": "https://www.fnnews.com/news/202612240644393595",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "thứ hạng của newcastle gặp man city",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "Video bóng đá Newcastle - Man City: Haaland định đoạt trong hiệp 1 (Ngoại hạng Anh)",
+     "url": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-haaland-dinh-doat-trong-hiep-1-ngoai-hang-anh-c48a1822489.html",
+     "source": "Tin tức 24h"
+    },
+    {
+     "title": "ΖΩΝΤΑΝΑ Νιούκαστλ εναντίον Μάντσεστερ Σίτι: Η Νιούκαστλ έχει το προβάδισμα σε ισοπαλία χωρίς γκολ.",
+     "url": "https://www.vietnam.vn/el/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "Chích chòe gãy cánh",
+     "url": "https://baolamdong.vn/chich-choe-gay-canh-481405.html",
+     "source": "Báo Lâm Đồng"
+    }
+   ]
+  },
+  {
+   "rank": 4,
    "keyword": "한화오션",
    "traffic": "500+",
    "pubDate": "Sat, 26 Dec 2026 16:00:00 -0800",
@@ -27,7 +96,7 @@
    ]
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "조상우",
    "traffic": "200+",
    "pubDate": "Sat, 26 Dec 2026 15:50:00 -0800",
@@ -50,7 +119,7 @@
    ]
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "lg이노텍",
    "traffic": "200+",
    "pubDate": "Sat, 26 Dec 2026 15:40:00 -0800",
@@ -73,15 +142,15 @@
    ]
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "부동산",
    "traffic": "5000+",
    "pubDate": "Sat, 26 Dec 2026 15:30:00 -0800",
    "news": [
     {
-     "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
-     "url": "https://www.yna.co.kr/view/AKR20261225000200002",
-     "source": "연합뉴스"
+     "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/27/CQ6ZV565NBEWTHEEXHE3JOQAVM/",
+     "source": "Chosunbiz"
     },
     {
      "title": "부동산 자산 34억원은 있어야 `상위 1%`…1년새 4억원 상승",
@@ -89,14 +158,14 @@
      "source": "국제신문"
     },
     {
-     "title": "\"흙수저는 결혼도 사치?\"… 가난한 청년 10명 중 9명 미혼[통계 리플레이]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01148006645682456&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니",
+     "url": "https://www.sedaily.com/article/20131132",
+     "source": "서울경제"
     }
    ]
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "kia 타이거즈",
    "traffic": "2000+",
    "pubDate": "Sat, 26 Dec 2026 15:30:00 -0800",
@@ -119,117 +188,48 @@
    ]
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "이재명",
    "traffic": "2000+",
    "pubDate": "Sat, 26 Dec 2026 15:20:00 -0800",
    "news": [
     {
-     "title": "검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227092815o62",
-     "source": "연합뉴스TV"
+     "title": "李, X에 글 9개 \"기득권 반발은 따르기 마련\"...대학생 집회엔 침묵",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/27/PENIW7SB5JFATEP3JGFLQTOBMI/",
+     "source": "조선일보"
     },
     {
-     "title": "이재명정부 첫 검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
-     "url": "https://www.yna.co.kr/view/AKR20261225038600004",
-     "source": "연합뉴스"
+     "title": "李대통령 “목숨 위협받으며 된 대통령…국민들께 드린 약속 반드시 지킬 것”",
+     "url": "https://stock.mk.co.kr/news/view/1223864",
+     "source": "매일경제 마켓"
     },
     {
-     "title": "공소청 첫 검찰총장 후보 28일 심사…'17개월 공백' 끝나나",
-     "url": "https://news.tf.co.kr/read/life/2405674.htm",
-     "source": "더팩트"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "keyword": "증여",
-   "traffic": "1000+",
-   "pubDate": "Sat, 26 Dec 2026 14:20:00 -0800",
-   "news": [
-    {
-     "title": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923188",
-     "source": "뉴시스"
-    },
-    {
-     "title": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
-     "url": "https://www.fnnews.com/news/202612241706418925",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
-     "url": "https://www.hankyung.com/article/2026122260726",
-     "source": "한국경제"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "keyword": "xrp 레저",
-   "traffic": "1000+",
-   "pubDate": "Sat, 26 Dec 2026 14:20:00 -0800",
-   "news": [
-    {
-     "title": "리플, XRP 레저 양자내성 전환 앞당긴다…2027년 3월 표결 목표",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855413",
-     "source": "제민일보"
-    },
-    {
-     "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-     "url": "https://www.coinreaders.com/280983",
-     "source": "코인리더스"
-    },
-    {
-     "title": "리플·XRPL 재단, 내년 양자 내성 체계로 전환 추진",
-     "url": "https://bloomingbit.io/feed/news/127224",
-     "source": "블루밍비트"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "keyword": "天气",
-   "traffic": "500+",
-   "pubDate": "Sat, 26 Dec 2026 14:20:00 -0800",
-   "news": [
-    {
-     "title": "12 度以下的高地寒风，推婴儿车的家长都裹紧了外套|天文台|冬季季候风|香港|结冰_新浪新闻",
-     "url": "https://www.sina.cn/news/detail/5380325317285339.html",
-     "source": "新浪网"
-    },
-    {
-     "title": "寒冷霜冻警告双生效 大帽山最低跌至-0.2度 市民凌晨冒寒追冰",
-     "url": "https://global.hk01.com/%E7%AA%81%E5%8F%91/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%86%BB%E8%AD%A6%E5%91%8A%E5%8F%8C%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
-     "source": "HK01"
-    },
-    {
-     "title": "阴雨寒潮“袭击”圣诞假期，汹涌人流“塞爆”深港跨境口岸",
-     "url": "https://www.hkcna.hk/cn/content/s6b2f5a75e4b08868105dbab3.html",
-     "source": "www.hkcna.hk"
+     "title": "李, '한은 춘천 이전' 국힘 공약 겨냥해 \"세종 불가 이유는?\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10003295_36911.html",
+     "source": "MBC 뉴스"
     }
    ]
   },
   {
    "rank": 10,
-   "keyword": "天気",
-   "traffic": "100+",
-   "pubDate": "Sat, 26 Dec 2026 14:10:00 -0800",
+   "keyword": "newcastle united f.c. vs man city standings",
+   "traffic": "1000+",
+   "pubDate": "Sat, 26 Dec 2026 15:20:00 -0800",
    "news": [
     {
-     "title": "【沖縄の天気】12月27日から28日 沖縄本島地方・宮古島地方・八重山地方・大東島地方",
-     "url": "https://www.okinawatimes.co.jp/articles/-/1997769",
-     "source": "沖縄タイムス社"
+     "title": "Newcastle 1-2 Man City: How the players rated",
+     "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
+     "source": "BBC"
     },
     {
-     "title": "【那覇市】12/25 最高23℃、風が気になる、夜はひんやりしそうな予想【朝版】",
-     "url": "https://news.yahoo.co.jp/articles/b8166572c954648997ec31a51c957de4705211b6",
-     "source": "Yahoo!ニュース"
+     "title": "Haaland's Goal and Assist Lead Manchester City Past Newcastle 2-1",
+     "url": "https://www.chosun.com/english/sports-en/2026/12/27/VQ4S63JQRBBE5J75HVNQH5QXSY/",
+     "source": "조선일보"
     },
     {
-     "title": "那覇(沖縄県)の過去の天気(実況天気・2026年12月24日)",
-     "url": "https://tenki.jp/past/2026/12/24/weather/10/50/47936/",
-     "source": "tenki.jp"
+     "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+     "source": "The Guardian"
     }
    ]
   }
@@ -340,16 +340,16 @@
      "pubDate": "Sat, 26 Dec 2026 22:00:00 GMT"
     },
     {
-     "title": "코스피 외국인 비중 8개월만 최저…’팔자’ 지속 - 연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSlhnMU1oQkFYdkVhalVmVEozLVRNdzE5XzVaZHpKRUUzMV9JWC1vRWE0UTV0MFg3VU1leUdhSWo2ZWZDN1hiVHU3bV9hYjRuRVJJaUFBeUhmNEVZQ2s2RURTRE1HSXc?oc=5",
-     "source": "연합뉴스TV",
-     "pubDate": "Sat, 26 Dec 2026 09:35:00 GMT"
-    },
-    {
      "title": "코스피 1월 강세 조건은?...“美 빅테크 부채 부담, 금리 인상 우려 완화” - Chosunbiz",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRV9ZX2dPN1Vya29zdkY5WjRjSjlua0xfVFM0dm1xZ0dyMG4xNTlsczVaRUZNVW5XbEE5QVhsNnE4bGh0WXY4VmZwSmJ5RkdBRE9yZ2ZNTng1SlJzVVVza3F4aGRrZC10cXFLMS1aemwxajlENHd2VHV4NUxJcXdPdXNvcnFiSlFM0gGcAUFVX3lxTFBFemlYbThaZGNQYjNUX0tFNjdiYlVJS282dDNoczNBeG1acjUtNTRsOGJPMGJwak11R3F1TlJuT2pBRU95cVoxR3hlam9BbjdaTndPTEpYUDJoLWdkSlFmczZLTlQyZ0RVQUU0d1dYVEhsU0xoY2l0ZXFSS1NyUUtSMVF3Z2YzVVdLT2FIdXVMT29yd1BTSy1KY2Y2dg?oc=5",
      "source": "Chosunbiz",
      "pubDate": "Sun, 27 Dec 2026 01:08:00 GMT"
+    },
+    {
+     "title": "코스피 외국인 비중 8개월만 최저…’팔자’ 지속 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSlhnMU1oQkFYdkVhalVmVEozLVRNdzE5XzVaZHpKRUUzMV9JWC1vRWE0UTV0MFg3VU1leUdhSWo2ZWZDN1hiVHU3bV9hYjRuRVJJaUFBeUhmNEVZQ2s2RURTRE1HSXc?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Sat, 26 Dec 2026 09:35:00 GMT"
     }
    ]
   },
@@ -364,15 +364,9 @@
     },
     {
      "title": "사흘 남은 증시, 진짜 변수는 폐장 뒤에 온다 [주간증시] - 에너지경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fNjFmTXlkcUpMRkl1NFRVRV8zMzEtV01ZWlBkTWZidHRMdUV0U1U1TVpDdTNLLUdUX2N3djkyZjBQZE5sRjBoRUhDSUJaS09JeUJ6clo0eDA1MkYyd0Q1TkRURQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Pa0NWU3Fhb01QRFBfRTk2X0txV2VkT2gtbEoxNUFIS0x2RHFST1VYVjRLRl9ZVnN5b3k2dlhDMFlJazFLNnNzZV9jeVBnZGZwZlhVS1FSdDNWbUk?oc=5",
      "source": "에너지경제신문",
      "pubDate": "Sun, 27 Dec 2026 00:00:00 GMT"
-    },
-    {
-     "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망] - 한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdkdIQm1ZR2paTjBfcGE3bUhyZDRKWVdIclZIRWY3SW9VUUlRZzN0VjBnWGxSazQyY1lKS28xZkl0c05BalVBOFJZMWF0RHdnalFTaHRZRGZ4QQ?oc=5",
-     "source": "한국경제",
-     "pubDate": "Sun, 27 Dec 2026 00:00:02 GMT"
     },
     {
      "title": "[2026 은행 10대뉴스②] 순익 20조 시대…증시 호황과 AI의 명암 - 연합인포맥스",
@@ -381,22 +375,28 @@
      "pubDate": "Sun, 27 Dec 2026 00:00:12 GMT"
     },
     {
+     "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망] - 한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdkdIQm1ZR2paTjBfcGE3bUhyZDRKWVdIclZIRWY3SW9VUUlRZzN0VjBnWGxSazQyY1lKS28xZkl0c05BalVBOFJZMWF0RHdnalFTaHRZRGZ4QQ?oc=5",
+     "source": "한국경제",
+     "pubDate": "Sun, 27 Dec 2026 00:00:02 GMT"
+    },
+    {
      "title": "“세계서 가장 뜨거웠던 증시”…FT·닛케이, 2026년 한국 증시 ‘롤러코스터’ 조명 - 아시아투데이",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mejMtZFY5cjd5d2g5aWpEU0U2NTBiNXN1SFpqc1pUNFJUamJfY2tVdzI0RUd1eG5YeEJ0cmhtMlB3SmtrRVAxOWxzbWZMMWJwa0dMaUNfdE1CS19uNURkUTFDR29oM21peV9iMWpR?oc=5",
      "source": "아시아투데이",
      "pubDate": "Sat, 26 Dec 2026 23:18:46 GMT"
     },
     {
+     "title": "증시 꺾이자 자녀 주식계좌 개설도 ‘뚝’… 상반기 3분의 1 수준 - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEg0WmVXci1ZeDBnUWtqaHNCbnJaVE9GUlpYRmRsYk55S3p6YXFMM2xfYTBBWDBfRkhaSHBPVTZValRBRTgyeWhadkxhWVF2cUVRUkpuUHNncXhsdmtlU1lwZEdsajN6MHgyUDJ4Ui1mbUxfVEZWUGxVU1hXQW4tZE84SzFFQ2R40gGcAUFVX3lxTE5neUdhWWlmS01NZy1LZXRQZHVNdkNPUHpJdzhfOHhuemp6QlU0aFdmcFRqbWxOWW51RHpnbjlaUkFtUjA5UUJrQkhoY0M5NmE4dVpkc1c3WXlmZVN3TmxYckhIcjNwdFVvbF8zcGhTeEl0SGhxeS1KY3prNG9NZFBXNTY0eEFxUzZnZDdISUwwNmwtNTFPZTVUbFJuRg?oc=5",
+     "source": "Chosunbiz",
+     "pubDate": "Sun, 27 Dec 2026 01:09:00 GMT"
+    },
+    {
      "title": "산타랠리냐 차익실현이냐…폐장 앞둔 증시 향방은 [증시레이더] - 디지털데일리",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NbXhvLUV0RFZmaXNOYmZNbnpjZDZLNy04clZYMVpmcWdSeXF2N25kbVhzb1AxQ3h1LVROVWQ2dUMwaWR5X0lvOUtkSWRtVGxtWDlneUQ1RW5aMW8tZ3JXTGtjMHM?oc=5",
      "source": "디지털데일리",
      "pubDate": "Sat, 26 Dec 2026 21:00:00 GMT"
-    },
-    {
-     "title": "증시 꺾이자 자녀 주식계좌 개설도 ‘뚝’… 상반기 3분의 1 수준 - Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEg0WmVXci1ZeDBnUWtqaHNCbnJaVE9GUlpYRmRsYk55S3p6YXFMM2xfYTBBWDBfRkhaSHBPVTZValRBRTgyeWhadkxhWVF2cUVRUkpuUHNncXhsdmtlU1lwZEdsajN6MHgyUDJ4Ui1mbUxfVEZWUGxVU1hXQW4tZE84SzFFQ2R4?oc=5",
-     "source": "Chosunbiz",
-     "pubDate": "Sun, 27 Dec 2026 01:09:00 GMT"
     },
     {
      "title": "반도체 쏠림에 흔들린 증시…코스피 연초 대비 24.49% 상승 - 뉴스투데이",
@@ -422,16 +422,16 @@
      "pubDate": "Sun, 27 Dec 2026 00:47:32 GMT"
     },
     {
-     "title": "[EKW 경제] 한국 돈 100만 원의 가치로 살펴본 2026년 환율 변화 - EKW이코리아월드(동포세계신문)",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wNS1jNnY4VGR3UUtPTUhBQzZvN253cElHb2ZuYTA4M1k1VkhKSzF3RlZoYWRJMktqZGtHcjJHNjVGcEhDVkNSc1VyMDRwMmJ1MEZQVGRCc0hUaGQtZUV2VzVNUEYtUQ?oc=5",
-     "source": "EKW이코리아월드(동포세계신문)",
-     "pubDate": "Sat, 26 Dec 2026 22:40:48 GMT"
-    },
-    {
      "title": "원·달러 환율, 내년 상반기 1200원대 갈까 - 메트로신문",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iVnkyNkJyc1Z6UDF6UTVLYzRPSUpHNGpHSjJPNkFJSjZGUDVfbmwzRXJ6Y2RnTFA3aWlfRFBRUE0wR0JTRWFrUFlNSGNvXzE4S1cyRGcyLXRhVUNfN3duWA?oc=5",
      "source": "메트로신문",
      "pubDate": "Sun, 27 Dec 2026 00:41:33 GMT"
+    },
+    {
+     "title": "[EKW 경제] 한국 돈 100만 원의 가치로 살펴본 2026년 환율 변화 - EKW이코리아월드(동포세계신문)",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wNS1jNnY4VGR3UUtPTUhBQzZvN253cElHb2ZuYTA4M1k1VkhKSzF3RlZoYWRJMktqZGtHcjJHNjVGcEhDVkNSc1VyMDRwMmJ1MEZQVGRCc0hUaGQtZUV2VzVNUEYtUQ?oc=5",
+     "source": "EKW이코리아월드(동포세계신문)",
+     "pubDate": "Sat, 26 Dec 2026 22:40:48 GMT"
     },
     {
      "title": "연말 환율 1330원대 무게…하이닉스 외국인 배당 7조원 변수[주간외환전망] - 이데일리",
@@ -458,6 +458,405 @@
      "pubDate": "Sat, 26 Dec 2026 21:00:00 GMT"
     }
    ]
+  }
+ ],
+ "naverCollectedAt": "2026-12-27T10:35+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "관객 4명 중 1명은 '이곳'…극장가 등장한 새 흥행 공식",
+     "url": "https://www.hankyung.com/article/2026122629907",
+     "pubDate": "Sat, 26 Dec 2026 10:56:00 +0900"
+    },
+    {
+     "title": "'실조찬' 낭만적 사랑, 그 쓸쓸함에 관하여[영화한끼]",
+     "url": "https://www.nocutnews.co.kr/news/6627392?utm_source=naver&utm_medium=article&utm_campaign=20261227073047",
+     "pubDate": "Sun, 27 Dec 2026 07:31:00 +0900"
+    },
+    {
+     "title": "김정일 뒤 '한반도 지도' 사라졌다…北, 선대 기록영화까지 손질",
+     "url": "https://www.news1.kr/nk/politics-diplomacy/6399299",
+     "pubDate": "Sun, 27 Dec 2026 10:14:00 +0900"
+    },
+    {
+     "title": "영화관 직원에 포크 던지고 팔목 '콱'…50대 관객 최후",
+     "url": "https://www.mt.co.kr/society/2026/12/26/2026122621372414553",
+     "pubDate": "Sat, 26 Dec 2026 21:44:00 +0900"
+    },
+    {
+     "title": "범죄영화 포스터로 야당 정치인 비방한 前경호본부장…\"해임 적법\"",
+     "url": "https://www.yna.co.kr/view/AKR20261225037800004?input=1195m",
+     "pubDate": "Fri, 25 Dec 2026 15:12:00 +0900"
+    },
+    {
+     "title": "북한서 재방영된 김정일 기록영화, 통일·한반도·남한 내용 삭제",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238434",
+     "pubDate": "Sun, 27 Dec 2026 10:32:00 +0900"
+    },
+    {
+     "title": "\"과잠 벗어 단상에 '척', 영화 한 장면\"…'부산대 남부대공' 화제",
+     "url": "https://www.newsis.com/view/NISX20261225_0003924141",
+     "pubDate": "Fri, 25 Dec 2026 21:38:00 +0900"
+    },
+    {
+     "title": "이정현, 오늘(27일) 비연예인 ♥연인과 결혼…영화 개봉 앞두고 겹경사",
+     "url": "https://www.sportsseoul.com/news/read/1658894?ref=naver",
+     "pubDate": "Sun, 27 Dec 2026 09:22:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이', 연말 극장가 장악…11일 연속 박스오피스 1위[영...",
+     "url": "http://www.celuvmedia.com/article.php?aid=1798331431533320011",
+     "pubDate": "Sun, 27 Dec 2026 09:42:00 +0900"
+    },
+    {
+     "title": "북한 TV, 기록영화서 한반도 전역 지도 삭제",
+     "url": "https://www.yna.co.kr/view/PYH20261224144800042?input=1196m",
+     "pubDate": "Sun, 27 Dec 2026 05:55:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "롤링, 드라마판 '해리포터' 호평…\"새 스네이프 좋아하게 될 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226032700075?input=1195m",
+     "pubDate": "Sat, 26 Dec 2026 13:09:00 +0900"
+    },
+    {
+     "title": "드라마판 '해리 포터' 첫 방송…롤링 \"새 스네이프 좋아하게 될 것\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00007&news_seq_no=5238360",
+     "pubDate": "Sat, 26 Dec 2026 14:13:00 +0900"
+    },
+    {
+     "title": "“새 스네이프 좋아하게 될 것”…JK 롤링, 드라마판 ‘해리포터’ 호평",
+     "url": "https://www.mk.co.kr/article/12243170",
+     "pubDate": "Sat, 26 Dec 2026 14:05:00 +0900"
+    },
+    {
+     "title": "25년 만에 돌아온 드라마 '해리 포터'…JK롤링 평가는 10점 만점에 12점",
+     "url": "https://view.asiae.co.kr/article/2026122616173523325",
+     "pubDate": "Sat, 26 Dec 2026 16:32:00 +0900"
+    },
+    {
+     "title": "AI가 드라마를 찍는 시대…넷플릭스는 '각본 없는 90분'에 베팅했다",
+     "url": "https://www.mt.co.kr/world/2026/12/27/2026122310583729846",
+     "pubDate": "Sun, 27 Dec 2026 06:00:00 +0900"
+    },
+    {
+     "title": "롤링, 드라마판 해리포터 호평…\"새 스네이프 좋아하게 될 것\"",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20261226131846vSh",
+     "pubDate": "Sat, 26 Dec 2026 13:19:00 +0900"
+    },
+    {
+     "title": "드라마 '해리포터', 로튼토마토 83% 호평…원작자 롤링도 만족감",
+     "url": "https://news.jtbc.co.kr/article/NB12334915?influxDiv=NAVER",
+     "pubDate": "Sat, 26 Dec 2026 14:47:00 +0900"
+    },
+    {
+     "title": "드라마 속 가수가 현실 음원차트에…김설현 ‘민희앓이’, 멜론 HOT100 전...",
+     "url": "https://sports.donga.com/ent/article/all/20261227/135269810/1",
+     "pubDate": "Sun, 27 Dec 2026 09:19:00 +0900"
+    },
+    {
+     "title": "안보현, '신의 구슬'서 백결 성장 드라마 완성",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16310920",
+     "pubDate": "Sun, 27 Dec 2026 09:08:00 +0900"
+    },
+    {
+     "title": "김혜수 살리자 이재한이 죽었다…‘두번째 시그널’ 마지막 무전의 결말...",
+     "url": "https://www.mk.co.kr/article/12243449",
+     "pubDate": "Sun, 27 Dec 2026 09:18:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227002000005?input=1195m",
+     "pubDate": "Sun, 27 Dec 2026 02:36:00 +0900"
+    },
+    {
+     "title": "‘말자 할매’ 김영희, KBS 연예대상 주인공…김숙 이후 6년 만의 여성 ...",
+     "url": "https://biz.heraldcorp.com/article/10980706?ref=naver",
+     "pubDate": "Sun, 27 Dec 2026 08:23:00 +0900"
+    },
+    {
+     "title": "김영희, ‘KBS 연예대상’ 대상…역대 4번째 여성 대상",
+     "url": "https://sports.khan.co.kr/article/202612270842003?pt=nv",
+     "pubDate": "Sun, 27 Dec 2026 08:43:00 +0900"
+    },
+    {
+     "title": "김영희, 데뷔 16년 만에 'KBS 연예대상'…말자 할매의 기적",
+     "url": "https://news.jtbc.co.kr/article/NB12334950?influxDiv=NAVER",
+     "pubDate": "Sun, 27 Dec 2026 01:28:00 +0900"
+    },
+    {
+     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+     "url": "https://www.hankyung.com/article/202612273372H",
+     "pubDate": "Sun, 27 Dec 2026 01:51:00 +0900"
+    },
+    {
+     "title": "'말자쇼' 김영희, 'KBS 연예대상' 대상 …'살림남'은 최고 프로그램상(종...",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6399213",
+     "pubDate": "Sun, 27 Dec 2026 01:55:00 +0900"
+    },
+    {
+     "title": "[종합] 김영희의 눈물 “나 자신을 미워하기도”…‘KBS 연예대상’ 대...",
+     "url": "https://sports.donga.com/ent/article/all/20261227/135269711/1",
+     "pubDate": "Sun, 27 Dec 2026 08:35:00 +0900"
+    },
+    {
+     "title": "'말자쇼' 김영희, 'KBS 연예대상' 대상 수상",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612270012",
+     "pubDate": "Sun, 27 Dec 2026 07:50:00 +0900"
+    },
+    {
+     "title": "'말자쇼' 김영희, KBS 연예대상 대상에 눈물 펑펑…\"범균 선배 고마워\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/27/2026122707311326757",
+     "pubDate": "Sun, 27 Dec 2026 07:37:00 +0900"
+    },
+    {
+     "title": "'말자쇼' 김영희, 'KBS 연예대상' 대상 첫 수상의 눈물",
+     "url": "https://www.insight.co.kr/news/587582",
+     "pubDate": "Sun, 27 Dec 2026 06:42:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
+     "url": "https://www.yna.co.kr/view/AKR20261226045300002?input=1195m",
+     "pubDate": "Sun, 27 Dec 2026 05:47:00 +0900"
+    },
+    {
+     "title": "충남도민 10명 중 8명 '사회연대경제 필요'",
+     "url": "https://www.news1.kr/local/daejeon-chungnam/6399250",
+     "pubDate": "Sun, 27 Dec 2026 08:58:00 +0900"
+    },
+    {
+     "title": "“시위와 폭동, 극단의 갈림”…유럽은 왜 자꾸 가난해질까? [경제한방...",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748970&ref=A",
+     "pubDate": "Sun, 27 Dec 2026 09:00:00 +0900"
+    },
+    {
+     "title": "'한국이 그 어려운 걸 해냈다'…외신도 깜짝 놀란 '출산율 기적'",
+     "url": "https://www.hankyung.com/article/2026122522097",
+     "pubDate": "Fri, 25 Dec 2026 16:10:00 +0900"
+    },
+    {
+     "title": "미-이스라엘 정상 만났지만…전쟁 버티는 이란의 맷집[경제적본능]",
+     "url": "https://www.nocutnews.co.kr/news/6627126?utm_source=naver&utm_medium=article&utm_campaign=20261227095549",
+     "pubDate": "Sun, 27 Dec 2026 05:01:00 +0900"
+    },
+    {
+     "title": "충남도민 81.2% \"사회연대경제 필요\"",
+     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/27/2026122750010.html",
+     "pubDate": "Sun, 27 Dec 2026 10:26:00 +0900"
+    },
+    {
+     "title": "[경제 포커스] 외국인 韓 투자액 역대 최대라는데…공장 짓는 대신 M&A만...",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/27/MEYRV6CKQBCERCE6FNX2DWVGSA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "pubDate": "Sun, 27 Dec 2026 06:01:00 +0900"
+    },
+    {
+     "title": "충남도민 81.2% 사회연대경제 필요성 공감",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010399",
+     "pubDate": "Sun, 27 Dec 2026 10:08:00 +0900"
+    },
+    {
+     "title": "[글로벌 경제지표] \"굿바이 2026·반갑다 2027\"…마무리와 시작의 한 주",
+     "url": "https://biz.sbs.co.kr/article_hub/20000354813?division=NAVER",
+     "pubDate": "Sun, 27 Dec 2026 07:00:00 +0900"
+    },
+    {
+     "title": "춘천시, 민생경제 정책 ‘특교세 3억 5,000만 원’ 확보",
+     "url": "https://www.sportsseoul.com/news/read/1658875?ref=naver",
+     "pubDate": "Sun, 27 Dec 2026 08:32:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "서희원",
+   "items": [
+    {
+     "title": "서희원 · 왕소비 · 구준엽: 10년 결혼 생활의 파경과 20년 전 첫사랑....",
+     "url": "https://blog.naver.com/hiphangirl/224522127507",
+     "blogger": "힙한걸?",
+     "bloggerUrl": "https://blog.naver.com/hiphangirl",
+     "postdate": "20261218",
+     "summary": "여주인공 서희원(쉬시위안), 중국 외식재벌 2세 사업가 왕소비... 살았던 서희원과 왕소비가 가치관 갈등과 불화 끝에 2021년 이혼한 뒤... 만난 지 49일 만의 초고속 결혼, 두 아이의 부모가 된 서희원과 왕소"
+    },
+    {
+     "title": "구준엽이 떠나보낸 아내 서희원은 누구? 나이·프로필·사망 원인·....",
+     "url": "https://blog.naver.com/byeon1004/224512430437",
+     "blogger": "핫이슈ㅣ프리핑",
+     "bloggerUrl": "https://blog.naver.com/byeon1004",
+     "postdate": "20261211",
+     "summary": "가수 구준엽의 아내였던 서희원은 대만을 대표하는 배우이자 아시아... 서희원의 나이와 프로필, 대표 작품, 전남편과 자녀, 구준엽과의 러브스토리부터 사망 원인까지 정리해 봤어. 1. 구준엽 아내 서희원..."
+    },
+    {
+     "title": "구준엽, 故 서희원과 살던 146억 신혼집 매각…8억 손해보다 눈에 띈 ....",
+     "url": "https://blog.naver.com/cmingpsn/224532033565",
+     "blogger": "쏘핫",
+     "bloggerUrl": "https://blog.naver.com/cmingpsn",
+     "postdate": "20261227",
+     "summary": "20년 만에 다시 만나 부부가 됐던 구준엽과 서희원. 두 사람이 함께 살았던 대만 신혼집이 결국 팔렸네요. 서희원이 생전에 구입한... 146억 원에 구입한 신혼집 서희원은 2016년 10월 대만 타이베이 신이구에 "
+    },
+    {
+     "title": "구준엽 아내 고 서희원과 결혼 언제? 20년 만의 재회부터 사별 후 근....",
+     "url": "https://blog.naver.com/ilbangjae1/224513494290",
+     "blogger": "우리 가족 안전은 내가 지킨다!",
+     "bloggerUrl": "https://blog.naver.com/ilbangjae1",
+     "postdate": "20261212",
+     "summary": "20년이라는 긴 시간을 돌아 다시 만나 부부의 연을 맺었던 구준엽과 서희원. 두 사람의 영화 같은... 구준엽과 서희원은 2022년 2월 8일 혼인신고를 했으며, 2025년 2월 2일 서희원이 세상을 떠나면서..."
+    },
+    {
+     "title": "구준엽 서희원 생일날 묘소 찾았다, 20년 만의 재회부터 사별까지",
+     "url": "https://blog.naver.com/rna8462/224433426104",
+     "blogger": "@거북도령@",
+     "bloggerUrl": "https://blog.naver.com/rna8462",
+     "postdate": "20261007",
+     "summary": "구준엽 서희원 부부의 이야기가 다시 많은 이들의 마음을 먹먹하게 했습니다. 10월 6일은 고(故) 서희원의 생일이었는데요. 구준엽은... 생일날 다시 아내를 찾은 구준엽 서희원의 동생인 방송인 서희제는 6일..."
+    },
+    {
+     "title": "구준엽, 故서희원 48번째 생일 추모.. 와이프 묘소 앞 분홍 옷 맞춰 ....",
+     "url": "https://blog.naver.com/issuemax/224433374063",
+     "blogger": "박고냥은 지구를 구해",
+     "bloggerUrl": "https://blog.naver.com/issuemax",
+     "postdate": "20261006",
+     "summary": "구준엽, 故서희원 48번째 생일 추모.. 와이프 묘소 앞 분홍 옷 맞춰 입은 이유 구준엽 와이프 서희원 48번째 생일, 분홍 옷 입고 묘소로 구준엽 직접 만든 서희원 동상, 진바오산 묘역 위치 안녕하세요..."
+    },
+    {
+     "title": "'아직도 아내 곁을 지키는 중...' 구준엽, 서희원 묘소서 안타까운 모....",
+     "url": "https://blog.naver.com/above_cloud/224433793532",
+     "blogger": "과몰입 공간",
+     "bloggerUrl": "https://blog.naver.com/above_cloud",
+     "postdate": "20261007",
+     "summary": "구준엽과 서희원 이야기는 볼 때마다 안타깝다. 20년 넘게 지나 다시... 두 사람이 함께 찾은 곳은 서희원의 묘소였다. 서희제의 생일을... 20년 전 전화번호로 다시 만난 두 사람 서희원은 대만판 ‘꽃보다..."
+    },
+    {
+     "title": "“23년 기다려 다시 만났는데”…서희원 떠나보낸 구준엽 근황",
+     "url": "https://blog.naver.com/checkin-log/224513434957",
+     "blogger": "체크인 Log",
+     "bloggerUrl": "https://blog.naver.com/checkin-log",
+     "postdate": "20261212",
+     "summary": "구준엽과 대만 배우 서희원의 사랑은 한 편의 영화 같은 이야기로... 서희원이 2025년 2월 갑작스럽게 세상을 떠났기 때문이다. 1998년... 당시 대만에서 활동하던 구준엽과 배우 서희원은 서희원의 공연을..."
+    },
+    {
+     "title": "구준엽 아내 서희원 사망 원인·사망 당시 나이·일본 여행 당시 상....",
+     "url": "https://blog.naver.com/skrkehd1312/224512523529",
+     "blogger": "오늘의 이슈 한눈에",
+     "bloggerUrl": "https://blog.naver.com/skrkehd1312",
+     "postdate": "20261211",
+     "summary": "가수 구준엽의 아내이자 대만의 유명 배우였던 서희원(쉬시위안)은... 만큼 서희원의 갑작스러운 사망 소식은 한국과 대만 팬들에게 큰 충격을 안겼지. 서희원의 사망 원인은 무엇이었는지, 당시 나이와..."
+    },
+    {
+     "title": "구준엽, 고 서희원 묘지 찾는 근황…애도의 시간에 담긴 의미",
+     "url": "https://blog.naver.com/thanatosv2/224532073748",
+     "blogger": "일상 연구소",
+     "bloggerUrl": "https://blog.naver.com/thanatosv2",
+     "postdate": "20261227",
+     "summary": "구준엽은 왜 고 서희원의 묘지를 계속 찾고 있을까요? 최근 전해진 근황은... 고 서희원 별세 이후 전해진 구준엽의 근황 최근 보도에서는 구준엽이 고 서희원의 묘지를 자주 찾고 있다는 소식이 전해졌습니다. 두..."
+    }
+   ]
+  },
+  {
+   "query": "박승규",
+   "items": [
+    {
+     "title": "\"한국시리즈 타율 5할\" 삼성 박승규, 구자욱 빈자리 채울까? 2027 분석....",
+     "url": "https://blog.naver.com/writedo/224531002449",
+     "blogger": "광이의 크로스핏, 운동은 장비빨!",
+     "bloggerUrl": "https://blog.naver.com/writedo",
+     "postdate": "20261226",
+     "summary": "이제는 박승규? 구자욱이 꼽은 진짜 미친 선수 “사실 진짜 미친 선수는 박승규였다.” 한국시리즈에서 타율 5할을 치고 MVP까지 받은 구자욱이 한 말이다. 그런데 가만 보니 구자욱이 지목한 박승규도..."
+    },
+    {
+     "title": "삼성 박승규 연봉 3억은 과할까? 우승 주역 외야수의 첫 억대 협상",
+     "url": "https://blog.naver.com/kgsha/224532137869",
+     "blogger": "울산 롯데팬의 야구 끄적끄적",
+     "bloggerUrl": "https://blog.naver.com/kgsha",
+     "postdate": "20261227",
+     "summary": "핵심 요약 · 삼성 박승규·이승민, 우승 뒤 연봉 협상에 관심 · 박승규 공격 지수 124.2, 비교한 네... 삼성 박승규. 사진: 뉴스1 삼성 박승규의 내년 연봉을 두고 '최소 3억'이라는 말까지 나왔습니다..."
+    },
+    {
+     "title": "\"308억짜리 빈자리를 8천만 원으로 메운다고?\" 최형우가 인정한 구자....",
+     "url": "https://blog.naver.com/qudckd1399/224520681521",
+     "blogger": "스포츠를 쓰는 남자",
+     "bloggerUrl": "https://blog.naver.com/qudckd1399",
+     "postdate": "20261217",
+     "summary": "그런데 최근 최형우가 박승규를 평가하는 모습을 보고 나니까 생각이 조금 달라지더라고요. 그... 구자욱 대체자로 삼성 박승규를 기대하는 이유가 있었습니다. 최형우도 처음에는 박승규를 믿지 않았습니다..."
+    },
+    {
+     "title": "박승규 나무위키 프로필 나이 연봉 군대 경기고 2026 기록",
+     "url": "https://blog.naver.com/doobidub77/224464552691",
+     "blogger": "새벽 부엉이",
+     "bloggerUrl": "https://blog.naver.com/doobidub77",
+     "postdate": "20261104",
+     "summary": "삼성 라이온즈 외야수 박승규가 2026 한국시리즈에서 주목받고... 박승규 나무위키 정보를 찾는 분들을 위해 나이, 출신학교, 연봉, 군대, 시즌 성적과 한국시리즈 활약까지 정리했습니다. 박승규..."
+    },
+    {
+     "title": "삼성 박승규, 타율 .265에 속으면 안 되는 이유 (2,333구 심층 분석)",
+     "url": "https://blog.naver.com/black9715/224500384222",
+     "blogger": "새내기동산의 blog",
+     "bloggerUrl": "https://blog.naver.com/black9715",
+     "postdate": "20261201",
+     "summary": "명인 박승규 선수에 대해 이야기해 볼까 합니다. 올해 106경기에서... 박승규 선수의 타율은 지난해 .287에서 올해 .265로 떨어졌습니다.... 코스별 성적을 살펴보면 박승규 선수는 가운데 공과 중간 높이의.."
+    },
+    {
+     "title": "삼성 라이온즈 박승규, 계약금 3000만 원 9라운더가 308억 빈자리를 채....",
+     "url": "https://blog.naver.com/offtherecordsports/224530795064",
+     "blogger": "오프더레코드 스포츠",
+     "bloggerUrl": "https://blog.naver.com/offtherecordsports",
+     "postdate": "20261226",
+     "summary": "1년에 38억 5000만 원꼴, 박승규 계약금의 약 128배입니다. 삼성 외야에서... 후보가 박승규입니다. 보상선수로 온 박시후는 투수라서, 외야 대체는 안에서 찾아야 합니다. 올해 박승규가 보여준 것 2026년."
+    },
+    {
+     "title": "팀만큼 위대한 선수 삼성 라이온즈 박승규",
+     "url": "https://blog.naver.com/dgniland/224470368788",
+     "blogger": "경제를 읽고, 삶을 생각하다.",
+     "bloggerUrl": "https://blog.naver.com/dgniland",
+     "postdate": "20261109",
+     "summary": "바로 외야수 박승규입니다. 정규시즌에는 데뷔 첫 두 자릿수... 박승규 프로필 생년월일: 2000년 9월 2일 서울출생 학력: 일산초... 박승규는 1번 타자 우익수로 선발 출전해 5타수 4안타 4타점으로..."
+    },
+    {
+     "title": "\"우승하면 청혼하겠다\" 약속 지킨 삼성 박승규, 우승 반지의 주인공....",
+     "url": "https://blog.naver.com/bloomarchive/224471280423",
+     "blogger": "BloomCurator",
+     "bloggerUrl": "https://blog.naver.com/bloomarchive",
+     "postdate": "20261110",
+     "summary": "삼성 라이온즈의 외야수 박승규입니다. 삼성이 한국시리즈... 경기 후 인터뷰에서 박승규는 깜짝 고백을 했습니다. \"일단 꼭... 한국시리즈 4차전의 숨은 해결사, 박승규 박승규는 4차전에서 4타수 3안타..."
+    },
+    {
+     "title": "[자리 계산서] 삼성 박승규 외야 677이닝, 381타석만으로 구자욱 자리 ....",
+     "url": "https://blog.naver.com/kbobaseball365/224530583260",
+     "blogger": "야구 365 | KBO · MLB 야구 칼럼",
+     "bloggerUrl": "https://blog.naver.com/kbobaseball365",
+     "postdate": "20261225",
+     "summary": "외야수 박승규(26)가 구자욱의 빈자리 후보로 떠올랐다. 구자욱은 SSG 랜더스와 8년 최대 308억 원에 계약하고 팀을 떠났다. 박승규는... 다만 박승규는 규정타석(한 시즌 팀 경기 수에 3.1을 곱한 타석)을."
+    },
+    {
+     "title": "박승규 프로필 나이 26세, 홈런 13개 삼성 외야수 알고 보니 경기고 ....",
+     "url": "https://blog.naver.com/travelian_232/224455923807",
+     "blogger": "소소한 여행일기",
+     "bloggerUrl": "https://blog.naver.com/travelian_232",
+     "postdate": "20261027",
+     "summary": "박승규 프로필 나이 26세, 홈런 13개 삼성 외야수 알고 보니 경기고 출신이었다 삼성 라이온즈 외야수 박승규가 2026시즌 달라진 타격 능력을 보여주며 관심을 받고 있습니다. 그런데 알고 보니 박승규는 프로..."
+    }
+   ]
+  },
+  {
+   "query": "thứ hạng của newcastle gặp man city",
+   "items": []
   }
  ]
 }
