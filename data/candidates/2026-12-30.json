@@ -1,33 +1,109 @@
 {
  "date": "2026-12-30",
- "collectedAt": "2026-12-30T10:36+09:00",
+ "collectedAt": "2026-12-30T11:29+09:00",
  "errors": [],
  "googleTrends": [
   {
    "rank": 1,
-   "keyword": "대동기어",
-   "traffic": "100+",
-   "pubDate": "Tue, 29 Dec 2026 16:30:00 -0800",
+   "keyword": "제주대 총학생회 장",
+   "traffic": "500+",
+   "pubDate": "Tue, 29 Dec 2026 17:20:00 -0800",
    "news": [
     {
-     "title": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
-     "url": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
-     "source": "영남일보"
+     "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
+     "url": "https://www.yna.co.kr/view/AKR20261230004800056",
+     "source": "연합뉴스"
     },
     {
-     "title": "[특징주] 대동 회생 신청에 계열사 어음 부도까지…대동기어·대동금속 약세",
-     "url": "https://biz.chosun.com/stock/stock_general/2026/12/29/I4IMQSM7NZE6FPDTK6X2DM6VLE/",
-     "source": "Chosunbiz"
+     "title": "‘조희대 탄핵규탄 결의’ 갈등에···제주대 총학생회장 사상 첫 탄핵",
+     "url": "https://www.khan.co.kr/article/202612301000001",
+     "source": "경향신문"
     },
     {
-     "title": "대동 회생 신청에 농식품부 TF 가동…농기계 생산·수리 자금 3890억 조기 집행",
-     "url": "https://www.etnews.com/20261229000162",
-     "source": "전자신문"
+     "title": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
+     "url": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
+     "source": "동아일보"
     }
    ]
   },
   {
    "rank": 2,
+   "keyword": "블레이크 스넬",
+   "traffic": "100+",
+   "pubDate": "Tue, 29 Dec 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "Abdul El-Sayed 'sad' Tarik Skubal left Tigers, has MLB lockout idea",
+     "url": "https://www.freep.com/story/sports/mlb/tigers/2026/12/28/detroit-tigers-abdul-ey-sayed-tarik-skubal-mlb-lockout/93403144007/",
+     "source": "Detroit Free Press"
+    },
+    {
+     "title": "Los Angeles Dodgers Star Blake Snell Sends Heartfelt Tarik Skubal Message",
+     "url": "https://sports.yahoo.com/mlb/articles/los-angeles-dodgers-star-blake-220509695.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Blake Snell on Tarik Skubal’s $450 Million Mets Deal: ‘How Could I Be Upset?’",
+     "url": "https://dodgersbeat.com/blake-snell-tarik-skubal-mets-contract-reaction/",
+     "source": "DodgersBeat"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "오윤아",
+   "traffic": "200+",
+   "pubDate": "Tue, 29 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "오윤아, 버스 사고 후 뒤바뀐 인생…재벌가 며느리 됐다 (금지된 여자)",
+     "url": "https://sports.donga.com/ent/article/all/20261229/135287392/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "오윤아·안솔빈, 칼 겨누는 모녀로…'금지된 여자' 첫 티저",
+     "url": "https://www.etnews.com/20261229000255",
+     "source": "전자신문"
+    },
+    {
+     "title": "오윤아vs정선경, 재벌가 노리는 두 야심가…딸까지 이용(‘금지된 여자’)",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GY3WGZLGGY2TSZLGMFQTSOJWGM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "경유",
+   "traffic": "500+",
+   "pubDate": "Tue, 29 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "\"정부는 공만 챙기고 기업 배려는 없어 … 시장 기능 왜곡한 석유 최고가격제는 실패한 정책\"",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050069.html",
+     "source": "뉴데일리 경제"
+    },
+    {
+     "title": "3.6조까지 벌어진 석유 최고가 손실보전 격차…내년 행정소송 비화 우려도",
+     "url": "https://www.kukinews.com/article/view/kuk202612290160",
+     "source": "쿠키뉴스"
+    },
+    {
+     "title": "[단독]휘발유 최고가격제 10개월 만에 해제 추진…경유는 상한 인상 유력",
+     "url": "https://www.news1.kr/economy/trend/6401344",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "대동기어",
+   "traffic": "100+",
+   "pubDate": "Tue, 29 Dec 2026 16:30:00 -0800",
+   "news": []
+  },
+  {
+   "rank": 6,
    "keyword": "이란",
    "traffic": "200+",
    "pubDate": "Tue, 29 Dec 2026 16:10:00 -0800",
@@ -38,19 +114,19 @@
      "source": "연합뉴스"
     },
     {
+     "title": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230080137yXT",
+     "source": "연합뉴스TV"
+    },
+    {
      "title": "청해부대 국회 동의안 통과에 이란 반발…임웅순, 이란 외교채널과 소통하나",
      "url": "https://www.fnnews.com/news/202612300951516105",
      "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "이란, 파병연장안 가결에 “한국, 근시안적 결정 책임져야”",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751451",
-     "source": "KBS 뉴스"
     }
    ]
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "대장-홍대선",
    "traffic": "200+",
    "pubDate": "Tue, 29 Dec 2026 16:00:00 -0800",
@@ -73,30 +149,7 @@
    ]
   },
   {
-   "rank": 4,
-   "keyword": "총학생회",
-   "traffic": "200+",
-   "pubDate": "Tue, 29 Dec 2026 16:00:00 -0800",
-   "news": [
-    {
-     "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
-     "url": "https://www.yna.co.kr/view/AKR20261230004800056",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "대법원장 탄핵 ‘규탄’ 빼더니... 제주대 총학생회장 결국 탄핵됐다",
-     "url": "https://www.chosun.com/national/regional/2026/12/30/ODPY7ETIB5HJREOGUR6VZSFIYE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
-     "url": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
-     "source": "동아일보"
-    }
-   ]
-  },
-  {
-   "rank": 5,
+   "rank": 8,
    "keyword": "동구",
    "traffic": "200+",
    "pubDate": "Tue, 29 Dec 2026 15:50:00 -0800",
@@ -107,19 +160,19 @@
      "source": "연합뉴스"
     },
     {
-     "title": "\"새해 첫 해 어디서 볼까\" 전국 해돋이 명소와 일출시간 정리",
-     "url": "https://bravo.etoday.co.kr/view/atc_view/20867",
-     "source": "이투데이"
-    },
-    {
      "title": "하남시, 내년 1월 1일 유니온타워 전망대 조기 개방…‘2027 신년 해맞이’ 진행",
      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340393",
      "source": "인천일보"
+    },
+    {
+     "title": "\"새해 첫 해 어디서 볼까\" 전국 해돋이 명소와 일출시간 정리",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20867",
+     "source": "이투데이"
     }
    ]
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "anthony davis",
    "traffic": "100+",
    "pubDate": "Tue, 29 Dec 2026 15:50:00 -0800",
@@ -135,16 +188,16 @@
      "source": "매일경제"
     },
     {
-     "title": "After trading Anthony Davis, Wizards now must find out who and what they really are",
-     "url": "https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/",
-     "source": "The New York Times"
+     "title": "Curry and Davis to Team Up as Golden State Parts Ways With Green, Key Figure in Four Championship Wins",
+     "url": "https://www.news1.kr/en/sports/1000024684",
+     "source": "뉴스1"
     }
    ]
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "김대호",
-   "traffic": "200+",
+   "traffic": "500+",
    "pubDate": "Tue, 29 Dec 2026 15:40:00 -0800",
    "news": [
     {
@@ -158,78 +211,9 @@
      "source": "Chosunbiz"
     },
     {
-     "title": "[영상] \"시상자로 참석\" 허키 시바세키-김간지-김민경, '허간민' 완전체 공중파 시상식 진출(MBC방송연예대상)",
-     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529882",
-     "source": "iMBC 연예"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "keyword": "김정은",
-   "traffic": "500+",
-   "pubDate": "Tue, 29 Dec 2026 15:40:00 -0800",
-   "news": [
-    {
-     "title": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
-     "url": "https://news.jtbc.co.kr/article/NB12335415",
-     "source": "JTBC"
-    },
-    {
-     "title": "'험악한 시대'라는 김정은 정세인식…핵보유·중러와 밀착 선택",
-     "url": "https://www.yna.co.kr/view/AKR20261230049000504",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
-     "source": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "keyword": "나영석",
-   "traffic": "200+",
-   "pubDate": "Tue, 29 Dec 2026 15:30:00 -0800",
-   "news": [
-    {
-     "title": "나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287882/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "나영석 PD, 번아웃 고백… \"심각하게 병원 갈 생각 중\"",
-     "url": "https://www.hankookilbo.com/news/article/A2026123008590000402",
-     "source": "한국일보"
-    },
-    {
-     "title": "나영석 PD, 우울증·번아웃 고백…“심각하게 병원 고민 중”",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12245542",
-     "source": "매일경제"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "keyword": "박승수",
-   "traffic": "200+",
-   "pubDate": "Tue, 29 Dec 2026 15:30:00 -0800",
-   "news": [
-    {
-     "title": "‘전역모 논란’ 박승수, EPL 데뷔 무산되나→‘부진 끝 임대 이적 논의’",
-     "url": "https://sports.donga.com/sports/article/all/20261229/135283377/1",
+     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135289527/1",
      "source": "스포츠동아"
-    },
-    {
-     "title": "'전역모 세리머니' 뉴캐슬 박승수, 겨울 임대 가능성…英 하부리그행 거론",
-     "url": "https://www.newspim.com/news/view/20261229000566",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "전역모 후폭풍에 경기력도 흔들? 박승수, 출전 시간 '반토막'... \"1월 임대 가능성\" 英 2·3부리그 임대설",
-     "url": "https://www.mt.co.kr/sports/2026/12/28/2026122816503079954",
-     "source": "머니투데이"
     }
    ]
   }
@@ -237,6 +221,48 @@
  "yonhapEnt": {
   "via": "연합뉴스 RSS",
   "items": [
+   {
+    "title": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
+    "url": "https://www.yna.co.kr/view/AKR20261230084600005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 11:18:52 +0900"
+   },
+   {
+    "title": "새해 한 달간 명동·광화문에 '해치×쥬만지' 협업 영상 상영",
+    "url": "https://www.yna.co.kr/view/AKR20261230049700004",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 11:15:00 +0900"
+   },
+   {
+    "title": "자유와 전복 향한 여성들의 노래…영화 '글로리아!' 개봉",
+    "url": "https://www.yna.co.kr/view/AKR20261230082200005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 11:14:13 +0900"
+   },
+   {
+    "title": "윤항기, 후배들과 67년 음악 인생 집대성…\"나는 행복합니다!\"",
+    "url": "https://www.yna.co.kr/view/AKR20261230079100005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 11:09:31 +0900"
+   },
+   {
+    "title": "가수 김다현, 임실에 300만원 고향사랑기부…노래 '붕어섬' 인연",
+    "url": "https://www.yna.co.kr/view/AKR20261230077700055",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 10:58:06 +0900"
+   },
+   {
+    "title": "[인사] 부산영상위원회",
+    "url": "https://www.yna.co.kr/view/AKR20261230073400051",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 10:41:24 +0900"
+   },
+   {
+    "title": "끝나지 않은 캐럴 열풍…美 빌보드 1∼49위 휩쓸어",
+    "url": "https://www.yna.co.kr/view/AKR20261230061600005",
+    "source": "연합뉴스",
+    "pubDate": "Wed, 30 Dec 2026 10:35:53 +0900"
+   },
    {
     "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
     "url": "https://www.yna.co.kr/view/AKR20261230067000005",
@@ -254,48 +280,6 @@
     "url": "https://www.yna.co.kr/view/AKR20261229166900005",
     "source": "연합뉴스",
     "pubDate": "Wed, 30 Dec 2026 08:01:00 +0900"
-   },
-   {
-    "title": "[족쇄계약 BJ] ④ 연예인 계약서를 BJ에게…'표준' 뒤 붙은 청구서",
-    "url": "https://www.yna.co.kr/view/AKR20261229182000004",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 07:00:06 +0900"
-   },
-   {
-    "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-    "url": "https://www.yna.co.kr/view/AKR20261230003800005",
-    "source": "연합뉴스",
-    "pubDate": "Wed, 30 Dec 2026 02:18:29 +0900"
-   },
-   {
-    "title": "관객 투표로 결말 정한 '마약제로' 영화…\"거절할 용기 내길\"(종합)",
-    "url": "https://www.yna.co.kr/view/AKR20261229017651005",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 22:51:14 +0900"
-   },
-   {
-    "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
-    "url": "https://www.yna.co.kr/view/AKR20261229177200084",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 19:54:47 +0900"
-   },
-   {
-    "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
-    "url": "https://www.yna.co.kr/view/AKR20261229171000017",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 18:46:46 +0900"
-   },
-   {
-    "title": "'황신혜의 같이 삽시다' 1년 만에 종영…30일 최종회",
-    "url": "https://www.yna.co.kr/view/AKR20261229151500005",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 17:15:41 +0900"
-   },
-   {
-    "title": "방미통위, 올림픽·월드컵 보편적 시청권 보장 방안 논의",
-    "url": "https://www.yna.co.kr/view/AKR20261229149400017",
-    "source": "연합뉴스",
-    "pubDate": "Tue, 29 Dec 2026 16:50:18 +0900"
    }
   ]
  },
@@ -316,6 +300,12 @@
      "pubDate": "Wed, 30 Dec 2026 00:08:00 GMT"
     },
     {
+     "title": "코스피, 올해 마지막 거래일 1%대 하락 - 뉴스토마토",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12ZVFDX1lscnM4Y0ctN01yUklTeGlhQVRRNDRVX2FaLTVjeXBzNlB3eEY2dTJZanQ1emFPZkhsZVllR29vU0pVRzlQSnpyWFpoc25uR3NoV3JoNzdvdEpZYQ?oc=5",
+     "source": "뉴스토마토",
+     "pubDate": "Wed, 30 Dec 2026 01:17:41 GMT"
+    },
+    {
      "title": "올해 마지막 거래일 코스피 1%대 하락 출발…5160대 약세 - 전남일보|진일보",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tdTVHWW9OV3hBTGozVXJjak5xMDBqdGk2elBxOThTcG0xSlJQaUVLSlJadHdHZ1EwQmg0YTVvc1lzeW1rYjQyYXBvTjYzZGQwbk5rQVpTOUdVRXg4dThSYVJhaTNMTXNkbW9XMWNTQQ?oc=5",
      "source": "전남일보|진일보",
@@ -334,22 +324,16 @@
      "pubDate": "Wed, 30 Dec 2026 00:06:11 GMT"
     },
     {
-     "title": "美 증시 약세에…코스피, 1% 하락 출발 - 전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsNGJHMUxBWTl1eDJ6WG80Q25KOGd6NjExLTVsLTdFRFNMWUtOY3l0NUU1N3ZsUTc3Y3c5T3BRZGcweTNvR3VENnI2UDc1UQ?oc=5",
-     "source": "전자신문",
-     "pubDate": "Wed, 30 Dec 2026 00:25:25 GMT"
+     "title": "\"이번엔 다를 줄 알았다\"…코스피 반토막에 증권사 이례적 '반성문' - KBC광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONG43VFhGSzFsbGpVWDJwQUVlZDBMUURGX0UzMVFVVFd1MnhEN2I3VDd6THd0R1N3VXRrbEppeGUwWGVhV2VJdFRwUFEyQjBPU3liS3BodzlJVVYyZV93dQ?oc=5",
+     "source": "KBC광주방송",
+     "pubDate": "Wed, 30 Dec 2026 02:03:23 GMT"
     },
     {
      "title": "'마지막 거래일' 코스피, 1%대 하락 출발…美 증시 약보합 부담 - 연합인포맥스",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1V2l6d194VXU5aFI0bE9nb2VJaXk0VVR4TXlDY2owbGM4bFItSHJYNXhWeUxsN0tOeHhMd0lhY1ZxTkJTbzgxZDN3UG90T3VPRC1EZy14SjFfaVgtSzBybGpzTUg2UzgwYXJrTE5DVDY?oc=5",
      "source": "연합인포맥스",
      "pubDate": "Wed, 30 Dec 2026 00:27:13 GMT"
-    },
-    {
-     "title": "쿠바 공습보다 무서운 양도소득세…코스피 상승의 원동력으로 - 한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpRFBOd1NocFh6bjBWU3ViZWNucDBNMTdOYzdYZjhzMmt4V0VFbFV6SEVkaGZnTXZRaXMxOUVKZ0JFOUtVdmRPMlJLQ3kzV1BqeVhFSVoxQTFyZw?oc=5",
-     "source": "한국경제",
-     "pubDate": "Tue, 29 Dec 2026 07:56:10 GMT"
     }
    ]
   },
@@ -357,16 +341,16 @@
    "query": "증시",
    "items": [
     {
+     "title": "출발증시 2부 - 한국경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0FUUWt6ZHYxNGIyeF81bmNSdzZkVlZJVkk0YUkwZUYwb2pVQ3pQbHNyWFloQ2lDMVJQR0VhYXptdGVNMDE2cmR3YW5TSlhuOUdVdXBfZ1VHQk5HNWRHcnpkYWluWmFFR1JIMHdLbmFqcndNcVh6X2hObDh0bG54X2pxSE04aFVOWTZKLUhoYkRuZFpnNFk0dGc2dklxejhFQk9B?oc=5",
+     "source": "한국경제TV",
+     "pubDate": "Wed, 30 Dec 2026 01:26:08 GMT"
+    },
+    {
      "title": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락 - 연합뉴스TV",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNVFRRRkNJVVRBY0lGbWVkSVBlV0RENTlHT3hORFdrTHBvT2xFczJIanV2NXZOc29MWkMzSHhDcEQxejVVamJ3ai1SQWc4MHN0MkZseFZtSkJ0b2V0aWR5VW82dW1DMTQ?oc=5",
      "source": "연합뉴스TV",
      "pubDate": "Tue, 29 Dec 2026 22:55:00 GMT"
-    },
-    {
-     "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 - 연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnNIVHU5MktselY4YUhULXlrUVdhbk9OYy04WWNySXFmdFVROV8tSlVyQm5uNnNUZnFPS1ZHZHhWeC1JMTBjZHRPZFVCUHZKWWZvMmZsQTZZXzk0LUR5ZVFxYmNFQjQ0LXQzQThhdEU?oc=5",
-     "source": "연합인포맥스",
-     "pubDate": "Tue, 29 Dec 2026 21:38:58 GMT"
     },
     {
      "title": "오늘의 증시 - MBC 뉴스",
@@ -375,16 +359,22 @@
      "pubDate": "Wed, 30 Dec 2026 00:41:28 GMT"
     },
     {
-     "title": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5VGNUNjF1RmRIMkl4eWs1MHFCMk5TOTEzVWQ4MnRmNXB1Szdkc2hsZGM1bkNWOTZfeElvYlJBOUl0ZGFhdHpxeVg2MzFVeHBIUHlVUE5vVHhiSDDSAWBBVV95cUxOS29wOXRyeG1jemhzVWY5eGczOVhvZWx3dnYtV1NUcjEweGxnOWEwYm5Jb0VmOUhtN3NUSG9scHV4bDRLWDNaMlFnU2poQVhSaGh4XzMxX1lHbDdjdm82dXM?oc=5",
+     "title": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13OS1pQm91NGVxeUE3ekFubURhTjJ0c05tbFM2YTNZX29wYmdzWnVpTFlOUGNlYkwyMWJHUlV3elFFRGVQLWg1U2syR0lVZTBwM2lZQXh3YkQ1M1nSAWBBVV95cUxPMHFmVnBQVzhyLUVrSjJtRkJ6NURlcjFRZ2ljR3R1WEhlaEM2YzEyU1VMU0RBUEZJWEFsMmpLUlNZMW83SGpjUHBYZkV5Y0g1TGtwdldJUHdSRzFkTUlmQ18?oc=5",
      "source": "연합뉴스",
-     "pubDate": "Tue, 29 Dec 2026 22:07:53 GMT"
+     "pubDate": "Tue, 29 Dec 2026 23:17:41 GMT"
     },
     {
-     "title": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담 - 매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xTC1GbEdQUC05YkJBSXBDRWo5S3MwMzdsTTQ2MmlXMjNYaGRqYVNhRFhnb1BhSjNlMkh1M0dxY1hEYlFva0txeG1jU05vQUpGU1E?oc=5",
+     "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnNIVHU5MktselY4YUhULXlrUVdhbk9OYy04WWNySXFmdFVROV8tSlVyQm5uNnNUZnFPS1ZHZHhWeC1JMTBjZHRPZFVCUHZKWWZvMmZsQTZZXzk0LUR5ZVFxYmNFQjQ0LXQzQThhdEU?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Tue, 29 Dec 2026 21:38:58 GMT"
+    },
+    {
+     "title": "\"나의 실수\" \"이번엔 다를 줄 알았다\"…애널리스트의 이례적 '증시 반성문' - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhY29JWXpiLXdOU09CTmhqdk5DMlNTMkJQZGtrcXpUN2lTTGg3TExwUEpGMEZ6N2owX2l6Y2trUURLVHZWZDZpaDJWVnZ2REc1YXc?oc=5",
      "source": "매일경제 마켓",
-     "pubDate": "Tue, 29 Dec 2026 23:17:41 GMT"
+     "pubDate": "Wed, 30 Dec 2026 01:26:08 GMT"
     },
     {
      "title": "[글로벌증시] 뉴욕증시 이틀째 하락…구글 AI 코드 유출 - 연합뉴스TV",
@@ -393,22 +383,22 @@
      "pubDate": "Tue, 29 Dec 2026 21:55:00 GMT"
     },
     {
-     "title": "거래소, 새해 4일 증시 개장식…증권 매매거래 10시 시작 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NaEVxZVp4bkllUTZzNkNlcXpTNEZyck54alZ5bGhjUWVpYnB2b3dDNjFUSm9fSklzNklOWmhRTzVVZDJfejc2RDJXeHhIajhiVzBNdDVEYXpYWjjSAWBBVV95cUxQcnJITXlydWlqdmplYWI0WlV3UGg1OUpwSkpWdU53OFI3RHhPN1U2cXg5T3lueWRuOF9aR3FmajNsNHZ3VU9PVF9yRUNfOU9TNkV1ZXhpa3pNcXVoLVQyaVU?oc=5",
+     "title": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5VGNUNjF1RmRIMkl4eWs1MHFCMk5TOTEzVWQ4MnRmNXB1Szdkc2hsZGM1bkNWOTZfeElvYlJBOUl0ZGFhdHpxeVg2MzFVeHBIUHlVUE5vVHhiSDDSAWBBVV95cUxOS29wOXRyeG1jemhzVWY5eGczOVhvZWx3dnYtV1NUcjEweGxnOWEwYm5Jb0VmOUhtN3NUSG9scHV4bDRLWDNaMlFnU2poQVhSaGh4XzMxX1lHbDdjdm82dXM?oc=5",
      "source": "연합뉴스",
-     "pubDate": "Wed, 30 Dec 2026 00:49:52 GMT"
-    },
-    {
-     "title": "[2027 증시전망] 하나證 김두언 \"연준 조기 피벗 땐 전고점 도전도\" - 연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lXzdqdFVMWEhKT0JZY3FhZXY4RHd1akNnNDFTVnRMUWp0SmQ3S0M4QzA0ZmNGZ3Q0anJTbHhsWENGVXlwV1YwZ01MZUFPVVNRdVVKSTI5NVlwVzQ2dmxRMk5PZTZWeEFoZFloOUttejQ?oc=5",
-     "source": "연합인포맥스",
-     "pubDate": "Wed, 30 Dec 2026 00:05:00 GMT"
+     "pubDate": "Tue, 29 Dec 2026 22:07:53 GMT"
     }
    ]
   },
   {
    "query": "환율",
    "items": [
+    {
+     "title": "[환율 전망] 외환시장, 길어진 만큼 깊어졌을까? - KB Think",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54WDhCREEtVjZYdnFwOWZSY3ZmZTJuSFItS1Exa1VKR2Z6VjlGN2FmcF9naDRLZXFTQjFxTENUajBWTmlpMDN0TTYyakxlWjB6MlBpeWJ1NHVOR3o4ckNoLQ?oc=5",
+     "source": "KB Think",
+     "pubDate": "Wed, 30 Dec 2026 01:35:45 GMT"
+    },
     {
      "title": "원·달러 환율, 1원 오른 1331.3원 - Chosunbiz",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzA0clpxWVBvbWc5djZ4REdqc0docEZKc205NkVKR2NwOTA5d0hmQmtBdEI2bThFLXpMNkszLVNUUVFBa01kc1pqaGdMSV9JSmt1VWI3OVpsaWlfVDVycXNZcW9xandHT0JHWkc4cVlxTlBFbGJRMWpmNmhCUU9GdlJpa3R5dw?oc=5",
@@ -422,16 +412,16 @@
      "pubDate": "Wed, 30 Dec 2026 00:23:31 GMT"
     },
     {
+     "title": "원·달러 환율, 1330원대 초반 등락 - 뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xY0xSaHlmVXNfMkRBT3dZY2Y2VWdrc2J6RXlXYk1oNWxxSmxOeUJyck15MVdxSkdtMU1iU19aemZ3UzZWbEFqYUM4SW1KaHdaVzJTd1RWNFFaMmlSYXhPOGZDWHZlb1NIdkVQSjdtMm9Ucks1ZERrMtIBeEFVX3lxTE8xY0xSaHlmVXNfMkRBT3dZY2Y2VWdrc2J6RXlXYk1oNWxxSmxOeUJyck15MVdxSkdtMU1iU19aemZ3UzZWbEFqYUM4SW1KaHdaVzJTd1RWNFFaMmlSYXhPOGZDWHZlb1NIdkVQSjdtMm9Ucks1ZERrMg?oc=5",
+     "source": "뉴시스",
+     "pubDate": "Wed, 30 Dec 2026 01:19:49 GMT"
+    },
+    {
      "title": "북한 달러환율 10만원 넘어섰다…연초의 2.5배 급등 – RFA 자유아시아방송 - Radio Free Asia",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzNLX3paWU94V05YOXF1bFlGbzUwdXNYZno1LUJQUGVlRDZ5aUc5TUd0WV9wYVlXemg5QnIxTFBvWHN1UzhQM1Z3eXpjWDZ5YWQyOTRRN2FEM09Ecmw1d0tFVk5udElnbmhLbm9ybEdDUG1NUGxpU09DTTUxVW5MMFlNSGYwSTJuTU5WZTRjQQ?oc=5",
      "source": "Radio Free Asia",
      "pubDate": "Tue, 29 Dec 2026 08:35:14 GMT"
-    },
-    {
-     "title": "[2027 금융리포트/환율上] 변동성 확대에 엇갈린 전망···1300원대 vs1500원대 - 서울파이낸스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tUG5RV25ob2laU3pWNEdKd0NENE1VQzlYTlRpR3pUWDV5dXlHNjB0aFZxZGpXakRYQWxqUmI2RmdlRmtVMzFjUFB4Q3RKREdRemJiZTlkemRJZklfZ3ZEazE4Tzg1b3lxX3c?oc=5",
-     "source": "서울파이낸스",
-     "pubDate": "Wed, 30 Dec 2026 01:00:00 GMT"
     },
     {
      "title": "환율, 달러 강세에도 1330원대 머물러…美 FOMC 의사록에 촉각 - 뉴스투데이",
@@ -440,502 +430,16 @@
      "pubDate": "Wed, 30 Dec 2026 00:40:00 GMT"
     },
     {
-     "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81MXJqaGNmX09wNzRiTWZkWTJKRVFyd3YtbTBuNzV1em9PT0JGaGFjd0FlYl90VUhWQ0x1eC1WOC12UnZXRzI3UXBobmxSVnQxTDV6YjB5ZU5WcVHSAWBBVV95cUxOU1BCWFN0Z3pBQVYzNWI0N0oydjFmRkxPQmFDQ1BMTVB0S1dWWjJjSzVTdWwxZVpOdzVmejRLYXJIVWRhUWJfcmpZZXVWOUtRT1ZKNDV0M2FYeVZvZ1BwR18?oc=5",
-     "source": "연합뉴스",
-     "pubDate": "Tue, 29 Dec 2026 07:10:57 GMT"
+     "title": "[2027 금융리포트/환율上] 변동성 확대에 엇갈린 전망···1300원대 vs1500원대 - 서울파이낸스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tUG5RV25ob2laU3pWNEdKd0NENE1VQzlYTlRpR3pUWDV5dXlHNjB0aFZxZGpXakRYQWxqUmI2RmdlRmtVMzFjUFB4Q3RKREdRemJiZTlkemRJZklfZ3ZEazE4Tzg1b3lxX3c?oc=5",
+     "source": "서울파이낸스",
+     "pubDate": "Wed, 30 Dec 2026 01:00:00 GMT"
     },
     {
      "title": "신한증권, 풍산 목표가↓…\"영업실적에 구리 가격·환율 부담\" - 매일경제 마켓",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkUTJfeWZYUHVBY0lfM1ZOd21RVWNUeHRnZ19fdG52NFI4SEdTYkJrNVlzRnZMeVNJX2VIWmNwbS05VHI4VzRmYW1pMEktTmJvaWc?oc=5",
      "source": "매일경제 마켓",
      "pubDate": "Tue, 29 Dec 2026 23:29:40 GMT"
-    },
-    {
-     "title": "원·달러 환율, 1332.6원…달러, 美 국채금리 상승에 강세 - 조세일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHbWRjYmVLY2gzWGpNUGRFZUpacm9mUkMtQi1RdGpJSkFUSl8ybWRTUU1HUjhRSGFVTk91MVE0RFh1LTU2eks1Nm9tWmg4Q0UzYldybHY2QkZrdlhLbHI0?oc=5",
-     "source": "조세일보",
-     "pubDate": "Tue, 29 Dec 2026 23:00:39 GMT"
-    }
-   ]
-  }
- ],
- "naverCollectedAt": "2026-12-30T10:36+09:00",
- "naverNews": [
-  {
-   "query": "영화",
-   "items": [
-    {
-     "title": "관객 투표로 결말 정한 '마약제로' 영화…\"거절할 용기 내길\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261229017651005?input=1195m",
-     "pubDate": "Tue, 29 Dec 2026 22:51:00 +0900"
-    },
-    {
-     "title": "신시아, 영화 '허깨비' 합류…송강호·이민호·박지환과 호흡",
-     "url": "https://www.news1.kr/entertain/movie/6402528",
-     "pubDate": "Wed, 30 Dec 2026 09:06:00 +0900"
-    },
-    {
-     "title": "신시아, 영화 ‘허깨비’ 합류…송강호·이민호와 호흡",
-     "url": "https://sports.donga.com/ent/article/all/20261230/135288478/1",
-     "pubDate": "Wed, 30 Dec 2026 08:25:00 +0900"
-    },
-    {
-     "title": "'마약의 유혹' 당신의 선택에 따라 결말이 달라지는 영화 공개",
-     "url": "https://www.nocutnews.co.kr/news/6628247?utm_source=naver&utm_medium=article&utm_campaign=20261229092613",
-     "pubDate": "Tue, 29 Dec 2026 09:27:00 +0900"
-    },
-    {
-     "title": "[취재수첩] 공포영화보다 더 무서운 'AI 계급사회'",
-     "url": "https://www.hankyung.com/article/2026122991811",
-     "pubDate": "Wed, 30 Dec 2026 01:45:00 +0900"
-    },
-    {
-     "title": "최명길, 32년 만에 춘사영화제 특별상",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612300065",
-     "pubDate": "Wed, 30 Dec 2026 08:16:00 +0900"
-    },
-    {
-     "title": "신시아, 송강호-이민호 영화 '허깨비' 캐스팅... 산골여인 '달래'",
-     "url": "https://kstar.kbs.co.kr/list_view.html?idx=417867",
-     "pubDate": "Wed, 30 Dec 2026 08:17:00 +0900"
-    },
-    {
-     "title": "문화예술행사 현장 관람률 67%…영화가 상승 이끌어",
-     "url": "https://www.segye.com/newsView/20261228503243?OutUrl=naver",
-     "pubDate": "Mon, 28 Dec 2026 13:09:00 +0900"
-    },
-    {
-     "title": "롯데컬처웍스, 몰입형 공연 '군체' 일본 진출…영화 '군체' 원작",
-     "url": "https://www.news1.kr/industry/distribution/6402564",
-     "pubDate": "Wed, 30 Dec 2026 09:10:00 +0900"
-    },
-    {
-     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
-     "url": "https://www.yna.co.kr/view/AKR20261229005500075?input=1195m",
-     "pubDate": "Tue, 29 Dec 2026 03:42:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "드라마",
-   "items": [
-    {
-     "title": "'굿파트너2' TV 드라마 화제성 1위",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612300116",
-     "pubDate": "Wed, 30 Dec 2026 09:12:00 +0900"
-    },
-    {
-     "title": "'해리포터' 드라마도 통했다…공개 3일만에 전 세계 시청자 4680만명 돌...",
-     "url": "https://www.etnews.com/20261229000217",
-     "pubDate": "Tue, 29 Dec 2026 10:48:00 +0900"
-    },
-    {
-     "title": "[공식] 이준혁·신혜선→이민호·박신혜..SBS 2027년 드라마 라인업 공개",
-     "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/30/2026123010034632959",
-     "pubDate": "Wed, 30 Dec 2026 10:16:00 +0900"
-    },
-    {
-     "title": "원스토어, 숏드라마 구독료 반값으로…해외 시장도 공략",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02814246645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "pubDate": "Wed, 30 Dec 2026 09:38:00 +0900"
-    },
-    {
-     "title": "축소 편집했지만 전편 넘지 못했다…‘소년범’ 논란 조진웅 은퇴작 된...",
-     "url": "https://www.mk.co.kr/article/12244920",
-     "pubDate": "Tue, 29 Dec 2026 11:07:00 +0900"
-    },
-    {
-     "title": "‘듄3’ 이어 해리포터 드라마도···중국서 방영 불투명, 무슨 일?",
-     "url": "https://www.khan.co.kr/article/202612291233001",
-     "pubDate": "Tue, 29 Dec 2026 12:33:00 +0900"
-    },
-    {
-     "title": "김설현, 드라마 화제성 1위 찍더니…음원차트까지 접수",
-     "url": "https://sports.donga.com/ent/article/all/20261229/135284420/1",
-     "pubDate": "Tue, 29 Dec 2026 15:47:00 +0900"
-    },
-    {
-     "title": "이준혁·김남길·김래원·이민호·박신혜까지… 2027 SBS 드라마 라인업...",
-     "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010327093&plink=ORI&cooper=NAVER",
-     "pubDate": "Wed, 30 Dec 2026 10:13:00 +0900"
-    },
-    {
-     "title": "노희경 작가, ‘천천히 강렬하게’ 대장정 마무리…“인생은 어차피 내...",
-     "url": "https://www.mk.co.kr/article/12245726",
-     "pubDate": "Wed, 30 Dec 2026 09:07:00 +0900"
-    },
-    {
-     "title": "문수영, 2026년 꽉 채웠다…새해 드라마 ‘풀카운트’로 포문",
-     "url": "https://www.sportsseoul.com/news/read/1659673?ref=naver",
-     "pubDate": "Wed, 30 Dec 2026 10:04:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "연예",
-   "items": [
-    {
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "url": "https://www.yna.co.kr/view/AKR20261230003800005?input=1195m",
-     "pubDate": "Wed, 30 Dec 2026 02:18:00 +0900"
-    },
-    {
-     "title": "김연경, MBC 연예대상 '대상'…강호동 이후 18년 만 선수 출신",
-     "url": "https://www.hankyung.com/article/2026123096837",
-     "pubDate": "Wed, 30 Dec 2026 06:58:00 +0900"
-    },
-    {
-     "title": "[단독] 박병은 장가 간다…♥비연예인 연하와 내년 3월 결혼",
-     "url": "https://www.sportsseoul.com/news/read/1659466?ref=naver",
-     "pubDate": "Wed, 30 Dec 2026 08:00:00 +0900"
-    },
-    {
-     "title": "유재석·전현무 제쳤다…김연경, 女운동선수 최초 MBC 연예대상",
-     "url": "https://www.joongang.co.kr/article/25491947",
-     "pubDate": "Wed, 30 Dec 2026 06:08:00 +0900"
-    },
-    {
-     "title": "‘식빵 언니’ 김연경, 이제 예능황제…기안84 이후 두 번째 비연예인,...",
-     "url": "https://biz.heraldcorp.com/article/10983501?ref=naver",
-     "pubDate": "Wed, 30 Dec 2026 07:26:00 +0900"
-    },
-    {
-     "title": "MBC 연예대상 김연경 대상",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612300003",
-     "pubDate": "Wed, 30 Dec 2026 05:38:00 +0900"
-    },
-    {
-     "title": "[포토] 우아한 유리",
-     "url": "https://www.mk.co.kr/article/12245486",
-     "pubDate": "Tue, 29 Dec 2026 20:42:00 +0900"
-    },
-    {
-     "title": "김연경, MBC 방송연예대상 '대상'…\"예능인 존경\"(종합)",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6402250",
-     "pubDate": "Wed, 30 Dec 2026 01:23:00 +0900"
-    },
-    {
-     "title": "‘코트 여왕’ 김연경, 예능도 접수했다…MBC 연예대상 대상",
-     "url": "https://sports.khan.co.kr/article/202612300721003?pt=nv",
-     "pubDate": "Wed, 30 Dec 2026 07:22:00 +0900"
-    },
-    {
-     "title": "김연경, 女 운동선수 최초 MBC 연예대상 '대상'…\"말이 안 되는 순간\"(종...",
-     "url": "https://www.newsis.com/view/NISX20261230_0003928491",
-     "pubDate": "Wed, 30 Dec 2026 04:08:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "경제",
-   "items": [
-    {
-     "title": "데이터처 “한국경제 사이클 2022년 9월 정점···이후 하강 추세”",
-     "url": "https://www.khan.co.kr/article/202612300832011",
-     "pubDate": "Wed, 30 Dec 2026 08:32:00 +0900"
-    },
-    {
-     "title": "“멍청한 인간들, 우리는 저능아\"…속내 들켜버린 메타 AI 수장",
-     "url": "https://www.hankyung.com/article/202612300132i",
-     "pubDate": "Wed, 30 Dec 2026 09:22:00 +0900"
-    },
-    {
-     "title": "송치영 회장 \"범정부 차원 비상경제체제 시급\"[신년사]",
-     "url": "https://www.newsis.com/view/NISX20261229_0003928388",
-     "pubDate": "Wed, 30 Dec 2026 08:08:00 +0900"
-    },
-    {
-     "title": "\"자기야, 얼마나 벌어?\"…결혼 상대 '경제력' 응답 역대 최고",
-     "url": "https://news.jtbc.co.kr/article/NB12335454?influxDiv=NAVER",
-     "pubDate": "Wed, 30 Dec 2026 10:02:00 +0900"
-    },
-    {
-     "title": "BNK금융 \"내년 동남권 경제 2.7% 성장…전국 수준 밑돌 듯\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229105100051?input=1195m",
-     "pubDate": "Tue, 29 Dec 2026 13:55:00 +0900"
-    },
-    {
-     "title": "4년 만에 소득세 과표 손질…연봉 5000만원 직장인 세금 19만원 준다",
-     "url": "https://view.asiae.co.kr/article/2026122914455342426",
-     "pubDate": "Tue, 29 Dec 2026 14:45:00 +0900"
-    },
-    {
-     "title": "내년 부울경 경제 2.7% 성장 전망… 조선·기계 ‘맑음’, 철강·건설 ‘...",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026122917102091100",
-     "pubDate": "Tue, 29 Dec 2026 17:15:00 +0900"
-    },
-    {
-     "title": "최태원 \"수출 1조달러 성과, 기술·사람에 재투자\"…경제계 신년 화두 '...",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03529286645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "pubDate": "Tue, 29 Dec 2026 12:03:00 +0900"
-    },
-    {
-     "title": "“나도 성과급 500%씩 쏴주고 싶지만”…기업 체감경기 2년 만에 최대 폭...",
-     "url": "https://www.mk.co.kr/article/12244694",
-     "pubDate": "Tue, 29 Dec 2026 07:05:00 +0900"
-    },
-    {
-     "title": "기획처, 2027년 경제성장률 3.9~4.1% 전망 속 민생 중심 재정집행 추진",
-     "url": "https://www.nocutnews.co.kr/news/6628430?utm_source=naver&utm_medium=article&utm_campaign=20261229133415",
-     "pubDate": "Tue, 29 Dec 2026 13:35:00 +0900"
-    }
-   ]
-  }
- ],
- "naverBlogs": [
-  {
-   "query": "대동기어",
-   "items": [
-    {
-     "title": "“280억을 못 갚았다…” 대동기어 주가 전망, 남은 변수",
-     "url": "https://blog.naver.com/df4464/224528546865",
-     "blogger": "The Money File",
-     "bloggerUrl": "https://blog.naver.com/df4464",
-     "postdate": "20261223",
-     "summary": "하지만 기업의 재무 상황까지 달라졌다면 과거 주가만으로 저평가를 판단하기는 어렵죠 대동기어 전망을 가를 변수 앞으로 중요한 건 채권단과의 상환 일정 조정과 모회사 대동의 경영 정상화 가능성이에요..."
-    },
-    {
-     "title": "후진 기어를 넣어버린 대동기어, 보름 만에 주가 반토막,앞으로 확....",
-     "url": "https://blog.naver.com/dongjeonmania/224521814800",
-     "blogger": "PENNY STORY",
-     "bloggerUrl": "https://blog.naver.com/dongjeonmania",
-     "postdate": "20261218",
-     "summary": "그 가운데 대동기어와 대동금속도 등장했습니다. 다만 대동 측은 증권신고서 제출일 기준 두 기업의 지분 매각과 관련해 결정되거나 확정된 사항이 없다고 밝혔습니다. 따라서 매각을 기정사실로..."
-    },
-    {
-     "title": "대동 회생 신청, 거래정지 주식과 대동기어는 어떻게 되나?",
-     "url": "https://blog.naver.com/money_verse_/224522376921",
-     "blogger": "오마카세 투자 노트",
-     "bloggerUrl": "https://blog.naver.com/money_verse_",
-     "postdate": "20261219",
-     "summary": "계속기업으로의 가치 보존\"이에요(대동 주요사항보고서). - 회사 설명: 신청일 현재 연체된... 1년 주가 흐름은 어땠나요 1년 사이 대동은 68%, 대동기어는 83% 내렸어요 대동·대동기어 최근 1년 일봉..."
-    },
-    {
-     "title": "⚙️ 대동기어 급락, 왜 빠졌을까? 뭐하는 회사인지부터 모회사 회....",
-     "url": "https://blog.naver.com/xoqhddk123/224522106632",
-     "blogger": "「요즘 사정」",
-     "bloggerUrl": "https://blog.naver.com/xoqhddk123",
-     "postdate": "20261218",
-     "summary": "따라서 모회사의 생산계획이나 대금 지급 일정이 달라지면 대동기어에도 영향을 줄 수 있습니다. 또한 당일 공시에는 기업은행에서 할인한 대동 매출채권 200억원에 관한 내용도 포함됐습니다. 매출채권..."
-    },
-    {
-     "title": "[대동 거래정지, 자금난이 대동기어까지 번졌다! 430억 원 기한이익....",
-     "url": "https://blog.naver.com/hanminam388/224534833433",
-     "blogger": "링코의 투자이야기",
-     "bloggerUrl": "https://blog.naver.com/hanminam388",
-     "postdate": "20261229",
-     "summary": "작성일: 2026년 12월 29일 시장: 국내 주식 / 농기계 / 자동차 부품 / 기업회생 관련 종목: 대동(000490), 대동기어(008830), 대동금속(020400), 대동모빌리티(비상장) 링코의 의견 이번 "
-    },
-    {
-     "title": "\"1조원 넘게 수주했는데...\" 대동기어 280억 미지급, 충격적 반전",
-     "url": "https://blog.naver.com/df4464/224526703900",
-     "blogger": "The Money File",
-     "bloggerUrl": "https://blog.naver.com/df4464",
-     "postdate": "20261222",
-     "summary": "부품 기업으로 성장하는 모습을 기대할 수 있었으니까요 모회사 위기가 번진 대동기어 그런데 2026년 12월 18일 모회사인 대동이 법원에 회생절차 개시를 신청하면서 상황이 달라졌어요 대동기어의 금융채무..."
-    },
-    {
-     "title": "대동기어 주가 급락 이유, 430억 원 기한이익 상실과 로봇 사업 전망 ....",
-     "url": "https://blog.naver.com/incomeproject/224523181561",
-     "blogger": "복잡한 경제는 쉽게, 판단은 깊게",
-     "bloggerUrl": "https://blog.naver.com/incomeproject",
-     "postdate": "20261220",
-     "summary": "대동기어는 기업은행에서 대동 관련 매출채권 200억 원을 할인했습니다. 이 과정에서 기업은행이 팩토링채권에 대한 상환청구권을 행사하면 해당 채권을 환매해야 하는 의무가 발생할 수 있습니다. 여기서..."
-    },
-    {
-     "title": "[대동기어 3편]  430억 원 기한이익 상실, 기업은행 200억 원 환매 위험....",
-     "url": "https://blog.naver.com/jh9657/224522155105",
-     "blogger": "집현깨비님의 블로그",
-     "bloggerUrl": "https://blog.naver.com/jh9657",
-     "postdate": "20261218",
-     "summary": "12월 18일 파이낸스투데이의 공시 관련 보도에 따르면 대동기어가 기업은행에서 할인한 대동 매출채권은 200억 원이다. 기업은행이 해당 팩토링채권에 대한 상환청구권을 행사하면 대동기어가..."
-    },
-    {
-     "title": "대동기어 그 후 1달 | 주가 -47.8%, 모회사 회생 신청에 사채 280억원을 ....",
-     "url": "https://blog.naver.com/5minute-/224530808036",
-     "blogger": "퇴사5분전",
-     "bloggerUrl": "https://blog.naver.com/5minute-",
-     "postdate": "20261226",
-     "summary": "12월 28일 대동 심문과 대동기어의 채권자 협의 공시가 다음 확인 지점이에요. 여러분은 자회사에 투자할 때 모회사 재무 상태까지 확인하시나요? 함께 보면 좋은 글 대동기어 주가, 11월 상한가 뒤 왜..."
-    },
-    {
-     "title": "대동 회생절차 거래정지, 대동기어 430억 조기상환 위기",
-     "url": "https://blog.naver.com/da-haebom/224524497329",
-     "blogger": "해봄의 관심노트",
-     "bloggerUrl": "https://blog.naver.com/da-haebom",
-     "postdate": "20261221",
-     "summary": "대동기어와 대동금속이 하루 16~20% 빠졌다고 싸 보인다고 들어가면 위험해요. 430억 원 기한이익상실과 3개 분기 연속 적자가 그대로입니다. 최소한 대동 본사의 ARS 채권단 합의와 대동기어 EOD 해소..."
-    }
-   ]
-  },
-  {
-   "query": "이란",
-   "items": [
-    {
-     "title": "트럼프는 왜 이란 전쟁을 끝내지 못할까",
-     "url": "https://blog.naver.com/wngyckd/224513262955",
-     "blogger": "마루코의 경제 블로그",
-     "bloggerUrl": "https://blog.naver.com/wngyckd",
-     "postdate": "20261212",
-     "summary": "트럼프 대통령은 이란 전쟁을 빠르게 끝내겠다는 입장이지만 전쟁은 장기화되고 있습니다. 미국과 이스라엘은 2026년 2월 이란에 대한... 가장 큰 이유는 미국과 이란이 원하는 종전 조건이 정반대에 가깝기..."
-    },
-    {
-     "title": "미국은 왜 이란을 압박할까? 중국 견제와 한국 경제가 연결되는 이....",
-     "url": "https://blog.naver.com/nago121/224531877724",
-     "blogger": "꿀꿀잉의 잡다한 이야기",
-     "bloggerUrl": "https://blog.naver.com/nago121",
-     "postdate": "20261226",
-     "summary": "미국과 이란의 갈등을 보면 자연스럽게 국제유가부터 떠올리게 됩니다. 그런데 이번 사태를 이해하려면 이란뿐 아니라 중국과 러시아까지 함께 봐야 한다는 분석이 나옵니다. 미국의 대이란 전략이 중국의..."
-    },
-    {
-     "title": "미국 이란 전쟁 종전 가능성, 12월 18일·22일이 중요한 이유",
-     "url": "https://blog.naver.com/sweetday5076/224520981826",
-     "blogger": "Giroomi 경제 한입",
-     "bloggerUrl": "https://blog.naver.com/sweetday5076",
-     "postdate": "20261218",
-     "summary": "올해 2월 시작된 미국 이란 전쟁이 어느덧 10개월째에... 미국과 이란의 협상 조건에는 여전히 상당한 차이가 있습니다. 과연 이번에는 미국 이란 전쟁 종전의 돌파구를 마련할 수 있을까요? 미국..."
-    },
-    {
-     "title": "이란 여성, 오토바이 면허 드디어 허용…그런데 헬멧 안에는 히잡을....",
-     "url": "https://blog.naver.com/ssogono/224507335407",
-     "blogger": "팩트스코프",
-     "bloggerUrl": "https://blog.naver.com/ssogono",
-     "postdate": "20261207",
-     "summary": "이란 여성 오토바이 운전면허 허용 소식. 오랫동안 제한됐던 여성의 오토바이 운전이 새로운 전환점을 맞았다. 이란에서 여성이... 더 흥미로운 것은 이란 여성들이 그동안 오토바이를 전혀 타지 않았던 것도..."
-    },
-    {
-     "title": "트럼프 vs 이란전쟁 다시 시작되나?",
-     "url": "https://blog.naver.com/kingofinformation/224487194783",
-     "blogger": "속보미",
-     "bloggerUrl": "https://blog.naver.com/kingofinformation",
-     "postdate": "20261123",
-     "summary": "트럼프 이란 전쟁 현재 상황 총정리, 미국의 추가 공습 가능성과 국제유가 전망은? 미국과 이란의 갈등이 다시 세계 경제의 핵심 변수로... 특히 트럼프 대통령은 이란과의 협상을 언급하면서도 핵무기..."
-    },
-    {
-     "title": "\"이란전쟁 땐 이틀에 -18%였는데\" 미국 쿠바 공습이 우리 주식 장에 ....",
-     "url": "https://blog.naver.com/superbjhj12/224534110388",
-     "blogger": "도니조아 | 내 돈 지키는 경제노트",
-     "bloggerUrl": "https://blog.naver.com/superbjhj12",
-     "postdate": "20261228",
-     "summary": "올해 2월 말 이란 전쟁이 터졌을 때 코스피는 이틀 만에 18% 넘게 빠졌다. 그래서 쿠바 공습 소식에... 이란 전쟁 때 코스피는 어땠나 이란 전쟁은 2월 28일 시작됐고 첫 거래일인 3월 3일 코스피는 7.24%"
-    },
-    {
-     "title": "이란 전쟁 총정리｜미국·이스라엘과 이란의 충돌, 국제유가와 국내....",
-     "url": "https://blog.naver.com/todayharuu/224465513283",
-     "blogger": "투자하는하루",
-     "bloggerUrl": "https://blog.naver.com/todayharuu",
-     "postdate": "20261105",
-     "summary": "이란 전쟁 총정리｜미국·이스라엘과 이란의 충돌, 국제유가와 국내 증시 영향은? 최근 글로벌 금융시장에서 가장 주목해야 할 지정학적 변수 중 하나는 이란 전쟁입니다. 미국과 이스라엘의..."
-    },
-    {
-     "title": "\"드디어 종전하나?\" 이란 최고지도자 협상 권한 위임, 국제유가 급락....",
-     "url": "https://blog.naver.com/kis6574/224462822624",
-     "blogger": "차트보는 말희아빠",
-     "bloggerUrl": "https://blog.naver.com/kis6574",
-     "postdate": "20261102",
-     "summary": "미국·이란 종전 협상 진전 가능성, 호르무즈 해협 재개방이 관건 차트보는 말희아빠 미국과 이란의 종전 협상과 관련해 중요한 소식들이 이어지고 있습니다. 이란 최고지도자가 정부와 협상 담당 조직에 일부..."
-    },
-    {
-     "title": "이란투석(以卵投石) 뜻과 유래 | 그림으로 꿰뚫는 고사성어 196",
-     "url": "https://blog.naver.com/senbi_/224488108254",
-     "blogger": "한 문장, 한 걸음씩",
-     "bloggerUrl": "https://blog.naver.com/senbi_",
-     "postdate": "20261123",
-     "summary": "한눈에 보기 이란투석 以卵投石 뜻 : 도저히 이길 수 없는 상대에게... 일을 이란투석이라 하게 되었어요. 『순자』에도 같은 말이 나오고... 것은 이란투석이었다. ○ 적은 군사로 대군에 정면으로 맞서는 것은..."
-    },
-    {
-     "title": "이란 혁명수비대가 공개한 소형드론 3종",
-     "url": "https://blog.naver.com/dronext/224499145980",
-     "blogger": "DRONEXT",
-     "bloggerUrl": "https://blog.naver.com/dronext",
-     "postdate": "20261201",
-     "summary": "이란 이슬람혁명수비대(IRGC) 항공우주군은 지난 11월 28일... 이란 매체 타스님과 테헤란 타임스에 따르면 이번에 공개된 드론들은... 이번에 공개된 소형 드론 3종은 그동안 이란이 주력으로 개발했던 샤헤드.."
-    }
-   ]
-  },
-  {
-   "query": "대장-홍대선",
-   "items": [
-    {
-     "title": "대장홍대선 노선도와 개통 시기, 정거장·환승역과 홍대입구역 소송....",
-     "url": "https://blog.naver.com/cm_ji_/224510224201",
-     "blogger": "가치에 맛을 더하다",
-     "bloggerUrl": "https://blog.naver.com/cm_ji_",
-     "postdate": "20261209",
-     "summary": "부천 대장신도시와 서울 홍대입구를 잇는 대장홍대선은 서울 서부권에서 가장 관심이 큰 철도 사업 중 하나입니다. 착공식을 한 지 1년이 지났는데, 구간별로 공사가 시작된 곳도 있고 종착역은 아직 소송..."
-    },
-    {
-     "title": "「대장~홍대선 계양연장추진 대장·계양신도시 광역교통개선대책」",
-     "url": "https://blog.naver.com/rainy1108/224535681119",
-     "blogger": "♠밝은햇살 썬공인중개사♠",
-     "bloggerUrl": "https://blog.naver.com/rainy1108",
-     "postdate": "20261229",
-     "summary": "▣ 계양신도시 기존 S-BRT노선 → 대장홍대선 7.12km 계양신도시(2개정거장)→ 계양역(환승연계)연장 국토부는 계양신도시 최초 입주를 앞두고 대장 ~홍대선을 계양역(공항철도·인천1호선)까지 연장..."
-    },
-    {
-     "title": "대장홍대선 노선도 정리, 착공·개통시기와 계양·청라 연장 가능성....",
-     "url": "https://blog.naver.com/speedbank_kr/224464336076",
-     "blogger": "솔직한 이야기",
-     "bloggerUrl": "https://blog.naver.com/speedbank_kr",
-     "postdate": "20261104",
-     "summary": "수도권 서부지역의 교통 지도를 바꿀 핵심 철도사업으로 대장홍대선이 주목받고 있습니다. 경기도 부천 대장신도시에서 서울 홍대입구역까지 연결하는 광역철도로, 그동안 철도교통 접근성이 부족했던..."
-    },
-    {
-     "title": "부천대장지구 2026년 12월 최신 총정리｜2027년 11월 첫 입주·대장홍대....",
-     "url": "https://blog.naver.com/holimart/224529506409",
-     "blogger": "holimart님의 블로그",
-     "bloggerUrl": "https://blog.naver.com/holimart",
-     "postdate": "20261224",
-     "summary": "반면 대장홍대선은 2031년, GTX-D·E는 아직 공청회안 단계입니다. 2026년 12월 24일 기준으로 확인된 공고·고시·보도만 골라, 부천대장지구의 규모와 지형부터 교통, 분양·청약·입주, 자족·교육..."
-    },
-    {
-     "title": "대장홍대선 개통 언제? 부천에서 홍대까지 27분, 노선·역 위치·개통....",
-     "url": "https://blog.naver.com/storyroad01/224502834091",
-     "blogger": "스토리로드 | 길 따라서 만나는 이야기",
-     "bloggerUrl": "https://blog.naver.com/storyroad01",
-     "postdate": "20261205",
-     "summary": "대장홍대선 개통, 부천에서 홍대까지 27분! 수도권 서부 교통의 새로운 변화 수도권 서부지역 주민들에게 반가운 철도 소식이 있습니다. 경기도 부천 대장신도시에서 서울 홍대입구까지 연결하는 대장~홍대..."
-    },
-    {
-     "title": "대장홍대선 광역철도 노선도 총정리｜2031년 개통 목표·사업비 2조10....",
-     "url": "https://blog.naver.com/hyper-chain/224515686486",
-     "blogger": "킬링타임 | 핫이슈 MoA보기",
-     "bloggerUrl": "https://blog.naver.com/hyper-chain",
-     "postdate": "20261214",
-     "summary": "수도권 서부 지역의 교통 지도를 바꿀 핵심 노선, ‘대장홍대선 광역철도’에 대한 관심이 날로 뜨거워지고 있습니다. 최근 부천시가 시민 1만 4,942명을 대상으로 진행한 ‘2026년 부천시 10대..."
-    },
-    {
-     "title": "대장홍대선 개통 시기, 2031년과 2032년 중 무엇이 맞나요?",
-     "url": "https://blog.naver.com/sudogwonnote/224495896868",
-     "blogger": "수도권 부동산노트",
-     "bloggerUrl": "https://blog.naver.com/sudogwonnote",
-     "postdate": "20261129",
-     "summary": "대장홍대선 개통 시기, 2031년과 2032년 중 무엇이 맞는지 정리 대장홍대선 개통 시기를 찾아보면 2031년이라는 글도 있고 2032년이라는 글도 있습니다. 어느 쪽이 맞는지 헷갈리실 수밖에 없습니다. 두..."
-    },
-    {
-     "title": "부천 대장역에서 홍대입구까지, 대장홍대선은 어디서 환승할 수 있....",
-     "url": "https://blog.naver.com/jhp8268_/224439955013",
-     "blogger": "8년차 젊은 공장백서",
-     "bloggerUrl": "https://blog.naver.com/jhp8268_",
-     "postdate": "20261013",
-     "summary": "안녕하세요, 부천 대장지구에서 서울로 이동할 때 대장홍대선이 어떤 노선과 연결되는지 궁금하실 텐데요. 오늘은 부천시 공식 사업 안내와 노선도를 기준으로 주요 환승 지점을 정리합니다. 개통 뒤의 계획..."
-    },
-    {
-     "title": "대장홍대선 노선도 및 역 위치 정리!강서구청역·가양역·신월역 착....",
-     "url": "https://blog.naver.com/speedbank_kr/224493094091",
-     "blogger": "솔직한 이야기",
-     "bloggerUrl": "https://blog.naver.com/speedbank_kr",
-     "postdate": "20261126",
-     "summary": "수도권 서부지역의 교통 지도를 바꿀 대형 철도사업인 대장홍대선이 본격적인 공사 단계에 들어갔습니다. 부천 대장신도시에서 서울 강서구와 고양 덕은지구를 거쳐 홍대입구까지 연결하는 노선으로, 그동안..."
-    },
-    {
-     "title": "부천 대장홍대선, 어디까지 진행됐나? 대장신도시와 함께 보는 교통....",
-     "url": "https://blog.naver.com/pennyseed/224440503054",
-     "blogger": "pennyseed님의 블로그",
-     "bloggerUrl": "https://blog.naver.com/pennyseed",
-     "postdate": "20261015",
-     "summary": "부천 대장홍대선, 어디까지 진행됐나? 대장신도시와 함께 보는 교통 변화 2026년 10월 13일 기준 대장홍대선은 실시협약과 실시계획 승인을 마치고 착공 단계에 들어갔으며, 부천 대장신도시는 2027년 11월 최초."
     }
    ]
   }
