@@ -1,10 +1,125 @@
 {
  "date": "2026-12-31",
- "collectedAt": "2026-12-31T10:36+09:00",
+ "collectedAt": "2026-12-31T11:14+09:00",
  "errors": [],
  "googleTrends": [
   {
    "rank": 1,
+   "keyword": "이상일",
+   "traffic": "100+",
+   "pubDate": "Wed, 30 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "용인시, 민선 9기 공약사업 206건 확정",
+     "url": "https://www.yna.co.kr/view/AKR20261231049700061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "용인특례시, 민선 9기 공약사업 206건 실천계획 확정·공개",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340572",
+     "source": "인천일보"
+    },
+    {
+     "title": "용인특례시, 공세탑실·풍1동 골목형상점가 지정…총 39곳으로 확대",
+     "url": "https://www.kyeonggi.com/article/20261229580185",
+     "source": "경기일보"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "굿파트너",
+   "traffic": "5000+",
+   "pubDate": "Wed, 30 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "'굿파트너2' 시청률 17.5%·화제성 1위 석권…시즌1 최고 기록까지 0.2%p, 13회 새해 첫날 방송",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=856283",
+     "source": "제민일보"
+    },
+    {
+     "title": "장나라에 김혜윤 붙였더니…17.5% 찍고 20% 넘보는 韓 드라마",
+     "url": "https://www.mk.co.kr/news/culture/12246653",
+     "source": "매일경제"
+    },
+    {
+     "title": "장나라, 박해진에 “그러다 골로 간다” 경고 (굿파트너2)",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135289368/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "한경",
+   "traffic": "2000+",
+   "pubDate": "Wed, 30 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
+     "url": "https://www.hankyung.com/article/2026123018451",
+     "source": "한국경제"
+    },
+    {
+     "title": "538% 수익 vs 98.5% 손실…올해 가장 많이 오른 주식은 대한광통신·안랩",
+     "url": "https://www.newspim.com/news/view/20261230001166",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "2026년 상승률 상위 10종목 : 광통신·전력·보안 강세",
+     "url": "https://contents.premium.naver.com/pokara/pokara61/contents/261231094810392cj",
+     "source": "네이버 프리미엄콘텐츠"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "북구",
+   "traffic": "200+",
+   "pubDate": "Wed, 30 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "대구북구, 교통사고 잦은 교차로 4곳 개선…3.7억 투입",
+     "url": "https://www.newsis.com/view/NISX20261230_0003929495",
+     "source": "뉴시스"
+    },
+    {
+     "title": "대구 북구, 교통사고 잦은 교차로 손보고 도로 안전도 높였다",
+     "url": "https://www.pressian.com/pages/articles/2026123012134536704",
+     "source": "프레시안"
+    },
+    {
+     "title": "대구광역시 북구, 북구청네거리 외 3개소 교통환경 대폭 개선… 구민 생활 속 안심 통행 기반 구축",
+     "url": "https://www.mhns.co.kr/news/articleView.html?idxno=774070",
+     "source": "더쎈뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "happy new year",
+   "traffic": "100+",
+   "pubDate": "Wed, 30 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "Weekend Outlook: Happy New Year!",
+     "url": "https://www.iberkshires.com/story/84818/Weekend-Outlook-Happy-New-Year-.html",
+     "source": "iBerkshires.com"
+    },
+    {
+     "title": "North Adams: Fresh Start theme planned for First Friday",
+     "url": "https://www.berkshireeagle.com/community-news/north-adams-fresh-start-theme-planned-for-first-friday/5707991",
+     "source": "Berkshire Eagle"
+    },
+    {
+     "title": "Happy New Year? Why you feel sad on New Year's Eve",
+     "url": "https://www.usatoday.com/story/life/health-wellness/mental-health/why-do-i-feel-so-sad-on-new-years-eve/93024855007/",
+     "source": "USA Today"
+    }
+   ]
+  },
+  {
+   "rank": 6,
    "keyword": "리그 오브 레전드 챔피언스 코리아",
    "traffic": "2000+",
    "pubDate": "Wed, 30 Dec 2026 16:30:00 -0800",
@@ -27,7 +142,7 @@
    ]
   },
   {
-   "rank": 2,
+   "rank": 7,
    "keyword": "타일러 오스틴",
    "traffic": "200+",
    "pubDate": "Wed, 30 Dec 2026 16:30:00 -0800",
@@ -50,7 +165,7 @@
    ]
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "광주광역시",
    "traffic": "100+",
    "pubDate": "Wed, 30 Dec 2026 16:30:00 -0800",
@@ -73,7 +188,7 @@
    ]
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "학생",
    "traffic": "500+",
    "pubDate": "Wed, 30 Dec 2026 16:10:00 -0800",
@@ -89,14 +204,14 @@
      "source": "연합뉴스"
     },
     {
-     "title": "36년 만에 열린 수원대 학생총회, 반대는 단 1명…조희대 탄핵소추 규탄 가결",
-     "url": "https://www.kyeonggi.com/article/20261231580004",
-     "source": "경기일보"
+     "title": "26세대, 그들이 분노하고 원하는 가치는",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950291.html",
+     "source": "뉴데일리"
     }
    ]
   },
   {
-   "rank": 5,
+   "rank": 10,
    "keyword": "총학생회",
    "traffic": "500+",
    "pubDate": "Wed, 30 Dec 2026 15:50:00 -0800",
@@ -115,121 +230,6 @@
      "title": "[한라일보 저녁잇슈] 2026년 12월 30일 제주뉴스",
      "url": "https://app.ihalla.com/article.php?aid=1798619368794554121",
      "source": "한라일보"
-    }
-   ]
-  },
-  {
-   "rank": 6,
-   "keyword": "오정태",
-   "traffic": "200+",
-   "pubDate": "Wed, 30 Dec 2026 15:50:00 -0800",
-   "news": [
-    {
-     "title": "오정태, ’17세 딸 카이스트 합격' 비결 공개…“‘모범생 세뇌’로 도와”",
-     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/3MLCY6TBQBHGTJFA2YCEYWCB2U/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘소파·TV 빼앗긴’ 오정태, 카이스트 조기입학 딸 비결에 “아빠가 없어야”",
-     "url": "https://www.sportsseoul.com/news/read/1659711",
-     "source": "스포츠서울"
-    },
-    {
-     "title": "'아침마당' 김인석 \"29세 때 갑상선암, 개그맨이라 병도 못 알렸다\"",
-     "url": "https://www.joynews24.com/view/9993338",
-     "source": "조이뉴스24"
-    }
-   ]
-  },
-  {
-   "rank": 7,
-   "keyword": "12월 31일 휴장",
-   "traffic": "100+",
-   "pubDate": "Wed, 30 Dec 2026 15:50:00 -0800",
-   "news": [
-    {
-     "title": "2027시즌 일정 나왔다, 경륜 1월1일-경정 1월6일부터 개막",
-     "url": "https://www.sportsseoul.com/news/read/1659436",
-     "source": "스포츠서울"
-    },
-    {
-     "title": "[2027년 경륜·경정 경주 일정] 경륜은 1월 1일, 경정은 6일부터 시즌 개막",
-     "url": "https://sports.donga.com/sports/article/all/20261229/135273344/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "광명스피돔 공사 기간엔 지방서 우회 개최",
-     "url": "https://sports.khan.co.kr/article/202612291506003",
-     "source": "스포츠경향"
-    }
-   ]
-  },
-  {
-   "rank": 8,
-   "keyword": "국가유공자",
-   "traffic": "200+",
-   "pubDate": "Wed, 30 Dec 2026 15:40:00 -0800",
-   "news": [
-    {
-     "title": "국가유공자 곁 지킨 따뜻한 동행… 세대를 잇는 보훈 봉사",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120764",
-     "source": "충청매일"
-    },
-    {
-     "title": "[행복한 동행⑲] “내년에도 자주 봐요”… 영웅들과 정으로 물들인 연말",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3461112",
-     "source": "천지일보"
-    },
-    {
-     "title": "신천지자원봉사단, 국가유공자 보훈봉사 ‘영웅담’진행…총 100여 차례 봉사",
-     "url": "https://www.metroseoul.co.kr/article/20261230500278",
-     "source": "메트로신문"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "keyword": "광명시",
-   "traffic": "500+",
-   "pubDate": "Wed, 30 Dec 2026 15:20:00 -0800",
-   "news": [
-    {
-     "title": "안산시, 내년 다온 충전금액 10% 추가 지급…월 최대 3만 원",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797441",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "광명사랑화폐 내년에도 10% 인센티브, 발행 규모 2,500억 원 확대",
-     "url": "https://livesnews.com/news/article.html?no=67692",
-     "source": "livesnews.com"
-    },
-    {
-     "title": "광명시, 새해에도 광명사랑화폐 10% 혜택 유지…발행 규모 2500억원",
-     "url": "https://dailyn.net/news/article.html?no=116743",
-     "source": "데일리엔뉴스"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "keyword": "이현이",
-   "traffic": "500+",
-   "pubDate": "Wed, 30 Dec 2026 15:20:00 -0800",
-   "news": [
-    {
-     "title": "[사진]이지혜-문재완 부부, '연예대상 하트'",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/MU2TMMDFGMZTAY3BGQYTMYZUGA/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[포토] 유재석, '올해의 예능인상' 수상(2026 SBS 연예대상)",
-     "url": "https://www.ajunews.com/view/20261230231912593",
-     "source": "아주경제"
-    },
-    {
-     "title": "린 '우아한 손인사' [포토] - 포토 | 기사",
-     "url": "https://news.tf.co.kr/read/photomovie/2407391.htm",
-     "source": "더팩트"
     }
    ]
   }
@@ -381,10 +381,10 @@
      "pubDate": "Thu, 31 Dec 2026 00:00:00 GMT"
     },
     {
-     "title": "뉴욕증시 사흘 연속 하락‥다우 1%↓, 5만선 밑으로 - MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DaF9PQXhWZkhyNXhxN0Q1a01TVzBCdFJReG5LYUw5M3A1MkJOR0JTSjl0ZEtfOEhwOWg0a0w3Vkg3bnN2cWNwU19OaEQteTBObnVCZkhPa2xFTnU5MHBMcEYtOFBJMGpqVjBleUlNVlU3NE5neWfSAXZBVV95cUxNWFIzQnZFdHFPNF95bjM0Vzh3UkNzamVfbVl1NWo1bzRJbWtxQzI1eUdGQXRLRzFYRTUxLTFLUUFmZEFVOVRON051bGdIM3BWWlh1NzRzaTc3RGc4ajd0SWJMYkRwVzd2ZGk5eDZnVXhWeXNPQ2Nn?oc=5",
+     "title": "뉴욕증시, 3일 연속 하락‥다우 5만선 밑으로 - MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13VWZvNW8yR0hWbDhBQ2VJdFczWUUyN3dzQ3VmUE1oTVNpMXVpSkpfRHBJVDVHekZtemE4Y21wZDg4NkFjaC1vb1VpQzdkVjcwRC1OamRSbG1JWXJISHQ5T2Z3Z1pLMGZUWVBKV3dRbmNqNFQ2NXBHazJiTdIBe0FVX3lxTE1WdFVuRERUVmZnM0U4NjA5YjFjYzFjb1h2ZkU2LVRldGk3VEctRVNTNHZDRXprQzdycklEdk84N1U2UGZHVjR6OGk4bTRfX2QwaGhmZEVwREo3NHlNN3VTdlJGbTJrZ0lTR3BWMlhPc3RVMzZTaHlza1NJTQ?oc=5",
      "source": "MBC 뉴스",
-     "pubDate": "Wed, 30 Dec 2026 21:43:54 GMT"
+     "pubDate": "Wed, 30 Dec 2026 22:43:14 GMT"
     },
     {
      "title": "[3분증시] 뉴욕증시, AI 불확실성·금리 우려에 하락 - 연합뉴스 한민족센터",
@@ -393,10 +393,10 @@
      "pubDate": "Wed, 30 Dec 2026 22:52:23 GMT"
     },
     {
-     "title": "美 증시, 대형 기술주 약세에 3거래일 연속 하락…다우 5만선 붕괴 [뉴욕증시] - 매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DU1BBUmV6aGFBREVsSWNadUxyR283V0hrbDJwS1JuUm04UTN1bzBRSVRNejFzVnFTZFFpX25iMDVHeVQ2SFYzOVVnNmx0N2UzYkpvb3BxWlVfTlk3ZHdMNVV6WUc?oc=5",
-     "source": "매일일보",
-     "pubDate": "Thu, 31 Dec 2026 00:25:35 GMT"
+     "title": "한양증권 '하이 시그널' 참여자들 \"내년 증시도 반도체가 이끈다\" - 서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNZzRBaWdqNGNSQVdpTnpsVEVYMC1USWJWQmptaW1kRkg3Y2N5Zkp6RlFnbVdlZk1JYlRBLTRvWHBJY2NIeFl1d1R0R3QxT0djRFgybE0wY010NzhMODEtci01Q2k?oc=5",
+     "source": "서울경제TV",
+     "pubDate": "Wed, 30 Dec 2026 23:58:12 GMT"
     },
     {
      "title": "[2026 증시 결산③] 400조원 시대 연 ETF…거래는 4배, 수익률은 0%대 - 뉴시안",
@@ -428,16 +428,16 @@
      "pubDate": "Wed, 30 Dec 2026 22:25:56 GMT"
     },
     {
+     "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수 - 조세일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SWUttc013WDUzSWt2R095enJIQU9DZjcybUNEdDZpbTEtRmI5anRwZU9ybDVDaWI1T1pjQUN0cm9zNnZpNTlzaGlHSzhqd1I2QW9xNThUTmZ3X1NnNng0?oc=5",
+     "source": "조세일보",
+     "pubDate": "Wed, 30 Dec 2026 23:50:02 GMT"
+    },
+    {
      "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목 - 연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNlM5dE1mTDJienZRNE9yTE94M0V5OWJ0azczbmdFU3ZaalJtZkhVYVh2dmlydXhkeFRodmMtYWllM2lISFNYQzRSSWR4bzlJb0FTWVI3VDBKZDA?oc=5",
      "source": "연합뉴스",
      "pubDate": "Wed, 30 Dec 2026 07:13:24 GMT"
-    },
-    {
-     "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수 - 조세일보",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43aHVyQ1MyVUJxeGdlTnhVLThzcURaWk9YUlJUWGFId3gzUUMwa0lXbkRwUmlmNkFjcG85SGJQTV9wdEZRRmphRzlabF9wX3owWUNQYmZ2Q2NyXy1SUFYySnUtNWU1cExDYUpPeXloNzJndU1n?oc=5",
-     "source": "조세일보",
-     "pubDate": "Wed, 30 Dec 2026 23:50:02 GMT"
     },
     {
      "title": "[표] LME 비철금속 및 환율 동향(12월 30일) - 철강금속신문",
@@ -446,496 +446,16 @@
      "pubDate": "Thu, 31 Dec 2026 00:36:59 GMT"
     },
     {
-     "title": "[2027 금융리포트/환율下] 수출보다 기업·투자자 수급 둘러싼 고차방정식 - 서울파이낸스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcW5nZmZWbXhkQi1JcEdVaDdVbEVCX1dEemt1U2lOUVJGb1FPYm5lVnFmQVp6cHRsRWlySkxicnc1a2c3NWVNR0JSUHp4OFZfYW9YcjZSTDgwcUVNRnpTS3hRWl90dDEyaFE?oc=5",
-     "source": "서울파이낸스",
-     "pubDate": "Thu, 31 Dec 2026 01:00:00 GMT"
-    },
-    {
      "title": "환율, 1330원대 초반서 등락…美 추가 긴축·연말 환전 수요 변수 - 뉴스투데이",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSY3BPOWNjWHVKZ0JKOWdaNWNlUEtHTkZ0RDE1eWxhal9wY0VWYzQ3WlBDbjA0dHp0RVQtOEZTbFJLZjlQWlhMZTZ3RFF0LXdDZ0hrbDB6a096eHZBMnc?oc=5",
      "source": "뉴스투데이",
      "pubDate": "Thu, 31 Dec 2026 00:41:00 GMT"
-    }
-   ]
-  }
- ],
- "naverCollectedAt": "2026-12-31T10:36+09:00",
- "naverNews": [
-  {
-   "query": "영화",
-   "items": [
-    {
-     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
-     "url": "https://www.yna.co.kr/view/AKR20261230182300109?input=1195m",
-     "pubDate": "Wed, 30 Dec 2026 23:25:00 +0900"
     },
     {
-     "title": "전도연, 카프리 영화제 최우수 여자 배우상 수상",
-     "url": "https://news.jtbc.co.kr/article/NB12335597?influxDiv=NAVER",
-     "pubDate": "Wed, 30 Dec 2026 23:56:00 +0900"
-    },
-    {
-     "title": "전도연, 카프리 할리우드 영화제 여우주연상…‘가능한 사랑’ 2관왕 달...",
-     "url": "https://biz.heraldcorp.com/article/10984746?ref=naver",
-     "pubDate": "Thu, 31 Dec 2026 07:19:00 +0900"
-    },
-    {
-     "title": "강유정 장관, 영화인과 독립영화 관람…\"청년이 K영화 뿌리\"",
-     "url": "https://www.mt.co.kr/culture/2026/12/30/2026123013251953574",
-     "pubDate": "Wed, 30 Dec 2026 15:00:00 +0900"
-    },
-    {
-     "title": "기초예술부터 영화·패션까지…한불 수교 140주년 120건 교류",
-     "url": "https://www.news1.kr/life-culture/general-cultural/6403971",
-     "pubDate": "Thu, 31 Dec 2026 10:08:00 +0900"
-    },
-    {
-     "title": "AI로 영화 만드는 美 힉스필드, 한국 창작자 찾는다",
-     "url": "https://www.donga.com/news/Economy/article/all/20261230/135290828/1",
-     "pubDate": "Wed, 30 Dec 2026 16:36:00 +0900"
-    },
-    {
-     "title": "윤경호, '고딩형사'는 고증 영화였다…10대 시절 사진 직접 공개",
-     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/530080",
-     "pubDate": "Thu, 31 Dec 2026 10:22:00 +0900"
-    },
-    {
-     "title": "윤경호, '고딩형사'는 고증 영화였다..직접 공개한 10대 시절 '폭소'",
-     "url": "https://www.starnewskorea.com/movie/2026/12/31/2026123108022424768",
-     "pubDate": "Thu, 31 Dec 2026 08:09:00 +0900"
-    },
-    {
-     "title": "관객 투표로 결말 정한 '마약제로' 영화…\"거절할 용기 내길\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261229017651005?input=1195m",
-     "pubDate": "Tue, 29 Dec 2026 22:51:00 +0900"
-    },
-    {
-     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10004333_36925.html",
-     "pubDate": "Thu, 31 Dec 2026 03:44:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "드라마",
-   "items": [
-    {
-     "title": "역사 왜곡 논란 '21세기 대군부인', MBC서 '올해의 드라마상'",
-     "url": "https://www.hankyung.com/article/202612312329H",
-     "pubDate": "Thu, 31 Dec 2026 00:12:00 +0900"
-    },
-    {
-     "title": "‘21세기 대군부인’ 드라마상, 대상 지성을 묻다[MBC 연기대상]",
-     "url": "https://sports.khan.co.kr/article/202612310730003?pt=nv",
-     "pubDate": "Thu, 31 Dec 2026 07:32:00 +0900"
-    },
-    {
-     "title": "드라마 ‘해리 포터’ 흥행 마법 펼칠까",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/DQIBQO4PBJA2XEDVDUB6JA6AVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "pubDate": "Thu, 31 Dec 2026 00:46:00 +0900"
-    },
-    {
-     "title": "장나라에 김혜윤 붙였더니…17.5% 찍고 20% 넘보는 韓 드라마",
-     "url": "https://www.mk.co.kr/article/12246653",
-     "pubDate": "Thu, 31 Dec 2026 07:56:00 +0900"
-    },
-    {
-     "title": "'MBC 연기대상' 지성, 11년만 대상..'21세기 대군부인' 올해의 드라마상...",
-     "url": "https://www.starnewskorea.com/star/2026/12/31/2026123107044359071",
-     "pubDate": "Thu, 31 Dec 2026 07:15:00 +0900"
-    },
-    {
-     "title": "'21세기 대군부인', 역사 왜곡 논란에도 올해의 드라마상",
-     "url": "https://news.tf.co.kr/read/entertain/2407416.htm",
-     "pubDate": "Thu, 31 Dec 2026 08:32:00 +0900"
-    },
-    {
-     "title": "원스토어, '원드라마' 주간 이용권 48% 인하…유통 채널 확대",
-     "url": "https://zdnet.co.kr/view/?no=20261230134649",
-     "pubDate": "Wed, 30 Dec 2026 13:47:00 +0900"
-    },
-    {
-     "title": "대상 호명되자 모두 기립…MBC 연기대상서 무려 4관왕 휩쓴 '한국 드라마...",
-     "url": "https://www.wikitree.co.kr/articles/1187873",
-     "pubDate": "Thu, 31 Dec 2026 07:34:00 +0900"
-    },
-    {
-     "title": "박신혜 돌아오고 이민호·김무열 온다…내년 SBS 드라마 라인업",
-     "url": "https://www.newsis.com/view/NISX20261230_0003929164",
-     "pubDate": "Wed, 30 Dec 2026 13:09:00 +0900"
-    },
-    {
-     "title": "강하늘, 데뷔 이래 첫 메디컬 드라마…MBC '마인드 닥터' 5월 첫방",
-     "url": "http://enews.imbc.com/News/RetrieveNewsInfo/530051",
-     "pubDate": "Thu, 31 Dec 2026 09:08:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "연예",
-   "items": [
-    {
-     "title": "유재석, 통산 22번째 대상 금자탑…\"언젠가 조용히 사라지겠다\" [SBS 연예...",
-     "url": "https://www.hankyung.com/article/202612312340H",
-     "pubDate": "Thu, 31 Dec 2026 01:05:00 +0900"
-    },
-    {
-     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231001400005?input=1195m",
-     "pubDate": "Thu, 31 Dec 2026 01:16:00 +0900"
-    },
-    {
-     "title": "유재석, 9번째 SBS 연예대상…\"사라질 때 감사히, 조용히 떠날 것\"",
-     "url": "https://www.newsis.com/view/NISX20261231_0003930346",
-     "pubDate": "Thu, 31 Dec 2026 02:03:00 +0900"
-    },
-    {
-     "title": "유재석, 9번째 SBS 연예대상…지상파3사 통합시 20개 ‘대기록’",
-     "url": "https://www.joongang.co.kr/article/25492270",
-     "pubDate": "Thu, 31 Dec 2026 01:55:00 +0900"
-    },
-    {
-     "title": "49세 박병은, 내년 3월 결혼…“오래 교제한 비연예인”",
-     "url": "https://www.donga.com/news/Culture/article/all/20261230/135289657/2",
-     "pubDate": "Wed, 30 Dec 2026 11:08:00 +0900"
-    },
-    {
-     "title": "유재석, 2026 SBS 연예대상 수상…통산 22번째 '대기록' 신화",
-     "url": "https://www.nocutnews.co.kr/news/6629401?utm_source=naver&utm_medium=article&utm_campaign=20261231072037",
-     "pubDate": "Thu, 31 Dec 2026 07:21:00 +0900"
-    },
-    {
-     "title": "\"언젠가 사라질것\"…유재석, 시청자 울린 22번째 '연예대상'[종합]",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100177750013204",
-     "pubDate": "Thu, 31 Dec 2026 08:07:00 +0900"
-    },
-    {
-     "title": "이서진 [SBS 연예대상] 2관왕",
-     "url": "https://sports.khan.co.kr/article/202612310758013?pt=nv",
-     "pubDate": "Thu, 31 Dec 2026 07:59:00 +0900"
-    },
-    {
-     "title": "SBS 연예대상, 유재석 대상",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612310048",
-     "pubDate": "Thu, 31 Dec 2026 08:00:00 +0900"
-    },
-    {
-     "title": "유재석, SBS연예대상 '대상' 영예…\"언젠가 감사 안고 조용히 사라질 것...",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6403654",
-     "pubDate": "Thu, 31 Dec 2026 00:55:00 +0900"
-    }
-   ]
-  },
-  {
-   "query": "경제",
-   "items": [
-    {
-     "title": "올해 소비자물가 2.7%↑…중동전쟁 여파에 3년 만에 최고",
-     "url": "https://www.hankyung.com/article/2026123126617",
-     "pubDate": "Thu, 31 Dec 2026 09:20:00 +0900"
-    },
-    {
-     "title": "[경제스냅] NH농협은행, 국가비상대비 정부포상 수상",
-     "url": "https://www.yna.co.kr/view/AKR20261231038400002?input=1195m",
-     "pubDate": "Thu, 31 Dec 2026 09:43:00 +0900"
-    },
-    {
-     "title": "결혼하면 100만원 준다…무료 생리대 전국 확대[새해 달라지는 것]",
-     "url": "https://www.newsis.com/view/NISX20261231_0003930543",
-     "pubDate": "Thu, 31 Dec 2026 10:00:00 +0900"
-    },
-    {
-     "title": "상반기 급전찾는 서민 급증… 대부업 대출잔액 8000억 ↑ [경제 레이더]",
-     "url": "https://www.segye.com/newsView/20261230515219?OutUrl=naver",
-     "pubDate": "Wed, 30 Dec 2026 20:37:00 +0900"
-    },
-    {
-     "title": "데이터처 “한국경제 사이클 2022년 9월 정점···이후 하강 추세”",
-     "url": "https://www.khan.co.kr/article/202612300832011",
-     "pubDate": "Wed, 30 Dec 2026 08:32:00 +0900"
-    },
-    {
-     "title": "서울경제진흥원 신임 대표이사에 이수연 전 서울시 경제실장",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917823&plink=ORI&cooper=NAVER",
-     "pubDate": "Thu, 31 Dec 2026 10:03:00 +0900"
-    },
-    {
-     "title": "서울경제진흥원 신임 대표에 이수연 전 서울시 경제실장 임명",
-     "url": "https://www.news1.kr/local/seoul/6404078",
-     "pubDate": "Thu, 31 Dec 2026 10:05:00 +0900"
-    },
-    {
-     "title": "서울경제진흥원 신임 대표에 이수연 전 서울시 경제실장",
-     "url": "https://www.mt.co.kr/policy/2026/12/31/2026123109352542598",
-     "pubDate": "Thu, 31 Dec 2026 10:04:00 +0900"
-    },
-    {
-     "title": "“한일 경제공동체 구상은 엄혹한 위기의식에서 출발”[경제정책 줌인]",
-     "url": "https://view.asiae.co.kr/article/2026122915521822426",
-     "pubDate": "Thu, 31 Dec 2026 06:10:00 +0900"
-    },
-    {
-     "title": "내년 산재보험료율 동결, 4년째 1.47%…경제 여건 등 고려",
-     "url": "https://www.yna.co.kr/view/AKR20261230130900530?input=1195m",
-     "pubDate": "Thu, 31 Dec 2026 09:00:00 +0900"
-    }
-   ]
-  }
- ],
- "naverBlogs": [
-  {
-   "query": "리그 오브 레전드 챔피언스 코리아",
-   "items": [
-    {
-     "title": "디플러스 기아 '임금 체불' 사태 총정리! LCK 시드권(슬롯) 매각 직접 ....",
-     "url": "https://blog.naver.com/kay1894/224528359769",
-     "blogger": "kay의 비밀의숲",
-     "bloggerUrl": "https://blog.naver.com/kay1894",
-     "postdate": "20261223",
-     "summary": "**LCK(리그 오브 레전드 챔피언스 코리아)**가 선수 및 코칭스태프 급여 미지급 문제를 끝내 해결하지 못한 디플러스 기아(Dplus Kia) 운영사 **에이디이스포츠(AD이스포츠)**를 대신해, 기존 LCK 슬롯"
-    },
-    {
-     "title": "롤대남 뜻 용어 알아보기",
-     "url": "https://blog.naver.com/skysner/224458115295",
-     "blogger": "제이킨",
-     "bloggerUrl": "https://blog.naver.com/skysner",
-     "postdate": "20261029",
-     "summary": "페이커 이상혁으로 대표되는 전설적인 프로게이머들의 활약과 LCK(리그 오브 레전드 챔피언스 코리아)의 흥행은 20대 남성들에게 강한 몰입감을 선사했다. 이들은 보는 스포츠로서의 롤과 직접 플레이하는..."
-    },
-    {
-     "title": "디플러스 기아 매각 추진, LCK 직접 개입... 임금체불 사태와 선수단 ....",
-     "url": "https://blog.naver.com/sabanamedia/224536947332",
-     "blogger": "사바나미디어 공식 블로그",
-     "bloggerUrl": "https://blog.naver.com/sabanamedia",
-     "postdate": "20261230",
-     "summary": "2026년 12월 22일 리그 오브 레전드 챔피언스 코리아(LCK)는 디플러스 기아 관련 공식 입장을 발표하고... 결국 리그 차원의 개입으로 이어졌습니다. 디플러스 기아 재정난, 기아자동차와 관련 있을까? 디플러스"
-    },
-    {
-     "title": "일방적 퇴출 대신 ‘슬롯 직접 매각’…LCK, 디플러스 기아 사태에 ....",
-     "url": "https://blog.naver.com/ssouledition/224527025619",
-     "blogger": "ssouledition님의블로그",
-     "bloggerUrl": "https://blog.naver.com/ssouledition",
-     "postdate": "20261222",
-     "summary": "22일, 리그 오브 레전드 챔피언스 코리아(LCK) 사무국이 디플러스 기아의 임금 체불 사태와 관련해... 운영사 에이디이스포츠의 팀 참가 계약(TPA) 의무 불이행을 공식 확인하면서도, 리그 퇴출 대신..."
-    },
-    {
-     "title": "리그 오브 레전드 챔피언스 코리아, 커즈 떠난 KT의 새 판",
-     "url": "https://musik123.tistory.com/2401",
-     "blogger": "오늘의 이슈 브리핑",
-     "bloggerUrl": "https://musik123.tistory.com/",
-     "postdate": "20261126",
-     "summary": "리그 오브 레전드 챔피언스 코리아 소식에서 ‘KT 세 자리 공석’이라는 제목을 보고, 내년에는 대체 누가 뛰는지 궁금하셨나요? 커즈의 결별 소식은 사실이지만, 2026년 11월 26일 기준 으로는 후속 영입까지..."
-    },
-    {
-     "title": "페이커(이상혁) 프로필 고향 학력 재산 나이 키 사건사고 총정리",
-     "url": "https://blog.naver.com/talopian/224484744287",
-     "blogger": "울렁새댁의 셀럽뉴스",
-     "bloggerUrl": "https://blog.naver.com/talopian",
-     "postdate": "20261122",
-     "summary": "LCK(리그 오브 레전드 챔피언스 코리아) 통산 10회 우승 * 제19회 항저우 아시안게임 e스포츠 리그 오브... 리빙 레전드로서의 위상을 확고히 증명하고 있습니다. 2. 페이커 고향 서울특별시 강서구 출신!..."
-    },
-    {
-     "title": "LCK 최장기 파트너십 기록 경신! 디플러스 기아와 로지텍의 2029년 동....",
-     "url": "https://blog.naver.com/weekly-cnb/224536233613",
-     "blogger": "문화경제",
-     "bloggerUrl": "https://blog.naver.com/weekly-cnb",
-     "postdate": "20261230",
-     "summary": "양사는 지난 8년간 협력 관계를 유지하며 LCK(리그 오브 레전드 챔피언스 코리아) 소속 구단 중 최장기 파트너십 기록을 이어왔는데요. 이번 재계약으로 2029년까지 무려 11년 연속 동행하게 됐습니다...."
-    },
-    {
-     "title": "디플러스기아 임금체불 사태 총정리 LCK가 슬롯 매각 직접 주도하는 ....",
-     "url": "https://blog.naver.com/dbwlgns40/224528527474",
-     "blogger": "겜블리의블로그",
-     "bloggerUrl": "https://blog.naver.com/dbwlgns40",
-     "postdate": "20261223",
-     "summary": "리그 오브 레전드 챔피언스 코리아 (LCK)가 선수단 임금 체불 사태를 빚은 디플러스 기아(DK)의 리그 참가권(슬롯) 매각 절차를 직접 주도하기로 했습니다. 2026년 12월 22일 LCK 공식 입장문 발표 이후,"
-    },
-    {
-     "title": "(집합론 칼럼) \"네가 피넛이면 나는 룰러다\"... 조건문 판별법의 이해",
-     "url": "https://blog.naver.com/seongwon_math/224434585437",
-     "blogger": "칼럼으로 즐기는 수학",
-     "bloggerUrl": "https://blog.naver.com/seongwon_math",
-     "postdate": "20261007",
-     "summary": "https://youtube.com/shorts/Lz2ZkhI3mec?si=wQnqPOZTkWq4UxMm LCK(리그 오브 레전드 챔피언스 코리아) 팬들 사이에서 레전드로 꼽히는 유명한 클립이 있다. 리그 오브 레전"
-    },
-    {
-     "title": "디플러스 기아 임금체불을 넘어선 파산 위기?",
-     "url": "https://blog.naver.com/ham6870/224537430651",
-     "blogger": "G군2세의 기록보관소",
-     "bloggerUrl": "https://blog.naver.com/ham6870",
-     "postdate": "20261231",
-     "summary": "스토브리그가 되자마자 사건이 크게 터지는데, 결과적으로는 아래와 같은 공지가 터지게 된 것이다... LCK(리그 오브 레전드 챔피언스 코리아)는 기아가 네이밍 스폰서로 참여하는 디플러스 기아(Dplus Kia)의.."
-    }
-   ]
-  },
-  {
-   "query": "타일러 오스틴",
-   "items": [
-    {
-     "title": "\"저지와 첫 타석 백투백\" 타일러 오스틴 양키스 복귀, 225만 달러 마....",
-     "url": "https://blog.naver.com/birdrosy_work/224536782094",
-     "blogger": "똑카의 정보 바구니",
-     "bloggerUrl": "https://blog.naver.com/birdrosy_work",
-     "postdate": "20261230",
-     "summary": "\"저지와 첫 타석 백투백\" 타일러 오스틴 양키스 복귀, 225만 달러 마이너 계약과 1루 경쟁 타일러 오스틴 양키스 복귀가 8년 만에 전격 성사됐어요. 뉴욕 포스트 등 미국 현지 보도에 따르면 뉴욕 양키스는..."
-    },
-    {
-     "title": "[MLB Hot News] 저지와 데뷔전 연속 홈런 친 이 선수, 8년 만에 양키스로 ....",
-     "url": "https://blog.naver.com/playazit/224537184396",
-     "blogger": "아지트",
-     "bloggerUrl": "https://blog.naver.com/playazit",
-     "postdate": "20261230",
-     "summary": "애런 저지와 같은 날 데뷔해 연속 홈런을 쳤던 타일러 오스틴이 8년 만에 뉴욕 양키스로 돌아옵니다. 뉴욕포스트는 30일(한국시각) 소식통을 인용해 오스틴이 양키스와 마이너리그 계약을..."
-    },
-    {
-     "title": "\"타일러 오스틴이 FA라니\" 일본 타격왕 KBO행 가능성, 무릎부터 봐야 ....",
-     "url": "https://blog.naver.com/kida02_/224467409883",
-     "blogger": "스포츠에 빠지다",
-     "bloggerUrl": "https://blog.naver.com/kida02_",
-     "postdate": "20261106",
-     "summary": "\"타일러 오스틴이 FA라니\" 일본 타격왕 KBO행 가능성, 무릎부터 봐야 하는 이유 시카고 컵스의 타일러 오스틴이 11월 2일 FA를 선택했습니다. 2024년 일본 타격왕에 올랐던 강타자가 다시 시장에..."
-    },
-    {
-     "title": "락아웃 중인데 계약 뉴스는 왜 나올까…일본 85홈런 오스틴, 8년 만....",
-     "url": "https://blog.naver.com/mooonlog/224537470401",
-     "blogger": "MOOONLAB : Sports Data Archive",
-     "bloggerUrl": "https://blog.naver.com/mooonlog",
-     "postdate": "20261231",
-     "summary": "양키스가 타일러 오스틴과 합의했다는 보도까지 나왔죠. 어떻게 가능한 걸까요? 미국 현지 29일, 뉴욕 양키스가 35세 1루수 타일러 오스틴과 마이너리그 계약에 합의했다는 보도가 나왔어요. 뉴욕포스트..."
-    },
-    {
-     "title": "일본 타격왕 오스틴, 125만 달러 받고 MLB 갔다가 0경기 굴욕…KBO에 또....",
-     "url": "https://blog.naver.com/subjob69/224465150248",
-     "blogger": "승부의 뒷장면",
-     "bloggerUrl": "https://blog.naver.com/subjob69",
-     "postdate": "20261104",
-     "summary": "주인공은 시카고 컵스의 타일러 오스틴입니다. 지난해까지 일본에서 6시즌을 뛰며 검증된 장타력을 보여줬지만 미국에서는 단 한 경기도 뛰지 못했습니다. 결국 컵스의 40인 로스터에서 제외되면서 KBO리그..."
-    },
-    {
-     "title": "[타일러 오스틴] \"엘리트 학계의 참을 수 없는 위선\"(9월호)",
-     "url": "https://blog.naver.com/reviewnreview/224450911670",
-     "blogger": "REVIEW VIBE",
-     "bloggerUrl": "https://blog.naver.com/reviewnreview",
-     "postdate": "20261023",
-     "summary": "https://www.theatlantic.com/magazine/2026/09/elite-academia-leadership-hypocrisy/687969/ 타일러 오스틴 하퍼(Tyler Austin Harper)"
-    },
-    {
-     "title": "홈런 9위 두산이 노리는 26세 거포, 록클리어는 다를까",
-     "url": "https://blog.naver.com/gavis_/224500162783",
-     "blogger": "GAVIS BASEBALL KBO 분석",
-     "bloggerUrl": "https://blog.naver.com/gavis_",
-     "postdate": "20261202",
-     "summary": "애리조나 출신의 26세 우타 거포 타일러 록클리어의 두산행이 유력해졌는데요. 미국 대학야구에서... 오스틴과 닮은 기록과 새로운 홈구장 트리플A 통산 성적 비교 록클리어 오스틴 타율 0.294 0.301 출루율 0."
-    },
-    {
-     "title": "[요코하마 dena 출신] 타일러 오스틴 요코하마dena 출신 아시아리그 한....",
-     "url": "https://blog.naver.com/nkkite1002/224465650755",
-     "blogger": "축구 야구 자동차매니아 일상블로그",
-     "bloggerUrl": "https://blog.naver.com/nkkite1002",
-     "postdate": "20261105",
-     "summary": "본명 크리스토퍼 타일러 오스틴 출생 1991년 9월6일 35세 미국 조지아주 코니어스 국적 미국 신체 188 cm | 100kg 학력 헤리티지 고등학교 포지션 1루수 .외야수 투타 우투우타 프로입단 2010년 드래프"
-    },
-    {
-     "title": "두산이 선택한 26세 메이저리그 출신 거포! 록클리어는 외국인 잔혹....",
-     "url": "https://blog.naver.com/glukun/224512238990",
-     "blogger": "I storm",
-     "bloggerUrl": "https://blog.naver.com/glukun",
-     "postdate": "20261211",
-     "summary": "두산이 새로운 외국인 타자로 낙점한 선수는 2000년생 타일러 록클리어입니다. 2022년 시애틀에... 두산의 오스틴 딘이 될 수 있을까? 엘지의 오스틴과 록클리어의 미국 트리플A 시절 기록을 비교해 보면..."
-    },
-    {
-     "title": "시카고 컵스 2027 FA 선수 현황 및 상황 정리",
-     "url": "https://blog.naver.com/cubslove/224429803934",
-     "blogger": "Korean Cubbies",
-     "bloggerUrl": "https://blog.naver.com/cubslove",
-     "postdate": "20261002",
-     "summary": "https://x.com/Cubs_Daily1/status/2105788683043622952 시카고 컵스의 시즌이 끝나면서 대부분의 선수들이 FA로 시장에 나가게 되었습니다. 가장 큰 이슈는 컵스에서 10년을 뛴 "
-    }
-   ]
-  },
-  {
-   "query": "광주광역시",
-   "items": [
-    {
-     "title": "2026 광주광역시 인구 순위 총정리: 5개 구별 인구수와 행정동 TOP 5 (....",
-     "url": "https://blog.naver.com/doublkm1/224522947409",
-     "blogger": "봉선동 공인중개사 무등공인중개사의 블로그",
-     "bloggerUrl": "https://blog.naver.com/doublkm1",
-     "postdate": "20261219",
-     "summary": "2026 광주광역시 인구 순위 총정리: 5개 구별 인구수와 행정동 TOP 5 (수완동 1위) 안녕하세요! 오늘은 광주시민이라면 누구나 한 번쯤 궁금해했을 광주 지역별 인구 순위 이야기를 들고 왔습니다. 광주에서..."
-    },
-    {
-     "title": "광주광역시 서구 브이아이피 장례타운 장례식장 장례화환 장례식화....",
-     "url": "https://careshop.tistory.com/589",
-     "blogger": "careshop 님의 블로그",
-     "bloggerUrl": "https://careshop.tistory.com/",
-     "postdate": "20261231",
-     "summary": "인천광역시 남동구 힘찬종합병원장례식장 근조화환 장례식장조화 추천 79,000원 홈페이지이동 광주광역시 북구 구호전장례식장 장례식화환 화환 정품화환 59,000원 전화상담 전라남도 나주시 나주장례식장..."
-    },
-    {
-     "title": "광주광역시 서구 선한병원장례식장 근조화환 부조화환 장례식화환",
-     "url": "https://heat1995.tistory.com/299",
-     "blogger": "heat1995",
-     "bloggerUrl": "https://heat1995.tistory.com/",
-     "postdate": "20261231",
-     "summary": "인천광역시 연수구 연수장례식장 근조화환 24시간근조화환 근조바구니 당일3시간 60,000원 전화상담... 홈페이지보기 광주광역시 남구 광주씨티병원장례식장 근조화환 3단조화 장례식꽃장식 정품화환 59..."
-    },
-    {
-     "title": "광주광역시 아파트 실거래가 총정리",
-     "url": "https://blog.naver.com/sky230211/224532035024",
-     "blogger": "달비별빛 생활정보",
-     "bloggerUrl": "https://blog.naver.com/sky230211",
-     "postdate": "20261227",
-     "summary": "봐요 #광주광역시아파트 #광주아파트실거래가 #광주부동산 #광주아파트매매 #광주59제곱미터 #광주84제곱미터 #광주아파트시세 #광주집값전망 #2027부동산전망 #광산구아파트 #북구아파트 #서구아파트..."
-    },
-    {
-     "title": "광주광역시체육회 스포츠클럽 워크숍｜소통·감정코칭·조직활성화",
-     "url": "https://blog.naver.com/mlgl3568790/224529837687",
-     "blogger": "웰니스통합교육센터 박선희",
-     "bloggerUrl": "https://blog.naver.com/mlgl3568790",
-     "postdate": "20261224",
-     "summary": "광주광역시체육회 임원진과 스포츠클럽 관계자들이 함께한 소통... 2026년 12월 22일, 광주광역시체육회 체육회관에서 열린 **‘2026... 스포츠클럽 워크숍이 열린 광주광역시체육회에 도착했습니다. 체육회..."
-    },
-    {
-     "title": "광주광역시 북구 천주의성요한병원장례식장 근조화환 제단꽃장식 ....",
-     "url": "https://lazybin.tistory.com/747",
-     "blogger": "소밈님의 블로그",
-     "bloggerUrl": "https://lazybin.tistory.com/",
-     "postdate": "20261231",
-     "summary": "광주광역시 북구 천주의성요한병원장례식장에서 근조화환... 부산광역시 사하구 하나병원장례식장 장례화환 전국화환배달... 경기도 광주 삼육병원장례식장 장례식화환 근조환 추천 59,000원 홈페이지보기..."
-    },
-    {
-     "title": "광주광역시 북구 누수탐지, 오래된 싱크대 손상 막으려 안쪽만 잘라....",
-     "url": "https://blog.naver.com/thtkgo/224534491286",
-     "blogger": "소망산업",
-     "bloggerUrl": "https://blog.naver.com/thtkgo",
-     "postdate": "20261228",
-     "summary": "결국 광주광역시 북구 누수탐지 현장의 범인은 싱크대 뒤쪽 온수 엑셀 배관이었습니다. 다들 싱크대부터 의심합니다  이번에 다녀온 곳은 광주 북구 풍향동의 30년 된 구축 주택이었어요. 고객님이 물이..."
-    },
-    {
-     "title": "광주광역시 조기폐차 2027 준비하며 조건 알아보기",
-     "url": "https://blog.naver.com/jssjchoi/224492606261",
-     "blogger": "건강도우미",
-     "bloggerUrl": "https://blog.naver.com/jssjchoi",
-     "postdate": "20261126",
-     "summary": "전남광주통합특별시 광주광역시 조기폐차 조건을 알아보면서 2027년을 준비하시기 권해드립니다. 2026년에는 약 75억 원의 예산으로 3,841대 분량을 시행하였습니다. 모든 절차는 폐차장에서 진행해 드리니..."
-    },
-    {
-     "title": "광주광역시 전기차 보조금 하반기 마감 후 체크포인트! 전환지원금 ....",
-     "url": "https://blog.naver.com/teaha2010/224513047028",
-     "blogger": "EV CHARGER",
-     "bloggerUrl": "https://blog.naver.com/teaha2010",
-     "postdate": "20261212",
-     "summary": "2027년 1~2월 광주시 본공고 오픈 알림을 설정하고 구비서류를 스캔해 둡니다. 지금까지 광주광역시 2026 전기차 보조금 마감 현황과 전환지원금 서류 체크포인트, 그리고 출고 전 충전기 준비 전략을 정리해..."
-    },
-    {
-     "title": "[광주 아파트 철거] 광주광역시 남구 아파트 리모델링 전 부분 철거 ....",
-     "url": "https://blog.naver.com/green_chulgo/224501903458",
-     "blogger": "green_chulgo님의 블로그",
-     "bloggerUrl": "https://blog.naver.com/green_chulgo",
-     "postdate": "20261202",
-     "summary": "광주·전남 전문 철거업체 초록환경입니다. 지난 10월 광주광역시 남구에 위치한 아파트에서 진행된 인테리어 리모델링 전 부분 철거 현장을 소개해 드립니다. 이번 현장은 전체 올철거가 아닌, 리모델링 계획과..."
+     "title": "[2027 금융리포트/환율下] 수출보다 기업·투자자 수급 둘러싼 고차방정식 - 서울파이낸스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcW5nZmZWbXhkQi1JcEdVaDdVbEVCX1dEemt1U2lOUVJGb1FPYm5lVnFmQVp6cHRsRWlySkxicnc1a2c3NWVNR0JSUHp4OFZfYW9YcjZSTDgwcUVNRnpTS3hRWl90dDEyaFE?oc=5",
+     "source": "서울파이낸스",
+     "pubDate": "Thu, 31 Dec 2026 01:00:00 GMT"
     }
    ]
   }
