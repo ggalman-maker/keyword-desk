@@ -1,0 +1,938 @@
+{
+ "date": "2027-01-01",
+ "collectedAt": "2027-01-01T10:35+09:00",
+ "errors": [],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "어벤져 스 둠스 데이",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "url": "https://www.yna.co.kr/view/AKR20270101026000005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "500만 넘긴 ‘둠스데이’… 주말 관객은 일주일 새 37% 줄어",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004648",
+     "source": "IT조선"
+    },
+    {
+     "title": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "인천국제공항",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
+     "url": "https://www.mk.co.kr/news/society/12247481",
+     "source": "매일경제"
+    },
+    {
+     "title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231134400065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612311722248Q1",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "김준수",
+   "traffic": "1000+",
+   "pubDate": "Thu, 31 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "XIA(김준수) 축하무대 | KBS 261231 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
+     "source": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "title": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856645",
+     "source": "제민일보"
+    },
+    {
+     "title": "김준수·안희연(하니), 이별 후 10년 만에 재회[순간포착]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GA2GIM3BMM4DCNJQHE2TENDCMQ/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "올림픽선수기자촌아파트",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
+     "url": "https://www.mk.co.kr/news/realestate/12246908",
+     "source": "매일경제"
+    },
+    {
+     "title": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
+     "url": "https://news.mtn.co.kr/article/2026123009353812630",
+     "source": "MTN 머니투데이방송"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "lg ai 연구원",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148284",
+     "source": "보안뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "용암",
+   "traffic": "2000+",
+   "pubDate": "Thu, 31 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8751456",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "시뻘건 용암이 하늘로…7300m 솟구쳤다",
+     "url": "https://ichannela.com/news/detail/000000566849.do",
+     "source": "채널A"
+    },
+    {
+     "title": "[영상] 단 2시간 분화했는데…하와이 킬라우에아 화산, 용암 분출 속도 신기록",
+     "url": "https://zdnet.co.kr/view/?no=20261230094631",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "휴머노이드",
+   "traffic": "100+",
+   "pubDate": "Thu, 31 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219017",
+     "source": "AI타임스"
+    },
+    {
+     "title": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
+     "url": "https://www.sedaily.com/article/20132528",
+     "source": "서울경제"
+    },
+    {
+     "title": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
+     "url": "https://view.asiae.co.kr/article/2026123013182044152",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "철도",
+   "traffic": "1000+",
+   "pubDate": "Thu, 31 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610",
+     "source": "인천일보"
+    },
+    {
+     "title": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
+     "url": "https://www.yna.co.kr/view/AKR20261231057700060",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "성남시 철도망에 켜진 '청신호'…경기남부광역철도 등 4개 사업 반영",
+     "url": "https://www.etnews.com/20261231000136",
+     "source": "전자신문"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "한화 이글스",
+   "traffic": "1000+",
+   "pubDate": "Thu, 31 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
+     "url": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308",
+     "source": "머니투데이"
+    },
+    {
+     "title": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
+     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485",
+     "source": "스포탈코리아"
+    },
+    {
+     "title": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대만 술렁→두산 잭 로그라는 설도",
+     "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "전북 현대 모터스 fc",
+   "traffic": "500+",
+   "pubDate": "Thu, 31 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
+     "url": "https://www.yna.co.kr/view/AKR20261231166900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[공식발표] 벤투 감독과 다시 뭉친다! 김진규, 해외 진출 대신 전북과 재계약...\"구단 진심과 팬들 마음 외면할 수 없었다\"",
+     "url": "https://www.koreadaily.com/article/20261231010016329",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "[프로축구] '국대 미드필더' 김진규, 해외진출 대신 '벤투호' 전북과 재계약",
+     "url": "https://www.newspim.com/news/view/20261231000870",
+     "source": "뉴스핌"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+    "url": "https://www.yna.co.kr/view/AKR20270101031800005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 10:18:58 +0900"
+   },
+   {
+    "title": "'가위손'·'유령신부' 각본가 캐럴라인 톰프슨 별세…향년 70세",
+    "url": "https://www.yna.co.kr/view/AKR20270101031000075",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 10:17:21 +0900"
+   },
+   {
+    "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+    "url": "https://www.yna.co.kr/view/AKR20270101028500005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 10:08:19 +0900"
+   },
+   {
+    "title": "김우빈, 올해도 새해 맞아 서울아산병원에 1억원 기부",
+    "url": "https://www.yna.co.kr/view/AKR20270101027800005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 09:43:57 +0900"
+   },
+   {
+    "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+    "url": "https://www.yna.co.kr/view/AKR20270101026000005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 09:12:14 +0900"
+   },
+   {
+    "title": "산울림 50주년·소녀시대 20주년…특별한 해 맞는 스타들",
+    "url": "https://www.yna.co.kr/view/AKR20261231136400005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 06:25:01 +0900"
+   },
+   {
+    "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+    "url": "https://www.yna.co.kr/view/AKR20270101003400005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 02:05:11 +0900"
+   },
+   {
+    "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+    "url": "https://www.yna.co.kr/view/AKR20261231169000005",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 31 Dec 2026 23:56:38 +0900"
+   },
+   {
+    "title": "\"제천국제음악영화제 장항준 집행위원장 내년 영화제도 지휘\"",
+    "url": "https://www.yna.co.kr/view/AKR20261231119900064",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 31 Dec 2026 16:01:08 +0900"
+   },
+   {
+    "title": "[부고] 박철민(배우)씨 모친상",
+    "url": "https://www.yna.co.kr/view/AKR20261231125000005",
+    "source": "연합뉴스",
+    "pubDate": "Thu, 31 Dec 2026 16:00:23 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZ1NlWkZkaFYxcW9iZ1NHWXF2ZzZJblQwUGpuM2hfR1E5SUU5NGVGU2FkdXRCWFZXdlNCUGhwVTVnckd0MldIYXU5Q0lTMG9mUFdjX2lIYzBVZTA?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Thu, 31 Dec 2026 21:10:00 GMT"
+    },
+    {
+     "title": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까 - 부산일보",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYzRUM2xfenVLa0FtS202SURiR1BJcnZoWGNmWGFuS0lCS01uZnBtZDVyMkhJQV94cUVkSFV2MGdnck1jWkxJekF3SEpXMVgtYzlYT3dkR0RqS1ZTSHJRUmFhbC01T19sTzVmT0lqTFR3UUtu?oc=5",
+     "source": "부산일보",
+     "pubDate": "Fri, 01 Jan 2027 00:36:06 GMT"
+    },
+    {
+     "title": "코스피, 대외 악재속 보합권서 등락…코스닥 2%대 상승 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JbFVlSXlDcGZIaldkOGhZMzhyRkl4cVZwbDg1LUNVS0ZUREdzME1YZ29TdWw3WFBWNlUyMUdieFJFd1Rpc0c4b2g3eUZtTzdRYWc?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Fri, 01 Jan 2027 01:25:26 GMT"
+    },
+    {
+     "title": "[2027년 증시] 코스피, 4300~9000 전망...외인은 2분기 이후 돌아올듯 - 오피니언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11N3JIeXhOTE84X0pPem9aLU5GQmYtR0tRRnBfMFMzWU5LUTBuc2lCcVFNcDRzSGZRRmdvUTJOamlXTm5lSDM2a1FYMU1sNDVvUVBfUDYyNDRGODRicHhJbDhGTFU5eTQyTlA0NWpTdE8?oc=5",
+     "source": "오피니언뉴스",
+     "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
+    },
+    {
+     "title": "롤러코스터 코스피에 5대 증권사 순익 ‘반토막’…올해도 24% 추가 급감 전망 - 뉴스로드",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1od09uQTFldlAtVU1ka3VRdXRRLWJPOEtzZkJTWF8wcC01MlZnS2I2QVpZOEVGS1hnQl9YY0tyc0VMeXZvaE42eWx1TWR2MjVBWUFneDFkQnNyYUxuVGJJMmtnZVIyaFVWM2N30gFvQVVfeXFMUFpHV3FlMFhrLXpwUk5pV01icG9abVVSclVCTTdCR194VmdLdVZUeUlmQmJwdGZvMVZXNlhnMUtkNHRwQmtVNGlUSVEyYlIxN0lPdm9OMjZiOXlaX21BbmxXbFExNDB0eURtZ3pIbHdz?oc=5",
+     "source": "뉴스로드",
+     "pubDate": "Fri, 01 Jan 2027 00:20:00 GMT"
+    },
+    {
+     "title": "2027년 상반기 코스피 전망 소장님이 한 번 맞춰보시죠 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxT1QxSUFBdmJGaXc2c3BCYTF5WkRNWFZsdkR2TWpGZDlGeUhsV1pvcHkzeHBlZHlHd1M0dC1CZkdZbHMwX1ZxM0Z5Yjh0TmdmS0IzbmJicERRbE9paWJuTzFwUUR6M082SUFheXdMSlHSAXRBVV95cUxPTElUQm5FOXBMdHMzSVJhbG5mRVhFQ0dSV2RFSXBDNzZQczluMjRJblpoaTV2dDVhUEFYaU9IelJUNlJ4cmthZ2wxWWh1cXNETDE5bEFFVnhuS3dSejhQbURMWDJ0OUNqVUQ5MWlCVDhMVzhFVQ?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Thu, 31 Dec 2026 23:36:41 GMT"
+    },
+    {
+     "title": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더] - 디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NTDVNX2M2Qm9DdEhoRWJLVWQ0RWdiMFh4MmJnSHpMSnJvRXk2d2NKQy02Q3dqVW9NRWJYUkE4NGhMbnUzRFBzN2NlaE52cV81bVY5d09tRjhJXzhsbnp4NU9R?oc=5",
+     "source": "디지털데일리",
+     "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
+    },
+    {
+     "title": "코스피 4000이냐 9300이냐....2027년 증시 향방은? - 조세일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jOTY2cFlNekMtMXMycU9oY251RzBaeERoOGkwQWhlVW05TXVqZ1NfUk5GVTgwMUU0YklHc2xvWE8wWk5PNHhSRmlxNk1wcDE1djRGV2NtN3FvN0R6eFR3?oc=5",
+     "source": "조세일보",
+     "pubDate": "Thu, 31 Dec 2026 21:00:00 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "’연말 산타랠리 없었다’…뉴욕증시 나흘 연속 하락 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ycVdQZGVmdUVJckg2d0tCdUdNZGQyd2xOQlNqWnAzN0Zjbzl2TVBnYWFBSjVlbXRoUWpkWVJ4UWs5V1VOYnlCR3F2V2NMbnBjMVpBOGlwbEhnaElvMXRRNjJEeTdZMTQ?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Thu, 31 Dec 2026 23:40:00 GMT"
+    },
+    {
+     "title": "뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓ - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tMTV0VjJYWVllenFULWZfSUNvd1lVOGpNMUstRFB1VlFmZVFuVmY3c2hWLU5pRzEzblF6Q1puWkdnN0FhaGtwOTdxc195RGpad1JWa2VBeFJydGvSAWBBVV95cUxOWE9PNFllc2FHZFE5N3lZR0xNU2gyRkNMMjNkV0o4WWFicFpqMnI4SU1kOUNYdHQySUY4YnBXMGFkVTFrTDV1TGIwNzZfa3BRY0ZGZmg3SUZvSTRBcnhOVy0?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Thu, 31 Dec 2026 21:15:52 GMT"
+    },
+    {
+     "title": "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓ - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DUGRDVDhfRVBFMDFnb2c1QVdxS3JadHNnZ1ZfampBbFppZUx3Xzc4N0Q1RTBvSkNXVkNiNHU2S1lDQnRLcE9jdUpuQjh2bFBZdmNwal9NSm5DWFpyV2lhakNyN3JCdjd1aE9xREJRRWM?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Thu, 31 Dec 2026 21:27:40 GMT"
+    },
+    {
+     "title": "한미 증시 함께 쉬는 날, 올해는 1월 1일 단 하루 - 시사저널e",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrQTFmY2RUTWVWN2FRYmtfQ29VcUJUN3VKTm95c3ptRW05SHBraUIzUElZSWVVM1kxemRBYUJqOF9ncTd5RW5seC1UamkwNWJId0p2SGF6WGtRUDZOLUJEVXJidUxlY3hQa3poX2U1cVJ6d9IBdkFVX3lxTFA3RE9USlIxV2wxeXVxZUNpVFdjZXVPVjkzSi1kRm1lN21XM3FtRURoY1k2NkpwQzRVSko0REZ2cUVLRVg4dzRvQjJ0YU9wc2xQa3lZeXBIaHQ3Q2ZYVHFJdEpiRGVyWEZEY0E2VGM3U0RyQUYtRlE?oc=5",
+     "source": "시사저널e",
+     "pubDate": "Thu, 31 Dec 2026 21:10:00 GMT"
+    },
+    {
+     "title": "뉴욕 증시, 산타 없이 마감…나흘 연속 ‘하락’ - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WaGNBQWdKclViMktIU0haeHc4d0RoUGZGd25uUFRickwtNlUyOFpWTFZ1X3pjZ1FtWENjSkZ6eHdlVUNhWU5Ld044dl95djNaaDN4LUd4Vk9PRU0?oc=5",
+     "source": "KBS 뉴스",
+     "pubDate": "Thu, 31 Dec 2026 23:11:00 GMT"
+    },
+    {
+     "title": "이란·관세·금리 삼중고에 산타 없는 뉴욕증시…4거래일 연속 하락 마감 - 전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0SmlLNWJ2UnA4OEppeGhaS1ctS29HNWNLY0xCQ29zcUNIZVQtTi1rYjNob05KQnYxNF84NzhEQ3Bjd0d3TVR5OUdMMmxBcWhLbVNYcDRxeER1emdMYWNGSUFaZC00NTJJTXdibFJZUQ?oc=5",
+     "source": "전남일보|진일보",
+     "pubDate": "Thu, 31 Dec 2026 23:42:41 GMT"
+    },
+    {
+     "title": "뉴욕증시, 연말 산타랠리 실종…3대 지수 나흘 연속 하락 - 서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kNDFiVjJJZnFTR2VaVFByVFJHZVp3c3BSV284RWlrY2g0OUI3LS1BbWp0Wi1fZjNNbVZyTlEtSjhuSGlrZjItcmFfcXRZcVZtVWxUdklLN3h3NDA1NEw2cl85Zzc?oc=5",
+     "source": "서울경제TV",
+     "pubDate": "Thu, 31 Dec 2026 23:23:48 GMT"
+    },
+    {
+     "title": "美 증시 4년 연속 상승…2027년 ‘AI 거품론’ 시험대 - 경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aOUN5R3RZSTZ2QjZlOEE5VVVxR1RQY0lYdmJmNHdNLUVUdElIZjg3X1pjRnJ2Vy14dzIxck4xRFUyWlhlYW9DWU9xb29TSWUtOHhhWVRvczJxQQ?oc=5",
+     "source": "경북매일",
+     "pubDate": "Thu, 31 Dec 2026 22:09:00 GMT"
+    }
+   ]
+  },
+  {
+   "query": "환율",
+   "items": [
+    {
+     "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\" - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
+     "source": "연합뉴스",
+     "pubDate": "Thu, 31 Dec 2026 21:01:02 GMT"
+    },
+    {
+     "title": "달러-원 환율, 1,327.40원으로 야간거래 마감 - 연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oc1gxZDd1XzNJMFlrdWxXOVVXSXBnVzlNVnNoYlFtTWZudG00cjdkWXAwenlYMWg2X19LMmQ0dVVLMWhEMDFxUTFwbU5IZ2ZVcmNEQVcxV0xQRkd5UnJMWGpfNlhMSGlwOUVEd0V3WkI?oc=5",
+     "source": "연합인포맥스",
+     "pubDate": "Thu, 31 Dec 2026 17:27:06 GMT"
+    },
+    {
+     "title": "[2027 환율 전망①] KB국민·우리은행 180원 갈렸다 - 자본시장뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BOWFTbjA3UDZBZExWQXRubThCTlJtWWhGY3NucWNlWTBkSGpidVZsdXd1UU1NVmxGU0MzazNuY0FMcVBZNDBXZHNfcXRXY3ZJdlU2Vk9QVkc0WUxxNHBGckY0NFZUNTN5?oc=5",
+     "source": "자본시장뉴스",
+     "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
+    },
+    {
+     "title": "신현송 총재 \"추가 하락 여력 있다\"⋯'정미년' 환율 향방은 - 이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcGFrM2hvWEtUWTdoSXNSb2lTWndXUTlyUDdmY1NOWVFlX2s4U3pSUE94c1RhWEszVUhjMlk2VW8tVWxNR05ydXo1VjgtLU5maUJMXw?oc=5",
+     "source": "이투데이",
+     "pubDate": "Thu, 31 Dec 2026 22:00:00 GMT"
+    },
+    {
+     "title": "2026년 마지막날 원·달러 환율 1,325.9원 마감 - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTjh3ZldkOTVVc0dmc3BZSUtjNFQxNjhJNnVCbi00a0h3S2tkOW9BSU1YUE5vVWJHSUR2aFc1WS1OWXNQYTlPSElkdmg4SEpfaUtwMUl6MnNoVGlJNGRZaWpBcEJ4dEJ0NW92Yzd3?oc=5",
+     "source": "KBS 뉴스",
+     "pubDate": "Thu, 31 Dec 2026 09:51:00 GMT"
+    },
+    {
+     "title": "S&P 500이 올랐는데 원화로는 왜 손실일까? - 네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjBBV05yREJxNXB4OTEyVXdnWDR2MTQwWktRVy15T0IyLXIyUW1ObEdybzl2cHN4c09YMGtPZGQtSi11czYteXZYQ1VvWFd0bVRVR0FOYXNWMzgxN1BYODJnWExraktaN0hCbGIzVDBfWGJRNUQybU1tWDYyNHp5QkE5ZjM5ZUhJRUVoOVRzR04?oc=5",
+     "source": "네이버 프리미엄콘텐츠",
+     "pubDate": "Thu, 31 Dec 2026 22:03:00 GMT"
+    },
+    {
+     "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁' - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pLU1tc2pCQnFCd3JRTWpnSGg4TTRfZjFBTVYzcHdXUUVVWkQ1ODZnLUZrUU8tSXZna0F6cWctWExnWldMbWxWX3JXTHU1T1VpTXc?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Thu, 31 Dec 2026 07:09:57 GMT"
+    },
+    {
+     "title": "원·달러 환율, 7.1원 내린 1325.9원으로 마무리… 2주 만에 최저 - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3JRa2dsLWFmQVhmcXRFdWRUb3pTaVk5b21lU2ZGZ1FOSmh3LVg0VUp0UlktTDNvd3NISk56UTktZERZOGFhTFhjOFU2dGFYZ19yMFBnMGFmNnVBaVpsQjhfZVpCbFlIU0xWT3E5SzhibElHd09WQTY1LTNWLVkwV1owX2hkd9IBmgFBVV95cUxNWXZqWXZ3Qk9DcjZzZVNTUlQ5ZVJfdHZEYnFGZlY0OTVKRG5WS2tHMjFGTE5aWFh3TnhXVElHbkkxbXA1WFY3Tm5rczMxYklXU0U5Szgwbl9LMlR5TUxnbmEyZl83dFNVZlE2eHE4eDJRcGtzU01NNzlWUDNHS2JlM0kzeGlVdF91MERuWVlJVzI2Vk15dndaaW93?oc=5",
+     "source": "Chosunbiz",
+     "pubDate": "Thu, 31 Dec 2026 06:36:00 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2027-01-01T10:35+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "전도연, 오스카 앞으로 성큼…'카프리 영화제'서도 여우주연상",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190278.html",
+     "pubDate": "Thu, 31 Dec 2026 21:44:00 +0900"
+    },
+    {
+     "title": "전재수, 시의회 '부적격'에도 영화의전당 대표 임명 강행",
+     "url": "https://www.nocutnews.co.kr/news/6629759?utm_source=naver&utm_medium=article&utm_campaign=20261231152841",
+     "pubDate": "Thu, 31 Dec 2026 15:29:00 +0900"
+    },
+    {
+     "title": "부산시, 시의회 '부적격' 의견 낸 주유신 영화의전당 대표 임명",
+     "url": "https://www.yna.co.kr/view/AKR20261231115000051?input=1195m",
+     "pubDate": "Thu, 31 Dec 2026 15:24:00 +0900"
+    },
+    {
+     "title": "부산시, 시의회 ‘부적격’ 의견 주유신 영화의전당 대표 임명",
+     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.99099010480",
+     "pubDate": "Thu, 31 Dec 2026 15:44:00 +0900"
+    },
+    {
+     "title": "6개월 수장 없던 영화의전당…부산시, '부적격' 주유신 임명",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6404889",
+     "pubDate": "Thu, 31 Dec 2026 17:24:00 +0900"
+    },
+    {
+     "title": "전도연, 카프리 할리우드 영화제 여우주연상…‘가능한 사랑’ 2관왕 달...",
+     "url": "https://biz.heraldcorp.com/article/10984746?ref=naver",
+     "pubDate": "Thu, 31 Dec 2026 07:19:00 +0900"
+    },
+    {
+     "title": "전도연, 카프리 영화제 최우수 여자 배우상 수상",
+     "url": "https://news.jtbc.co.kr/article/NB12335597?influxDiv=NAVER",
+     "pubDate": "Wed, 30 Dec 2026 23:56:00 +0900"
+    },
+    {
+     "title": "화려해진 北 액션 영화…주민 눈높이 맞췄다?",
+     "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000567015",
+     "pubDate": "Thu, 31 Dec 2026 19:50:00 +0900"
+    },
+    {
+     "title": "강유정 장관, 영화인과 독립영화 관람…\"청년이 K영화 뿌리\"",
+     "url": "https://www.mt.co.kr/culture/2026/12/30/2026123013251953574",
+     "pubDate": "Wed, 30 Dec 2026 15:00:00 +0900"
+    },
+    {
+     "title": "전도연, 이탈리아 카프리 영화제 여우주연상…\"오스카 후보 유력\"",
+     "url": "https://star.ytn.co.kr/_sn/0117_202612311033434037",
+     "pubDate": "Thu, 31 Dec 2026 10:33:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "25년 만에 드라마로 돌아온 해리포터, HBO에 '마법' 부렸다",
+     "url": "https://www.mt.co.kr/world/2027/01/01/2026123114034546968",
+     "pubDate": "Fri, 01 Jan 2027 06:30:00 +0900"
+    },
+    {
+     "title": "드라마 '해리 포터' 틀었다가 살해 협박 받은 바텐더…무슨 일?",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5239360",
+     "pubDate": "Fri, 01 Jan 2027 09:44:00 +0900"
+    },
+    {
+     "title": "역사 왜곡 논란 '21세기 대군부인', MBC서 '올해의 드라마상'",
+     "url": "https://www.hankyung.com/article/202612312329H",
+     "pubDate": "Thu, 31 Dec 2026 00:12:00 +0900"
+    },
+    {
+     "title": "드라마 ‘해리 포터’ 흥행 마법 펼칠까",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/DQIBQO4PBJA2XEDVDUB6JA6AVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "pubDate": "Thu, 31 Dec 2026 00:46:00 +0900"
+    },
+    {
+     "title": "‘2026 KBS 연기대상’ 진기주, 시상식 방송사고? 드라마 홍보!",
+     "url": "https://sports.khan.co.kr/article/202612312233003?pt=nv",
+     "pubDate": "Thu, 31 Dec 2026 22:34:00 +0900"
+    },
+    {
+     "title": "풀카운트, 김래원표 야구 드라마",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010066",
+     "pubDate": "Fri, 01 Jan 2027 08:10:00 +0900"
+    },
+    {
+     "title": "장나라에 김혜윤 붙였더니…17.5% 찍고 20% 넘보는 韓 드라마",
+     "url": "https://www.mk.co.kr/article/12246653",
+     "pubDate": "Thu, 31 Dec 2026 07:56:00 +0900"
+    },
+    {
+     "title": "'2026 SBS 연기대상', 소지섭 대상·올해의 드라마상 '김부장'",
+     "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605908",
+     "pubDate": "Fri, 01 Jan 2027 07:42:00 +0900"
+    },
+    {
+     "title": "남궁민·장혁 공동 대상 \"드라마, 조금의 위로 되길\"(2026 KBS 연기대상)...",
+     "url": "http://www.stoo.com/article.php?aid=110652836207",
+     "pubDate": "Thu, 31 Dec 2026 23:24:00 +0900"
+    },
+    {
+     "title": "'MBC 연기대상' 지성, 11년만 대상..'21세기 대군부인' 올해의 드라마상...",
+     "url": "https://www.starnewskorea.com/star/2026/12/31/2026123107044359071",
+     "pubDate": "Thu, 31 Dec 2026 07:15:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "유재석, 통산 22번째 대상 금자탑…\"언젠가 조용히 사라지겠다\" [SBS 연예...",
+     "url": "https://www.hankyung.com/article/202612312340H",
+     "pubDate": "Thu, 31 Dec 2026 01:05:00 +0900"
+    },
+    {
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231001400005?input=1195m",
+     "pubDate": "Thu, 31 Dec 2026 01:16:00 +0900"
+    },
+    {
+     "title": "놀면뭐하니, 연예대상 뒤풀이",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010093",
+     "pubDate": "Fri, 01 Jan 2027 08:38:00 +0900"
+    },
+    {
+     "title": "박나래, 이 차에서 연예인들과 성관계?…‘매니저 폭로’에 나락 갔는데...",
+     "url": "https://biz.heraldcorp.com/article/10985623?ref=naver",
+     "pubDate": "Thu, 31 Dec 2026 17:16:00 +0900"
+    },
+    {
+     "title": "유재석, 9번째 SBS 연예대상…지상파3사 통합시 20개 ‘대기록’",
+     "url": "https://www.joongang.co.kr/article/25492270",
+     "pubDate": "Thu, 31 Dec 2026 01:55:00 +0900"
+    },
+    {
+     "title": "유재석, 9번째 SBS 연예대상…\"사라질 때 감사히, 조용히 떠날 것\"",
+     "url": "https://www.newsis.com/view/NISX20261231_0003930346",
+     "pubDate": "Thu, 31 Dec 2026 02:03:00 +0900"
+    },
+    {
+     "title": "49세 박병은, 내년 3월 결혼…“오래 교제한 비연예인”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261230/135289657/2",
+     "pubDate": "Wed, 30 Dec 2026 11:08:00 +0900"
+    },
+    {
+     "title": "유재석, 2026 SBS 연예대상 수상…통산 22번째 '대기록' 신화",
+     "url": "https://www.nocutnews.co.kr/news/6629401?utm_source=naver&utm_medium=article&utm_campaign=20261231072037",
+     "pubDate": "Thu, 31 Dec 2026 07:21:00 +0900"
+    },
+    {
+     "title": "\"언젠가 사라질것\"…유재석, 시청자 울린 22번째 '연예대상'[종합]",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100177750013204",
+     "pubDate": "Thu, 31 Dec 2026 08:07:00 +0900"
+    },
+    {
+     "title": "\"빚 변제에 내 재산 쓰여\" 이상민 '연예대상' 시상 끝나자..다시 입 연 ...",
+     "url": "https://www.starnewskorea.com/star/2026/12/31/2026123115562840487",
+     "pubDate": "Thu, 31 Dec 2026 16:26:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "유가 내려도 물가 다시 3%대 육박…새해 경제 복병",
+     "url": "https://www.newsis.com/view/NISX20261231_0003931409",
+     "pubDate": "Thu, 31 Dec 2026 19:00:00 +0900"
+    },
+    {
+     "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+     "url": "https://www.yna.co.kr/view/AKR20261231145500002?input=1195m",
+     "pubDate": "Fri, 01 Jan 2027 05:35:00 +0900"
+    },
+    {
+     "title": "배경훈 \"과학기술·AI로 경제 성장 이끌고 국민 일상 바꿀 것\"",
+     "url": "https://www.mt.co.kr/tech/2027/01/01/2026123116200582673",
+     "pubDate": "Fri, 01 Jan 2027 00:00:00 +0900"
+    },
+    {
+     "title": "올해 소비자물가 2.7%↑…중동전쟁 여파에 3년 만에 최고",
+     "url": "https://www.hankyung.com/article/2026123126617",
+     "pubDate": "Thu, 31 Dec 2026 09:20:00 +0900"
+    },
+    {
+     "title": "[르포]\"2027년엔 경제 나아지길\"…한파 뚫고 보신각에 모인 시민들",
+     "url": "https://view.asiae.co.kr/article/2026123121540853601",
+     "pubDate": "Thu, 31 Dec 2026 22:13:00 +0900"
+    },
+    {
+     "title": "서울경제진흥원 대표에 이수연",
+     "url": "https://www.mk.co.kr/article/12247174",
+     "pubDate": "Thu, 31 Dec 2026 17:06:00 +0900"
+    },
+    {
+     "title": "'북항 돔구장' 품은 부산 동구…지역경제 '퀀텀 점프' 기대감",
+     "url": "https://www.nocutnews.co.kr/news/6629770?utm_source=naver&utm_medium=article&utm_campaign=20261231154441",
+     "pubDate": "Thu, 31 Dec 2026 15:45:00 +0900"
+    },
+    {
+     "title": "조 의장 \"새 시대 담는 개헌 논의...민생경제 회복 집중\"",
+     "url": "https://www.ytn.co.kr/_ln/0101_202701010206170512",
+     "pubDate": "Fri, 01 Jan 2027 02:06:00 +0900"
+    },
+    {
+     "title": "시진핑 “中 경제 강한 회복력 보여”…신년사서 AI 발전 강조",
+     "url": "https://biz.heraldcorp.com/article/10985794?ref=naver",
+     "pubDate": "Thu, 31 Dec 2026 22:06:00 +0900"
+    },
+    {
+     "title": "중국 시진핑, 신년사 공개...경제 회복력·AI 부각",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918937&plink=ORI&cooper=NAVER",
+     "pubDate": "Thu, 31 Dec 2026 23:31:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "어벤져 스 둠스 데이",
+   "items": [
+    {
+     "title": "어벤져스 둠스데이",
+     "url": "https://blog.naver.com/kkhstar91/224527042197",
+     "blogger": "깡깡 블로그",
+     "bloggerUrl": "https://blog.naver.com/kkhstar91",
+     "postdate": "20261222",
+     "summary": "어벤져스 둠스데이 봤어요 개큰 스포주의 말했따 다말할것이라고 올해 최대 기대작 인데.... 이게 참.. 마블팬들도 호불호갈리고 일반인들은 뭔소린가... 싶을것같은 영화였습니다. 기본적으로 요새..."
+    },
+    {
+     "title": "어벤져스:둠스데이",
+     "url": "https://blog.naver.com/talguny/224521196363",
+     "blogger": "달거니의 육아, 여행, 맛집",
+     "bloggerUrl": "https://blog.naver.com/talguny",
+     "postdate": "20261218",
+     "summary": "어벤져스 둠스 데이가 개봉, 약 3 주 전부터 예매 전쟁이었는데, 뒤늦게 겨우 예약하는 성공... 새로 나온 스낵류를 사서 영화 시작 전까지 즐기다, 시작하면 먹던걸 멈추는데, 부스럭 바사삭 소리가 주는 민폐..."
+    },
+    {
+     "title": "11월 29일 구글 급상승 검색어 1위 LAFC, 2위 연기금",
+     "url": "https://blog.naver.com/goodland83/224497167673",
+     "blogger": "스토리닷코리아",
+     "bloggerUrl": "https://blog.naver.com/goodland83",
+     "postdate": "20261129",
+     "summary": "2위 ‘연기금’은 200+였는데 3위 ‘어벤져 스 둠스 데이’는 1000+였거든요. 5위 ‘상속’은 5000+로 2위보다 훨씬 많았어요. 그럼 오늘 목록을 하나씩 풀어 볼게요. ⚽ 손흥민 멀티골로 시리즈 원점 LAF"
+    },
+    {
+     "title": "어벤져스: 둠스데이 직접 보고 온 후기｜개인 평점 3점 이유와 예습....",
+     "url": "https://blog.naver.com/pert81/224530904109",
+     "blogger": "서키로그",
+     "bloggerUrl": "https://blog.naver.com/pert81",
+     "postdate": "20261225",
+     "summary": "크리스마스인 오늘, 극장에서 '어벤져스: 둠스데이'를 보고 왔습니다. 개봉 전부터 이야기가 많던 작품이라 기대도 컸고, 보고 난 뒤에는 점수보다 먼저 떠오른 장면과 놓친 쿠키 영상이 같이 남더라고요...."
+    },
+    {
+     "title": "<어벤져스: 둠스데이> 누적 관람객 200만 돌파",
+     "url": "https://blog.naver.com/enjoyexhibition/224524024111",
+     "blogger": "전시회를즐기다",
+     "bloggerUrl": "https://blog.naver.com/enjoyexhibition",
+     "postdate": "20261220",
+     "summary": "영화 ‘어벤져스: 둠스데이’가 개봉 4일 만에 누적 관객 수 200만 명을 돌파했습니다. 올해 개봉한 ‘스파이더맨: 브랜드 뉴 데이’와 함께 최단 기록인데요. ‘어벤져스: 엔드게임’ 이후 7년 만에 돌아온..."
+    },
+    {
+     "title": "어벤져스 둠스데이 기본정보 및 쿠키 개수, 개봉일 러닝타임 총정리",
+     "url": "https://blog.naver.com/cltube/224519801965",
+     "blogger": "교육, 어학의 모든 것",
+     "bloggerUrl": "https://blog.naver.com/cltube",
+     "postdate": "20261217",
+     "summary": "오늘은 어벤져스 둠스데이 기본정보부터 개봉일, 러닝타임, 쿠키 개수, 관람 전 알아두면 좋은 세계관까지 정리해 보겠습니다. 목차 어벤져스 둠스데이 기본정보 주요 등장인물과 닥터 둠의 정체 상영관별..."
+    },
+    {
+     "title": "어벤져스 둠스데이 명대사로 영어 공부하기 노 스포 (닥터 둠 대사....",
+     "url": "https://blog.naver.com/tikateachesenglish/224520632657",
+     "blogger": "Teegle 티글영어",
+     "bloggerUrl": "https://blog.naver.com/tikateachesenglish",
+     "postdate": "20261217",
+     "summary": "수업 관심있는 분들을 위해 후기 안내 남겨두었어요 #어벤져스둠스데이 #둠스데이명대사 #닥터둠 #영화로영어공부 #영어표현 #마블영어 #영어회화 #티글영어 #영어명대사"
+    },
+    {
+     "title": "아이언맨의 Back in Black, 어벤져스 둠스데이 마지막 엔딩 크레딧 음악....",
+     "url": "https://blog.naver.com/iwpark83/224530227067",
+     "blogger": "웅선생의 관절이야기",
+     "bloggerUrl": "https://blog.naver.com/iwpark83",
+     "postdate": "20261225",
+     "summary": "#어벤져스둠스데이 #AvengersDoomsday #토니스타크 #아이언맨 #IronMan #BackInBlack #ACDC #스타크솔루션 #StarkSolutions #마블 #MCU #둠스데이엔딩 #토니스타크귀환 #"
+    },
+    {
+     "title": "어벤져스 둠스데이",
+     "url": "https://blog.naver.com/nmj0125/224528962337",
+     "blogger": "아이리스의 집밥.건강.마음치유.힐링을 담은 인생기록",
+     "bloggerUrl": "https://blog.naver.com/nmj0125",
+     "postdate": "20261224",
+     "summary": "오늘은 지난주에 개봉한 영화 <어벤져스: 둠스데이> 를 보고 왔는데요~~^^ 솔직 후기 및 5줄 요약 (결말 스포 포함)해볼게요 어벤져스: 둠스데이 액션, 모험, SF2026앤서니 루소, 조 루소 매일 반복되는 집안"
+    },
+    {
+     "title": "‘어벤져스 둠스데이가 마지막...’ 배우 패트릭 스튜어트 별세",
+     "url": "https://blog.naver.com/above_cloud/224458633408",
+     "blogger": "과몰입 공간",
+     "bloggerUrl": "https://blog.naver.com/above_cloud",
+     "postdate": "20261030",
+     "summary": "프로페서 X로 돌아온 ‘어벤져스: 둠스데이’는 오는 12월 개봉을 앞두고 있다. 내가 알기로 둠스데이에서 많은 히어로들이 하차하게 되는데... 프로페서X의 모습도 이제 더는 볼 수 없게 되어서 안타깝다."
+    }
+   ]
+  },
+  {
+   "query": "인천국제공항",
+   "items": [
+    {
+     "title": "인천국제공항 제1터미널 주차장 예약하며 선택한 주차 기준",
+     "url": "https://blog.naver.com/ys_samsin/224505042054",
+     "blogger": "여행에 관한 모든 것",
+     "bloggerUrl": "https://blog.naver.com/ys_samsin",
+     "postdate": "20261205",
+     "summary": "인천국제공항 제1터미널 주차장 예약하며 선택한 주차 기준 해외여행을 계획하다 보면 항공권과 숙소... 제1터미널 단기주차장은 위치가 편리해요 인천공항 제1여객터미널 단기주차장은 터미널 바로 앞에..."
+    },
+    {
+     "title": "아이랑 일본 후쿠오카 여행 ㅣ 인천공항편 ㅣ 인천국제공항 2터미널",
+     "url": "https://blog.naver.com/jooyoung7486/224529932328",
+     "blogger": "우주라이크우주",
+     "bloggerUrl": "https://blog.naver.com/jooyoung7486",
+     "postdate": "20261225",
+     "summary": "여행의 첫 시작은 공항이죠 ^^ 이번에 인천공항 2터미널을 처음가보게 되었어요. 저희가 탄 항공기는... 위치가 인천국제공항에 있으면 대기표 발권이 가능하니 이동하면서 미리미리 앱에서 대기표 발권하세요!..."
+    },
+    {
+     "title": "인천국제공항 2터미널 주차 단기·장기 어디에 댈까? 설 연휴 3박 요....",
+     "url": "https://blog.naver.com/eldora8013/224526432900",
+     "blogger": "스팟픽 · 지금 어디가지",
+     "bloggerUrl": "https://blog.naver.com/eldora8013",
+     "postdate": "20261222",
+     "summary": "출발 전에 airport.kr이나 인천공항 가이드 앱에서 실시간 주차 가능 대수를 먼저 보고 진입 동선을 잡으세요. 출처: 인천국제공항공사 제2여객터미널 장기주차장 안내 04. 예약주차장 신청 규칙..."
+    },
+    {
+     "title": "인천국제공항 1터미널 주차장 만차 대비한 사설 주차대행 이용 팁",
+     "url": "https://blog.naver.com/orm8666/224511113074",
+     "blogger": "인천공항 팁쟁이",
+     "bloggerUrl": "https://blog.naver.com/orm8666",
+     "postdate": "20261210",
+     "summary": "인천국제공항 1터미널 주차장 만차 대비한 사설 주차대행 이용 팁 여행 준비 단체 채팅방에서 역할을... 그래서 인천공항 1터미널 주차대행을 알아보면서 단기주차장과 장기주차장, 공식 발렛파킹 비용까지..."
+    },
+    {
+     "title": "인천국제공항 장기주차장 만차 주차대행 무료 발렛 예약",
+     "url": "https://blog.naver.com/greatparking/224512069074",
+     "blogger": "인천공항주차대행 인천공항주차예약 인천공항주차장",
+     "bloggerUrl": "https://blog.naver.com/greatparking",
+     "postdate": "20261211",
+     "summary": "셔틀 대기 없이 출국장 근처·입국장 근처에서 끝나는 공항 내 픽업 인천국제공항 주차장 중 장기구역이나 예약구역을 직접 이용할 때 가장 체력을 많이 쓰는 구간은 무거운 캐리어를 끌고 셔틀 정류장까지..."
+    },
+    {
+     "title": "인천국제공항 제2터미널 발렛파킹으로 출국에서 입국까지 총정리",
+     "url": "https://blog.naver.com/ys_samsin/224525168535",
+     "blogger": "여행에 관한 모든 것",
+     "bloggerUrl": "https://blog.naver.com/ys_samsin",
+     "postdate": "20261221",
+     "summary": "그런데 인천공항 제2여객터미널은 장기주차장과 출국장 사이의 이동 거리까지 고려해야 하더라고요. 그래서 출국 전에 인천국제공항 제2터미널 발렛파킹 요금과 예약 방법을 꼼꼼하게 비교해 봤습니다...."
+    },
+    {
+     "title": "인천국제공항 2터미널 장기주차타워 예약 방법 주차요금 이용 안내",
+     "url": "https://blog.naver.com/ys_samsin/224506250283",
+     "blogger": "여행에 관한 모든 것",
+     "bloggerUrl": "https://blog.naver.com/ys_samsin",
+     "postdate": "20261206",
+     "summary": "반면 인천공항 예약주차장은 별도 구역을 온라인으로 신청하는 구조입니다. 따라서 인천국제공항 2터미널 장기주차타워 예약을 검색했다면 일반 장기주차타워와 예약주차장을 먼저 구분해야 해요. 주차대행..."
+    },
+    {
+     "title": "인천국제공항 제2터미널 주차타워 주차요금과 주차방법 총정리",
+     "url": "https://blog.naver.com/ys_samsin/224511334942",
+     "blogger": "여행에 관한 모든 것",
+     "bloggerUrl": "https://blog.naver.com/ys_samsin",
+     "postdate": "20261210",
+     "summary": "인천국제공항 제2터미널 주차타워 주차요금과 주차방법 총정리 이번 여행에서 가장 오래 들여다본... 아니라 인천공항 주차장 배치도였어요. 푸껫에서 어디를 구경하고 어떤 음식을 먹을지는 일찌감치..."
+    },
+    {
+     "title": "인천국제공항 제2터미널 장기주차장 겨울철 만차대비 사전예약 팁",
+     "url": "https://blog.naver.com/ys_samsin/224527799272",
+     "blogger": "여행에 관한 모든 것",
+     "bloggerUrl": "https://blog.naver.com/ys_samsin",
+     "postdate": "20261223",
+     "summary": "인천국제공항 제2터미널 장기주차장 위치 확인 인천공항 제2여객터미널에는 단기주차장과 장기주차장, 예약주차장이 별도로 운영되고 있어요. 단기주차장은 터미널과 가까워 이동하기 편하지만 오래..."
+    },
+    {
+     "title": "인천국제공항 제1터미널 장기주차장 요금 비교 후 예약과 이용 방법",
+     "url": "https://blog.naver.com/orm8666/224520466918",
+     "blogger": "인천공항 팁쟁이",
+     "bloggerUrl": "https://blog.naver.com/orm8666",
+     "postdate": "20261217",
+     "summary": "인천국제공항 제1터미널 장기주차장 요금 비교 후 예약과 이용... 츄라우미 수족관과 국제거리, 아메리칸빌리지를 둘러보고 해변에서... 여행지에서는 렌터카를 이용할 예정이었지만 인천공항까지 이동할..."
+    }
+   ]
+  },
+  {
+   "query": "김준수",
+   "items": [
+    {
+     "title": "국악인 김준수 프로필 | 나이 고향 학력 현역가왕2 열린음악회",
+     "url": "https://blog.naver.com/alllck/224469213948",
+     "blogger": "오늘예능",
+     "bloggerUrl": "https://blog.naver.com/alllck",
+     "postdate": "20261108",
+     "summary": "국악인 김준수가 KBS1 '열린음악회'에 출연하며 다시 관심을 받고 있습니다. 11월 8일 방송되는 열린음악회 1597회에는 김준수를 비롯해 박애리, 안은경, 주시크, 노을, 안치환 밴드가 출연하는데요. 이날 김준수"
+    },
+    {
+     "title": "\"이게 혼자 가능하다고?\" 김준수가 4년 만에 꺼내 든 '1인 5역' 무대의....",
+     "url": "https://blog.naver.com/mayfgrace/224527105758",
+     "blogger": "mayfgrace 연예톡톡",
+     "bloggerUrl": "https://blog.naver.com/mayfgrace",
+     "postdate": "20261222",
+     "summary": "2026년 12월 18일부터 20일까지 김준수가 연말 뮤지컬 콘서트를... 따르면 김준수는 비틀쥬스, 드라큘라, 데스노트, 엘리자벳, 알라딘의... 김준수처럼 가수의 경력을 가진 뮤지컬 배우가 공연에서 여러 작품을."
+    },
+    {
+     "title": "김준수♥하니 드디어 10년만에 재결합, 가능성 열린다",
+     "url": "https://blog.naver.com/leesunghgae/224530319020",
+     "blogger": "연예꿀단지",
+     "bloggerUrl": "https://blog.naver.com/leesunghgae",
+     "postdate": "20261225",
+     "summary": "하니와 김준수, 헤어진 두 사람이 연말 시상식에서 10년만에 재결합 가능성을 앞두고 있는데요. 김준수가 31일 열리는 'KBS 연기대상... 당시 하니 쪽은 김준수를 \"일에 더 집중할 수 있게 힘이 돼 준 사람..."
+    },
+    {
+     "title": "김준수 KBS 연기대상",
+     "url": "https://blog.naver.com/eunbin308/224528355063",
+     "blogger": "Eddie의 열린 노트",
+     "bloggerUrl": "https://blog.naver.com/eunbin308",
+     "postdate": "20261223",
+     "summary": "가수 김준수가 오는 12월 31일 생방송되는 2026 KBS 연기대상... ■ 2010년 성균관 스캔들 이후 16년 만이에요 김준수가 KBS 연기대상에... 김준수의 이번 무대가 반갑게 느껴지는 것도 그런 이유가 큰"
+    },
+    {
+     "title": "김준수 국악인 프로필 나이 고향 학력 콘서트",
+     "url": "https://blog.naver.com/issutoday/224469131563",
+     "blogger": "행복하자",
+     "bloggerUrl": "https://blog.naver.com/issutoday",
+     "postdate": "20261108",
+     "summary": "김준수 국악인 프로필 나이 고향 학력 콘서트 국악인 김준수는 최근 국립창극단을 퇴단하고 MBN... 김준수 프로필 국악인 김준수는 수려한 외모와 탄탄한 소리 공력을 겸비하여 '국악계 아이돌'로 불리는..."
+    },
+    {
+     "title": "“EXID 하니와 공개 연애했던 그 남자” 김준수, 10년 지난 지금 결혼....",
+     "url": "https://blog.naver.com/bbling567/224437467691",
+     "blogger": "팝콘로그",
+     "bloggerUrl": "https://blog.naver.com/bbling567",
+     "postdate": "20261011",
+     "summary": "바로 시아준수, 김준수입니다. 그런데 김준수 하면 떠오르는 또 하나의 이야기가 있어요. 2016년 새해... 김준수는 지금 어떻게 지내고 있을까요? 김준수 프로필, 벌써 40대를 앞두고 있다고? 출처 : 나무위키.."
+    },
+    {
+     "title": "\"동방신기 시아준수\" 16년 만에 KBS 연기대상 무대에 오른 김준수, 나....",
+     "url": "https://blog.naver.com/yeonyetoktok/224538570166",
+     "blogger": "연예톡톡",
+     "bloggerUrl": "https://blog.naver.com/yeonyetoktok",
+     "postdate": "20261231",
+     "summary": "가수 겸 뮤지컬 배우 김준수가 2026 KBS 연기대상 축하 공연 무대에... 그동안 김준수가 부른 노래는 KBS 드라마를 통해 꾸준히 시청자들과... 김준수 나이와 학력, 기본 프로필 이름 : 김준수 활동명 : X"
+    },
+    {
+     "title": "하니♥김준수, 10년 전 헤어지더니 16년 만의 무대서 결국 재회?",
+     "url": "https://blog.naver.com/zhang-01_/224530100106",
+     "blogger": "zhang-01_님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/zhang-01_",
+     "postdate": "20261225",
+     "summary": "가수 김준수와 배우 하니, 한때 연예계를 떠들썩하게 했던 이... 16년 만의 복귀 무대, 왜 지금이었을까 김준수는 오는 31일 서울 여의도... 당시 성균관 스캔들은 김준수에게 배우로서도, 가수로서도 특별한..."
+    },
+    {
+     "title": "김준수는 16년 만에 KBS 연기대상 무대로…결별 10년 된 하니도 참석....",
+     "url": "https://blog.naver.com/blueworld84/224530065499",
+     "blogger": "연예 한 컷",
+     "bloggerUrl": "https://blog.naver.com/blueworld84",
+     "postdate": "20261225",
+     "summary": "바로 김준수와 EXID 하니인데요 올해 마지막 날 두 사람이 같은... 있었어요 김준수가 무려 16년 만에 KBS 연기대상 무대에 오른다는... 이날 김준수가 축하 공연을 선보일 예정이라고 하는데요 혹시 드라마..."
+    },
+    {
+     "title": "하니도 KBS 연기대상 올까? 김준수 축하 무대에 재회설 나온 배경",
+     "url": "https://blog.naver.com/tikklehana/224530275146",
+     "blogger": "IEUMRU | 라이프 노트",
+     "bloggerUrl": "https://blog.naver.com/tikklehana",
+     "postdate": "20261225",
+     "summary": "김준수가 16년 만에 KBS 연기대상 무대에 선다는 소식이 전해졌어.... 다만 지금 확인된 건 김준수의 축하 무대 소식이야. 하니가... 김준수, 16년 만에 KBS 연기대상 축하 무대 김준수는 오는 12월 31일"
+    }
+   ]
+  }
+ ]
+}
