@@ -427,5 +427,485 @@
     }
    ]
   }
+ ],
+ "naverCollectedAt": "2027-01-01T17:38+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "새해 첫날, 영화 '어벤져스: 둠스데이' 관객 500만 돌파",
+     "url": "https://www.newsis.com/view/NISI20270101_0002340079",
+     "pubDate": "Fri, 01 Jan 2027 14:45:00 +0900"
+    },
+    {
+     "title": "전도연, 오스카 앞으로 성큼…'카프리 영화제'서도 여우주연상",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190278.html",
+     "pubDate": "Thu, 31 Dec 2026 21:44:00 +0900"
+    },
+    {
+     "title": "있지 류진, 새해 첫날 교통사고…영화 무대인사 불참",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010031&t=NN",
+     "pubDate": "Fri, 01 Jan 2027 13:18:00 +0900"
+    },
+    {
+     "title": "전재수, 시의회 '부적격'에도 영화의전당 대표 임명 강행",
+     "url": "https://www.nocutnews.co.kr/news/6629759?utm_source=naver&utm_medium=article&utm_campaign=20261231152841",
+     "pubDate": "Thu, 31 Dec 2026 15:29:00 +0900"
+    },
+    {
+     "title": "中 작년 박스오피스 수입 34% 급감…관객도 30% 줄어",
+     "url": "https://www.yna.co.kr/view/AKR20270101042800083?input=1195m",
+     "pubDate": "Fri, 01 Jan 2027 13:03:00 +0900"
+    },
+    {
+     "title": "신병 더 무비, 한국 영화 박스오피스 1위",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010043",
+     "pubDate": "Fri, 01 Jan 2027 07:36:00 +0900"
+    },
+    {
+     "title": "‘신병 더 무비’, 韓 영화 박스오피스 1위…2027년 웃음 기세 ing",
+     "url": "https://www.sportsseoul.com/news/read/1660083?ref=naver",
+     "pubDate": "Fri, 01 Jan 2027 14:17:00 +0900"
+    },
+    {
+     "title": "&TEAM, 연말엔 '홍백가합전'·새해엔 영화 주제가…日 방송 종횡무진",
+     "url": "https://www.tenasia.co.kr/article/2027010149174",
+     "pubDate": "Fri, 01 Jan 2027 11:56:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 흔들림 없는 장기 흥행 질주…500만 돌파 눈앞[영...",
+     "url": "http://www.celuvmedia.com/article.php?aid=1798761467533646011",
+     "pubDate": "Fri, 01 Jan 2027 09:14:00 +0900"
+    },
+    {
+     "title": "다양성 끌어안은 골든글로브 …'가능한 사랑' 수상 가능할까",
+     "url": "https://www.mk.co.kr/article/12247753",
+     "pubDate": "Fri, 01 Jan 2027 16:37:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "25년 만에 드라마로 돌아온 해리포터, HBO에 '마법' 부렸다",
+     "url": "https://www.mt.co.kr/world/2027/01/01/2026123114034546968",
+     "pubDate": "Fri, 01 Jan 2027 06:30:00 +0900"
+    },
+    {
+     "title": "드라마 '해리 포터' 틀었다가 살해 협박 받은 바텐더…무슨 일?",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5239360",
+     "pubDate": "Fri, 01 Jan 2027 09:44:00 +0900"
+    },
+    {
+     "title": "\"마지막 즐겨보자\"며 '해리 포터' 틀었는데…살해 협박 받은 美직원들",
+     "url": "https://view.asiae.co.kr/article/2027010113492857813",
+     "pubDate": "Fri, 01 Jan 2027 13:51:00 +0900"
+    },
+    {
+     "title": "풀카운트, 김래원표 야구 드라마",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010066",
+     "pubDate": "Fri, 01 Jan 2027 08:10:00 +0900"
+    },
+    {
+     "title": "역사 왜곡 논란 '21세기 대군부인', MBC서 '올해의 드라마상'",
+     "url": "https://www.hankyung.com/article/202612312329H",
+     "pubDate": "Thu, 31 Dec 2026 00:12:00 +0900"
+    },
+    {
+     "title": "드라마 ‘해리 포터’ 흥행 마법 펼칠까",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/DQIBQO4PBJA2XEDVDUB6JA6AVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "pubDate": "Thu, 31 Dec 2026 00:46:00 +0900"
+    },
+    {
+     "title": "‘2026 KBS 연기대상’ 진기주, 시상식 방송사고? 드라마 홍보!",
+     "url": "https://sports.khan.co.kr/article/202612312233003?pt=nv",
+     "pubDate": "Thu, 31 Dec 2026 22:34:00 +0900"
+    },
+    {
+     "title": "장나라에 김혜윤 붙였더니…17.5% 찍고 20% 넘보는 韓 드라마",
+     "url": "https://www.mk.co.kr/article/12246653",
+     "pubDate": "Thu, 31 Dec 2026 07:56:00 +0900"
+    },
+    {
+     "title": "남궁민·장혁 공동 대상 \"드라마, 조금의 위로 되길\"(2026 KBS 연기대상)...",
+     "url": "http://www.stoo.com/article.php?aid=110652836207",
+     "pubDate": "Thu, 31 Dec 2026 23:24:00 +0900"
+    },
+    {
+     "title": "'MBC 연기대상' 지성, 11년만 대상..'21세기 대군부인' 올해의 드라마상...",
+     "url": "https://www.starnewskorea.com/star/2026/12/31/2026123107044359071",
+     "pubDate": "Thu, 31 Dec 2026 07:15:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "'연예대상'서 펑펑 운 허경환…'놀뭐' 뒤풀이서 불거진 눈물 연기설",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6405366",
+     "pubDate": "Fri, 01 Jan 2027 16:00:00 +0900"
+    },
+    {
+     "title": "놀면뭐하니, 연예대상 뒤풀이",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010093",
+     "pubDate": "Fri, 01 Jan 2027 08:38:00 +0900"
+    },
+    {
+     "title": "에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20270101103715qKV",
+     "pubDate": "Fri, 01 Jan 2027 10:38:00 +0900"
+    },
+    {
+     "title": "유재석, 통산 22번째 대상 금자탑…\"언젠가 조용히 사라지겠다\" [SBS 연예...",
+     "url": "https://www.hankyung.com/article/202612312340H",
+     "pubDate": "Thu, 31 Dec 2026 01:05:00 +0900"
+    },
+    {
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231001400005?input=1195m",
+     "pubDate": "Thu, 31 Dec 2026 01:16:00 +0900"
+    },
+    {
+     "title": "박나래, 이 차에서 연예인들과 성관계?…‘매니저 폭로’에 나락 갔는데...",
+     "url": "https://biz.heraldcorp.com/article/10985623?ref=naver",
+     "pubDate": "Thu, 31 Dec 2026 17:16:00 +0900"
+    },
+    {
+     "title": "새해 첫날 차량 사고…오늘(1일) 갑작스러운 소식 전해진 '연예인'",
+     "url": "https://www.wikitree.co.kr/articles/1188278",
+     "pubDate": "Fri, 01 Jan 2027 15:30:00 +0900"
+    },
+    {
+     "title": "\"제주 기름 닦자\"…아이브 리즈부터 김장훈까지, 연예계도 동참",
+     "url": "https://www.sportsworldi.com/newsView/20270101507700",
+     "pubDate": "Fri, 01 Jan 2027 17:31:00 +0900"
+    },
+    {
+     "title": "'예비 아빠' 허경환, 연예대상 눈물의 비하인드…동기들이 폭로한 '빌드...",
+     "url": "https://www.xportsnews.com/article/2234347",
+     "pubDate": "Fri, 01 Jan 2027 11:52:00 +0900"
+    },
+    {
+     "title": "놀면뭐하니, MBC 방송연예대상 후 회식",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010165",
+     "pubDate": "Fri, 01 Jan 2027 13:04:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "정용진 회장, 트럼프 주최 신년행사 참석 \"경제 현안 논의\"",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190099.html",
+     "pubDate": "Fri, 01 Jan 2027 14:16:00 +0900"
+    },
+    {
+     "title": "[속보]문재인, 김민석에 “경제 성과 당내 분란으로 묻혀 안타깝다”",
+     "url": "https://www.munhwa.com/article/11642694?ref=naver",
+     "pubDate": "Fri, 01 Jan 2027 17:01:00 +0900"
+    },
+    {
+     "title": "문재인 \"경제 성과 당내 분란에 묻혀 아쉬워\"…김민석 \"리더십 발휘하겠...",
+     "url": "https://www.newsis.com/view/NISX20270101_0003932376",
+     "pubDate": "Fri, 01 Jan 2027 16:40:00 +0900"
+    },
+    {
+     "title": "김민석 만난 문재인 \"경제 성과 당내 분란에 묻혀 아쉬워\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5239389",
+     "pubDate": "Fri, 01 Jan 2027 17:13:00 +0900"
+    },
+    {
+     "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+     "url": "https://www.yna.co.kr/view/AKR20261231145500002?input=1195m",
+     "pubDate": "Fri, 01 Jan 2027 05:35:00 +0900"
+    },
+    {
+     "title": "배경훈 \"과학기술·AI로 경제 성장 이끌고 국민 일상 바꿀 것\"",
+     "url": "https://www.mt.co.kr/tech/2027/01/01/2026123116200582673",
+     "pubDate": "Fri, 01 Jan 2027 00:00:00 +0900"
+    },
+    {
+     "title": "[속보] 문재인 전 대통령 “경제 성과 당내 분란으로 묻히고 있어 안타...",
+     "url": "https://magazine.hankyung.com/business/article/202701015193b",
+     "pubDate": "Fri, 01 Jan 2027 17:23:00 +0900"
+    },
+    {
+     "title": "올해 소비자물가 2.7%↑…중동전쟁 여파에 3년 만에 최고",
+     "url": "https://www.hankyung.com/article/2026123126617",
+     "pubDate": "Thu, 31 Dec 2026 09:20:00 +0900"
+    },
+    {
+     "title": "[르포]\"2027년엔 경제 나아지길\"…한파 뚫고 보신각에 모인 시민들",
+     "url": "https://view.asiae.co.kr/article/2026123121540853601",
+     "pubDate": "Thu, 31 Dec 2026 22:13:00 +0900"
+    },
+    {
+     "title": "서울경제진흥원 대표에 이수연",
+     "url": "https://www.mk.co.kr/article/12247174",
+     "pubDate": "Thu, 31 Dec 2026 17:06:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "여자 월드컵",
+   "items": [
+    {
+     "title": "여자 월드컵 2027, 한국 E조 독일·노르웨이와 격돌 (일정 총정리)",
+     "url": "https://blog.naver.com/songgao12/224539230423",
+     "blogger": "FUNFUN12",
+     "bloggerUrl": "https://blog.naver.com/songgao12",
+     "postdate": "20270101",
+     "summary": "중계 일정과 최종 명단이 나오면 다시 정리하겠습니다.  #여자월드컵 #2027여자월드컵 #브라질여자월드컵 #여자축구대표팀 #신상우호 #독일 #노르웨이 #월드컵일정 #지소연 #케이시유진페어"
+    },
+    {
+     "title": "2027 여자 월드컵 한국 일정, 6월 28일 노르웨이전",
+     "url": "https://blog.naver.com/rinovation_/224539202413",
+     "blogger": "Rinovation :: 다시 읽어보는 오늘",
+     "bloggerUrl": "https://blog.naver.com/rinovation_",
+     "postdate": "20270101",
+     "summary": "2027 여자 월드컵 한국 첫 경기는 6월 28일 월요일 오전 9시 노르웨이전으로 정해졌습니다. 한국 시간으로 7월 3일 토요일 새벽 4시에는 독일과, 7월 8일 목요일 새벽 2시에는 아이티와 가나 중 한 팀과..."
+    },
+    {
+     "title": "독일전보다 먼저 표시한 6월 28일, 한국 여자 월드컵 E조 일정과 승부....",
+     "url": "https://blog.naver.com/kangissue22/224539219763",
+     "blogger": "오늘의 스포츠 뷰뉴스",
+     "bloggerUrl": "https://blog.naver.com/kangissue22",
+     "postdate": "20270101",
+     "summary": "자료 FIFA 경기 기록·연합뉴스·매일경제 사진 DVIDS 미군 스포츠 자료 EJ Hersom, Camille Miller, Steven Dinote #여자월드컵 #브라질여자월드컵 #여자축구 #한국여자축구 #여자축구"
+    },
+    {
+     "title": "여자 월드컵 2027 한국 일정, 노르웨이전보다 먼저 4월 24일 북한과 홈....",
+     "url": "https://blog.naver.com/susu___su/224539181829",
+     "blogger": "수수의 연예 스포츠 노트",
+     "bloggerUrl": "https://blog.naver.com/susu___su",
+     "postdate": "20270101",
+     "summary": "2027년 여자 월드컵에서 한국의 첫 경기는 6월 28일 오전 9시 노르웨이전입니다. 그런데 달력을 앞에서부터 넘기다 보면, 그보다 두 달 먼저 눈에 걸리는 날이 하나 있어요. 4월 24일 토요일, 상대는..."
+    },
+    {
+     "title": "2027 여자월드컵 조추첨 결과 대한민국 E조 독일 노르웨이와 격돌 경....",
+     "url": "https://blog.naver.com/zacal1004/224513454144",
+     "blogger": "수원특별한사람 블로그",
+     "bloggerUrl": "https://blog.naver.com/zacal1004",
+     "postdate": "20261212",
+     "summary": "2027 여자월드컵 조추첨 결과 대한민국 E조 독일 노르웨이와 격돌 경기 일정 및 시간 총정리 대한민국 여자축구대표팀이 2027 브라질 여자월드컵에서 유럽의 강호 독일과 노르웨이를 상대로 16강 진출에..."
+    },
+    {
+     "title": "2027 여자월드컵 조편성, 또 만난 독일… 한국은 2승을 해도 탈락할 ....",
+     "url": "https://blog.naver.com/search_note/224513897553",
+     "blogger": "서치노트",
+     "bloggerUrl": "https://blog.naver.com/search_note",
+     "postdate": "20261212",
+     "summary": "2023년 여자월드컵에서 독일의 16강 진출을 가로막았던 대한민국 여자축구 대표팀 두 나라가 다시 만나게 됐습니다 오늘 새벽 진행된 2027 브라질 여자월드컵 조 추첨에서 한국은 독일과..."
+    },
+    {
+     "title": "[⚽️여자월드컵]2027 FIFA 브라질 여자 월드컵 '2027 브라질 여자 월드....",
+     "url": "https://blog.naver.com/wkwneodh1973/224513160519",
+     "blogger": "최가만세의 여자 축구 이야기",
+     "bloggerUrl": "https://blog.naver.com/wkwneodh1973",
+     "postdate": "20261212",
+     "summary": "피파 여자 월드컵 브라질 2027. FIFA Women's World Cup Brazil 2027 개최국 브라질 기간 2027.6.24~7.25(현지 기준) 장소 브라질 리우 외 8개 도시 참가국 개최국 브라질 포함"
+    },
+    {
+     "title": "[⚽️여자U17월드컵4강]2026 FIFA U17 모로코 여자 월드컵 '4강.준결승 경....",
+     "url": "https://blog.naver.com/wkwneodh1973/224464970032",
+     "blogger": "최가만세의 여자 축구 이야기",
+     "bloggerUrl": "https://blog.naver.com/wkwneodh1973",
+     "postdate": "20261104",
+     "summary": "weareangelcity FIFA U17 여자 월드컵 2026 :개요 ✅명칭 FIFA U-17 Women's World Cup Morocco 2026 ✅개최 모로코 ✅기간 2026.10.17 ~ 11.07(현지 기"
+    },
+    {
+     "title": "[⚽️여자월드컵조추첨]2027 FIFA 브라질 여자 월드컵 '2027 브라질 여....",
+     "url": "https://blog.naver.com/wkwneodh1973/224508027411",
+     "blogger": "최가만세의 여자 축구 이야기",
+     "bloggerUrl": "https://blog.naver.com/wkwneodh1973",
+     "postdate": "20261208",
+     "summary": "피파 여자 월드컵 브라질 2027. FIFA Women's World Cup Brazil 2027 개최국 브라질 기간 2027.6.24~7.25(현지 기준) 장소 브라질 리우 외 8개 도시 참가국 개최국 브라질 포함"
+    },
+    {
+     "title": "[⚽️여자U17월드컵예선3R]2026 FIFA U17 모로코 여자 월드컵 '조별리그 ....",
+     "url": "https://blog.naver.com/wkwneodh1973/224451627413",
+     "blogger": "최가만세의 여자 축구 이야기",
+     "bloggerUrl": "https://blog.naver.com/wkwneodh1973",
+     "postdate": "20261023",
+     "summary": "sofascored FIFA U17 여자 월드컵 2026 :개요 ✅명칭 FIFA U-17 Women's World Cup Morocco 2026 ✅개최 모로코 ✅기간 2026.10.17 ~ 11.07(현지 기준) ✅"
+    }
+   ]
+  },
+  {
+   "query": "대구신문",
+   "items": [
+    {
+     "title": "대구 한정승인신문공고 비용 및 신청방법｜전국일간지 경인매일",
+     "url": "https://blog.naver.com/kmaeil1989/224527713575",
+     "blogger": "경인매일",
+     "bloggerUrl": "https://blog.naver.com/kmaeil1989",
+     "postdate": "20261223",
+     "summary": "대표전화 1555-0942 김아름 과장 010-****-**** 365일 상담 오전 7시~오후 11시 홈페이지 https://일간지공고.com #대구한정승인 #대구한정승인공고 #대구한정승인신문공고 #대구상속한정승인 "
+    },
+    {
+     "title": "대구신문 대구 신문사 정체는? 창간일부터 구독·채용 정보까지 한....",
+     "url": "https://blog.naver.com/jangha72/224526062709",
+     "blogger": "jangha72님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/jangha72",
+     "postdate": "20261222",
+     "summary": "대구신문, 정확히 어떤 신문사일까 대구신문은 대구광역시에서 발행되는 종합 일간지예요. '대구경북의 정론지'를 모토로 내세우고 있고, 창간 이념도 '정론직필'이라고 하니 지역 소식을 바르게 전하겠다는..."
+    },
+    {
+     "title": "대구신문 종이신문 구독, 어디에 신청할까?",
+     "url": "https://blog.naver.com/sabolkka365/224523597363",
+     "blogger": "사볼까?",
+     "bloggerUrl": "https://blog.naver.com/sabolkka365",
+     "postdate": "20261220",
+     "summary": "지역신문 #지방신문 #대구경북 #신문정기구독 #신문배달신청 #인터넷구독 #전화구독 #대구신문판매국 #신문지국 #구독방법 #생활정보 #생활꿀팁 #지역정보 #유용한정보 #대구생활정보 #사볼까 #사볼까정보"
+    },
+    {
+     "title": "12월 28일 전국신문 탑뉴스",
+     "url": "https://blog.naver.com/fr1972/224533339476",
+     "blogger": "부동산,주식,뉴스, 보물찾기(010-9281-7055)",
+     "bloggerUrl": "https://blog.naver.com/fr1972",
+     "postdate": "20261228",
+     "summary": "부실행정 ▲ 대구신문 = 추경호號 6개월, 대구 투자 유치 1조 육박 ▲ 대구일보 = TK 대학가 학생총회 본격화…기성세대도 힘 보탠다 ▲ 매일신문 = 중·고생도 국회 집결 \"사법부 독립\" ▲ 부산일보 = 참담한 2"
+    },
+    {
+     "title": "2027년 대구시 달라지는 제도, 생활 지원 분야별 정리",
+     "url": "https://blog.naver.com/obrea-/224538722661",
+     "blogger": "생활중심 | 리빙·살림 가이드",
+     "bloggerUrl": "https://blog.naver.com/obrea-",
+     "postdate": "20270101",
+     "summary": "자료: 대구광역시 2026년 12월 30일 '2027 달라지는 제도' 공개 관련 매일신문·대구신문 보도. 맥앤블랙 맥핀 맥세이프 카드지갑 아이폰 갤럭시 가죽 거치대 블랙 맥앤블랙 naver.me . #2027년대구."
+    },
+    {
+     "title": "대구신문 공고 게재 전에 신문사에 물어볼 조건과 법원 안내 확인",
+     "url": "https://blog.naver.com/psr356/224523587952",
+     "blogger": "오늘의 이슈 노트",
+     "bloggerUrl": "https://blog.naver.com/psr356",
+     "postdate": "20261220",
+     "summary": "요즘 대구신문이라는 검색어가 많이 오르내리고 있어요. 이 말은 대구 지역 신문 자체를 찾는 경우도 있고, 구인구직 지면이나 공고 게재를 찾는 경우도 있어서 목적에 따라 찾아갈 곳이 달라져요. 2026년..."
+    },
+    {
+     "title": "대구 초중등 신문 수업｜신지세를 소개합니다",
+     "url": "https://blog.naver.com/growingmom/224458317885",
+     "blogger": "11년 독서지도, 읽기가 막힌 지점부터 찾다 - 생각꽃",
+     "bloggerUrl": "https://blog.naver.com/growingmom",
+     "postdate": "20261029",
+     "summary": "신지세는 신문을 중심으로 아이마다 읽는 수준과 진도에 맞춰 진행하는 대구 중구 오프라인 개인별 진도 수업입니다. 신지세 - 신문 읽고, 지도 읽고, 세계 읽기 초등 신지세 대상: 초등 3~6학년 진행: 개인별 진도."
+    },
+    {
+     "title": "해산공고 채권신고 신문공고 대행 게재 비용 절차, 빠른 접수까지",
+     "url": "https://blog.naver.com/gonggotong/224493549350",
+     "blogger": "신문공고 접수중 공고인포",
+     "bloggerUrl": "https://blog.naver.com/gonggotong",
+     "postdate": "20261129",
+     "summary": "법인 해산에 따른 신문공고를 접수부터 게재 확인까지 대행하는... 신문사에 게재해야 효력이 생기기 때문에 신청 전에 정관의 공고 방법 조항을 먼저 확인해 두시는 편이 좋습니다. 이미 정해 둔 신문사의..."
+    },
+    {
+     "title": "대구, 2027년 '한국형 바칼로레아' 본격 도입 발표",
+     "url": "https://blog.naver.com/tatasio/224535593938",
+     "blogger": "해담쌤의 배움설계노트",
+     "bloggerUrl": "https://blog.naver.com/tatasio",
+     "postdate": "20261229",
+     "summary": "대구신문 보도에 따르면 2027년을 KB의 원년으로 삼겠다는 구상입니다. 대구교육감은 \"대구가 앞장서 교실의 수업과 평가를 바꿔... 매일신문은 2025년 12월 16일 IB 고교 과정인 DP의 대학 진학률을..."
+    },
+    {
+     "title": "대구교차로 구인구직 신문 보기 홈페이지 바로가기",
+     "url": "https://blog.naver.com/waterhyunn/224533554050",
+     "blogger": "수현",
+     "bloggerUrl": "https://blog.naver.com/waterhyunn",
+     "postdate": "20261228",
+     "summary": "대구의 실근무지와 최근 등록일이 모두 나오는 채용 목록을 저장하는 쪽이 다음 검색에도 편합니다. #대구교차로 #대구교차로구인구직 #대구교차로신문 #대구채용 #고용24 #대구일자리 #지역신문 #대구아르바이트"
+    }
+   ]
+  },
+  {
+   "query": "용인반도체클러스터",
+   "items": [
+    {
+     "title": "용인 SK하이닉스 반도체 클러스터 ‘준주거지역’이 오를 수밖에 없....",
+     "url": "https://blog.naver.com/qhdrb11/224528565801",
+     "blogger": "땅에미친농부[땅미농]안성토지&용인하이닉스 원삼땅",
+     "bloggerUrl": "https://blog.naver.com/qhdrb11",
+     "postdate": "20261223",
+     "summary": "오늘 이 1기 신도시 다섯 곳의 위치와 면적, 용도배분 데이터를 바탕으로 지금 공사판이 뒤집어지고 있는 용인 반도체 클러스터, 그 중에서도 공사가 이미 시작되고 있는 #용인SK하이닉스반도체 클러스터..."
+    },
+    {
+     "title": "용인 반도체 클러스터: 미지정 시 지원 대상 제외",
+     "url": "https://blog.naver.com/hckim21c11/224534076962",
+     "blogger": "경제탐험가: 책 표지 뒤에 숨은 경제의 본질을 찾아서",
+     "bloggerUrl": "https://blog.naver.com/hckim21c11",
+     "postdate": "20261228",
+     "summary": "용인 반도체 클러스터 미지정 시 지원 제외 기준과 50~100% 조건은? 경기도 8개 시가 공동 신청해도 공모 심의를 통과하지 못하면 반도체특별법 지원 대상에서 제외됩니다. 반도체특별법 시행령은 전력..."
+    },
+    {
+     "title": "용인반도체클러스터 위치 어디일까? 삼성전자와 SK하이닉스 산업단....",
+     "url": "https://blog.naver.com/kkd4139/224539213005",
+     "blogger": "블로그, 그리고 인사이트",
+     "bloggerUrl": "https://blog.naver.com/kkd4139",
+     "postdate": "20270101",
+     "summary": "용인첨단시스템반도체 클러스터 국가산업단지 토지이용계획도 (출처: 용인특례시청 홈페이지) 용인반도체클러스터를 검색하면 삼성전자와 SK하이닉스가 함께 언급되지만, 두 기업이 들어서는 산업단지는..."
+    },
+    {
+     "title": "용인 반도체클러스터 일반산업다니 총ㅈ정리 위치 면적 사업비 준....",
+     "url": "https://blog.naver.com/iunsang/224526293131",
+     "blogger": "제이비 부동산 이야기",
+     "bloggerUrl": "https://blog.naver.com/iunsang",
+     "postdate": "20261222",
+     "summary": "용인 반도체클러스터라는 말은 많이 들리는데, 정작 어디에 얼마나 큰 땅이 있고, 언제 끄타는지는 흩어져 있습니다. 그래서 시행사가 공개한 사업개요와 공고문, 그리고 최근 보도를 모아 한 번에..."
+    },
+    {
+     "title": "용인특례시, ‘용인반도체클러스터’ 1단계 공업용수 공급 본격 가....",
+     "url": "https://blog.naver.com/metrotimes/224539046627",
+     "blogger": "메트로타임즈공식뉴스-웹툰, 만평,통찰 & 3줄 요약",
+     "bloggerUrl": "https://blog.naver.com/metrotimes",
+     "postdate": "20270101",
+     "summary": "중인 ‘용인반도체클러스터 일반산단’의 1·2기 생산시설(팹, FAB) 운영을 위한 1단계 공업용수 공급시설을 가동하기 시작했다고 밝혔다. 이번 시설 가동은 올 10월 첫 용인산(産) 고대역폭메모리(HBM)..."
+    },
+    {
+     "title": "용인 반도체클러스터 일반산업단지 토지이용계획 용적률 층수 오피....",
+     "url": "https://blog.naver.com/iunsang/224529548872",
+     "blogger": "제이비 부동산 이야기",
+     "bloggerUrl": "https://blog.naver.com/iunsang",
+     "postdate": "20261224",
+     "summary": "용인 반도체클러스터 일반산업단지는 126만 평입니다. 그런데 그 안에서 집을 짓고 가게를 열수 있는 땅은 100평 가운데 5평 남짓입니다. 나머지는 공장과 도로, 공원입니다. 1편에서 사업 전체 그림을..."
+    },
+    {
+     "title": "용인 반도체 클러스터, 전기와 물 부족 문제 해결책 나왔다! 정부가 ....",
+     "url": "https://blog.naver.com/kyo1004-/224521658924",
+     "blogger": "해뜨땅",
+     "bloggerUrl": "https://blog.naver.com/kyo1004-",
+     "postdate": "20261228",
+     "summary": "작성했으며, 소개하는 매물은 회사 토지분입니다. #용인반도체클러스터 #용인반도체국가산단 #삼성전자 #SK하이닉스 #용인반도체 #용인전력공급 #용인용수공급 #반도체산업단지 #용인토지투자 #처인구개발"
+    },
+    {
+     "title": "용인 반도체 클러스터 개발 현황 심층분석｜원삼 첫 클린룸 2027년 2....",
+     "url": "https://blog.naver.com/aptlens/224526823492",
+     "blogger": "아파트렌즈 | 아파트 실거래가 심층분석",
+     "bloggerUrl": "https://blog.naver.com/aptlens",
+     "postdate": "20261222",
+     "summary": "용인 반도체 클러스터 원삼 일반산단 공사 현장 전경 (2025년 2월 공개, 촬영일 미표기). 사진: 용인특례시 / 용인시청 보도자료, 공공누리 제1유형, 웹용 변환 및 크기 조정 용인 반도체 클러스터는 처인구..."
+    },
+    {
+     "title": "삼성전자·SK하이닉스는 왜 용인을 선택했을까?  반도체 클러스터의 ....",
+     "url": "https://blog.naver.com/liae2255/224466393831",
+     "blogger": "별별꿀팁",
+     "bloggerUrl": "https://blog.naver.com/liae2255",
+     "postdate": "20261105",
+     "summary": "구분 삼성전자 SK하이닉스 위치 용인 처인구 이동·남사 일대 용인 처인구 원삼면 산업단지 첨단시스템반도체 국가산업단지 용인 반도체 클러스터 일반산업단지 주력 분야 시스템반도체 메모리반도체 계획..."
+    },
+    {
+     "title": "용인 반도체클러스터, 삼성 땅인 줄 알았는데 지도로 보니 완전 다....",
+     "url": "https://blog.naver.com/dnjsehdcks11/224479156653",
+     "blogger": "집플랜서",
+     "bloggerUrl": "https://blog.naver.com/dnjsehdcks11",
+     "postdate": "20261116",
+     "summary": "용인반도체클러스터 일반산업단지 안에서는 동일토건과 라온건설이 연말에 아파트 1225가구를 공급할 예정이라는 소식이 전해졌습니다. SK하이닉스 생산시설과 협력기업 입주가 본격화되는 시점과 맞물려..."
+    }
+   ]
+  }
  ]
 }
