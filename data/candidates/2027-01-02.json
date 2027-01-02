@@ -1,0 +1,943 @@
+{
+ "date": "2027-01-02",
+ "collectedAt": "2027-01-02T10:35+09:00",
+ "errors": [],
+ "googleTrends": [
+  {
+   "rank": 1,
+   "keyword": "위대한",
+   "traffic": "200+",
+   "pubDate": "Fri, 1 Jan 2027 16:30:00 -0800",
+   "news": [
+    {
+     "title": "예지원 “면역력이 떨어지는 시작점은 '골수'” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612250170",
+     "source": "bnt뉴스"
+    },
+    {
+     "title": "예지원 “골수야말로 우리 건강을 철통같이 지켜주는 존재” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612250165",
+     "source": "bnt뉴스"
+    },
+    {
+     "title": "예지원 “가장 고생하고 고마운 존재는 '심장'” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612240249",
+     "source": "bnt뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "keyword": "오천읍",
+   "traffic": "100+",
+   "pubDate": "Fri, 1 Jan 2027 16:30:00 -0800",
+   "news": [
+    {
+     "title": "불법 현수막 철거에 한 달?…포항 오천읍 특정 인사 특혜 의혹",
+     "url": "https://www.dkilbo.com/news/articleView.html?idxno=566590",
+     "source": "대경일보"
+    },
+    {
+     "title": "예천 양계장서 불, 닭 4만마리 폐사…재산피해 15.5억",
+     "url": "https://www.donga.com/news/Society/article/all/20261231/135296623/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "경북서 화재 잇따라…1명 부상, 15억 5500만 원 재산피해",
+     "url": "https://www.inews24.com/view/9993931",
+     "source": "아이뉴스24"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "동아일보",
+   "traffic": "2000+",
+   "pubDate": "Fri, 1 Jan 2027 16:10:00 -0800",
+   "news": [
+    {
+     "title": "‘돌멩이’ 소환한 이 대통령, 김민석에 ‘항복선언’ 맡길 수 있을까",
+     "url": "https://weekly.khan.co.kr/article/202701011351001",
+     "source": "주간경향"
+    },
+    {
+     "title": "`차는 발 뭉개주는 바위가 될 거다`…李 11년 전 쓴 `돌멩이` 글 보니",
+     "url": "https://www.imaeil.com/page/view/2027010112052788874",
+     "source": "매일신문"
+    },
+    {
+     "title": "‘돌멩이가 나서달라’ 李 호소에도 ‘홍위병의 돌팔매’가 안 보인다",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/31/OD6TD3ABEJH7XMQLFFHOIHUCDA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "keyword": "구해줘! 홈즈",
+   "traffic": "500+",
+   "pubDate": "Fri, 1 Jan 2027 16:00:00 -0800",
+   "news": [
+    {
+     "title": "‘구해줘! 홈즈’ 나왔던 그 집주인, 대구서 52억대 전세사기 의혹",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61234",
+     "source": "주간조선"
+    },
+    {
+     "title": "예능 출연 임대인, 52억대 전세사기 고소 당해…피해자 90%가 청년",
+     "url": "https://www.donga.com/news/Society/article/all/20261230/135293611/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘방송 출연’ 공인중개사 전세사기 의혹…특별법 보호도 못 받아",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8752094",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "keyword": "농협은행",
+   "traffic": "200+",
+   "pubDate": "Fri, 1 Jan 2027 16:00:00 -0800",
+   "news": [
+    {
+     "title": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
+     "url": "https://stock.mk.co.kr/news/view/1226311",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "39세도 희망퇴직…은행권 이제 30대까지 짐 싼다",
+     "url": "https://biz.sbs.co.kr/article/20000355919",
+     "source": "SBS Biz"
+    },
+    {
+     "title": "‘연봉 1억’ 신의 직장에서 무슨 일이…NH농협은행 599명 “퇴사할게요”",
+     "url": "https://www.sedaily.com/article/20133315",
+     "source": "서울경제"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "keyword": "비발디 파크",
+   "traffic": "100+",
+   "pubDate": "Fri, 1 Jan 2027 15:40:00 -0800",
+   "news": [
+    {
+     "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+     "url": "https://www.hankyung.com/article/202612298560i",
+     "source": "한국경제"
+    },
+    {
+     "title": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
+     "url": "https://www.newsis.com/view/NISX20261231_0003930970",
+     "source": "뉴시스"
+    },
+    {
+     "title": "비발디파크, 오늘 밤 10시 30분 카운트다운쇼…이수지 진행",
+     "url": "https://www.diarypoint.com/news/articleView.html?idxno=9077",
+     "source": "https://www.diarypoint.com/"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "우주소녀",
+   "traffic": "1000+",
+   "pubDate": "Fri, 1 Jan 2027 15:30:00 -0800",
+   "news": [
+    {
+     "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
+     "url": "https://www.koreadaily.com/article/20261231223546067",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101035400005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=856812",
+     "source": "제민일보"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "keyword": "드레스",
+   "traffic": "1000+",
+   "pubDate": "Fri, 1 Jan 2027 15:30:00 -0800",
+   "news": [
+    {
+     "title": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
+     "url": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/",
+     "source": "W Korea"
+    },
+    {
+     "title": "'10살 연하♥' 공효진, 등 훤히 드러낸 과감한 드레스…고혹적인 아우라",
+     "url": "https://biz.chosun.com/entertainment/tv/2027/01/01/HE4WKZBVMNTDQYTCHE2TCZRQMQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "공효진 뒷태 공개 “올해 마무리”…MBC 최우수상 들고 인사",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000101896",
+     "source": "전남일보|진일보"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "keyword": "전기 자동차",
+   "traffic": "2000+",
+   "pubDate": "Fri, 1 Jan 2027 15:20:00 -0800",
+   "news": [
+    {
+     "title": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539098087&redirect=Dlog",
+     "source": "Naver Blog"
+    },
+    {
+     "title": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
+     "url": "https://v.daum.net/v/0Q0HhP9UOy",
+     "source": "Daum"
+    },
+    {
+     "title": "브랜드는 한국차, 뼈대·배터리는 중국산… 부품도 ‘메이드 인 차이나’ 의존 높아져",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/25/NMNFLZWFXVEPTOXEDC4T54RBIM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "keyword": "사기",
+   "traffic": "1000+",
+   "pubDate": "Fri, 1 Jan 2027 15:20:00 -0800",
+   "news": [
+    {
+     "title": "캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의",
+     "url": "https://www.munhwa.com/article/11642743",
+     "source": "문화일보"
+    },
+    {
+     "title": "20대 北남성 ‘동강력’, 1조6천억 자금세탁 혐의…캄보디아서 구속",
+     "url": "https://www.kyeonggi.com/article/20261231580011",
+     "source": "경기일보"
+    },
+    {
+     "title": "’온라인 사기’ 북한 국적 20대 구속…“비트코인 1.6조 원 거래“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261231131613AD3",
+     "source": "연합뉴스TV"
+    }
+   ]
+  }
+ ],
+ "yonhapEnt": {
+  "via": "연합뉴스 RSS",
+  "items": [
+   {
+    "title": "책장 넘기듯 원작 따라간 TV판 '해리포터'…흑인 스네이프엔 갑론을박",
+    "url": "https://www.yna.co.kr/view/AKR20270102019500005",
+    "source": "연합뉴스",
+    "pubDate": "Sat, 2 Jan 2027 09:16:35 +0900"
+   },
+   {
+    "title": "'나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소",
+    "url": "https://www.yna.co.kr/view/AKR20261231130200004",
+    "source": "연합뉴스",
+    "pubDate": "Sat, 2 Jan 2027 09:00:04 +0900"
+   },
+   {
+    "title": "이효리·임영웅·김고은·변우석…정미년 빛낼 양띠 스타들",
+    "url": "https://www.yna.co.kr/view/AKR20270101043300005",
+    "source": "연합뉴스",
+    "pubDate": "Sat, 2 Jan 2027 08:00:01 +0900"
+   },
+   {
+    "title": "美독립영화사 A24, 92년 된 할리우드 극장 147억원에 인수",
+    "url": "https://www.yna.co.kr/view/AKR20270102010100075",
+    "source": "연합뉴스",
+    "pubDate": "Sat, 2 Jan 2027 07:23:12 +0900"
+   },
+   {
+    "title": "힘 못 쓴 '어벤져스: 둠스데이'…12월 관객 수 팬데믹 이후 최소",
+    "url": "https://www.yna.co.kr/view/AKR20270101051700005",
+    "source": "연합뉴스",
+    "pubDate": "Sat, 2 Jan 2027 07:21:01 +0900"
+   },
+   {
+    "title": "젤다·엘든링·메탈슬러그…2027년 불붙는 게임 영화화 경쟁",
+    "url": "https://www.yna.co.kr/view/AKR20261230154600017",
+    "source": "연합뉴스",
+    "pubDate": "Sat, 2 Jan 2027 06:30:01 +0900"
+   },
+   {
+    "title": "가수 김장훈, 기름 덮친 제주로…\"함께 기름 닦으러 오세요\"",
+    "url": "https://www.yna.co.kr/view/AKR20270101053300056",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 16:25:01 +0900"
+   },
+   {
+    "title": "있지 류진, 접촉사고로 무대인사 불참…\"크게 다치진 않아\"",
+    "url": "https://www.yna.co.kr/view/AKR20270101042600005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 13:10:21 +0900"
+   },
+   {
+    "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+    "url": "https://www.yna.co.kr/view/AKR20270101037400005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 11:41:57 +0900"
+   },
+   {
+    "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+    "url": "https://www.yna.co.kr/view/AKR20270101035400005",
+    "source": "연합뉴스",
+    "pubDate": "Fri, 1 Jan 2027 11:28:13 +0900"
+   }
+  ]
+ },
+ "news": [
+  {
+   "query": "코스피",
+   "items": [
+    {
+     "title": "1등마저 40% 빗나갔다…증권사 코스피 전망 ‘낙제점’ - 시사저널",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfZlZLdnZsWGxxSFUzcGZpYUVaOGMxYXRnRm8tSVhvcmZ2ZUUtYmQwQ2FJT0dTRkJ0SWVOVHYwbFZsazBWV0RQNURnTVlTaTYwUHJHSlVYUTkwWDRCYVdSTTlRVTMzUF95ZGlkRmRHWdIBc0FVX3lxTE9nTU5XaWhmZm0wZGdsRmhJOUVwR1RneUh5V1RnMndnWXJXRFRNLWlIdk9zSzFHQmI1eWJza1lTUGpTUVRNVjg3cnFJVHpEMkZpU3hTejZaZVl0SFluY0RtYzhpSWFLb042SWphUW5TTW1Zd0k?oc=5",
+     "source": "시사저널",
+     "pubDate": "Sat, 02 Jan 2027 01:00:00 GMT"
+    },
+    {
+     "title": "봄꿈으로 끝난 국장 9000선… 종가 5177.80와 롤러코스피의 미래 [주간 증시해설서] - 더스쿠프",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96NzdmMVZCa0IwbU9ySUpkOW9odTlMWDd2WkVGVGROWTdSa2I3MDVCVWd6STE5cl9XUFdna1dkTVdkbU85a05BZ29UT0RuSmFZRFpkcFpKbVMzeDNXQ05Xa3NxWC1lODJzdUdqNkl3?oc=5",
+     "source": "더스쿠프",
+     "pubDate": "Sat, 02 Jan 2027 00:58:58 GMT"
+    },
+    {
+     "title": "\"그 정도 예측은 나도 하겠다\"…코스피 '고무줄 전망'에 개미들 '냉담'[붉은양랠리 올까②] - 뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EZm5WTE8yRnlkX2oycnZPQ1lXRE9YcGprQ3pYUmtpQVk4WUVCZzlFVzdEOS11VGNfeTNyVjRuT2FKTEUxZkxxejg1alRzVU10TkduaUhVZEh1andwVTQ4bDFBaWtkZGpPNkZkQUJBRHVSREN6VG1qeNIBeEFVX3lxTE9EZm5WTE8yRnlkX2oycnZPQ1lXRE9YcGprQ3pYUmtpQVk4WUVCZzlFVzdEOS11VGNfeTNyVjRuT2FKTEUxZkxxejg1alRzVU10TkduaUhVZEh1andwVTQ4bDFBaWtkZGpPNkZkQUJBRHVSREN6VG1qeA?oc=5",
+     "source": "뉴시스",
+     "pubDate": "Fri, 01 Jan 2027 23:00:00 GMT"
+    },
+    {
+     "title": "2026년 폐장, 반도체 꺾이고 바이오·2차전지로 순환매 - 네이버페이 머니스토리",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04dzVWQjdaYTkzQzBKTGJPWnNWZUp0dVZFVXl2UkUtV2RvQU9MUU1LZTRsSDJKVzdGaUdIZkFoa1JRYUg4UHROM1hnZHF5RVM3NExUZmpwRnVyQQ?oc=5",
+     "source": "네이버페이 머니스토리",
+     "pubDate": "Sat, 02 Jan 2027 00:27:10 GMT"
+    },
+    {
+     "title": "'검은 목요일'에 패닉…코스피·코스닥, 7%대 급락 마감(종합) - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKd2tTWGdIcmFDckowZk96ZXFTVVJyUzh5UFEzMDRMUG9NUGFoNXRQVU5vTkRnU2ViNWdkZUVmWFNWVXQ3QlJyZ2dzR2ZCNG9MMHc?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Fri, 01 Jan 2027 10:41:15 GMT"
+    },
+    {
+     "title": "올해 코스피 전망 상·하단 5000p 차이…증권사 '고무줄 밴드'에 개미 불신 - 기독일보",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vNnRUUGkyREdQaE1WS3RoLWJIUUVIbUJlSGVtc1M1UkNVRlU0a0JvYjdQbHlBREVxUFBlUmtuX2pVaUUwLUdUa2k0VGZPc0RQUjBEZlZVVdIBXEFVX3lxTE1OTjNPNFpZa3JwZEFWUGc2VGxmcG0tYnd4SWl4RHczSzFvSkdBcW40ZDgydjRFMU5kVEF1S2J4dTd3TnVOV2hCSlBESUJsamp2cG81TGRQaXJQczJ1?oc=5",
+     "source": "기독일보",
+     "pubDate": "Sat, 02 Jan 2027 01:13:37 GMT"
+    },
+    {
+     "title": "[주간증시전망] 코스피, 연초 반등 시험대…美 추가 긴축·반도체 변수 주목 - 아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjdGdTUk0yMXM3bk1jY21xQ0JtVC1ybXFTNWJZLTF4QjluQzI4UlFYQjg5Yjd3UGNhdWpqLTRYdnBvSS02TkRwNncyTU9Ha3U2c3NpTjRzLUp4Zw?oc=5",
+     "source": "아주경제",
+     "pubDate": "Fri, 01 Jan 2027 21:00:00 GMT"
+    },
+    {
+     "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈 - 더구루",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmdUhrUUdCQnRIMDJjQ2RiTVVxWmQ0NXp5elFnUDF6MjAtVFlJS1F3U2wwZm5zWnE3VndHNXlnTm4zQXQ5S0ZYem12ekdRSW1DVXVleXFVT1BKTGl2T1E?oc=5",
+     "source": "더구루",
+     "pubDate": "Fri, 01 Jan 2027 15:00:51 GMT"
+    }
+   ]
+  },
+  {
+   "query": "증시",
+   "items": [
+    {
+     "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI' - YTN",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqWmd2Q3pfMEVvQ2QxNmR0WWlfZHVhNldDbWNOWmpVUmVwTWoxQjNoaUxpR1FyQXU4WjBrRDF4Y0RZeFNqMkxhZHN1RGZNQTNSZng2Rk5qVkNzcFVJcEd2enlLdnhGc3ZHNUd6dG9USnJtZkRTb1E?oc=5",
+     "source": "YTN",
+     "pubDate": "Fri, 01 Jan 2027 20:26:00 GMT"
+    },
+    {
+     "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시 - 연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZN2JUVlFidU8yZGRXcER5U09HYzNReHlxblFOaVUxWDkycHZDOFAyNUpHRGdnRHRqVWxyVmd5ejA1WlVvUmxrME45RG1uUGJQQ3dXUS1oSEdMZ2NqdElCYXJSMFhWaE0?oc=5",
+     "source": "연합뉴스TV",
+     "pubDate": "Fri, 01 Jan 2027 10:47:00 GMT"
+    },
+    {
+     "title": "증시 불안에 원금 약속 IMA ·발행어음 '불티' [2027 주식투자 가이드] - 한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaHVDTGhDN1dzb085OTIwbjVNc2hVSmNrcWFvSFJLTFFwdGFxa3RLVFJVcWZVYm9NNEZQTW03b1YydkFlNHFUVVozNGFJbXUwRS16OENKQkN1dw?oc=5",
+     "source": "한국경제",
+     "pubDate": "Fri, 01 Jan 2027 22:11:02 GMT"
+    },
+    {
+     "title": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국 - 중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZXFJUWFESUVyakVyRGVmMEpSY1k0dlhzQnBfMzJnWEZpMno1d0hXb3RZeElIeFhSQU9pa1BLbUNRT01ZQnZrNnkxZFBZNGFndTJLS1ln?oc=5",
+     "source": "중앙일보",
+     "pubDate": "Fri, 01 Jan 2027 08:16:09 GMT"
+    },
+    {
+     "title": "증시 급락에 예탁금 100조 하회…강제처분 주식 하루 900억 급증 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVHRrNG1yZHVOUHgxNmpyOFNOcklsMmlnYVh5OFBUVm94OWJxRUtyRXgzOUZzUkdCcmg2bEVlNFp0dkU4eEZ3YUp0TzB6dElyaXc?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Fri, 01 Jan 2027 15:11:15 GMT"
+    },
+    {
+     "title": "[2027 증시 전망] ③ \"성과급 60조원 풀린다는데\"…삼전닉스 수혜주 벌써 갈렸다 - 뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MT0pQRHliZkMwRkllcU5hTVJfVGFRQWJDWVVzaWJHNGlLVVEzTUpWRk1Ra2Zka0Z5SkNNWUJWODNLa1RELVZHaG1XTTI5VEtZcGkwVkJldkUzcHlk?oc=5",
+     "source": "뉴스핌",
+     "pubDate": "Fri, 01 Jan 2027 22:00:00 GMT"
+    },
+    {
+     "title": "봄꿈으로 끝난 국장 9000선… 종가 5177.80와 롤러코스피의 미래 [주간 증시해설서] - 더스쿠프",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96NzdmMVZCa0IwbU9ySUpkOW9odTlMWDd2WkVGVGROWTdSa2I3MDVCVWd6STE5cl9XUFdna1dkTVdkbU85a05BZ29UT0RuSmFZRFpkcFpKbVMzeDNXQ05Xa3NxWC1lODJzdUdqNkl3?oc=5",
+     "source": "더스쿠프",
+     "pubDate": "Sat, 02 Jan 2027 00:58:58 GMT"
+    },
+    {
+     "title": "[증시 2027 ③] 동전주 숨통, 대주주는 압박… 자본시장 변화는? - IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44OGF5TUktd09ES2FIcXhRc203YllWbWVGTWF5T2tHd29HbGRtRm1DQjFwMFNyZFhJRUl1ZVFZRGNOeXYwTjVaZHlfZ2NCYWlkRnl0OUc3aFYtT2tFdElVQmIySWZsSU0zeFhOSG4zLU_SAXRBVV95cUxNSWJqN3FRZ05PZGc4ZE9CcDlsWU9GXzZWbWZqTm5tRTM1b210Vk1fUWI1UEJ1dWJESkdYMm5hWEJfZk1BeGxVTVVnQmUtQlBxcDhmNVlxdUxtYTltMkdIZWhaa3ZuWnNEUnV1SVJ0SjdqV0FRaQ?oc=5",
+     "source": "IT조선",
+     "pubDate": "Fri, 01 Jan 2027 21:40:00 GMT"
+    }
+   ]
+  },
+  {
+   "query": "환율",
+   "items": [
+    {
+     "title": "中 위안화 환율지수서 유로가 달러 제쳤다 - 글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNVZNNTFfTG9NR3Y4WHBUdF83N3VoVEFpNy1PWjNyRDNidHFhQkg1dlF0a3YxWHBRaV9VTGdBMEpDSERCU3RXcF9NZDdnR29BYkVnRWRFcnFfLVR5WXpKZlNJUWFkTVQteFJzNjhLejZTTzdNX21pTkFKRzlUdTlDU3pB?oc=5",
+     "source": "글로벌이코노믹",
+     "pubDate": "Fri, 01 Jan 2027 18:00:00 GMT"
+    },
+    {
+     "title": "환율 전쟁｜언제까지 내릴까…반도체 '4대 변수' 시험대 - OBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vU3RXczAzWWNMUkJCZzFRVnY4WDd4Y2xKNWFEWEhGb0JRVWR5MlV3SXl2TFY4UEtKNkp3eVduNzNkRDlvV1F3ZGhFVDZzeTlwNEhWMVNJRnE5by1YUU81N2NPRVc0enJsb2c?oc=5",
+     "source": "OBC 뉴스",
+     "pubDate": "Fri, 01 Jan 2027 14:54:16 GMT"
+    },
+    {
+     "title": "[표] 외국환율고시표 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtdDNpNHA1R1FKNjFpUVAtb3NnTE4wS0NKLXBnbEdJNEdKcHJTbWpKWktwWkplWE9Tdy03RWxVRzNCMkNCdGVBd1ZMOTMxcUw0N0E?oc=5",
+     "source": "매일경제 마켓",
+     "pubDate": "Fri, 01 Jan 2027 08:15:28 GMT"
+    },
+    {
+     "title": "새해 휘발윳값 1700원대 눈앞 … 33주 내렸지만 국제유가·환율 변수 여전 - 뉴데일리 경제",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1eGtjWGU1OVBjS1dkUWZVS2l0QWM5cGw2T0lsV1pjVjhPNkpXRW4wTkNKZlhONFk1dFZXVWFCRGFxU0dPUThPVEhXU2Q3SmkxWjJldTdyU1dWeU1uUFdreFc4Rjk0Wmd4X1lfWVZEcW8zUHFwb2JWYlFoa9IBgAFBVV95cUxPSUtBXy1Yam50Nmk4Tk9UV0gxa3F6UE1xek42T1J0QnAxVWtzOUhJSUUxdE5GaXZtQmtCM2pGOFlpZS1zRUdoOHhkVFl6SGVNLTJRbkhTYXVDQlhvZ3NhTDVlUllmbUdMSFRoZTBLRFJVeUdsMndRMWVpNmxKSEhQeg?oc=5",
+     "source": "뉴데일리 경제",
+     "pubDate": "Sat, 02 Jan 2027 00:28:40 GMT"
+    },
+    {
+     "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망 - 동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbEdad3J5VXhZRVNPcGtEQy1ZVHBKcUN5SGFLUUZDY2FfQVo3Y3FBRXE5M0xMTE0wRU5JdUhhQVNWRHFORVJtakxkUnc1U21rR1FfMHhFeU1mWV9OcHZ2MmZtS2h0VXlFUWR0YmV1RGFGZVp1SnfSAWZBVV95cUxOME1WYlVBMVBPcnJkSWs1T2xWQnVtcEFLdExiMGRIVGYxTXduSkppR3hodWxNaHUwSHhCMEhVQXhIUF81UmN0MjhzcElhYVFCUGhEZjNXV21BT3ROM3ppRnF4ekdzd1E?oc=5",
+     "source": "동아일보",
+     "pubDate": "Fri, 01 Jan 2027 05:16:00 GMT"
+    },
+    {
+     "title": "“금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전 - 미디어원",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjUzeWZ1a3BOUlpVTUQ1UE9Xdlh3SGJoNk16U2hQUkkxNVVEbVVlLWJZSDllT2dGcUJkRFM2VDl2VmNWZjFhS28tTVRaQTNLWkNmQV9XQ24zX1dNV2pGNXRYOS1ZM0pVVnEzSTdXUGFZSFJ6VzhUWld3QzZfeDM0VzA1TXpxODFW?oc=5",
+     "source": "미디어원",
+     "pubDate": "Fri, 01 Jan 2027 20:53:29 GMT"
+    },
+    {
+     "title": "환율 1,330원·DDR5 -9.8%…수출 103% 뒤 가격표가 꺾였습니다 - 네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFieElGOE5aa3JlaDdGaUJteDRrenlVSW1BUThQaDc0N1g1NjFhaFI5RUVwMDl0THdMTWxxVEV5SmdVajA4U0hPMzJJaTFQMUxMbS1qLWhjUVAtSHp3WGhYdS1oOE5ZQnBuT0l4MVJtd0lWN09NSWpEZ0tES2ZiZWtVV1J3UU5jZHBxS21YVQ?oc=5",
+     "source": "네이버 프리미엄콘텐츠",
+     "pubDate": "Fri, 01 Jan 2027 05:55:00 GMT"
+    },
+    {
+     "title": "올해 원·달러 환율 1200원대 전망…바클레이스 1230원 제시 - AMEET MEDIA",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11TVFRZnJNSzcxMFEtSWVkRnNwcVN4M2ZoQ1RwbGtSZFc3WjVFLTVGR2FHV2RvYUh4S05ZV2RtZnpGZFRoYjRyYWhpQjk4dXByZnpaUm9pdFJMeC1BRmdoSTFpUGRzUFU2ajJndnFuc2F3anRJRFhF?oc=5",
+     "source": "AMEET MEDIA",
+     "pubDate": "Fri, 01 Jan 2027 14:57:22 GMT"
+    }
+   ]
+  }
+ ],
+ "naverCollectedAt": "2027-01-02T10:35+09:00",
+ "naverNews": [
+  {
+   "query": "영화",
+   "items": [
+    {
+     "title": "北김정은 기록영화서도 '강릉 침투사건'·'조국통일' 내용 삭제",
+     "url": "https://www.yna.co.kr/view/AKR20270101064100504?input=1195m",
+     "pubDate": "Sat, 02 Jan 2027 06:01:00 +0900"
+    },
+    {
+     "title": "새해 첫날, 영화 '어벤져스: 둠스데이' 관객 500만 돌파",
+     "url": "https://www.newsis.com/view/NISI20270101_0002340082",
+     "pubDate": "Fri, 01 Jan 2027 14:45:00 +0900"
+    },
+    {
+     "title": "전도연, 오스카 앞으로 성큼…'카프리 영화제'서도 여우주연상",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190278.html",
+     "pubDate": "Thu, 31 Dec 2026 21:44:00 +0900"
+    },
+    {
+     "title": "2027년 영화 시장, ‘회복세’ 바통 이어받아 반전의 초석 다질까",
+     "url": "https://h21.hani.co.kr/arti/culture/culture_general/60382.html",
+     "pubDate": "Sat, 02 Jan 2027 08:52:00 +0900"
+    },
+    {
+     "title": "김정은 기록영화서도 '강릉 침투 사건'·'조국통일' 내용 삭제",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920097&plink=ORI&cooper=NAVER",
+     "pubDate": "Sat, 02 Jan 2027 09:37:00 +0900"
+    },
+    {
+     "title": "god 완전체, 용산 CGV서 다큐 영화 프리미어 무대인사",
+     "url": "https://enter.etoday.co.kr/news/view/307502",
+     "pubDate": "Sat, 02 Jan 2027 10:16:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 새해 첫날 500만 돌파…개봉 17일만 쾌거[영화랭킹...",
+     "url": "http://www.celuvmedia.com/article.php?aid=1798847956533666011",
+     "pubDate": "Sat, 02 Jan 2027 09:26:00 +0900"
+    },
+    {
+     "title": "'어벤져스: 둠스데이'까지 개봉했는데...영화관 관객수 심각하다",
+     "url": "https://www.wikitree.co.kr/articles/1188396",
+     "pubDate": "Sat, 02 Jan 2027 09:46:00 +0900"
+    },
+    {
+     "title": "'어벤져스'도 못 살린 연말 극장가…12월 관객 5년 만에 최저",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20270102084150EKh",
+     "pubDate": "Sat, 02 Jan 2027 08:42:00 +0900"
+    },
+    {
+     "title": "美 독립영화사 A24, 92년 된 할리우드 극장 인수",
+     "url": "https://biz.sbs.co.kr/article_hub/20000356266?division=NAVER",
+     "pubDate": "Sat, 02 Jan 2027 09:09:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "드라마",
+   "items": [
+    {
+     "title": "12살이 담배 물고 “씨XX”…800억원 투자한 논란의 넷플릭스 드라마",
+     "url": "https://www.mk.co.kr/article/12247940",
+     "pubDate": "Sat, 02 Jan 2027 09:25:00 +0900"
+    },
+    {
+     "title": "25년 만에 드라마로 돌아온 해리포터, HBO에 '마법' 부렸다",
+     "url": "https://www.mt.co.kr/world/2027/01/01/2026123114034546968",
+     "pubDate": "Fri, 01 Jan 2027 06:30:00 +0900"
+    },
+    {
+     "title": "드라마 '해리 포터' 틀었다가 살해 협박 받은 바텐더…무슨 일?",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5239360",
+     "pubDate": "Fri, 01 Jan 2027 09:44:00 +0900"
+    },
+    {
+     "title": "\"마지막 즐겨보자\"며 '해리 포터' 틀었는데…살해 협박 받은 美직원들",
+     "url": "https://view.asiae.co.kr/article/2027010113492857813",
+     "pubDate": "Fri, 01 Jan 2027 13:51:00 +0900"
+    },
+    {
+     "title": "책장 넘기듯 원작 따라간 TV판 '해리포터'…흑인 스네이프엔 갑론을박",
+     "url": "https://www.yna.co.kr/view/AKR20270102019500005?input=1195m",
+     "pubDate": "Sat, 02 Jan 2027 09:16:00 +0900"
+    },
+    {
+     "title": "풀카운트, 김래원표 야구 드라마",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010066",
+     "pubDate": "Fri, 01 Jan 2027 08:10:00 +0900"
+    },
+    {
+     "title": "‘2026 KBS 연기대상’ 진기주, 시상식 방송사고? 드라마 홍보!",
+     "url": "https://sports.khan.co.kr/article/202612312233003?pt=nv",
+     "pubDate": "Thu, 31 Dec 2026 22:34:00 +0900"
+    },
+    {
+     "title": "SBS 야구 드라마 ‘풀카운트’ 티저 공개, ‘스토브리그’ 명성 이을까...",
+     "url": "https://www.seoul.co.kr/news/life/movie/2027/01/01/20270101500086?wlog_tag3=naver",
+     "pubDate": "Fri, 01 Jan 2027 12:22:00 +0900"
+    },
+    {
+     "title": "드라마 악몽, 김남길·이유미 티",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010103",
+     "pubDate": "Fri, 01 Jan 2027 08:50:00 +0900"
+    },
+    {
+     "title": "'2026 SBS 연기대상', 소지섭 대상·올해의 드라마상 '김부장'",
+     "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605908",
+     "pubDate": "Fri, 01 Jan 2027 07:42:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "연예",
+   "items": [
+    {
+     "title": "MC몽, 파혼설 해킹 해프닝 딛고 오늘(2일) 비연예인 연인과 결혼",
+     "url": "https://isplus.com/article/view/isp202701020009",
+     "pubDate": "Sat, 02 Jan 2027 10:10:00 +0900"
+    },
+    {
+     "title": "MC몽, 파경설 해프닝 딛고…오늘(2일) 비연예인 연인과 결혼",
+     "url": "http://www.celuvmedia.com/article.php?aid=1798851879533668007",
+     "pubDate": "Sat, 02 Jan 2027 10:28:00 +0900"
+    },
+    {
+     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인 연인과 백년가약",
+     "url": "https://www.insight.co.kr/news/588262",
+     "pubDate": "Sat, 02 Jan 2027 10:28:00 +0900"
+    },
+    {
+     "title": "'연예대상'서 펑펑 운 허경환…'놀뭐' 뒤풀이서 불거진 눈물 연기설",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6405366",
+     "pubDate": "Fri, 01 Jan 2027 16:00:00 +0900"
+    },
+    {
+     "title": "놀면뭐하니, 연예대상 뒤풀이",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010093",
+     "pubDate": "Fri, 01 Jan 2027 08:38:00 +0900"
+    },
+    {
+     "title": "에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+     "url": "http://www.yonhapnewstv.co.kr/news/AKR20270101103715qKV",
+     "pubDate": "Fri, 01 Jan 2027 10:38:00 +0900"
+    },
+    {
+     "title": "박나래, 이 차에서 연예인들과 성관계?…‘매니저 폭로’에 나락 갔는데...",
+     "url": "https://biz.heraldcorp.com/article/10985623?ref=naver",
+     "pubDate": "Thu, 31 Dec 2026 17:16:00 +0900"
+    },
+    {
+     "title": "임영웅, 뜻밖의 연예계 절친 공개…\"현봉식과 말없이 밥 먹어도 편한 사...",
+     "url": "https://www.sportschosun.com/entertainment/2027-01-01/202701010100005270000233",
+     "pubDate": "Fri, 01 Jan 2027 23:35:00 +0900"
+    },
+    {
+     "title": "놀면뭐하니, MBC 방송연예대상 후 회식",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202701010165",
+     "pubDate": "Fri, 01 Jan 2027 13:04:00 +0900"
+    },
+    {
+     "title": "새해 첫날 차량 사고…오늘(1일) 갑작스러운 소식 전해진 '연예인'",
+     "url": "https://www.wikitree.co.kr/articles/1188278",
+     "pubDate": "Fri, 01 Jan 2027 15:30:00 +0900"
+    }
+   ]
+  },
+  {
+   "query": "경제",
+   "items": [
+    {
+     "title": "정용진 회장, 트럼프 주최 신년행사 참석 \"경제 현안 논의\"",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190099.html",
+     "pubDate": "Fri, 01 Jan 2027 14:16:00 +0900"
+    },
+    {
+     "title": "文 “당내 분란에 경제 성과 묻혀 안타까워…단결해야”",
+     "url": "https://www.kmib.co.kr/article/20270101500323",
+     "pubDate": "Fri, 01 Jan 2027 17:57:00 +0900"
+    },
+    {
+     "title": "유가 내려도 물가 다시 3%대 육박…새해 경제 복병",
+     "url": "https://www.newsis.com/view/NISX20261231_0003931409",
+     "pubDate": "Thu, 31 Dec 2026 19:00:00 +0900"
+    },
+    {
+     "title": "김민석 만난 문재인 \"경제 성과 당내 분란에 묻혀 아쉬워\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5239389",
+     "pubDate": "Fri, 01 Jan 2027 17:13:00 +0900"
+    },
+    {
+     "title": "김민석 만난 文 \"당내 분란에 경제 성과 묻혀…단결해야\"",
+     "url": "https://view.asiae.co.kr/article/2027010117425926901",
+     "pubDate": "Fri, 01 Jan 2027 17:42:00 +0900"
+    },
+    {
+     "title": "문재인 \"거시경제 성과 매우 좋은데 당내 분란에 묻혀 아쉽다\"",
+     "url": "https://www.imaeil.com/page/view/2027010119490615517",
+     "pubDate": "Fri, 01 Jan 2027 19:50:00 +0900"
+    },
+    {
+     "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+     "url": "https://www.yna.co.kr/view/AKR20261231145500002?input=1195m",
+     "pubDate": "Fri, 01 Jan 2027 05:35:00 +0900"
+    },
+    {
+     "title": "[속보] 文, 김민석에 \"경제 성과가 당내 분란에 묻혀 아쉬워…단결해야...",
+     "url": "https://www.busan.com/view/busan/view.php?code=2027010117344249770",
+     "pubDate": "Fri, 01 Jan 2027 17:45:00 +0900"
+    },
+    {
+     "title": "[속보]문재인, 김민석에 “경제 성과 당내 분란으로 묻혀 안타깝다”",
+     "url": "https://www.munhwa.com/article/11642694?ref=naver",
+     "pubDate": "Fri, 01 Jan 2027 17:01:00 +0900"
+    },
+    {
+     "title": "문재인 “당내 분란에 경제 성과 묻혀 안타까워…단결해야”",
+     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20270101.99099000028",
+     "pubDate": "Fri, 01 Jan 2027 18:39:00 +0900"
+    }
+   ]
+  }
+ ],
+ "naverBlogs": [
+  {
+   "query": "위대한",
+   "items": [
+    {
+     "title": "<위대한 개츠비> 결말 해석 - 데이지의 선택과 개츠비의 죽음, 아메....",
+     "url": "https://blog.naver.com/openheven/224482276193",
+     "blogger": "행복작가의 힐링 서재",
+     "bloggerUrl": "https://blog.naver.com/openheven",
+     "postdate": "20261118",
+     "summary": "스콧 피츠제럴드의 <위대한 개츠비>는 사랑과 부, 성공을 향한... 오늘은 <위대한 개츠비>의 결말을 통해 데이지의 선택과 개츠비의 죽음... 마지막 문장의 의미 : 아메리칸 드림의 빛과 그림자 <위대한 개츠비>의."
+    },
+    {
+     "title": "부자가 되면 정말 행복해질까? 찰스 디킨스의 『위대한 유산』이 전....",
+     "url": "https://blog.naver.com/saver35/224529579344",
+     "blogger": "나른한 오후",
+     "bloggerUrl": "https://blog.naver.com/saver35",
+     "postdate": "20261230",
+     "summary": "하지만 영국의 대문호 찰스 디킨스(Charles Dickens)는 대표작 『위대한... 위대한 유산』의 줄거리와 핵심 주제를 살펴보고, 찰스 디킨스가 진정으로 전하고 싶었던 메시지가 무엇인지 알아보겠습니다. 『위대한"
+    },
+    {
+     "title": "찰스 디킨스 『위대한 유산』 줄거리 및 정리",
+     "url": "https://blog.naver.com/greatsystem/224535712050",
+     "blogger": "greatsystem님의블로그",
+     "bloggerUrl": "https://blog.naver.com/greatsystem",
+     "postdate": "20261229",
+     "summary": "『위대한 유산』 찰스 디킨스(1812~1870)가 1860년 12월부터 1861년 8월까지 자신이 발행하던 주간지 『일 년 내내』에 연재하고, 1861년 10월 세 권짜리 단행본으로 낸 장편소설입니다(원제 『Grea"
+    },
+    {
+     "title": "[문학 x 역사] 스콧 피츠제럴드 <위대한 개츠비> 시대적 배경: 1920년....",
+     "url": "https://blog.naver.com/multiplayer-j/224518507374",
+     "blogger": "긍지있는 삶",
+     "bloggerUrl": "https://blog.naver.com/multiplayer-j",
+     "postdate": "20261230",
+     "summary": "<위대한 개츠비(The Great Gatsby)> 작품명 위대한 개츠비(The Great Gatsby) 작가 F. 스콧 피츠제럴드 출간... <위대한 게츠비> 주제 주제 의미 아메리칸드림 노력하면 성공할 수 있다는 "
+    },
+    {
+     "title": "\"왜 원작대로 안하나?\" 1%대 시청률에도 10대·20대가 끝까지 붙잡은 '....",
+     "url": "https://blog.naver.com/abibu1123/224505585482",
+     "blogger": "너의 드라마도 남겨줘",
+     "bloggerUrl": "https://blog.naver.com/abibu1123",
+     "postdate": "20261206",
+     "summary": "위대한 유혹자 시청률, 3.6%에서 1%대까지 시작은 나쁘지 않았다. MBC 월화드라마 '위대한 유혹자'는 2018년 3월 12일 첫 방송해 5월 1일 32회로... 억지 전개와 연기력 논란, 언론이 본 위대한 유혹"
+    },
+    {
+     "title": "우화위도 처음엔 거절했다, 위대한 장정 촬영 비하인드",
+     "url": "https://blog.naver.com/bbi3131/224535533857",
+     "blogger": "비비",
+     "bloggerUrl": "https://blog.naver.com/bbi3131",
+     "postdate": "20261229",
+     "summary": "배역은 《위대한 장정》의 마오쩌둥이었습니다 2026년 12월 27일 CCTV 《대면면》에서 출연을 망설였던 이유와 촬영 이야기를 전했습니다 위대한 장정 기본정보 《위대한 장정》 포스터 · 출처 작품 제작진..."
+    },
+    {
+     "title": "위대한 기업에 투자하라",
+     "url": "https://blog.naver.com/hubrisnemesis/224499778373",
+     "blogger": "hubrisnemesis님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/hubrisnemesis",
+     "postdate": "20261201",
+     "summary": "필립 피셔의 『위대한 기업에 투자하라』: 위대한 기업을 찾는 15가지 질문 1958년에 출간된 필립 피셔의 『위대한 기업에 투자하라』는 워런 버핏에게도 영향을 준 투자 고전입니다. 피셔의 핵심 철학은..."
+    },
+    {
+     "title": "EBS 위대한 수업 트라우마 편이 건넨 과학적 위로",
+     "url": "https://blog.naver.com/cheezes2/224533388282",
+     "blogger": "별과 바람과 시",
+     "bloggerUrl": "https://blog.naver.com/cheezes2",
+     "postdate": "20261228",
+     "summary": "시간이 지나도 잊히지 않는 마음의 상처 EBS 위대한 수업 트라우마... 이번에 EBS 위대한 수업 트라우마 편을 정주행하면서 그저... EBS 위대한 수업 홈페이지나 K-MOOC 강좌 페이지에서 무료로 공개된 베셀"
+    },
+    {
+     "title": "런던 위대한쇼맨 서커스 Come Alive 관람 후기 | EMPRESS F열 좌석 시야·....",
+     "url": "https://blog.naver.com/w_b0530/224531646365",
+     "blogger": "Drawing My Days, Loving My Taste",
+     "bloggerUrl": "https://blog.naver.com/w_b0530",
+     "postdate": "20261226",
+     "summary": "런던 위대한쇼맨 서커스 Come Alive! The Greatest Showman Circus Spectacular 남편이 영화 위대한 쇼맨을 정말 동경하던 사람(n회차 러버)이라... 런던 위대한쇼맨 서커스 공연 "
+    },
+    {
+     "title": "모던 타임즈 노래와 위대한 독재자 연설, 채플린이 지어낸 두 언어",
+     "url": "https://blog.naver.com/intery56/224535704444",
+     "blogger": "삵삵의 영화 리뷰",
+     "bloggerUrl": "https://blog.naver.com/intery56",
+     "postdate": "20261230",
+     "summary": "4년 뒤 〈위대한 독재자〉에서는 독일어처럼 들리는 연설을 합니다.... 나온 〈위대한 독재자〉는 채플린이 처음으로 대사를 본격적으로... 《위대한 독재자》 스틸컷 (출처: 네이버 영화) 이 연설에는 노래와..."
+    }
+   ]
+  },
+  {
+   "query": "오천읍",
+   "items": [
+    {
+     "title": "포항 보일러 교체｜남구 오천읍 원룸 대성쎌틱에서 귀뚜라미 친환....",
+     "url": "https://blog.naver.com/tjehtltmxpasksqkd/224536606360",
+     "blogger": "포항·경주 보일러｜서도시스템난방",
+     "bloggerUrl": "https://blog.naver.com/tjehtltmxpasksqkd",
+     "postdate": "20261230",
+     "summary": "#포항보일러 #포항보일러교체 #포항보일러설치 #오천읍보일러 #오천보일러 #포항남구보일러 #포항원룸보일러 #포항귀뚜라미보일러 #귀뚜라미콘덴싱보일러 #친환경보일러 #포항각방시스템 #경주보일러..."
+    },
+    {
+     "title": "포항 남구 오천읍 토지 경매 세계리 1,912평",
+     "url": "https://blog.naver.com/blackstoneconsulting/224539838257",
+     "blogger": "블랙스톤컨설팅 1688-5443",
+     "bloggerUrl": "https://blog.naver.com/blackstoneconsulting",
+     "postdate": "20270102",
+     "summary": "2025타경3818 경상북도 포항시 남구 오천읍 신흥중학교 남서측 인근, 광대로변 근린생활시설과... 원)으로 오천농협에 이전된 채권입니다. 같은 날 설정된 오천농협 근저당권(4억 2,000만 원)과..."
+    },
+    {
+     "title": "대구 컬러 복합기 렌탈 포항시 오천읍 학원 코니카미놀타 bizhub C325DN....",
+     "url": "https://blog.naver.com/kjd2111/224529504695",
+     "blogger": "대구컬러복합기렌탈",
+     "bloggerUrl": "https://blog.naver.com/kjd2111",
+     "postdate": "20261224",
+     "summary": "포항시 오천읍 학원에 코니카미놀타 컬러 디지털 복합기 새 제품... 포항 오천읍 현장으로 이동했습니다. 거리가 있는 설치... - 설치 지역 (예: 포항 오천읍, 대구, 경산 등) - 업종 (학원 / 사무실 / 건설"
+    },
+    {
+     "title": "포항 오천읍 맛집 풍향칼국수 팥칼국수 겨울철 점심 후기",
+     "url": "https://blog.naver.com/hee6035/224537649394",
+     "blogger": "친절한 꽁시리의 소소한일상",
+     "bloggerUrl": "https://blog.naver.com/hee6035",
+     "postdate": "20261231",
+     "summary": "기본 정보  주소 : 경상북도 포항시 남구 오천읍 충무로66번길 5-2... 포항 오천읍 근처에서 식사할 곳을 찾으시는 분  한 줄 정리 고소한 팥... 해시태그 #포항맛집 #포항남구맛집 #포항오천읍맛집 #오천읍맛집"
+    },
+    {
+     "title": "포항 오천읍 원리: 원동간받이 현지인들만 몰래 가는 곳? 예약 안 하....",
+     "url": "https://blog.naver.com/rvd0106/224525287631",
+     "blogger": "FUN FUN한 챔술러",
+     "bloggerUrl": "https://blog.naver.com/rvd0106",
+     "postdate": "20261221",
+     "summary": "예약 안 하면 못 먹는 찐맛집 포항 오천읍 원리 \" 원동간받이 \" 가게... 예약 안 하면 못 먹는 찐맛집 포항 오천읍 원리 \" 원동간받이... 예약 안 하면 못 먹는 찐맛집 포항 오천읍 원리 \" 원동간받이 \" 간받"
+    },
+    {
+     "title": "포항 오천읍 미니투룸 전세 3,000만원,관리비5만원 | 원리 남향, 즉시 ....",
+     "url": "https://blog.naver.com/home8128/224539463959",
+     "blogger": "현실투자공부 연구소",
+     "bloggerUrl": "https://blog.naver.com/home8128",
+     "postdate": "20270101",
+     "summary": "궁금하신거 카톡으로 상담해드립니다 http://pf.kakao.com/_xjxnRzX #포항전세 #포항투룸 #포항투룸전세 #오천읍투룸 #오천읍전세 #오천투룸 #오천원리 #원리투룸 #포항남구전세 #포항남구투룸 #오천읍"
+    },
+    {
+     "title": "포항 오천읍 맛집 조림명가 갈치조림 두부조림 가족 외식 후기",
+     "url": "https://blog.naver.com/seulkong_2/224528931666",
+     "blogger": ":: 슬기로운 신혼생활",
+     "bloggerUrl": "https://blog.naver.com/seulkong_2",
+     "postdate": "20261224",
+     "summary": "남구 오천읍에 있는 조림 전문점, 조림명가에 다녀왔어요!... 두부조림은 진짜 꼬옥 주문하세요 포항 오천읍 근처에서 부모님 모시고... 조림명가 · 주소: 경북 포항시 남구 오천읍 냉천로236번길 48 (1층)..."
+    },
+    {
+     "title": "포항 오천읍 원리 미니투룸 전세 3,000만원,관리비5만원｜약 13평, 즉....",
+     "url": "https://blog.naver.com/home8128/224539496534",
+     "blogger": "현실투자공부 연구소",
+     "bloggerUrl": "https://blog.naver.com/home8128",
+     "postdate": "20270101",
+     "summary": "접합 #오천미니투룸 #포항전세집 #원리부동산 #오천읍매물 #오천전세방 #포항자취방 #즉시입주원룸 #1인가구집 #13평원룸 #넓은원룸 #오천원룸전세 #포항원룸구하기 #동향미니투룸 #아침햇살 #미니투룸채광..."
+    },
+    {
+     "title": "포항시 남구 오천읍 원동 부영사랑으로2차 보일러 교체시공｜귀뚜....",
+     "url": "https://blog.naver.com/rua730/224527884141",
+     "blogger": "대구보일러 전문 동부가스텍",
+     "bloggerUrl": "https://blog.naver.com/rua730",
+     "postdate": "20261223",
+     "summary": "오늘은 포항시 남구 오천읍에 다녀왔습니다. 부영사랑으로2차 아파트의 보일러 교체 현장입니다. 오천읍 원동 부영사랑으로2차 아파트... 시운전 및 현장정리 후 작업완료 ☎️ 포항 오천읍 보일러 교체 상담..."
+    },
+    {
+     "title": "포항 오천읍 에어컨청소｜바닷바람과 습기에 취약한 실외기 열교환....",
+     "url": "https://blog.naver.com/starclean8/224534442982",
+     "blogger": "starclean8님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/starclean8",
+     "postdate": "20261228",
+     "summary": "포항 오천읍 에어컨 세척을 안내하는 스타클린입니다. 바닷바람이... 집에서는 설치 위치와 증상을 기록 오천읍에서도 실외기가 마당... 포항 오천읍 실외기 세척 문의 스타클린은 설치 위치와 작업 접근성을..."
+    }
+   ]
+  },
+  {
+   "query": "동아일보",
+   "items": [
+    {
+     "title": "동아일보 구독 신청 및 해지｜구독료·전화번호",
+     "url": "https://blog.naver.com/piaominzhen/224534037182",
+     "blogger": "경제 한 스푼, 정책 한 줌",
+     "bloggerUrl": "https://blog.naver.com/piaominzhen",
+     "postdate": "20261228",
+     "summary": "신문 종류 월 구독료 동아일보 20,000원 스포츠동아 12,000원 어린이동아 10,000원 동아일보는 월 2만 원으로, 정상 구독료 기준 1년이면 총 24만 원입니다. 동아일보 구독 신청 방법 독자라운지 메인 화"
+    },
+    {
+     "title": "동아일보 구독 신청 및 해지 방법",
+     "url": "https://blog.naver.com/ugcwtjunky67180/224534470191",
+     "blogger": "ugcwtjunky67180님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/ugcwtjunky67180",
+     "postdate": "20261228",
+     "summary": "마침 저도 시사 공부를 해보려던 참이라 동아일보를 새로 받아보기로... 그래서 동아일보 구독 신청 및 해지 방법부터 꼼꼼히 확인해 보기로 했지요. >> 동아일보 구독 신청 및 해지 방법 << 먼저 포털에서..."
+    },
+    {
+     "title": "동아일보 구독 신청 방법 해지 취소 비용",
+     "url": "https://blog.naver.com/njhsrfghaeh/224529236171",
+     "blogger": "njhsrfghaeh님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/njhsrfghaeh",
+     "postdate": "20261224",
+     "summary": "있어서 동아일보 구독 신청 방법 해지 취소 비용 이 세 가지만큼은 미리 꼼꼼히 확인해 두자고 생각했지요. >> 동아일보 구독 신청 방법... 가장 궁금했던 건 역시 동아일보 구독 신청 방법 해지 취소 비용..."
+    },
+    {
+     "title": "동아일보의 손기정 마라톤 선수 일장기 말소 사건",
+     "url": "https://blog.naver.com/odduk88/224483990365",
+     "blogger": "그냥 기록.",
+     "bloggerUrl": "https://blog.naver.com/odduk88",
+     "postdate": "20261119",
+     "summary": "그런데 당시 조선은 일본의 식민지였기 때문에 손기정은 일본 대표로 출전해야 했습니다. 유니폼에도... 동아일보는 약 9개월 동안 신문을 발행하지 못했고, 1937년 6월 복간했습니다. 한국민족문화대백과사전..."
+    },
+    {
+     "title": "조선일보 동아일보 강제 폐간, 1940년 일제는 왜 마지막 한글 활자마....",
+     "url": "https://blog.naver.com/minorblue7/224464581380",
+     "blogger": "바닐라초이 | 역사로 읽는 삶의 지혜",
+     "bloggerUrl": "https://blog.naver.com/minorblue7",
+     "postdate": "20261104",
+     "summary": "조선일보 지령 제6923호, 동아일보 지령 제6870호. 1920년 봄에 첫걸음을 뗀 이후 꼬박 20년 동안 비바람을 맞으며 버텨온 두 신문의 마지막 숨결이었습니다. 그것은 단순한 종이가 아니라 꺼져가는 민족혼의.."
+    },
+    {
+     "title": "동아일보사옥 1926-2026",
+     "url": "https://blog.naver.com/dplusp/224483810792",
+     "blogger": "d+p",
+     "bloggerUrl": "https://blog.naver.com/dplusp",
+     "postdate": "20261119",
+     "summary": "[ 1926-2026 ] 동아일보 사옥 東亞日報社屋 Office Building of Dong-A ilbo... 설계한 건축가는 일본인 나카무라 마코토(中村誠)로 후대의 상징적... 1963년 4월 이 건물에서 동아"
+    },
+    {
+     "title": "동아일보 구독 신청 방법 해지 취소 비용",
+     "url": "https://blog.naver.com/erfgerfdgesard/224525286993",
+     "blogger": "erfgerfdgesard님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/erfgerfdgesard",
+     "postdate": "20261221",
+     "summary": "초에 동아일보를 집으로 받아보시게 해드리기로 마음먹었답니다. 막상... 그래서 동아일보 구독 신청 방법 해지 취소 비용 이야기를 먼저 이것저것 찾아보는 데 저녁 한나절을 썼어요. >> 동아일보 구독 신청 방법..."
+    },
+    {
+     "title": "공부도 노동도 민주주의도 표류하던 해 — 동아일보 ‘2026 올해의 ....",
+     "url": "https://blog.naver.com/nsc2050/224536934220",
+     "blogger": "교양의 골짜기",
+     "bloggerUrl": "https://blog.naver.com/nsc2050",
+     "postdate": "20261230",
+     "summary": "■ 주요 언론사 목록과의 교차점 시사IN, 한겨레, 조선일보, 동아일보 4곳의 목록을 나란히 놓아보면 올해의 핵심 도서들이 선명하게 드러납니다. 《공부의 종말》 (부키) — 시사IN · 조선일보 · 동아일보..."
+    },
+    {
+     "title": "동아일보 오늘의 운세 리스트｜띠별 무료 운세 보는 방법",
+     "url": "https://blog.naver.com/travelinfopick80/224533095849",
+     "blogger": "여행은 정보빨",
+     "bloggerUrl": "https://blog.naver.com/travelinfopick80",
+     "postdate": "20261227",
+     "summary": "동아일보에서는 어떻게 운세를 제공하는지 궁금해 공식 홈페이지에... ⬇️ 띠별 무료운세 ⬇️ 동아일보 오늘의 운세 리스트 홈페이지에... 동아일보 오늘의 운세 연재 페이지 접속 기사 제목에서 오늘 날짜..."
+    },
+    {
+     "title": "동아일보 오늘의 운세",
+     "url": "https://blog.naver.com/ugcwtjunky67180/224534469619",
+     "blogger": "ugcwtjunky67180님의 블로그",
+     "bloggerUrl": "https://blog.naver.com/ugcwtjunky67180",
+     "postdate": "20261228",
+     "summary": "그 뒤로는 매일 아침 커피를 내리는 동안 동아일보 오늘의 운세를 읽는 게 작은 습관이 되었어요. 맞았는지 틀렸는지를 따지기보다는 하루를 시작하기 전에 마음을 정리하는 시간에 가깝더라고요. 다만 좋지..."
+    }
+   ]
+  }
+ ]
+}
